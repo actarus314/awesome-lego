@@ -4,6 +4,15 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.11 — 2026-11-28
+Website: the about page is redrawn with fewer boxes: figures in the opening sentence, the way of an entry in four small builds of bricks, a plate of one stud per resource for the selection, a table of who keeps the directory current and when; a phone gets its own forms. Rule on accounts made clear: a site where an account opens a part gets in.
+
+Previews: the page side by side opens on the two latest versions marked to compare, when a pull request asks several questions in turn.
+
+Previews: no preview for a pull request that changes nothing on the website; the commits listed oldest first with the versions to compare in bold, and a page that puts them side by side. A run started by a push to main finds the merge base again.
+
+Previews: each earlier commit of a pull request that changes the website keeps its own preview, listed under `preview/<number>/c/`, the last 10.
+
 ## v4.10 — 2026-11-27
 Website: robots.txt (every robot welcome), a sitemap, llms.txt and the full list in Markdown at index.md and fr/index.md, for language models and agents that do not run the page's script. Home pages point to them and carry schema.org data; the footer links the text version and the data.
 
