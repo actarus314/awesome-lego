@@ -67,6 +67,11 @@ Lignes : AL-84 et AL-85 de `dev/registre.md`. Ouvert le 28/11/2026 à 04 h 08 (d
 - Plaque : des briques vues de dessus, de tailles courantes (1×1 à 2×8, dans les deux sens), toujours un tenon par ressource et la part de chaque groupe exacte (`plate_bricks()`, testé : couverture exacte, jamais deux groupes dans une brique) ; un seul motif de tenons par-dessus, un chemin par groupe (poids : 2.6 ko de plus par page, budget relevé).
 - Sur b29c639, « Pourquoi 3001 » perd le relief en thème clair : carte de nuit seulement, comme le tableau.
 
+## Choix de Romain (28/11/2026, 21 h 39)
+
+- Plaque en briques de tailles variées : retirée, la plaque de tenons revient (budget et test d'avant).
+- Schéma en thème sombre : traits foncés comme en clair (`--ink`, le fond de nuit), couleurs pleines, pièces blanches en gris très clair ; il passait mal avec des traits clairs sur des faces sombres.
+
 ## Vérifications
 
 - Relecture Opus en contexte neuf des deux demandes (28/11) : #61, trait parasite des `details` du site sous les listes, phrase de `contributing.md` qui citait BrickLink et `access` (catégorie sans `access`), fragment faux pour B, colonne étroite de B à 320 px, cotes illisibles de la brique réduite ; #62, remontée dans `main` sans base commune, aucun garde-fou de durée, chiffre faux de MAINTENANCE.md, tests manquants, tête nommée par un commit de notes : tout corrigé ; laissés : critères du rang écrits sur la page seulement (déjà dans la version publiée), sémantique de tableau sous Safari avec des lignes en flex, contraste des tenons jaunes sur la plaque (chiffres dans le libellé et le texte).
