@@ -23,3 +23,14 @@ Se corrigent : tout constat qui touche le tri des tickets, la sécurité du work
 
 ## Type
 Correctif (fragment `patch` : une phrase de la page À propos change) ; relecture ciblée Sonnet ; demande « À valider par Romain » (workflow nouveau).
+
+## Ticket #65, pas à pas (28/11, 22 h 15 à 22 h 40)
+1. **Étiquette** : absente ; posée à la main (`new resource`), ce que fera Intake.
+2. **Doublon** : aucun `brickgpt`, `legogpt` ni adresse voisine dans `data/` (recherche dans les 12 fichiers).
+3. **Auteur** : compte GitHub ancien (issues depuis 2020) ; depuis novembre, des propositions de ses propres outils à des listes « awesome » (PaperFlow, 26/11). Le ticket déclare : « I maintain BrickGPT and the linked page ».
+4. **Source** : la page n'a pas été lue par la session (lecture soumise à l'accord de Romain, restée sans réponse à 22 h 20). Établi sans elle : le ticket lui-même (sorties « not verified physically buildable instructions », ni pièces ni fichier de modélisation, génération réservée aux comptes avec abonnement ou crédits) ; deux annuaires d'outils d'IA (aitoolscapital : gratuit puis payant, juin 2026 ; aisotools : fiche déposée par l'éditeur). Homonyme : BrickGPT de Carnegie Mellon (article arXiv 2505.05469, code MIT `github.com/AvaLovelace1/BrickGPT`, démonstration sur Hugging Face), modèles stables et constructibles, sans lien établi avec brickgpt.online.
+5. **Règle** (`contributing.md`) : ce qui entre, « useful to builders » ; ce qui reste dehors, « self-promotion without substance ». Le guide enseigne à préparer une photo pour le service payant de son auteur et à relire ce qu'il produit ; hors de ce service, il n'apporte rien à qui construit, et ce qu'il produit n'est pas constructible, de l'aveu même du ticket.
+6. **Décision proposée** : refus, fondé sur ce que le ticket déclare ; à confirmer par la lecture de la page avant de poster.
+7. **Réponse proposée** (en anglais, à poster puis fermer « not planned ») :
+
+   > Thank you for the suggestion and for the clear disclosure. It stays out of the directory: the guide teaches how to prepare a photo for BrickGPT's hosted generator and how to review what it makes, and by its own description those outputs are not buildable instructions, come without a parts list, and need a sign-in with a plan or credits. The directory lists resources that are useful to builders on their own, and leaves out self-promotion without that substance ([what gets in and what stays out](https://3001.club/about/#selection)). Closing as not planned; a resource that gives builders something usable without the paid service can be suggested again.

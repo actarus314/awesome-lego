@@ -2,7 +2,7 @@
 
 This list aims to be accurate and current, and complete where no reference exists. Every entry is checked at its source. Contributions are written in English. The website is bilingual: an entry proposed without French texts is accepted (the build warns « French translation missing »), shown in English on the French page, and the monthly review adds the French texts.
 
-**Suggest without editing files:** open an issue with the [Add a resource](https://github.com/actarus314/awesome-lego/issues/new?template=add-resource.yml) or [Fix an entry](https://github.com/actarus314/awesome-lego/issues/new?template=fix-entry.yml) form. A maintainer writes the entry.
+**Suggest without editing files:** open an issue with the [Add a resource](https://github.com/actarus314/awesome-lego/issues/new?template=add-resource.yml) or [Fix an entry](https://github.com/actarus314/awesome-lego/issues/new?template=fix-entry.yml) form. A maintainer writes the entry: each suggestion is read at its source during the monthly review and answered in its issue, with the pull request that adds it or the reason it stays out.
 
 **Edit the data yourself:**
 1. Edit the TOML file of the category in [`data/`](data/), following [`data/SCHEMA.md`](data/SCHEMA.md); a new entry gets `added` set to the day it enters the directory (it feeds the site's feed of new resources). `README.md`, `full-list.md` and the category list of the issue form are generated: do not edit them by hand.
