@@ -40,21 +40,19 @@
 .way svg{display:block;width:76%;height:auto;margin-bottom:12px}
 .way b{display:block;font-size:15px}
 .way p{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
-.iso{--bw:1px;color:var(--fg)}
-.iso path,.ws{stroke:currentColor;stroke-width:var(--bw);stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.iso g{--t:color-mix(in srgb,var(--c) 80%,var(--card))}
-.iso .ft,.ws{fill:var(--t)}.iso .fl{fill:color-mix(in srgb,var(--t) 86%,var(--fg))}.iso .fr{fill:color-mix(in srgb,var(--t) 74%,var(--fg))}
-.c-y{--c:var(--hi)}.c-b{--c:var(--accent)}.c-n{--c:var(--other)}.c-w{--c:var(--card)}
+.iso{--bw:1px;--ink:light-dark(var(--fg),var(--bg))}
+.iso path,.ws{stroke:var(--ink);stroke-width:var(--bw);stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.iso g{--t:light-dark(color-mix(in srgb,var(--c) 80%,var(--card)),var(--c))}
+.iso .ft,.ws{fill:var(--t)}.iso .fl{fill:color-mix(in srgb,var(--t) 84%,var(--ink))}.iso .fr{fill:color-mix(in srgb,var(--t) 70%,var(--ink))}
+.c-y{--c:var(--hi)}.c-b{--c:var(--accent)}.c-n{--c:var(--other)}.c-w{--c:light-dark(var(--card),#dfe7ef)}
 .way+.note{margin-top:22px}
 /* the card of the dark theme: a shadow around the block, so that nothing moves from one theme to the other */
 .night{border-radius:6px;background:light-dark(transparent,var(--card));box-shadow:0 0 0 14px light-dark(transparent,var(--card)),0 0 0 15px light-dark(transparent,var(--line));margin:14px 0}
-/* the plate: one stud per resource, covered with bricks of the usual sizes (drawn by scripts/build.py, plate()), the best
-   picks first; on a phone, one row in proportion */
+/* the plate: one stud per resource (drawn by scripts/build.py, plate()), the best picks first; on a phone, one row in proportion */
 .plate{display:block;width:100%;height:auto}
 .plate .p-base{fill:var(--sunk);stroke:var(--line)}
 .s-sel,.k-sel{--stud:var(--hi)}.s-rank,.k-rank{--stud:var(--accent)}.s-list,.k-list{--stud:var(--other)}
-.plate path{fill:var(--stud);stroke:var(--fg);stroke-opacity:.3;stroke-width:1}
-.plate circle{fill:#fff;fill-opacity:.16;stroke:var(--fg);stroke-opacity:.3;stroke-width:1}
+.plate circle{fill:var(--stud);stroke:var(--fg);stroke-opacity:.22;stroke-width:.8}
 .band{display:none;height:18px;gap:3px;padding:3px;border-radius:5px;background:var(--sunk);border:1px solid var(--line)}
 .band span{min-width:12px;border-radius:2px;background:radial-gradient(circle,var(--stud) 0 3.6px,transparent 4.2px) 0 50%/10px 100% round no-repeat}
 .keys{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--muted)}
