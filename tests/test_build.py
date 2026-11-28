@@ -289,20 +289,27 @@ class About(unittest.TestCase):
             self.assertIn('class="dsk" href="./" data-t="about" aria-current="page"', doc)
 
     def test_plate_draws_one_stud_per_resource(self):
-        """The plate of the selection: as many studs of each kind as resources of that kind, at most three
-        rectangles per kind, whatever the counts (none of a kind, whole rows, a single stud); the row of phones in proportion."""
-        cols = build.PLATE_COLS
-        for counts in ((54, 497, 198), (0, 0, 1), (0, 50, 0), (25, 25, 30), (1, 0, 0), (49, 2, 99)):
-            doc = build.plate(counts, "label")
-            studs = {k: 0 for k in ("sel", "rank", "list")}
-            for kind, w, h in re.findall(r'fill="url\(#stud-(\w+)\)" x="\d+" y="\d+" width="(\d+)" height="(\d+)"', doc):
-                studs[kind] += int(w) // 10 * int(h) // 10
-                self.assertLessEqual(int(w), cols * 10, counts)
-            self.assertEqual(tuple(studs.values()), counts)
-            for kind in studs:
-                self.assertLessEqual(doc.count(f"url(#stud-{kind})"), 3, (counts, kind))
-            band = dict(re.findall(r'<span class="k-(\w+)" style="flex:(\d+)">', doc))
-            self.assertEqual({k: int(v) for k, v in band.items()}, {k: v for k, v in zip(studs, counts) if v})
+        """The plate: bricks of the usual sizes covering exactly one stud per resource of each kind, never two kinds in
+        one brick, never two bricks on one stud, several sizes; the band of the phone in the same proportions."""
+        counts = (54, 497, 198)
+        kinds = [k for k, n in zip(("sel", "rank", "list"), counts) for _ in range(n)]
+        bricks = build.plate_bricks(kinds, build.PLATE_COLS)
+        seen = set()
+        for c, r, w, h, k in bricks:
+            self.assertIn((w, h), build.PLATE_BRICKS)
+            for y in range(r, r + h):
+                for x in range(c, c + w):
+                    self.assertNotIn((y, x), seen)
+                    seen.add((y, x))
+                    self.assertEqual(kinds[y * build.PLATE_COLS + x], k)
+        self.assertEqual(len(seen), sum(counts))
+        self.assertGreater(len({(w, h) for _, _, w, h, _ in bricks}), 5)
+        doc = build.plate(counts, "label")
+        for k, n in zip(("sel", "rank", "list"), counts):
+            d = re.search(rf'<path class="s-{k}" d="([^"]*)"', doc).group(1)
+            area = sum((int(w) + 2) * (int(h) + 2) for w, h in re.findall(r"h(\d+)v(\d+)", d))
+            self.assertEqual(area, n * 400)
+        self.assertEqual(re.findall(r'class="k-(\w+)" style="flex:(\d+)"', doc), [("sel", "54"), ("rank", "497"), ("list", "198")])
 
     def test_way_draws_each_step_at_one_scale(self):
         """The way of an entry: one drawing per step, on boxes of one size (the same scale), each brick or plate with

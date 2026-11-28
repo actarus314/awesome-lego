@@ -707,35 +707,56 @@ ABOUT_PATH = {"en": "about/", "fr": "fr/about/"}
 PLATE_COLS = 50  # studs per row of the baseplate of the about pages
 
 
+PLATE_BRICKS = tuple(sorted({(w, h) for a, b in ((1, 1), (1, 2), (1, 3), (1, 4), (1, 6), (1, 8), (2, 2), (2, 3), (2, 4), (2, 6),
+                                                 (2, 8)) for w, h in ((a, b), (b, a))}, key=lambda s: (-s[0] * s[1], s)))
+
+
+def plate_bricks(kinds, cols):
+    """Covers the studs of the plate (`kinds`: the kind of each stud, row by row, PLATE_COLS to a row) with bricks of
+    the usual sizes (PLATE_BRICKS, in studs: columns × rows), each of one kind, none across two kinds: from each free
+    stud, row by row, the first size that fits, the list read from a place that changes with the stud, so the sizes
+    mix; a 1×1 always fits. Returns (column, row, width, height, kind) of each brick."""
+    rows = -(-len(kinds) // cols)
+    free = [[r * cols + c < len(kinds) for c in range(cols)] for r in range(rows)]
+    kind = lambda r, c: kinds[r * cols + c] if r < rows and c < cols and r * cols + c < len(kinds) else None
+    out = []
+    for r in range(rows):
+        for c in range(cols):
+            if not free[r][c]:
+                continue
+            k, n = kind(r, c), len(PLATE_BRICKS)
+            start = ((r * 73856093) ^ (c * 19349663)) % 1000003 % n
+            for w, h in PLATE_BRICKS[start:] + PLATE_BRICKS[:start]:
+                cells = [(r + y, c + x) for y in range(h) for x in range(w)]
+                if all(kind(y, x) == k and free[y][x] for y, x in cells):
+                    for y, x in cells:
+                        free[y][x] = False
+                    out.append((c, r, w, h, k))
+                    break
+    return out
+
+
 def plate(counts, label):
     """The baseplate of the about pages: one stud per resource, in rows of PLATE_COLS, the best picks first, then the
-    other ranked resources, then the rest (`counts`: studs of each kind, in that order). Each run of studs is at most
-    three rectangles filled with the stud pattern of its kind, so the drawing stays small whatever the number. On a
-    phone, where a stud would be too small to see, the stylesheet shows instead one row in three lengths, in proportion."""
+    other ranked resources, then the rest (`counts`: studs of each kind, in that order), covered with bricks of the
+    usual sizes (plate_bricks), the bricks of a kind in one path, the studs one pattern over them all. On a phone,
+    where a stud would be too small to see, the stylesheet shows instead one row in three lengths, in proportion."""
     cols = PLATE_COLS
-    total = sum(counts)
-    rows = -(-total // cols)
-    rects, start = [], 0
-    for kind, k in zip(("sel", "rank", "list"), counts):
-        a, b = start, start + k  # studs [a, b) of the plate, counted row by row
-        while a < b:
-            r, c = divmod(a, cols)
-            if c or b - a < cols:  # a partial row
-                w = min(cols - c, b - a)
-                rects.append(f'<rect fill="url(#stud-{kind})" x="{c * 10}" y="{r * 10}" width="{w * 10}" height="10"/>')
-                a += w
-            else:  # whole rows at once
-                n = (b - a) // cols
-                rects.append(f'<rect fill="url(#stud-{kind})" x="0" y="{r * 10}" width="{cols * 10}" height="{n * 10}"/>')
-                a += n * cols
-        start = b
-    pats = "".join(f'<pattern id="stud-{k}" width="10" height="10" patternUnits="userSpaceOnUse"><circle class="s-{k}" cx="5" cy="5" r="3.6"/></pattern>'
-                   for k in ("sel", "rank", "list"))
+    kinds = [k for k, n in zip(("sel", "rank", "list"), counts) for _ in range(n)]
+    rows = -(-len(kinds) // cols)
+    full, rest = divmod(len(kinds), cols)
+    paths = {k: [] for k in ("sel", "rank", "list")}
+    for c, r, w, h, k in plate_bricks(kinds, cols):  # a stud is 20 units; a brick 1 unit inside its studs
+        paths[k].append(f"M{c * 20 + 1} {r * 20 + 1}h{w * 20 - 2}v{h * 20 - 2}h{2 - w * 20}z")
+    bricks = "".join(f'<path class="s-{k}" d="{"".join(d)}"/>' for k, d in paths.items() if d)
+    studs = f'<rect fill="url(#stud)" width="{cols * 20}" height="{full * 20}"/>' + (
+        f'<rect fill="url(#stud)" y="{full * 20}" width="{rest * 20}" height="20"/>' if rest else "")
     lab = html.escape(label)
     band = "".join(f'<span class="k-{k}" style="flex:{n}"></span>' for k, n in zip(("sel", "rank", "list"), counts) if n)
-    return (f'<svg class="plate" viewBox="-4 -4 {cols * 10 + 8} {rows * 10 + 8}" role="img" aria-label="{lab}">'
-            f'<defs>{pats}</defs><rect class="p-base" x="-4" y="-4" width="{cols * 10 + 8}" height="{rows * 10 + 8}" rx="4"/>{"".join(rects)}</svg>'
-            f'<div class="band" role="img" aria-label="{lab}">{band}</div>')
+    return (f'<svg class="plate" viewBox="-6 -6 {cols * 20 + 12} {rows * 20 + 12}" role="img" aria-label="{lab}">'
+            '<defs><pattern id="stud" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="6.4"/>'
+            f'</pattern></defs><rect class="p-base" x="-6" y="-6" width="{cols * 20 + 12}" height="{rows * 20 + 12}" rx="6"/>'
+            f'{bricks}{studs}</svg><div class="band" role="img" aria-label="{lab}">{band}</div>')
 
 
 # The way of an entry, in four small builds drawn in the projection of the brick 3001 of the footer: a stud is 10 units
