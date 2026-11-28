@@ -1,5 +1,6 @@
 import json
 import pathlib
+import re
 import sys
 import tempfile
 import unittest
@@ -118,21 +119,30 @@ class Files(unittest.TestCase):
 
 
 class Workflow(unittest.TestCase):
-    def test_the_workflow_never_puts_the_issue_text_in_a_command(self):
+    def test_the_workflow_reads_nothing_of_the_issue_but_its_number(self):
         y = (ROOT / ".github" / "workflows" / "intake.yml").read_text(encoding="utf-8")
-        for field in ("issue.title", "issue.body", "comment.body", "issue.user.login"):
-            self.assertNotIn(field, y)
+        self.assertEqual(set(re.findall(r"github\.event\.issue\.?[\w.]*", y)), {"github.event.issue.number"})
+        self.assertNotIn("github.event.comment", y)
         self.assertIn("issues: write", y)
         self.assertNotIn("contents: write", y)
 
+    def test_label_and_headings_follow_the_forms(self):
+        for k, form in (("add", "add-resource.yml"), ("fix", "fix-entry.yml")):
+            y = (ROOT / ".github" / "ISSUE_TEMPLATE" / form).read_text(encoding="utf-8")
+            f = intake.FORMS[k]
+            self.assertIn(f'labels: ["{f["label"]}"]', y)
+            for h in f["headings"]:
+                self.assertIn(f"label: {h[4:]}\n", y)
+            title = re.search(r'(?m)^title: "(.*)"$', y).group(1)
+            self.assertTrue(f["title"].match(title), title)
+
 
 class RealIssue(unittest.TestCase):
-    def test_issue_65_gets_its_label_and_the_answer(self):
-        body = ADD_BODY.replace("https://example.org/guide", "https://brickgpt.online/photo-to-lego-instructions")
-        label, comment = intake.plan(event("Add: BrickGPT photo preparation and output-review guide", body))
+    def test_an_issue_like_65_gets_its_label_and_the_answer(self):
+        label, comment = intake.plan(event("Add: A photo guide of a hosted service", ADD_BODY))
         self.assertEqual(label, "new resource")
-        self.assertIn("what gets in and what stays out", comment)
-
+        self.assertIn("who runs it", comment)
+        self.assertIn("missing to decide", comment)
 
 if __name__ == "__main__":
     unittest.main()

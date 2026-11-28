@@ -17,9 +17,11 @@ import pathlib
 import re
 import sys
 
-REPO = "https://github.com/actarus314/awesome-lego"
-RULES = "https://3001.club/about/#selection"
-SCHEDULE = f"{REPO}/blob/main/MAINTENANCE.md#scheduled-runs"
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from build import PAGES, REPO  # noqa: E402  (the one place of each address)
+
+RULES = f"{PAGES}about/#selection"
+SCHEDULE = f"https://github.com/{REPO}/blob/main/MAINTENANCE.md#scheduled-runs"
 STAFF = {"OWNER", "MEMBER", "COLLABORATOR"}
 
 FORMS = {
@@ -29,9 +31,10 @@ FORMS = {
         "headings": ("### Address", "### Category"),
         "comment": (
             "Thank you for the suggestion. It is read at its source during the next monthly review ([schedule]({schedule})), "
-            "against [what gets in and what stays out]({rules}). If it gets in, the pull request that adds it closes this "
-            "issue when it is merged; if not, the reason is written here and the issue is closed. Facts or sources can be "
-            "added in a comment until then."
+            "against [what gets in and what stays out]({rules}), with who runs it, whether it works as described and what "
+            "the directory already lists. If it gets in, the pull request that adds it closes this issue when it is merged; "
+            "if not, the reason is written here and the issue is closed; if something is missing to decide, the comment "
+            "says what. Facts or sources can be added in a comment until then."
         ),
     },
     "fix": {
@@ -41,7 +44,8 @@ FORMS = {
         "comment": (
             "Thank you for the report. It is checked at the source during the next monthly review ([schedule]({schedule})). "
             "The pull request that corrects the entry closes this issue when it is merged; if the entry stays as it is, the "
-            "reason is written here. A source can be added in a comment until then."
+            "reason is written here and the issue is closed; if something is missing to decide, the comment says what. "
+            "A source can be added in a comment until then."
         ),
     },
 }
