@@ -31,7 +31,7 @@ Priorités : P0 sécurité ou perte, P1 fausse une décision, P2 fiabilité, P3 
 | publication-2 | AL-80 | `.github/workflows/version.yml`, `pages.yml`, `preview.yml`, `release.yml`, `render.yml`, `fixes.yml`, `check.yml`, `scripts/changes.py`, `scripts/previews.py`, `scripts/build.py`, `MAINTENANCE.md`, `CLAUDE.md`, `contributing.md` | publication | fait v4.10 : `dev/lots/publication-2.md` ; essai réel du 28/11 (#60, v4.10 écrite par Version à 00 h 31) ; suite : AL-83 |
 | acces-machines | AL-81 | `scripts/build.py`, `scripts/hygiene.py`, `site-src/index.html`, `site-src/about.html`, `site-src/footer.html`, `site-src/strings.json`, `site-src/style.css`, `tests/`, `MAINTENANCE.md` | — | fait v4.10 : `dev/lots/acces-machines.md` (demande #60 fusionnée par Romain le 28/11 à 00 h 31, v4.10 en ligne à 00 h 32) |
 | a-propos | AL-84, AL-85 | `site-src/about.*`, `site-src/style.css`, `scripts/build.py`, `scripts/previews.py`, `.github/workflows/preview.yml`, `contributing.md`, `tests/`, `MAINTENANCE.md` | — | fait v4.11 : demande #61 fusionnée par Romain le 28/11 à 21 h 52 ; aperçus par commit : #62 à #64 ; suite : AL-86 |
-| contributions | AL-87, AL-88 | `.github/workflows/intake.yml`, `scripts/intake.py`, `tests/test_intake.py`, `tests/budgets.json`, `MAINTENANCE.md`, `contributing.md`, `site-src/about.json`, `dev/consigne-revue.md`, `dev/lots/contributions.md`, `changes/` | — | en cours (28/11 22:13) : `dev/lots/contributions.md` |
+| contributions | AL-87, AL-88 | `.github/workflows/intake.yml`, `scripts/intake.py`, `tests/test_intake.py`, `tests/budgets.json`, `MAINTENANCE.md`, `contributing.md`, `site-src/about.json`, `dev/consigne-revue.md`, `dev/lots/contributions.md`, `changes/` | — | reste (28/11 22:50) : décision des critères d'admission, contre-vérification, réponse à #65, recopie de la consigne après fusion (`dev/lots/contributions.md`, « Reste ») ; demande #67 en brouillon |
 
 ## Gestes et décisions de Romain
 
@@ -55,6 +55,7 @@ Priorités : P0 sécurité ou perte, P1 fausse une décision, P2 fiabilité, P3 
 
 | ID | P | Objet | Exécutant | Lot | Statut |
 |---|---|---|---|---|---|
+| AL-90 | P3 | Grille des marques alternatives d'Eurobricks (01/08/2026 : modèles originaux, sous licence ou payés à leurs créateurs ; copies 1:1, MOC repris sans accord et figurines contrefaites exclus), plus stricte que la règle actuelle ; Mould King nommé par Rebrickable parmi les revendeurs de MOC volés (page non datée, non relue par la session) ; étiquettes de défauts sur le modèle des « anti-features » de F-Droid (recherche du 28/11, `dev/lots/contributions-criteres.md`) | R, puis C | — | ouverte |
 | AL-82 | P3 | Rendu de la liste à l'avance (les 749 cartes en HTML dans la page, que `app.js` reprendrait) : mesure du 27/11 dans `dev/lots/acces-machines.md` : liste affichée −74 % (1424 → 371 ms), recherche et filtres utilisables +51 % (+0.7 s), redessin de 0.43 s pendant la lecture tant que `app.js` redessine tout, accueil +59 % compressé, budget par fiche dépassé, construction inchangée ; les robots qui n'exécutent pas le JavaScript ont déjà `index.md` et `llms.txt` (AL-81) | R | — | ouverte : choix de Romain : garder la page actuelle, ou un lot de rendu à l'avance avec reprise des cartes par `app.js`, à remesurer selon la règle des 10 % |
 
 ## Revue mensuelle
