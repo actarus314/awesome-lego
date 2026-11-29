@@ -89,7 +89,7 @@ class Comment(unittest.TestCase):
         self.assertIn(intake.RULES, comment)
         self.assertIn(intake.SCHEDULE, comment)
         self.assertIn("## Scheduled runs", (ROOT / "MAINTENANCE.md").read_text(encoding="utf-8"))
-        self.assertIn('id="selection"', (ROOT / "site-src" / "about.html").read_text(encoding="utf-8"))
+        self.assertIn("**How it is answered:**", (ROOT / "contributing.md").read_text(encoding="utf-8"))
 
     def test_no_comment_for_the_maintainer_or_a_bot_but_the_label_still(self):
         for kw in ({"association": "OWNER"}, {"association": "COLLABORATOR"}, {"user_type": "Bot"}):
@@ -142,8 +142,7 @@ class RealIssue(unittest.TestCase):
     def test_an_issue_like_65_gets_its_label_and_the_answer(self):
         label, comment = intake.plan(event("Add: A photo guide of a hosted service", ADD_BODY))
         self.assertEqual(label, "new resource")
-        self.assertIn("who runs it", comment)
-        self.assertIn("missing to decide", comment)
+        self.assertIn("checked and answered here", comment)
 
 if __name__ == "__main__":
     unittest.main()

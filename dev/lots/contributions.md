@@ -43,3 +43,6 @@ Contrôles fixés par Romain à 22 h 24 : « Le fait que ce soit proposé par so
 2. **Relecture** : la relecture ciblée Sonnet de 020b850 a rendu 0 bloquant, 6 à corriger, 9 mineurs ; tous traités dans 7e45852, sauf le schéma Mermaid (écarté : Intake n'est pas une exécution planifiée) ; la contre-vérification de ces corrections reste à faire, après la décision 1.
 3. **Ticket #65** : réponse « douteux » rédigée ci-dessus, à poster sur l'accord de Romain, après la fusion de #67 (elle renvoie à « How a suggestion is checked » de `contributing.md` sur `main`).
 4. **Après la fusion de #67** : AL-91.
+
+## Reconception des règles (29/11, sur le choix de Romain à 11 h 20)
+Deuxième constat de non-convergence sur la partie « règles d'admission » (seconde contre-vérification : MAINTENANCE.md et la page À propos redisaient les règles et n'avaient pas suivi les corrections). Romain : « Reconcevoir ». Les règles ne s'écrivent plus qu'une fois, dans `contributing.md` (« How a suggestion is checked », « How it is answered ») ; `MAINTENANCE.md`, l'accusé d'Intake et la consigne (point 2 : seulement le comment) y renvoient ; la page À propos n'en garde qu'un titre court avec le lien. Compte des constats de cette partie remis à zéro.

@@ -18,9 +18,9 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build import PAGES, REPO_URL  # noqa: E402  (the one place of each address)
+from build import REPO_URL  # noqa: E402  (the one place of each address)
 
-RULES = f"{PAGES}about/#selection"
+RULES = f"{REPO_URL}/blob/main/contributing.md"
 SCHEDULE = f"{REPO_URL}/blob/main/MAINTENANCE.md#scheduled-runs"
 STAFF = {"OWNER", "MEMBER", "COLLABORATOR"}
 
@@ -31,10 +31,8 @@ FORMS = {
         "headings": ("### Address", "### Category"),
         "comment": (
             "Thank you for the suggestion. It is read at its source during the next monthly review ([schedule]({schedule})), "
-            "against [what gets in and what stays out]({rules}), with who runs it, whether it works as described, how long "
-            "it has been online and what the directory already lists. If it gets in, the pull request that adds it closes this issue when it is merged; "
-            "if not, the reason is written here and the issue is closed; if something is missing to decide, the comment "
-            "says what. Facts or sources can be added in a comment until then."
+            "then checked and answered here as [the contributing guide]({rules}) says. Facts or sources can be added in a "
+            "comment until then."
         ),
     },
     "fix": {
@@ -42,10 +40,9 @@ FORMS = {
         "title": re.compile(r"\s*fix\s*:", re.I),
         "headings": ("### Entry name", "### What is wrong, and the correct information"),
         "comment": (
-            "Thank you for the report. It is checked at the source during the next monthly review ([schedule]({schedule})). "
-            "The pull request that corrects the entry closes this issue when it is merged; if the entry stays as it is, the "
-            "reason is written here and the issue is closed; if something is missing to decide, the comment says what. "
-            "A source can be added in a comment until then."
+            "Thank you for the report. It is checked at the source during the next monthly review ([schedule]({schedule})); "
+            "the pull request that corrects the entry closes this issue when it is merged, or the reason it stays as it is "
+            "is written here. A source can be added in a comment until then."
         ),
     },
 }
