@@ -17,7 +17,7 @@ from check_site import SEES_NOTHING  # noqa: E402 (ce qu'un cas dit quand il n'a
 DEFAUTS = [  # nom, fichier, texte du dépôt, texte du défaut, cas attendu ; les cinq premiers : cahier du lot, les autres en plus
     ("PEND=null retiré de update0", "site-src/app.js", "function update0(all){PEND=null;", "function update0(all){", "a filter after an entry"),
     ("PEND=null retiré de show", "site-src/app.js", "function show(view,first){if(!first)PEND=null;", "function show(view,first){", "a view after an entry"),
-    ("garde de PEND retirée de det", "site-src/app.js", "const p=PEND;update(false);PEND=p", "update(false)", "an entry in brand mode"),
+    ("garde de PEND retirée de det", "site-src/app.js", "keepView(()=>update(false));PEND=p;", "keepView(()=>update(false));", "an entry in brand mode"),
     ("setURL retiré de l'attente d'openEntry", "site-src/app.js", "if(quiet)setURL('#entry='+id);", "", "a link to an entry"),
     ("pied de page caché jusqu'à ready seulement", "site-src/style.css", "html:not(.late) #top~footer", "html:not(.ready) footer", "no layout shift 1440×2200"),
     ("recherche tapée oubliée à l'arrivée du bloc", "site-src/app.js", "if(q.value.trim())setQuery(q.value);", "", "a search typed"),

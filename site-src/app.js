@@ -47,7 +47,7 @@ const linked=(r,b)=>b===(LEGO||{}).id?!!r.operator&&r.id!==b:(r.brands||[]).incl
 let ms=null,msN=0;  // the search index and how many entries it holds
 // strengths and weaknesses: details.json, read when the browser is idle, or as soon as a card is unfolded or the search used
 R.forEach(r=>{r[L].strengths=[];r[L].weaknesses=[]});let detP=null,DET=false,LATE=false,PEND=null;  // LATE: the second data block (texts of the cards) merged; PEND: what the visitor asked for meanwhile that needs the cards, done once it is
-const det=()=>detP||(detP=fetch('details.json').then(x=>{if(!x.ok)throw x.status;return x.json()}).then(d=>{R.forEach(r=>{const v=d[r.id];if(v){r[L].strengths=v[0];r[L].weaknesses=v[1]}});DET=true;if(ms){ms=null;if(st.q.trim()){setQuery(st.q);update(false)}}else if(BM){const p=PEND;update(false);PEND=p}idle(indexIdle)}).catch(()=>{detP=null}));
+const det=()=>detP||(detP=fetch('details.json').then(x=>{if(!x.ok)throw x.status;return x.json()}).then(d=>{R.forEach(r=>{const v=d[r.id];if(v){r[L].strengths=v[0];r[L].weaknesses=v[1]}});DET=true;const p=PEND;if(ms){ms=null;if(st.q.trim()){setQuery(st.q);keepView(()=>update(false))}}else if(BM)keepView(()=>update(false));PEND=p;idle(indexIdle)}).catch(()=>{detP=null}));
 // the index: built in parts while the browser is idle, once details.json is read; a search that comes first adds what is left at once
 function index(k=R.length){if(!ms){msN=0;ms=new MiniSearch({fields:['name','summary','strengths','weaknesses','group','covers','countries','city','size','brands','cat'],storeFields:[],
  processTerm:w=>fold(w),searchOptions:{boost:{name:4,brands:3,cat:3,group:2},prefix:true,fuzzy:0.2,combineWith:'AND'}})}
@@ -297,6 +297,28 @@ const FKEYS=['cat','cov','m','lang','k','v','brand'];  // a control redrawn by i
 function keepFocus(draw){const a=document.activeElement,k=a&&a.dataset?FKEYS.find(x=>a.dataset[x]!==undefined):null,v=k&&a.dataset[k],box=k&&a.closest('[id]'),cls=a&&a.className;draw();
  if(k&&box&&!document.body.contains(a)){const b=document.getElementById(box.id);if(!b)return;const n=[...b.querySelectorAll(`[data-${k}]`)].find(x=>x.dataset[k]===v&&x.className.split(' ')[0]===String(cls).split(' ')[0])||[...b.querySelectorAll(`[data-${k}]`)].find(x=>x.dataset[k]===v);if(n)n.focus({preventScroll:true})}}
 function update(all=true){keepFocus(()=>update0(all))}
+// an element held at dy px from the top of the view while the cards above get their real height (style.css, .card: content-visibility), until the visitor scrolls,
+// touches, clicks or types, the element leaves the page or another one is held (HOLD: the one held now)
+let HOLD=null;
+function holdAt(el,dy){const h=HOLD={el,dy},halt=()=>{if(HOLD===h)HOLD=null};['wheel','touchstart','pointerdown','keydown'].forEach(k=>addEventListener(k,halt,{once:true,passive:true}));
+ const t0=Date.now(),fix=()=>{if(HOLD!==h||!el.isConnected||Date.now()-t0>2500){if(HOLD===h)HOLD=null;return}const d=el.getBoundingClientRect().top-dy;if(Math.abs(d)>1)scrollBy(0,d);requestAnimationFrame(fix)};fix()}
+// a redraw the visitor did not ask for (details.json arrived: brand mode, search): the focus, the unfolded cards and the place on the page are kept.
+// A part of the list (card, row of the table, banner, list of other entries, line of suggestion) is found again by its key; the place is held by the part held already
+// (the change of language), else the focused one if in view, else the first one in view, every card above it filled again.
+const FOC='a[href],button,summary,input,select,[tabindex]',UNITS='article.card[id],tr[data-go],.banner,details.more,.missl',unit=e=>e&&e.closest(UNITS);
+const unitKey=u=>u.id?'#'+u.id:u.dataset.go?`tr[data-go="${CSS.escape(u.dataset.go)}"]`:'.'+u.classList[0],inMore=u=>!!u.parentNode.closest('details.more'),
+ unitOf=(k,m)=>[...LIST.querySelectorAll(k)].find(x=>inMore(x)===m),key=u=>u&&[unitKey(u),inMore(u)];
+function keepView(draw){const a=document.activeElement,fu=a&&a!==document.body&&LIST.contains(a)?unit(a):null,fi=fu?[...fu.querySelectorAll(FOC)].indexOf(a):-1,fTag=a&&a.tagName;
+ const open=[...LIST.querySelectorAll('article.card[id] details[data-d][open]')].map(d=>key(unit(d))),more=!!LIST.querySelector('details.more[open]'),vis=e=>{const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight};
+ const h=HOLD&&HOLD.el.isConnected&&LIST.contains(HOLD.el)&&unit(HOLD.el)===HOLD.el?HOLD:null,
+  seen=h?h.el:fu&&vis(fu)?fu:[...LIST.querySelectorAll('article.card[id]:not([data-ph]),tr[data-go],.banner')].find(e=>e.getBoundingClientRect().bottom>0),
+  at=key(seen),top=h?h.dy:seen&&seen.getBoundingClientRect().top,fk=key(fu);
+ draw();
+ if(more){const m=LIST.querySelector('details.more');if(m)m.open=true}
+ [at,fk,...open].forEach(k=>{if(k&&!k[1]&&k[0].startsWith('#r-'))fillTo(k[0].slice(3))});  // every card down to these drawn, as they were before
+ open.forEach(([k,m])=>{const d=(unitOf(k,m)||{querySelector:()=>null}).querySelector('details[data-d]');if(d)d.open=true});  // filled by fillD (toggle)
+ if(fk){const u=unitOf(...fk),n=u&&(a.id?document.getElementById(a.id):[...u.querySelectorAll(FOC)][fi]);if(n&&n.tagName===fTag&&document.activeElement!==n)n.focus({preventScroll:true})}
+ const s=at&&unitOf(...at);if(s)holdAt(s,top)}
 function update0(all){PEND=null;const n=nActive();ft.textContent=t('filters')+(n?` (${n})`:'');fsum();drawFilters();drawList();if(all)drawMap();writeHash();measureBar()}
 const VC=(()=>{const tags=navigator.languages||[navigator.language],l0=String(tags[0]||'').toLowerCase().split('-')[0];for(const t of tags){const m=/^([a-z]{2,3})(?:-[a-z]{4})?-([a-z]{2}|\d{3})$/i.exec(t||'');if(m&&m[1].toLowerCase()===l0)return /\d/.test(m[2])?'':m[2].toUpperCase()}  // a region of the visitor's first language only: fr, en-US reads as France, not the United States
  return {fr:'FR',de:'DE',it:'IT',es:'ES',nl:'NL',pl:'PL',pt:'PT',da:'DK',sv:'SE',nb:'NO',no:'NO',fi:'FI',cs:'CZ'}[VL]||''})();
@@ -365,7 +387,7 @@ addEventListener('popstate',e=>{const h=location.hash,v=viewOf(h),y=e.state&&e.s
  LB.href=LB0+location.hash;if(y!=null){fillAll();let stop=false;const halt=()=>{stop=true};['wheel','touchstart','keydown'].forEach(k=>addEventListener(k,halt,{once:true,passive:true}));const put=n=>{if(stop)return;scrollTo(0,y);if(n)requestAnimationFrame(()=>put(n-1))};setTimeout(()=>put(20),0)}});  // Back and Forward, within the directory and between the views: the state of that step, at its place
 const v0=viewOf(location.hash);cur=v0;readHash();update();show(v0,true);if(landing)openEntry(landing,true);document.documentElement.classList.add('ready');if(location.hash==='#map')requestAnimationFrame(toMap);
 const LP=(()=>{try{const p=JSON.parse(sessionStorage.getItem('langpos')||'null');sessionStorage.removeItem('langpos');return p}catch(e){return null}})();
-const placeBack=()=>{try{const p=LP;if(p&&p.map&&MQ.matches)MAPD.open=mapOpen=true;if(p)fillAll();const el=p&&document.getElementById(p.id);if(el&&!landing){let stop=false;const halt=()=>{stop=true};['wheel','touchstart','keydown'].forEach(k=>addEventListener(k,halt,{once:true,passive:true}));const t0=Date.now(),fix=()=>{if(stop||Date.now()-t0>2500)return;const d=el.getBoundingClientRect().top-p.dy;if(Math.abs(d)>1)scrollBy(0,d);requestAnimationFrame(fix)};fix()}}catch(e){}};  // the place kept by the change of language, once the cards are drawn (late); again as the cards and charts above get their real height
+const placeBack=()=>{try{const p=LP;if(p&&p.map&&MQ.matches)MAPD.open=mapOpen=true;if(p)fillAll();const el=p&&document.getElementById(p.id);if(el&&!landing)holdAt(el,p.dy)}catch(e){}};  // the place kept by the change of language, once the cards are drawn (late); again as the cards and charts above get their real height
 // the second data block (PAGE_LATE of scripts/build.py: what only the cards and the search index read), at the end of the page: merged once the page has
 // arrived, then the list drawn, what the visitor asked for meanwhile done and the search index started; the first screen did not wait for it
 const late=()=>{const x=JSON.parse(document.getElementById('late').textContent);R.forEach((r,i)=>{const v=x[i],tx=v[L];delete v[L];Object.assign(r,v);Object.assign(r[L],tx)});LATE=true;document.documentElement.classList.add('late');
