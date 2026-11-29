@@ -21,7 +21,7 @@ DEFAUTS = [  # nom, texte du dépôt, texte du défaut, cas attendu, mot du cons
     ("place non tenue", "if(s)holdAt(s,top)}", "}", "details.json on a card in brand mode", "moved from"),
     ("place non tenue, en recherche", "if(s)holdAt(s,top)}", "}", "details.json during a search", "moved from"),
     ("lignes du tableau sans clé", "UNITS='article.card[id],tr[data-go],", "UNITS='article.card[id],", "details.json in the table", "focus on"),
-    ("tenue sans arrêt (élément retiré, clic)", "if(HOLD!==h||!el.isConnected||", "if(HOLD!==h||", "details.json on a card in brand mode", "goes on scrolling"),
+    ("tenue sans arrêt (élément retiré, clic)", "if(HOLD!==h||!el.isConnected||", "if(HOLD!==h||", "details.json on a card in brand mode", "scrolls after a click"),
 ]
 
 

@@ -605,12 +605,10 @@ def main():
                     if after and not after["banner"]:
                         out.append((LATE_DET, case, "the strengths and weaknesses of the brand unfolded but not filled after details.json"))
                     if case == "details.json on a card in brand mode":  # a redraw of the list while the place is still held (a click of a script: no pointer event stops the hold): the page stops there
-                        pg.evaluate("()=>document.getElementById('reset').click()")
-                        pg.wait_for_timeout(150)
-                        y0 = pg.evaluate("scrollY")
-                        pg.wait_for_timeout(1500)
-                        if abs(pg.evaluate("scrollY") - y0) > 2:
-                            out.append((LATE_DET, case, f"the page goes on scrolling after a click that redraws the list ({y0} to {pg.evaluate('scrollY')} px in 1.5 s; want still)"))
+                        ys = pg.evaluate("()=>new Promise(ok=>{document.getElementById('reset').click();const ys=[scrollY],t0=performance.now(),f=()=>{ys.push(scrollY);performance.now()-t0<1500?requestAnimationFrame(f):ok(ys)};requestAnimationFrame(f)})")
+                        far = max(ys, key=lambda y: abs(y - ys[0]))  # from just after the click (the browser's own realignment of the redraw, a few px, is done by then), at every frame: a hold left running moves the page within a few frames
+                        if abs(far - ys[0]) > 2:
+                            out.append((LATE_DET, case, f"the page scrolls after a click that redraws the list ({round(ys[0])} to {round(far)} px within 1.5 s; want still)"))
             elif case == "a view after an entry":  # an entry, then the Observatory tab: the view wins
                 go = goto(base)
                 pg.click("#journeys a[data-go]")

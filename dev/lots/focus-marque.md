@@ -48,9 +48,16 @@ Critère de correction : celui écrit plus haut (cas du cahier, étalon, régres
 - Mineurs écartés : cas 2 sans cas du contrôle (bouton d'une carte et carte des marques passent par le même `brandMode` que le cas 1, sondés) ; liste des contrôles focalisables recopiée dans `check_site.py` (deux langages) ; boucle de `popstate` voisine de `holdAt` (autre mécanisme : une valeur de `scrollY`).
 - Limite : un glissement de la barre de défilement pendant une tenue n'est pas joué (le Chromium sans tête n'a pas de barre classique) ; un arrêt sur tout défilement d'autrui a été essayé puis retiré : il arrête aussi les recalages du navigateur (43 px d'écart en recherche, cas « a change of language » rouge).
 
+## Contre-vérification (29/11) et corrections
+
+- Les quatre corrections tiennent (focus, place et carte dépliée gardés en tableau, bloc « more », ligne de suggestion ; page immobile après un clic, de souris ou de script ; changement de langue en mode marque à 1440 et 390 px, `details.json` relâché à 0, 150, 400 et 900 ms : élément repère à son `dy`).
+- À corriger, corrigé : la garde de l'arrêt sur élément retiré était aveugle (sans cet arrêt, la page remonte à 0 en 130 à 300 ms, avant la première mesure prise à 150 ms ; étalon rouge deux fois sur deux). Premier constat de non-convergence de cette garde. La mesure part de `scrollY` juste après le clic et suit chaque image pendant 1.5 s (le navigateur recale lui-même de 8 px pendant le clic, sur `main` aussi). Mesuré : vert trois fois sur trois avec la correction, défaut vu cinq fois sur cinq.
+- Mineurs corrigés : fragment (tableau et redessin pendant la tenue nommés) ; durée de `--wait-only` (ci-dessous).
+- Mineurs écartés : reprise de la tenue en cours par `keepView` gardée, sans preuve d'utilité (avec ou sans elle, mêmes sondes du changement de langue et `--wait-only` vert : elle couvre un repère encore en recalage quand `details.json` arrive, cas non reproduit) ; aucune garde du changement de langue en mode marque (sondé seulement) ; liste des parties et formule de clé recopiées dans `check_site.py` (deux langages ; une partie ajoutée sans copie y donne « sees nothing », pas un silence).
+
 ## Mesures
 
 - Étalon : les quatre cas nouveaux (`details.json after a brand line` 390 px, `on a card in brand mode` 1440 px, `during a search` 390 px, `in the table` 1440 px) échouent sur `main` (focus, carte refermée, place) et passent avec la correction ; `dev/lots/focus-marque/etalon.py` retire un à un sept morceaux de la correction (redessin sans `keepView`, focus, réouverture, place en mode marque et en recherche, lignes du tableau, arrêt de la tenue) : chacun vu par le constat attendu.
 - Sondes après la correction : cas 1 à 6 à 390 et 1440 px, focus gardé, carte dépliée gardée, élément suivi à 0 px près ; forces et faiblesses de la bannière remplies (1440 px).
 - Étalon de l'attente (`dev/lots/garde-attente/etalon.py`) : vert, après mise à jour du texte de son défaut « garde de PEND retirée de det » (même défaut, texte nouveau de `det`).
-- Durée, sur la machine de la session (2 processeurs) : `--wait-only` 13.4 s sur `main`, 16.1 s avec les trois cas ; passe complète 3 min 43 s. Render sur GitHub : demande du lot.
+- Durée, sur la machine de la session (2 processeurs) : `--wait-only` 13.4 s sur `main`, 19.5 s avec les quatre cas et le clic ; passe complète 3 min 43 s (avec trois cas). Job Render sur GitHub : 167 s (d83d5e9), 158 s (513b7a3), contre 125 à 159 s pour les demandes du 29/11 avant le lot.
