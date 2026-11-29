@@ -75,7 +75,9 @@ def measure(browser, url, wide=False):
     k = len(frames)
     while k > 1 and frames[k - 2][1] == frames[-1][1]:
         k -= 1  # back over the frames equal to the last one: the first of them is when the screen took its final image
-    last = frames[k - 1][0] if frames else origin / 1000
+    if not frames:
+        raise RuntimeError("the browser sent no image of the screen: no first screen to measure")
+    last = frames[k - 1][0]
     first = {"first": round(max(0, last * 1000 - origin)), "shift": round(shift, 3)}
     if wide:
         s = pg.evaluate("window.__speed")

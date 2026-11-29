@@ -5,7 +5,7 @@ What an audit used to find by hand and a script can see fails here, with a messa
 - Python: ruff (unused names and imports, syntax errors) and vulture (functions, classes, variables and attributes
   of the scripts that nothing uses; unused arguments and unreachable code of the tests);
 - strings of site-src/strings.json that no page, script or template reads;
-- fields of the data block of the page that app.js never reads;
+- fields of the data blocks of the page that app.js never reads;
 - workflows: every job has `timeout-minutes`; every workflow started by pull requests has a `concurrency` group;
 - weight budgets of the files served (tests/budgets.json), checked when site/ is built;
 - the files for robots, language models and agents (robots.txt, sitemap.xml, llms.txt, the Markdown lists, data.json): built,
@@ -182,7 +182,7 @@ def machine_access(site=None):
 def main():
     problems = [] if "--skip-tools" in sys.argv else tools()
     problems += [f"site-src/strings.json: `{k}` is read by no page, script or template: remove it, or read it" for k in unread_strings()]
-    problems += [f"data block of the page: `{k}` is sent but app.js never reads it: leave it out in build.py (PAGE_UNREAD), or read it"
+    problems += [f"data blocks of the page: `{k}` is sent but app.js never reads it: leave it out in build.py (PAGE_UNREAD), or read it"
                  for k in unread_fields()]
     problems += workflows()
     problems += budgets()

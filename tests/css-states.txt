@@ -27,7 +27,7 @@
 :root[data-theme="dark"]                        # theme chosen by the button
 :root[data-theme="light"]                       # theme chosen by the button
 html:not(.ready) #view-dir > :not(.hero)        # before the script has drawn the page
-html:not(.ready) footer                         # before the script has drawn the page
+html:not(.late) #top ~ footer                   # before the cards of the home page (second data block)
 li.got .badge                                   # Brick Vault: a badge earned
 #list > .rk                                     # results of a search (heading of the grouped results)
 .empty                                          # a search or filters that match nothing
