@@ -4,6 +4,11 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.13.1 — 2026-11-29
+Website: when the strengths and weaknesses arrive after a brand, a search or the table is shown, the focus, an unfolded card and the place on the page stay where they were. Checks: Render plays that arrival, and a redraw of the list meanwhile.
+
+Checks: Render plays the gestures of a visitor while the second data block of the home page is held back, and checks what the page shows once it is in: the action asked last, the address, the place, no layout shift.
+
 ## v4.13 — 2026-11-29
 Website: the first screen of the home page (figures, search bar, Where to start) appears about a third sooner on a slow phone, and more on a wider screen, without waiting for the texts of the cards. The icons of Where to start are asked for from the head of the page.
 
