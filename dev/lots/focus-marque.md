@@ -32,6 +32,15 @@ Ligne : AL-94 de `dev/registre.md`, lancée par Romain le 29/11 à 19 h 54. Corr
 - `dev/lots/focus-marque/essai.py` : reproduction du 29/11 (serveur local, `details.json` retenu par Playwright, focus lu avant et après).
 - Machinerie de retenue de `details.json` et des pages : `scripts/check_site.py` (`wait_context`, `held_goto`, `wait_case`) ; cahier `dev/lots/garde-attente.md`.
 
+## Approche (29/11, en cours de lot)
+
+- Sondes avant le travail (`main`, v4.13 et #69), 390 et 1440 px : focus perdu dans les six cas, recherche en cours comprise (cas 6 : dans le lot). `scrollY` inchangé partout, mais le redessin **referme la carte que le visiteur a dépliée** et **déplace ce qu'il regarde** : carte suivie déplacée de 80 px (mode marque, 390 px), 166 px (1440 px) et 1136 px (recherche, 390 px). Le cas 4 se mesure donc sur la position dans la vue de l'élément suivi (sa carte, ou la bannière), à 2 px près, plutôt que sur `scrollY`, qui doit bouger pour compenser.
+- Correction : `keepView` (`site-src/app.js`) entoure le redessin que fait `det` à l'arrivée de `details.json` (mode marque et recherche) : il retient l'élément focalisé (sa carte ou la bannière, et son rang parmi les contrôles), les cartes dépliées et le bloc « more » ouvert, et un repère (la carte focalisée si elle est dans la vue, sinon le premier élément de la liste dans la vue) ; après le redessin, il remplit les cartes jusqu'au repère (`fillTo`), rouvre, refocalise sans défiler et tient le repère à sa place. Les cartes redessinées hors de l'écran gardent une hauteur estimée (`content-visibility:auto`, style.css) : un seul recalage laissait 43 px d'écart ; le recalage se répète donc jusqu'à 2.5 s, arrêté au premier geste du visiteur, par `holdAt`, sortie de `placeBack` (changement de langue), qui la reprend. Écarté : un redessin partiel en mode marque (seul le bloc « more » dépend de `details.json`), parce que la recherche doit redessiner de toute façon.
+- Cas 2 et 3 de l'attente : ils gardent `details.json` retenu (décision de Claude) ; chaque cas joue une chose de façon déterministe, et l'arrivée de `details.json` a ses trois cas.
+
 ## Mesures
 
-À remplir.
+- Étalon : les trois cas nouveaux (`details.json after a brand line` 390 px, `details.json on a card in brand mode` 1440 px, `details.json during a search` 390 px) échouent sur `main` par six constats (focus, carte refermée, carte déplacée de 486 à 653 px) et passent avec la correction ; `dev/lots/focus-marque/etalon.py` retire un à un les quatre morceaux de la correction (redessin sans `keepView`, focus, réouverture, place) : chacun vu par le constat attendu.
+- Sondes après la correction : cas 1 à 6 à 390 et 1440 px, focus gardé, carte dépliée gardée, élément suivi à 0 px près ; forces et faiblesses de la bannière remplies (1440 px).
+- Étalon de l'attente (`dev/lots/garde-attente/etalon.py`) : vert, après mise à jour du texte de son défaut « garde de PEND retirée de det » (même défaut, texte nouveau de `det`).
+- Durée, sur la machine de la session (2 processeurs) : `--wait-only` 13.4 s sur `main`, 16.1 s avec les trois cas ; passe complète 3 min 43 s. Render sur GitHub : demande du lot.
