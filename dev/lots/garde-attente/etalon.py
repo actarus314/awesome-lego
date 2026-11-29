@@ -2,7 +2,7 @@
 et échouent sur chaque défaut réintroduit un à un dans une copie, dans le cas attendu et par un constat sur ce que fait la page
 (un « sees nothing » ou un « stopped » ne compte pas).
 Usage : python3 -I dev/lots/garde-attente/etalon.py   (depuis la racine du dépôt ; Playwright et Chromium installés ;
-site/ construit d'abord par scripts/build.py --site-only s'il manque)"""
+site/ reconstruit d'abord par scripts/build.py --site-only)"""
 import json
 import shutil
 import subprocess
@@ -12,6 +12,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "scripts"))
+from check_site import SEES_NOTHING  # noqa: E402 (ce qu'un cas dit quand il n'a pas pu jouer : un tel constat ne compte pas)
 DEFAUTS = [  # nom, fichier, texte du dépôt, texte du défaut, cas attendu ; les cinq premiers : cahier du lot, les autres en plus
     ("PEND=null retiré de update0", "site-src/app.js", "function update0(all){PEND=null;", "function update0(all){", "a filter after an entry"),
     ("PEND=null retiré de show", "site-src/app.js", "function show(view,first){if(!first)PEND=null;", "function show(view,first){", "a view after an entry"),
@@ -22,7 +24,6 @@ DEFAUTS = [  # nom, fichier, texte du dépôt, texte du défaut, cas attendu ; l
     ("ligne « tout » sans attente", "site-src/app.js", "if(!LATE&&(a.dataset.cat||a.dataset.crit)){PEND=()=>a.click();return}", "", "a category line"),
     ("place gardée non rendue à l'arrivée du bloc", "site-src/app.js", "if(p)p();placeBack();", "if(p)p();", "a change of language"),
 ]
-RIEN = ("sees nothing", "stopped: ")
 
 
 def run(site, out):
@@ -32,13 +33,14 @@ def run(site, out):
     return p.returncode, [(x["where"], x["detail"]) for v in found.values() for x in v], time.monotonic() - t
 
 
-if not (ROOT / "site" / "index.html").exists():
-    subprocess.run([sys.executable, str(ROOT / "scripts/build.py"), "--site-only"], check=True, capture_output=True)
+subprocess.run([sys.executable, str(ROOT / "scripts/build.py"), "--site-only"], check=True, capture_output=True)
 tmp = Path(tempfile.mkdtemp())
 ok = True
 try:
     code, vus, dt = run(ROOT / "site", tmp / "depot.json")
     print(f"{'✓' if code == 0 and not vus else '✗'} dépôt : code {code}, {dt:.1f} s, {len(vus)} constat(s)")
+    for w, d in vus:
+        print("    ", w, "—", d)
     ok &= code == 0 and not vus
     for nom, f, avant, apres, cas in DEFAUTS:
         copie = tmp / "copie"
@@ -53,7 +55,7 @@ try:
         subprocess.run([sys.executable, str(copie / "scripts/build.py"), "--site-only"], check=True, capture_output=True)
         (tmp / "out.json").unlink(missing_ok=True)
         code, vus, dt = run(copie / "site", tmp / "out.json")
-        vu = code != 0 and any(w == cas and not any(r in d for r in RIEN) for w, d in vus)
+        vu = code != 0 and any(w == cas and not any(r in d for r in SEES_NOTHING) for w, d in vus)
         print(f"{'✓' if vu else '✗'} {nom} : code {code}, {dt:.1f} s, attendu dans « {cas} »")
         for w, d in vus:
             print("    ", w, "—", d)

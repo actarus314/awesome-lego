@@ -154,6 +154,8 @@ SHIFT = "window.__s=0;new PerformanceObserver(l=>{for(const e of l.getEntries())
 PLANT = (b"function update0(all){PEND=null;", b"function update0(all){")  # calibration: a filter no longer replaces the action left waiting (case 1 must fail)
 DIR_IN_VIEW = "(()=>{const t=document.getElementById('directory').getBoundingClientRect().top;return scrollY>0&&t>=-2&&t<innerHeight/2})()"
 COUNT = "parseInt(document.getElementById('count').textContent)"
+STOPPED = "stopped: "  # a gesture that could not be played
+SEES_NOTHING = ("sees nothing", STOPPED)  # findings that say a case could not play, not what the page did (read by dev/lots/garde-attente/etalon.py too)
 
 
 def summary_word(site, lang):
@@ -445,7 +447,6 @@ def main():
 
     tokens = itertools.count(1)
     WAIT = "wait for the second data block"
-    SEES_NOTHING = ("sees nothing", "stopped: ")  # findings that say a case could not play, not what the page did
 
     def wait_context(b, w, h, plant=None):
         """A browser context (English, no animated scroll: the place is read at once) and its page; held_goto opens a page in it."""
@@ -483,7 +484,7 @@ def main():
         w, h = WAIT_SIZES.get(case, (1440, 900))
         c, pg, errs = wait_context(b, w, h, plant)
         hp = lambda k: pg.evaluate(f"new URLSearchParams(location.hash.slice(1)).get({json.dumps(k)})")
-        opened = []  # what lets each held page go: all let go when the case ends, whatever happens
+        opened, parked = [], []  # what lets each held page go, the requests of details.json held: all let go when the case ends, whatever happens
         goto = lambda url, plant=None: opened.append(held_goto(pg, url, plant)) or opened[-1]
         try:
             if case == "a filter after an entry":  # an entry of "Where to start", then a category of the filters: the filter wins
@@ -497,7 +498,7 @@ def main():
                 elif got != [f"#cat={cat}", n, False]:
                     out.append((WAIT, case, f"{got[0] or 'no address'}, {got[1]} shown{', an entry opened' if got[2] else ''} (want #cat={cat}, {n}, no entry opened)"))
             elif case in ("a brand line", "a category line"):  # a line of "Where to start" that leads to the directory: scrolled there, the brand's title focused
-                pg.route("**/details.json", lambda r: None)  # details.json held until the state is read: it redraws the banner, whose title then loses the focus (AL-94)
+                pg.route("**/details.json", lambda r: parked.append(r))  # details.json held until the state is read: it redraws the banner, whose title then loses the focus (AL-94)
                 go = goto(base)
                 sel = "#journeys a[data-brand]" if case == "a brand line" else "#journeys li.all a[data-cat]"
                 want = pg.evaluate(f"(()=>{{const a=document.querySelector({json.dumps(sel)});return a?a.dataset.brand||a.dataset.cat:''}})()")
@@ -523,7 +524,6 @@ def main():
                 if not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
                     out.append((WAIT, case, f"#entry={rid} not opened once the block is in (address {pg.evaluate('location.hash') or 'empty'})"))
             elif case == "an entry in brand mode":  # an entry clicked, then details.json read in brand mode, both while waiting: the entry still opens
-                parked = []
                 pg.route("**/details.json", lambda r: parked.append(r))  # details.json held back too, so that it comes after the click
                 go = goto(f"{base}#q=COBI")
                 rid = pg.evaluate("(document.querySelector('#journeys a[data-go]')||{dataset:{}}).dataset.go||''")
@@ -533,12 +533,13 @@ def main():
                     if parked:
                         break
                     pg.wait_for_timeout(50)
-                if parked:
-                    parked[0].continue_()
+                asked = bool(parked)
+                if asked:
+                    parked.pop(0).continue_()
                     pg.wait_for_function("()=>performance.getEntriesByType('resource').some(e=>e.name.endsWith('/details.json')&&e.responseEnd>0)", timeout=10000)
                     pg.wait_for_timeout(100)
                 let_go(pg, go, out, case)
-                if not rid or not parked:
+                if not rid or not asked:
                     out.append((WAIT, case, "no entry to click: this case sees nothing" if not rid else "details.json not read while waiting: this case sees nothing"))
                 elif not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
                     out.append((WAIT, case, f"#entry={rid} not opened (address {pg.evaluate('location.hash') or 'empty'})"))
@@ -589,12 +590,15 @@ def main():
                 if s > 0.001:
                     out.append((WAIT, case, f"layout shift {s:.3f} as the list arrives (want 0)"))
         except PlaywrightError as e:  # an element gone, a wait that times out: a finding of this case, the other cases go on
-            out.append((WAIT, case, "stopped: " + str(e).strip().splitlines()[0][:160]))
+            out.append((WAIT, case, STOPPED + str(e).strip().splitlines()[0][:160]))
         finally:
             for go in opened:
                 go.set()
+            seen = list(errs)  # the errors of the case, before the requests still held are dropped (which the page reports as errors)
+            for r in parked:
+                r.abort()
             c.close()
-        return out + [("script error", case, e[:160]) for e in errs]
+        return out + [("script error", case, e[:160]) for e in seen]
 
     WAIT_SIZES = {"a brand line": (390, 844), "a category line": (390, 844), "a link to an entry": (390, 844), "a change of language": (390, 844),
                   **{f"no layout shift {w}×{h}": (w, h) for w, h in ((390, 844), (1440, 900), (1440, 2200), (3840, 2160))}}
