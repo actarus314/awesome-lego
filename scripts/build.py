@@ -639,6 +639,8 @@ def static_texts(tpl, lang):
 
 
 PAGE_UNREAD = {"confidence", "github", "subreddit"}  # in data.json for the scripts, never read by the page
+PAGE_LATE, PAGE_LATE_TEXTS = {"url", "contact", "same", "sources"}, {"summary"}  # read only to draw the cards and the search index: in a second data block at the end
+# of the page, so that app.js draws the first screen (figures, search bar, "Where to start") as soon as the first block has arrived (lot premier-ecran, 29/11/2026)
 
 
 def page_texts(x):
@@ -652,17 +654,27 @@ def details(lang, data):
                       ensure_ascii=False, separators=(",", ":"))
 
 
+def preload_icons(lang, data):
+    """The icons of "Where to start" (app.js: its own icon, or its category's), asked for from the head of the page: they arrive with the first screen
+    instead of after the script that draws it."""
+    ids = dict.fromkeys(j.get("icon") or j["category"] for j in data["journeys"])
+    up = "../" if lang == "fr" else ""
+    return "\n".join(f'<link rel="preload" href="{up}media/icons/{i}.svg" as="image" type="image/svg+xml">' for i in ids)
+
+
 def page(lang, data):
     tpl = static_texts(assemble(), lang)
     other = "fr/" if lang == "en" else "../"
     lean = dict(data, resources=[{**{k: v for k, v in r.items() if k not in LANGS and k not in PAGE_UNREAD and not (v is None or v is False or v == [] or v == {})}, lang: page_texts(r[lang])}
                                  for r in data["resources"]])  # each page carries its own language only, without what app.js never reads nor empty values (read as absent)
-    blob = json.dumps(lean, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")  # no "</script" nor "<!--" inside the data block
+    late = [{**{k: r.pop(k) for k in list(r) if k in PAGE_LATE}, lang: {k: r[lang].pop(k) for k in list(r[lang]) if k in PAGE_LATE_TEXTS}} for r in lean["resources"]]  # same order
+    js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")  # no "</script" nor "<!--" inside a data block
+    blob = js(lean)
     values = {"LANG": lang, "OTHER": other, "TITLE": html.escape(T["title"][lang]), "TAGLINE": html.escape(T["site_tagline"][lang]),
               "MINISEARCH": (ROOT / "site-src" / "vendor" / "minisearch.min.js").read_text(encoding="utf-8"),
               "FEEDTITLE": html.escape(FEED_T["title"][lang]), "FEEDPATH": "fr/" if lang == "fr" else "", "SITE": PAGES, "HERE": PAGES + ("fr/" if lang == "fr" else ""),
-              "DATA": blob, "REPO": REPO, "VERSION": data["version"], "CSP": "{{CSP}}", "BRAND": "#top", "HOME": "", "ABOUT": "about/", "ABOUTCUR": "", "ROOT": "../" if lang == "fr" else "",
-              "LD": home_ld(lang, data), "MDTITLE": html.escape(MD_T["web_title"][lang])}
+              "DATA": blob, "LATE": js(late), "REPO": REPO, "VERSION": data["version"], "CSP": "{{CSP}}", "BRAND": "#top", "HOME": "", "ABOUT": "about/", "ABOUTCUR": "", "ROOT": "../" if lang == "fr" else "",
+              "PRELOAD": preload_icons(lang, data), "LD": home_ld(lang, data), "MDTITLE": html.escape(MD_T["web_title"][lang])}
     out = re.sub(r"\{\{(\w+)\}\}", lambda m: values[m.group(1)], tpl)  # one pass: a text of the data that contains {{…}} is never replaced again
     i = out.index("{{CSP}}")  # the policy is the template's own placeholder, before any data
     return out[:i] + csp(out) + out[i + len("{{CSP}}"):]

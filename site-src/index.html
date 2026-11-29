@@ -20,6 +20,7 @@
 <link rel="icon" type="image/svg+xml" href="{{ROOT}}media/logo.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="{{ROOT}}media/favicon.png">
 <link rel="apple-touch-icon" href="{{ROOT}}media/apple-touch-icon.png">
+{{PRELOAD}}
 <script>/* language: the English home page sends a French-speaking browser to /fr/, unless a language was chosen with the button */
 try{if('{{LANG}}'==='en'){const l=localStorage.getItem('lang');if(l==='fr'||(!l&&/^fr\b/i.test((navigator.languages||[navigator.language])[0]||'')))location.replace('fr/'+location.search+location.hash)}}catch(e){}</script>
 <script>setTimeout(()=>document.documentElement.classList.add('ready'),3000);try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
@@ -31,6 +32,9 @@ try{if('{{LANG}}'==='en'){const l=localStorage.getItem('lang');if(l==='fr'||(!l&
 <body>
 <a class="skip" href="#q" id="skip" data-t="skip"></a>
 {{HEADER}}
+<script>
+{{HEADERJS}}
+</script>
 <main class="wrap" id="top" data-add="https://github.com/{{REPO}}/issues/new?template=add-resource.yml">
 <div id="view-dir">
 <section class="hero"><div><h1>{{TITLE}}</h1><p>{{TAGLINE}}</p><p class="fresh" id="fresh"></p></div><div class="kpis" id="kpis"></div></section>
@@ -62,14 +66,13 @@ try{if('{{LANG}}'==='en'){const l=localStorage.getItem('lang');if(l==='fr'||(!l&
 <button type="button" id="totop" class="btn totop" hidden></button>
 {{FOOTER}}
 <div id="tip" aria-hidden="true"></div>
-<script>/* MiniSearch 7.2.0, MIT licence, see site-src/vendor/minisearch-LICENSE.txt */
-{{MINISEARCH}}</script>
+<!-- the first data block, then the script: the first screen is drawn as soon as they have arrived; the texts of the cards and the search library come last -->
 <script id="data" type="application/json">{{DATA}}</script>
-<script>
-{{HEADERJS}}
-</script>
 <script>
 {{APP}}
 </script>
+<script>/* MiniSearch 7.2.0, MIT licence, see site-src/vendor/minisearch-LICENSE.txt */
+{{MINISEARCH}}</script>
+<script id="late" type="application/json">{{LATE}}</script>
 </body>
 </html>
