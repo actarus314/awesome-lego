@@ -160,9 +160,12 @@ def summary_word(site, lang):
     """A word of the summary of one entry that no other text the search reads holds (the summary comes with the second data block)."""
     import unicodedata
     fold = lambda x: unicodedata.normalize("NFD", x.lower()).encode("ascii", "ignore").decode()
-    rows = json.loads((site / "data.json").read_text(encoding="utf-8"))["resources"]
+    data = json.loads((site / "data.json").read_text(encoding="utf-8"))
+    rows = data["resources"]  # every other field the index of app.js reads, as data.json holds it (country names and words of the page excepted)
     other = fold(" ".join(" ".join([r["name"], r[lang]["group"], " ".join(r[lang]["strengths"] + r[lang]["weaknesses"]), str(r[lang].get("size", "")),
-                                    str(r.get("city") or ""), " ".join(r.get("brands") or [])]) for r in rows))
+                                    *(str(r.get(k) or "") for k in ("city", "city_fr", "city_local")), " ".join(r.get("brands") or []),
+                                    " ".join(r.get("covers") or []), " ".join(r.get("audience") or [])]) for r in rows)
+                 + " ".join(c[lang] + " " + " ".join(g[lang] for g in c.get("groups", [])) for c in data["categories"]))
     words = {}
     for r in rows:
         for w in set(re.findall(r"[a-z]{8,}", fold(r[lang]["summary"]))):
@@ -194,18 +197,19 @@ def details_word(site, lang):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", default=str(ROOT / "site"))
-    ap.add_argument("--quick", action="store_true", help="one width per class (1440, 390) and the light theme only for layout")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--quick", action="store_true", help="one width per class (1440, 390) and the light theme only for layout")
     ap.add_argument("--chrome", default="", help="Chrome or Chromium to use instead of Playwright's")
     ap.add_argument("--json", default="", help="write the findings to this file")
     ap.add_argument("--no-axe", action="store_true", help="layout checks only")
-    ap.add_argument("--data-only", action="store_true", help="for a change of data alone (workflow Render): layout at 1440, 390 and 320 px in the light theme, "
+    mode.add_argument("--data-only", action="store_true", help="for a change of data alone (workflow Render): layout at 1440, 390 and 320 px in the light theme, "
                     "no accessibility pass; colours, controls and landmarks come from the source of the website, not from the data")
-    ap.add_argument("--wait-only", action="store_true", help="the checks of the wait for the second data block alone (their own calibration, a defect planted in a copy)")
+    mode.add_argument("--wait-only", action="store_true", help="the checks of the wait for the second data block alone (their own calibration, a defect planted in a copy)")
     ap.add_argument("--dejavu", action="store_true", help="draw system-ui and sans-serif with DejaVu Sans, as on the Ubuntu runners of GitHub Actions (wider than most desktop fonts)")
     ap.add_argument("--axe", default=str(ROOT / "node_modules" / "axe-core" / "axe.min.js"), help="axe-core build (npm install axe-core)")
     ap.add_argument("--jobs", type=int, default=min(8, getattr(os, "process_cpu_count", os.cpu_count)() or 1), help="browsers run side by side (default: one per processor, 8 at most)")
     a = ap.parse_args()
-    from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
+    from playwright.sync_api import sync_playwright, Error as PlaywrightError, TimeoutError as PlaywrightTimeout
 
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *x):
@@ -228,6 +232,7 @@ def main():
             if plant:
                 if body.count(plant[0]) == 1:
                     body = body.replace(*plant)
+                    plants_sent.append(plant)
                 else:
                     record("wait calibration", [("wait for the second data block", "PLANT", "the defect to plant is not in the page once: update PLANT in scripts/check_site.py")])
             cut = body.find(b'<script id="late"')
@@ -235,14 +240,19 @@ def main():
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
-            self.wfile.write(body[:max(cut, 0)])  # no second data block: the page whole at once, which the check reports
+            if cut < 0:  # no second data block: the page whole at once, which each case reports ("there before the gestures")
+                self.wfile.write(body)
+                return
+            self.wfile.write(body[:cut])
             self.wfile.flush()
             go.wait(HOLD_MAX)
-            self.wfile.write(body[max(cut, 0):])
+            self.wfile.write(body[cut:])
+    plants_sent = []  # the defects planted in a page sent (calibration of the wait)
     held = {}  # "?hold=<token>" of a page address → (event that lets the rest of the page go, defect planted or None)
     h = functools.partial(Quiet, directory=a.site)
     class Server(socketserver.ThreadingTCPServer):
         request_queue_size = 128  # several browsers open their connections at once
+        daemon_threads = True  # a page still held does not keep the run alive once it ends
     srv = Server(("127.0.0.1", 0), h)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{srv.server_address[1]}/"
@@ -435,6 +445,7 @@ def main():
 
     tokens = itertools.count(1)
     WAIT = "wait for the second data block"
+    SEES_NOTHING = ("sees nothing", "stopped: ")  # findings that say a case could not play, not what the page did
 
     def wait_context(b, w, h, plant=None):
         """A browser context (English, no animated scroll: the place is read at once) and its page; held_goto opens a page in it."""
@@ -443,6 +454,7 @@ def main():
                           bypass_csp=bool(plant))  # a planted defect changes the script, whose hash the page's security policy names
         c.add_init_script(SHIFT + "addEventListener('securitypolicyviolation',e=>console.error('CSP '+e.violatedDirective+' '+e.blockedURI))")
         pg = c.new_page()
+        pg.set_default_timeout(10000)  # an element gone: the case stops in 10 s, not 30
         errs = []
         pg.on("pageerror", lambda e: errs.append(str(e)))
         pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
@@ -471,108 +483,117 @@ def main():
         w, h = WAIT_SIZES.get(case, (1440, 900))
         c, pg, errs = wait_context(b, w, h, plant)
         hp = lambda k: pg.evaluate(f"new URLSearchParams(location.hash.slice(1)).get({json.dumps(k)})")
-        if case == "a filter after an entry":  # an entry of "Where to start", then a category of the filters: the filter wins
-            go = held_goto(pg, base, plant)
-            pg.click("#journeys a[data-go]")
-            cat = pg.evaluate("(()=>{const b=document.querySelector('#f-cat [data-cat]');if(!b)return '';b.click();return b.dataset.cat})()")
-            let_go(pg, go, out, case)
-            got, n = pg.evaluate(f"[location.hash,{COUNT},!!document.querySelector('.card.focus')]"), sum(r["cat"] == cat for r in rows)
-            if not cat:
-                out.append((WAIT, case, "no category button to press: this case sees nothing"))
-            elif got != [f"#cat={cat}", n, False]:
-                out.append((WAIT, case, f"{got[0] or 'no address'}, {got[1]} shown{', an entry opened' if got[2] else ''} (want #cat={cat}, {n}, no entry opened)"))
-        elif case in ("a brand line", "a category line"):  # a line of "Where to start" that leads to the directory: scrolled there, the brand's title focused
-            go = held_goto(pg, base)
-            sel = "#journeys a[data-brand]" if case == "a brand line" else "#journeys li.all a[data-cat]"
-            want = pg.evaluate(f"(()=>{{const a=document.querySelector({json.dumps(sel)});return a?a.dataset.brand||a.dataset.cat:''}})()")
-            if want:
-                pg.click(sel)
-            let_go(pg, go, out, case)
-            if not want:
-                out.append((WAIT, case, f"no {sel} to click: this case sees nothing"))
-            elif case == "a brand line":
-                got, name = [hp("q"), pg.evaluate("(document.activeElement||{}).id"), pg.evaluate(DIR_IN_VIEW)], byid[want]["name"]
-                if got != [name, "bn-h", True]:
-                    out.append((WAIT, case, f"search {got[0]!r}, focus on {got[1] or 'nothing'}{'' if got[2] else ', directory out of view'} (want {name!r}, #bn-h, the directory in view)"))
-            elif [hp("cat"), pg.evaluate(DIR_IN_VIEW)] != [want, True]:
-                out.append((WAIT, case, f"category {hp('cat')!r}{'' if pg.evaluate(DIR_IN_VIEW) else ', directory out of view'} (want {want!r}, the directory in view)"))
-        elif case == "a link to an entry":  # #entry=<id>: the address kept while waiting (and the other language's link), the entry opened after
-            rid = rows[-1]["id"]
-            go = held_goto(pg, f"{base}#entry={rid}")
-            pg.wait_for_timeout(200)
-            during = pg.evaluate("[location.hash,document.getElementById('langbtn').getAttribute('href')]")
-            let_go(pg, go, out, case)
-            if not all(x.endswith(f"#entry={rid}") for x in during):
-                out.append((WAIT, case, f"while waiting, address {during[0] or 'empty'} and link of the other language {during[1]} (want #entry={rid} in both)"))
-            if not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
-                out.append((WAIT, case, f"#entry={rid} not opened once the block is in (address {pg.evaluate('location.hash') or 'empty'})"))
-        elif case == "an entry in brand mode":  # an entry clicked, then details.json read in brand mode, both while waiting: the entry still opens
-            parked = []
-            pg.route("**/details.json", lambda r: parked.append(r))  # details.json held back too, so that it comes after the click
-            go = held_goto(pg, f"{base}#q=COBI")
-            rid = pg.evaluate("(document.querySelector('#journeys a[data-go]')||{dataset:{}}).dataset.go||''")
-            if rid:
+        opened = []  # what lets each held page go: all let go when the case ends, whatever happens
+        goto = lambda url, plant=None: opened.append(held_goto(pg, url, plant)) or opened[-1]
+        try:
+            if case == "a filter after an entry":  # an entry of "Where to start", then a category of the filters: the filter wins
+                go = goto(base, plant)
                 pg.click("#journeys a[data-go]")
-            for _ in range(200):
+                cat = pg.evaluate("(()=>{const b=document.querySelector('#f-cat [data-cat]');if(!b)return '';b.click();return b.dataset.cat})()")
+                let_go(pg, go, out, case)
+                got, n = pg.evaluate(f"[location.hash,{COUNT},!!document.querySelector('.card.focus')]"), sum(r["cat"] == cat for r in rows)
+                if not cat:
+                    out.append((WAIT, case, "no category button to press: this case sees nothing"))
+                elif got != [f"#cat={cat}", n, False]:
+                    out.append((WAIT, case, f"{got[0] or 'no address'}, {got[1]} shown{', an entry opened' if got[2] else ''} (want #cat={cat}, {n}, no entry opened)"))
+            elif case in ("a brand line", "a category line"):  # a line of "Where to start" that leads to the directory: scrolled there, the brand's title focused
+                pg.route("**/details.json", lambda r: None)  # details.json held until the state is read: it redraws the banner, whose title then loses the focus (AL-94)
+                go = goto(base)
+                sel = "#journeys a[data-brand]" if case == "a brand line" else "#journeys li.all a[data-cat]"
+                want = pg.evaluate(f"(()=>{{const a=document.querySelector({json.dumps(sel)});return a?a.dataset.brand||a.dataset.cat:''}})()")
+                if want:
+                    pg.click(sel)
+                let_go(pg, go, out, case)
+                if not want:
+                    out.append((WAIT, case, f"no {sel} to click: this case sees nothing"))
+                elif case == "a brand line":
+                    got, name = [hp("q"), pg.evaluate("(document.activeElement||{}).id"), pg.evaluate(DIR_IN_VIEW)], byid[want]["name"]
+                    if got != [name, "bn-h", True]:
+                        out.append((WAIT, case, f"search {got[0]!r}, focus on {got[1] or 'nothing'}{'' if got[2] else ', directory out of view'} (want {name!r}, #bn-h, the directory in view)"))
+                elif [hp("cat"), pg.evaluate(DIR_IN_VIEW)] != [want, True]:
+                    out.append((WAIT, case, f"category {hp('cat')!r}{'' if pg.evaluate(DIR_IN_VIEW) else ', directory out of view'} (want {want!r}, the directory in view)"))
+            elif case == "a link to an entry":  # #entry=<id>: the address kept while waiting (and the other language's link), the entry opened after
+                rid = rows[-1]["id"]
+                go = goto(f"{base}#entry={rid}")
+                pg.wait_for_timeout(200)
+                during = pg.evaluate("[location.hash,document.getElementById('langbtn').getAttribute('href')]")
+                let_go(pg, go, out, case)
+                if not all(x.endswith(f"#entry={rid}") for x in during):
+                    out.append((WAIT, case, f"while waiting, address {during[0] or 'empty'} and link of the other language {during[1]} (want #entry={rid} in both)"))
+                if not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
+                    out.append((WAIT, case, f"#entry={rid} not opened once the block is in (address {pg.evaluate('location.hash') or 'empty'})"))
+            elif case == "an entry in brand mode":  # an entry clicked, then details.json read in brand mode, both while waiting: the entry still opens
+                parked = []
+                pg.route("**/details.json", lambda r: parked.append(r))  # details.json held back too, so that it comes after the click
+                go = goto(f"{base}#q=COBI")
+                rid = pg.evaluate("(document.querySelector('#journeys a[data-go]')||{dataset:{}}).dataset.go||''")
+                if rid:
+                    pg.click("#journeys a[data-go]")
+                for _ in range(200):
+                    if parked:
+                        break
+                    pg.wait_for_timeout(50)
                 if parked:
-                    break
-                pg.wait_for_timeout(50)
-            if parked:
-                parked[0].continue_()
-                pg.wait_for_function("()=>performance.getEntriesByType('resource').some(e=>e.name.endsWith('/details.json')&&e.responseEnd>0)", timeout=10000)
-                pg.wait_for_timeout(100)
-            let_go(pg, go, out, case)
-            if not rid or not parked:
-                out.append((WAIT, case, "no entry to click" if not rid else "details.json not read while waiting: this case sees nothing"))
-            elif not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
-                out.append((WAIT, case, f"#entry={rid} not opened (address {pg.evaluate('location.hash') or 'empty'})"))
-        elif case == "a view after an entry":  # an entry, then the Observatory tab: the view wins
-            go = held_goto(pg, base)
-            pg.click("#journeys a[data-go]")
-            pg.click("a[data-view=obs]")
-            let_go(pg, go, out, case)
-            got = pg.evaluate("[location.hash,document.getElementById('view-dir').hidden]")
-            if got != ["#observatory", True]:
-                out.append((WAIT, case, f"address {got[0] or 'empty'}{', directory shown' if not got[1] else ''} (want #observatory, the directory hidden)"))
-        elif case == "a search typed":  # a word of one summary (second data block) typed while waiting: searched once the block is in
-            word, rid = summary_word(Path(a.site), "en")
-            go = held_goto(pg, base)
-            pg.fill("#q", word)
-            pg.wait_for_timeout(200)  # the search bar waits 120 ms after the last key
-            let_go(pg, go, out, case)
-            try:
-                pg.wait_for_function(FOUND, arg=rid, timeout=5000)
-            except PlaywrightTimeout:
-                out.append((WAIT, case, f"'{word}', only in the summary of {rid}, typed while waiting, does not find it ({pg.evaluate(COUNT)} shown)"))
-        elif case == "a change of language":  # the place kept by the change of language comes back once the other page's block is in
-            rid = rows[-1]["id"]
-            pg.goto(base)
-            pg.wait_for_selector("html.late", state="attached")
-            filled(pg, f"en wait: {case}")
-            pg.evaluate(f"document.getElementById('r-{rid}').scrollIntoView({{block:'start'}})")
-            pg.wait_for_timeout(300)
-            pg.evaluate("document.getElementById('langbtn').addEventListener('click',e=>e.preventDefault(),{once:true})")  # after the page's own handler, which keeps the place
-            pg.click("#langbtn")
-            at = pg.evaluate("(()=>{try{return JSON.parse(sessionStorage.getItem('langpos'))}catch(e){return null}})()") or {}
-            go = held_goto(pg, pg.evaluate("document.getElementById('langbtn').href"))
-            let_go(pg, go, out, case)
-            near = "([id,dy])=>{const e=document.getElementById(id);return !!e&&!!e.offsetParent&&Math.abs(e.getBoundingClientRect().top-dy)<=4}"  # dy is negative for an element cut by the top of the view
-            if not at.get("id"):
-                out.append((WAIT, case, "the change of language keeps no place"))
-            else:
+                    parked[0].continue_()
+                    pg.wait_for_function("()=>performance.getEntriesByType('resource').some(e=>e.name.endsWith('/details.json')&&e.responseEnd>0)", timeout=10000)
+                    pg.wait_for_timeout(100)
+                let_go(pg, go, out, case)
+                if not rid or not parked:
+                    out.append((WAIT, case, "no entry to click: this case sees nothing" if not rid else "details.json not read while waiting: this case sees nothing"))
+                elif not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
+                    out.append((WAIT, case, f"#entry={rid} not opened (address {pg.evaluate('location.hash') or 'empty'})"))
+            elif case == "a view after an entry":  # an entry, then the Observatory tab: the view wins
+                go = goto(base)
+                pg.click("#journeys a[data-go]")
+                pg.click("a[data-view=obs]")
+                let_go(pg, go, out, case)
+                got = pg.evaluate("[location.hash,document.getElementById('view-dir').hidden]")
+                if got != ["#observatory", True]:
+                    out.append((WAIT, case, f"address {got[0] or 'empty'}{', directory shown' if not got[1] else ''} (want #observatory, the directory hidden)"))
+            elif case == "a search typed":  # a word of one summary (second data block) typed while waiting: searched once the block is in
+                word, rid = summary_word(Path(a.site), "en")
+                go = goto(base)
+                pg.fill("#q", word)
+                pg.wait_for_timeout(200)  # the search bar waits 120 ms after the last key
+                let_go(pg, go, out, case)
                 try:
-                    pg.wait_for_function(near, arg=[at["id"], at["dy"]], timeout=4000)
+                    pg.wait_for_function(FOUND, arg=rid, timeout=5000)
                 except PlaywrightTimeout:
-                    out.append((WAIT, case, f"#{at['id']} not back at {at['dy']} px after the change of language"))
-        else:  # "no layout shift W×H": nothing moves while the list arrives, the hidden footer included, up to 2 s after it
-            go = held_goto(pg, base)
-            pg.wait_for_timeout(500)
-            let_go(pg, go, out, case)
-            pg.wait_for_timeout(2000)
-            s = pg.evaluate("window.__s")
-            if s > 0.001:
-                out.append((WAIT, case, f"layout shift {s:.3f} as the list arrives (want 0)"))
-        c.close()
+                    out.append((WAIT, case, f"'{word}', only in the summary of {rid}, typed while waiting, does not find it ({pg.evaluate(COUNT)} shown)"))
+            elif case == "a change of language":  # the place kept by the change of language comes back once the other page's block is in
+                rid = rows[-1]["id"]
+                pg.goto(base)
+                pg.wait_for_selector("html.late", state="attached")
+                filled(pg, f"en wait: {case}")
+                pg.evaluate(f"document.getElementById('r-{rid}').scrollIntoView({{block:'start'}})")
+                pg.wait_for_timeout(300)
+                pg.evaluate("document.getElementById('langbtn').addEventListener('click',e=>e.preventDefault(),{once:true})")  # after the page's own handler, which keeps the place
+                pg.click("#langbtn")
+                at = pg.evaluate("(()=>{try{return JSON.parse(sessionStorage.getItem('langpos'))}catch(e){return null}})()") or {}
+                go = goto(pg.evaluate("document.getElementById('langbtn').href"))
+                let_go(pg, go, out, case)
+                near = "([id,dy])=>{const e=document.getElementById(id);return !!e&&!!e.offsetParent&&Math.abs(e.getBoundingClientRect().top-dy)<=4}"  # dy is negative for an element cut by the top of the view
+                if not at.get("id"):
+                    out.append((WAIT, case, "the change of language keeps no place"))
+                else:
+                    try:
+                        pg.wait_for_function(near, arg=[at["id"], at["dy"]], timeout=4000)
+                    except PlaywrightTimeout:
+                        out.append((WAIT, case, f"#{at['id']} not back at {at['dy']} px after the change of language"))
+            else:  # "no layout shift W×H": nothing moves while the list arrives, the hidden footer included, up to 2 s after it
+                go = goto(base)
+                pg.wait_for_timeout(500)
+                let_go(pg, go, out, case)
+                pg.wait_for_timeout(2000)
+                s = pg.evaluate("window.__s")
+                if s > 0.001:
+                    out.append((WAIT, case, f"layout shift {s:.3f} as the list arrives (want 0)"))
+        except PlaywrightError as e:  # an element gone, a wait that times out: a finding of this case, the other cases go on
+            out.append((WAIT, case, "stopped: " + str(e).strip().splitlines()[0][:160]))
+        finally:
+            for go in opened:
+                go.set()
+            c.close()
         return out + [("script error", case, e[:160]) for e in errs]
 
     WAIT_SIZES = {"a brand line": (390, 844), "a category line": (390, 844), "a link to an entry": (390, 844), "a change of language": (390, 844),
@@ -583,8 +604,10 @@ def main():
     def waiting(b, case):
         if case != "calibration":
             record(f"en wait: {case}", wait_case(b, case))
-        elif not any(k == WAIT for k, _, _ in wait_case(b, "a filter after an entry", PLANT)):  # the same case on a page whose filter no longer replaces the action left waiting
-            record("wait calibration", [(WAIT, "PLANT", "a filter that no longer replaces the action left waiting is not seen: the checks of the wait see nothing")])
+        else:  # the same case on a page whose filter no longer replaces the action left waiting: it must report what the page did
+            got = wait_case(b, "a filter after an entry", PLANT)
+            if not plants_sent or not any(k == WAIT and not any(x in d for x in SEES_NOTHING) for k, _, d in got):
+                record("wait calibration", [(WAIT, "PLANT", "a filter that no longer replaces the action left waiting is not seen: the checks of the wait see nothing")])
 
     def access(b, lang, root, w, theme):
         # accessibility: axe-core injected into the page (the page's own security policy is bypassed for that only)
@@ -696,9 +719,9 @@ def main():
         if len(v) > 12:
             print(f"   … {len(v) - 12} more")
     if not by:
-        print(f"✓ wait for the second data block: {len(WAIT_CASES)} cases and their calibration" if a.wait_only else
+        print(f"✓ wait for the second data block: {len(WAIT_CASES)} states and their calibration" if a.wait_only else
               f"✓ rendering: {len(widths)} widths, {'1 theme' if a.data_only else '2 themes'}, 2 languages, {len(STATES) + 1} views"
-              + (" (data only: no accessibility pass, no wait)" if a.data_only else f", the wait for the second data block ({len(WAIT_CASES)} cases)"))
+              + (" (data only: no accessibility pass, no wait)" if a.data_only else f", the wait for the second data block ({len(WAIT_CASES)} states)"))
     return 1 if by else 0
 
 

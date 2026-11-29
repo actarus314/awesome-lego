@@ -7,3 +7,4 @@ _.handle_startendtag  # html.parser.HTMLParser
 _.log_message  # http.server.BaseHTTPRequestHandler
 _.request_queue_size  # socketserver.TCPServer
 _.redirect_request  # urllib.request.HTTPRedirectHandler
+_.daemon_threads  # socketserver.ThreadingMixIn
