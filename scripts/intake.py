@@ -31,8 +31,8 @@ FORMS = {
         "headings": ("### Address", "### Category"),
         "comment": (
             "Thank you for the suggestion. It is read at its source during the next monthly review ([schedule]({schedule})), "
-            "against [what gets in and what stays out]({rules}), with who runs it, whether it works as described and what "
-            "the directory already lists. If it gets in, the pull request that adds it closes this issue when it is merged; "
+            "against [what gets in and what stays out]({rules}), with who runs it, whether it works as described, how long "
+            "it has been online and what the directory already lists. If it gets in, the pull request that adds it closes this issue when it is merged; "
             "if not, the reason is written here and the issue is closed; if something is missing to decide, the comment "
             "says what. Facts or sources can be added in a comment until then."
         ),

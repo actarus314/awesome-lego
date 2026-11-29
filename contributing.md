@@ -4,6 +4,13 @@ This list aims to be accurate and current, and complete where no reference exist
 
 **Suggest without editing files:** open an issue with the [Add a resource](https://github.com/actarus314/awesome-lego/issues/new?template=add-resource.yml) or [Fix an entry](https://github.com/actarus314/awesome-lego/issues/new?template=fix-entry.yml) form. A maintainer writes the entry: each suggestion is read at its source during the monthly review and answered in its issue, with the pull request that adds it or the reason it stays out.
 
+**How a suggestion is checked**, whoever suggests it and whether it is paid or not:
+- **Not redundant:** it gives what no entry of its group gives; a derivative or a copy says what it changes.
+- **Works as described:** each function it announces can be seen in its free part or its public samples, without an account; otherwise a demonstration is asked of its author.
+- **Trustworthy:** a paid service or a shop has an operator found in a public register (company, country), a domain whose age fits what the site says of itself, refund terms published before payment, and reviews published elsewhere than on the site; without such reviews the issue stays open rather than declined.
+- **Online for at least three months** (an event: counted from its organiser); a younger one waits, with the date it will be read again.
+- A resource suggested to many other lists at once is looked at more closely; an issue waits while its author has not answered the questions asked; stars and votes prove nothing. A suggestion written entirely by a machine is declined; the same resource can be suggested again by a person.
+
 **Edit the data yourself:**
 1. Edit the TOML file of the category in [`data/`](data/), following [`data/SCHEMA.md`](data/SCHEMA.md); a new entry gets `added` set to the day it enters the directory (it feeds the site's feed of new resources). `README.md`, `full-list.md` and the category list of the issue form are generated: do not edit them by hand.
 2. Run `python3 scripts/build.py --check` (the latest Python release, no dependency; the checks run on it only) and commit the data only: `README.md`, `full-list.md`, the category list of the issue form, `VERSION` and `CHANGELOG.md` are written after the merge (a pull request that changes them fails its checks). To see the website, run `python3 scripts/build.py --site-only && python3 -m http.server -d site` and open http://localhost:8000. The checks of the pull request also run `python3 -m unittest discover -s tests` and, when the website changes, `python3 scripts/check_site.py` (needs `npm ci` and `pip install -r tests/requirements.txt`, then `python3 -m playwright install chromium`; add `--dejavu` to draw the page with the wider fonts of the GitHub runners).
