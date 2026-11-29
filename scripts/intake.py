@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""First answer to an issue opened from a form (standard library only).
+"""Acknowledgement of an issue opened from a form (standard library only).
 
 Reads the event of an opened issue (GITHUB_EVENT_PATH) and writes, in the folder given:
 - label.txt: the label of the form when the issue is missing it ("new resource" or "correction"), else nothing;

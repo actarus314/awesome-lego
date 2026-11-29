@@ -33,7 +33,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build import REPO, in_letters  # noqa: E402
-from intake import FORMS, kind  # noqa: E402
+from intake import FORMS, STAFF, kind  # noqa: E402
 
 REVIEW_DAY = 5   # the monthly review runs on the 5th (MAINTENANCE.md, Scheduled runs; checked by the tests)
 STATES = ("listed", "accepted", "declined", "missing")
@@ -104,12 +104,9 @@ def _day(stamp):
     return dt.date.fromisoformat(stamp[:10])
 
 
-STAFF = ("OWNER", "MEMBER", "COLLABORATOR")
-
-
 def is_answer(c):
     """A comment of the maintainer's account, not a bot, with a valid marker."""
-    return c.get("author_association") in STAFF and c["user"].get("type") != "Bot" and parse_marker(c.get("body")) is not None
+    return c.get("author_association") in STAFF and (c.get("user") or {}).get("type") != "Bot" and parse_marker(c.get("body")) is not None
 
 
 def plan(issue, comments, events, pulls, today):
@@ -130,7 +127,9 @@ def plan(issue, comments, events, pulls, today):
     if state == "accepted":
         p = pulls.get(int(f["pr"]))
         if p is None:
-            return {"action": "answer", "why": f"accepted, but pull request #{f['pr']} cannot be read", "moves": 0}
+            return {"action": "answer", "why": f"accepted, but pull request #{f['pr']} does not exist", "moves": 0}
+        if p.get("unread"):
+            return {"action": "skip", "why": f"accepted, pull request #{f['pr']} could not be read today: next review"}
         if p.get("merged"):
             return {"action": "close", "why": "accepted and merged, but still open", "reason": "completed"}
         if p.get("state") == "closed":
@@ -139,8 +138,8 @@ def plan(issue, comments, events, pulls, today):
     due = dt.date.fromisoformat(f["deadline"])
     if due <= today:
         return {"action": "decide", "why": f"deadline {due.isoformat()} reached: accepted or declined with what is known"}
-    author = issue["user"]["login"]
-    said = [c for c in comments if c["user"]["login"] == author and c.get("author_association") not in STAFF and c["created_at"] > at]
+    author = (issue.get("user") or {}).get("login")
+    said = [c for c in comments if author and (c.get("user") or {}).get("login") == author and c.get("author_association") not in STAFF and c["created_at"] > at]
     if said and f.get("moves", "0") == "0":
         return {"action": "read", "why": f"{len(said)} comment(s) of its author since {_day(at).isoformat()}: facts get a new answer", "moves": 1}
     if said:
@@ -170,8 +169,13 @@ def fetch(today):
                 pr = int(parse_marker(c["body"])["pr"])
                 try:
                     p = _gh(f"repos/{REPO}/pulls/{pr}")
-                except (subprocess.CalledProcessError, ValueError):
-                    continue   # a pull request that cannot be read: the issue is answered again
+                except subprocess.CalledProcessError as e:
+                    if "404" not in (e.stderr or ""):
+                        pulls[pr] = {"unread": True}   # an outage or a rate limit: wait, never accept twice
+                    continue   # no such pull request: the issue is answered again
+                except ValueError:
+                    pulls[pr] = {"unread": True}
+                    continue
                 pulls[pr] = {"merged": bool(p.get("merged_at")), "state": p.get("state")}
         yield {"number": n, "form": kind(issue), "label": FORMS[kind(issue)]["label"], **plan(issue, comments, events, pulls, today)}
 
@@ -180,7 +184,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("plan")
-    p.add_argument("--today", type=dt.date.fromisoformat, default=dt.datetime.now(zoneinfo.ZoneInfo("Europe/Paris")).date())
+    p.add_argument("--today", type=dt.date.fromisoformat, help="default: today in Paris")
     m = sub.add_parser("marker")
     m.add_argument("state", choices=STATES)
     m.add_argument("--answered", type=dt.date.fromisoformat, required=True)
@@ -191,7 +195,11 @@ def main(argv=None):
     if a.cmd == "marker":
         print(marker(a.state, a.answered, a.wait_until, a.moves, a.pr))
     else:
-        for line in fetch(a.today):
+        try:
+            today = a.today or dt.datetime.now(zoneinfo.ZoneInfo("Europe/Paris")).date()
+        except zoneinfo.ZoneInfoNotFoundError:
+            today = dt.datetime.now(dt.timezone.utc).date()   # the same day at 10:13 in Paris, when the review runs
+        for line in fetch(today):
             print(json.dumps(line, ensure_ascii=False))
 
 

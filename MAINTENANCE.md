@@ -15,7 +15,7 @@ flowchart LR
   end
   reno["Renovate<br/>pull requests"] --> merge
   contrib["Contributors<br/>issues, pull requests"] --> merge
-  contrib -->|issue| intake["Intake: label,<br/>first answer"] --> m5
+  contrib -->|issue| intake["Intake: label,<br/>acknowledgement"] --> m5
   fix --> merge
   m5 --> merge
   tpr --> merge
@@ -56,7 +56,7 @@ Started by hand (**Run workflow**): **Pages**, **Links** (with *dry run*), **Dat
 
 | Workflow | When | Does |
 |---|---|---|
-| **Intake** | an issue opened from the form **Add a resource** or **Fix an entry** | puts the label of the form back when it is missing (`new resource`, `correction`) and answers once: when the suggestion is read and how the answer comes; the label without the answer for the maintainer or a bot; nothing for an issue that has neither the label of a form nor its title and headings |
+| **Intake** | an issue opened from the form **Add a resource** or **Fix an entry** | puts the label of the form back when it is missing (`new resource`, `correction`) and acknowledges it once: when the suggestion is read and how the answer comes; the label without the acknowledgement for the maintainer or a bot; nothing for an issue that has neither the label of a form nor its title and headings |
 
 ## Maintainer's tasks
 
@@ -164,7 +164,7 @@ How, task by task:
 - Writes the fragment `changes/review-YYYY-MM.md` (type `minor`) from the draft of `scripts/changelog.py` and opens **Monthly review YYYY-MM**; **Version** gives the number after the merge.
 
 ### Intake
-- `scripts/intake.py` reads the event from its file and writes the label and the answer, both fixed texts: nothing of the issue reaches a command or the comment; the job can only label and comment (`issues: write`).
+- `scripts/intake.py` reads the event from its file and writes the label and the acknowledgement, both fixed texts: nothing of the issue reaches a command or the comment; the job can only label and comment (`issues: write`).
 - The label of a form is not always set (#65 came without it): the title (`Add:`, `Fix:`) with the headings of the form is enough; an issue edited later is not read again.
 
 ### Check

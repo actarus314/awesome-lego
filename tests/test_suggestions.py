@@ -72,7 +72,8 @@ class Marker(unittest.TestCase):
             s.marker("accepted", D("2026-12-05"))
 
     def test_moves_and_waiting_dates_are_bounded(self):
-        for kw in ({"moves": 2}, {"wait_until": D("2037-01-01")}, {"wait_until": D("2026-11-01")}):
+        s.marker("missing", D("2026-12-05"), wait_until=D("2027-03-07"))   # 92 days: allowed
+        for kw in ({"moves": 2}, {"wait_until": D("2027-03-08")}, {"wait_until": D("2026-12-05")}, {"wait_until": D("2026-11-01")}):
             with self.assertRaises(ValueError):
                 s.marker("missing", D("2026-12-05"), **kw)
 
@@ -90,7 +91,21 @@ class Journeys(unittest.TestCase):
     """The journeys the reviews of the batch unrolled month by month (dev/lots/contributions.md)."""
 
     def test_new_issue_with_only_the_acknowledgement(self):
-        self.assertEqual(run([intake("2026-11-28")], "2026-12-05"), "answer")
+        p = s.plan(issue(), [intake("2026-11-28")], [], {}, D("2026-12-05"))
+        self.assertEqual((p["action"], p["moves"]), ("answer", 0))
+
+    def test_every_answer_line_starts_its_moves_at_zero(self):
+        cases = ([[answer("2027-01-05", "declined")], [{"event": "reopened", "created_at": "2027-01-10T08:00:00Z"}], {}],
+                 [[answer("2026-12-05", "accepted", pr=70)], [], {70: {"merged": False, "state": "closed"}}],
+                 [[answer("2026-12-05", "accepted", pr=70)], [], {}])
+        for c, ev, pulls in cases:
+            p = s.plan(issue(), c, ev, pulls, D("2027-02-05"))
+            self.assertEqual((p["action"], p["moves"]), ("answer", 0))
+
+    def test_a_deleted_account_does_not_stop_the_plan(self):
+        ghost = says("2026-12-20") | {"user": None}
+        self.assertEqual(run([answer("2026-12-05", "missing"), ghost], "2027-01-05"), "skip")
+        self.assertEqual(s.plan(issue() | {"user": None}, [answer("2026-12-05", "missing")], [], {}, D("2027-01-05"))["action"], "skip")
 
     def test_operator_missing_answered_on_5_dec_is_decided_on_5_feb(self):
         c = [answer("2026-12-05", "missing")]
@@ -151,7 +166,8 @@ class Journeys(unittest.TestCase):
         c = [answer("2026-12-05", "accepted", pr=70)]
         self.assertEqual(run(c, "2027-01-05", pulls={70: {"merged": False, "state": "open"}}), "skip")
         self.assertEqual(run(c, "2027-01-05", pulls={70: {"merged": False, "state": "closed"}}), "answer")
-        self.assertEqual(run(c, "2027-01-05", pulls={70: {"merged": True, "state": "closed"}}), "close")
+        self.assertEqual(s.plan(issue(), c, [], {70: {"merged": True, "state": "closed"}}, D("2027-01-05"))["reason"], "completed")
+        self.assertEqual(run(c, "2027-01-05", pulls={70: {"unread": True}}), "skip")
         self.assertEqual(run(c, "2027-01-05"), "answer")   # pull request not found
 
     def test_a_thank_you_after_acceptance_changes_nothing(self):
@@ -193,11 +209,17 @@ class Fetch(unittest.TestCase):
                 return []
             if path.endswith("/pulls/70"):
                 return {"merged_at": None, "state": "open"}
-            raise s.subprocess.CalledProcessError(1, "gh")   # 71 cannot be read
+            if path.endswith("/pulls/71"):
+                raise s.subprocess.CalledProcessError(1, "gh", stderr="gh: Not Found (HTTP 404)")
+            raise s.subprocess.CalledProcessError(1, "gh", stderr="gh: API rate limit exceeded (HTTP 403)")
 
         s._gh = gh
         got = {x["number"]: x["action"] for x in s.fetch(D("2027-01-05"))}
         self.assertEqual(got, {80: "skip", 81: "answer"})
+        data["issues"].append(issue() | {"number": 83})
+        data[83] = [answer("2026-12-05", "accepted", pr=72)]
+        got = {x["number"]: x["action"] for x in s.fetch(D("2027-01-05"))}
+        self.assertEqual(got[83], "skip")   # an outage never makes it accepted twice
 
 
 if __name__ == "__main__":
