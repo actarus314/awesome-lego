@@ -4,6 +4,9 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.13 — 2026-11-29
+Website: the first screen of the home page (figures, search bar, Where to start) appears about a third sooner on a slow phone, and more on a wider screen, without waiting for the texts of the cards. The icons of Where to start are asked for from the head of the page.
+
 ## v4.12 — 2026-11-29
 Suggestions: each issue opened from a form gets its label and an acknowledgement at once, and the monthly review answers each open one after checking that it adds something, works as described, can be trusted and has been online for three months. The about page links to these rules.
 
