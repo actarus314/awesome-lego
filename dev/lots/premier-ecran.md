@@ -25,17 +25,24 @@ Ligne : AL-82 de `dev/registre.md`, réorientée par Romain le 29/11 à 13 h 25 
 
 ## Mesures
 
-`scripts/measure_speed.py`, 5 passages, médianes, plus lente des deux pages ; avant : `main` à 0751517 (v4.12), après : branche `premier-ecran` à 1c2ff82.
+`scripts/measure_speed.py`, 7 passages, médianes, plus lente des deux pages ; avant : `main` à 0751517 (v4.12), après : branche `premier-ecran` à b6da8c5.
 
 | Mesure | Avant | Après | Écart |
 |---|---|---|---|
-| Premier écran, 390 px | 1587 ms | 1024 ms | −35 % |
-| Premier écran, 1440 px | 1846 ms | 1060 ms | −43 % |
-| Liste, 390 px | 1488 ms | 1284 ms | −14 % |
-| Décalage de mise en page | 0 | 0 | — |
-| Attente, prise de focus, recherche (tâche la plus longue) | moins de 50 à 56 ms | moins de 50 à 56 ms | — |
+| Premier écran, 390 px | 1572 ms | 1025 ms | −35 % |
+| Premier écran, 1440 px | 1832 ms | 1088 ms | −41 % |
+| Liste, 390 px | 1498 ms | 1316 ms | −12 % |
+| Décalage de mise en page (390 et 1440 px ; 1440x2200, 3840x2160, 1440x3000 par l'essai de relecture) | 0 | 0 | — |
+| Attente, prise de focus (tâche la plus longue) | moins de 50 ms | moins de 50 ms | — |
+| Première recherche (tâche la plus longue, en / fr) | 62 / 50 ms | 57 / 54 ms | bruit |
 
-Étalon de correction : la page finale (annuaire rempli, forces et faiblesses lues, Observatoire, titre, adresse, focus, défilement) identique avant et après pour 14 arrivées (accueil, recherches, filtres, fiche, Observatoire, tableau, marque) à 390 et 1440 px, en anglais et en français, langues de navigateur variées : 28 cas sur 28 identiques (script de la session, hors dépôt).
+La relecture a mesuré de son côté −33 % et −40 % sur le premier écran, −8 % sur la liste.
+
+Étalon de correction : la page finale (annuaire rempli, forces et faiblesses lues, Observatoire, titre, adresse, focus, défilement) identique avant et après pour 14 arrivées (accueil, recherches, filtres, fiche, Observatoire, tableau, marque) à 390 et 1440 px, en anglais et en français, langues de navigateur variées : 28 cas sur 28, seule la classe `late` de `<html>` en plus (script de la session, hors dépôt).
+
+## Relecture (ciblée Sonnet, 29/11)
+
+Aucun bloquant ; six « à corriger » : action en attente jamais remplacée par une action suivante, ligne « marque » ou « tout » de « Par où commencer » cliquée pendant l'attente (défilement et focus perdus), pied de page visible sous l'annuaire vide sur un écran haut (décalage de 0.05 à 0.07), adresse `#entry=` perdue pendant l'attente : corrigés (b6da8c5), vérifiés par un serveur qui retient le second bloc 3 s ; cahier et carte des fichiers de la ligne du lot : corrigés dans `dev/`. Mineurs corrigés : texte du fragment, de `MAINTENANCE.md` et de `scripts/hygiene.py`, frappe écrasée à l'arrivée du bloc, place du changement de langue lue tout de suite, index de recherche sans scrutation, mesure qui échoue sans image. Écartés : compte de l'annuaire sans la recherche pendant l'attente, retour en arrière pendant l'attente (fenêtre d'une seconde, juste à l'arrivée du bloc). Garde à poser : AL-93.
 
 ## Limites connues
 
