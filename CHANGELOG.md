@@ -4,6 +4,9 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.12 — 2026-11-29
+Suggestions: each issue opened from a form gets its label and an acknowledgement at once, and the monthly review answers each open one after checking that it adds something, works as described, can be trusted and has been online for three months. The about page links to these rules.
+
 ## v4.11 — 2026-11-28
 Website: the about page is redrawn with fewer boxes: figures in the opening sentence, the way of an entry in four small builds of bricks, a plate of one stud per resource for the selection, a table of who keeps the directory current and when; a phone gets its own forms. Rule on accounts made clear: a site where an account opens a part gets in.
 
