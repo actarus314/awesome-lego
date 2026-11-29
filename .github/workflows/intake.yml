@@ -1,0 +1,36 @@
+name: Intake
+on:
+  issues:
+    types: [opened]   # one answer per issue, never again on an edit
+permissions: {}
+concurrency:
+  group: intake-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5   # a few seconds
+    permissions:
+      issues: write   # the label and one comment; nothing else
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.15"   # build.py, which intake.py imports, runs on the latest release only
+      # the script of main reads the event from its file; the text of the issue never enters a command
+      - run: python3 scripts/intake.py "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/intake"
+      - name: Label
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          N: ${{ github.event.issue.number }}
+        run: if [ -s "$RUNNER_TEMP/intake/label.txt" ]; then gh issue edit "$N" --add-label "$(cat "$RUNNER_TEMP/intake/label.txt")"; fi
+      - name: Answer
+        if: ${{ !cancelled() }}   # posted even when the label could not be set
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          N: ${{ github.event.issue.number }}
+        run: if [ -s "$RUNNER_TEMP/intake/comment.md" ]; then gh issue comment "$N" --body-file "$RUNNER_TEMP/intake/comment.md"; fi
