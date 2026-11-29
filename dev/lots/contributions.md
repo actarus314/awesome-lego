@@ -40,10 +40,10 @@ Contrôles fixés par Romain à 22 h 24 : « Le fait que ce soit proposé par so
    >
    > <les lignes de `python3 scripts/suggestions.py marker missing --answered <date du jour>` : `Deadline: 5 Jan 2027` et la marque cachée, si la réponse part avant la revue du 5 décembre>
 
-## Reste (arrêt le 28/11 à 22 h 50 : forfait de Romain à 94 %, reprise au plus tôt lundi 30/11 au soir)
-1. **Fait le 29/11 à 10 h 40** (« Socle + règles strictes ») — décision de Romain : critères d'admission à retenir parmi les 26 de `dev/lots/contributions-criteres.md` ; proposition soumise : socle en quatre familles (redondance, fonctionnement, arnaque pour un service payant ou marchand, propositions en série), variantes « + ancienneté de 3 mois et refus d'un ticket entièrement rédigé par une IA » ou « sans la famille 4 ». Puis les écrire dans `dev/consigne-revue.md` (point 2), `MAINTENANCE.md` (« A suggestion by hand »), `contributing.md` et la page À propos si le public est concerné.
-2. **Relecture** : la relecture ciblée Sonnet de 020b850 a rendu 0 bloquant, 6 à corriger, 9 mineurs ; tous traités dans 7e45852, sauf le schéma Mermaid (écarté : Intake n'est pas une exécution planifiée) ; la contre-vérification de ces corrections reste à faire, après la décision 1.
-3. **Ticket #65** : réponse « il manque de quoi trancher » rédigée ci-dessus, à poster sur l'accord de Romain, après la fusion de #67 (elle renvoie à « How a suggestion is checked » de `contributing.md` sur `main`).
+## Reste (29/11, 14 h)
+1. Critères : fait le 29/11 à 10 h 40 (« Socle + règles strictes »), règles dans `contributing.md`.
+2. Relectures : faites (relecture ciblée et six contre-vérifications Sonnet, trois reconceptions choisies par Romain ; détail dans le corps de la demande #67).
+3. **Ticket #65** (AL-88) : réponse « il manque de quoi trancher » ci-dessus, à poster sur l'accord de Romain, après la fusion de #67, avec les lignes de `scripts/suggestions.py marker missing --answered <date du jour>`.
 4. **Après la fusion de #67** : AL-91.
 
 ## Reconception des règles (29/11, sur le choix de Romain à 11 h 20)

@@ -6,18 +6,19 @@ Annuaire public du monde de la brique, né d'une mesure du 23/11/2026 faite pour
 
 ## Savoir
 - Notes du mainteneur dans le dépôt et leurs contrôles (registre, contexte, section « Savoir », carte des fichiers) : `passation.conf`, `dev/outils/passation.sh`, `CLAUDE.md` ; vérifié 28/11/2026
-- Fonctionnement du dépôt, workflows, horaires, tâches du mainteneur : `MAINTENANCE.md` ; vérifié 28/11/2026
-- Règles des données (champs, `audience`, rangs, dates abrégées) : `data/SCHEMA.md` ; règle de sélection : `contributing.md`, `site-src/about.json` (compte : une partie utile sans compte suffit, 28/11, AL-84) ; vérifié 28/11/2026
+- Fonctionnement du dépôt, workflows, horaires, tâches du mainteneur : `MAINTENANCE.md` ; vérifié 29/11/2026
+- Règles des données (champs, `audience`, rangs, dates abrégées) : `data/SCHEMA.md` ; règle de sélection : `contributing.md`, `site-src/about.json` (compte : une partie utile sans compte suffit, 28/11, AL-84) ; vérifié 29/11/2026
 - Cahiers des lots 2 et 3, tri des audits du 24/11 : projet claude.ai « lego », claude/awesome-lego-lot-2.md, claude/awesome-lego-lot-3.md, claude/audit-24-11-tri.md ; vérifié 26/11/2026
-- Consigne de la revue mensuelle (texte de la tâche planifiée) : `dev/consigne-revue.md` ; tickets des contributeurs (Intake, revue, cas manuel) : `dev/lots/contributions.md`, `MAINTENANCE.md` (On each issue, Intake, « A suggestion by hand ») ; vérifié 28/11/2026
-- Publication (fragments, Version, Pages, aperçus, files d'attente des workflows) : `MAINTENANCE.md` (Workflows in detail, Pages, Preview, Version, Versions), `scripts/changes.py`, `dev/lots/publication.md` puis `dev/lots/publication-2.md` (modèle C) ; vérifié 28/11/2026
+- Consigne de la revue mensuelle (texte de la tâche planifiée) : `dev/consigne-revue.md` ; vérifié 29/11/2026
+- Tickets des contributeurs, Intake, calendrier des réponses, cas manuel : `contributing.md`, `scripts/suggestions.py`, `dev/lots/contributions.md`, `dev/lots/contributions-criteres.md`, `MAINTENANCE.md` (On each issue, Intake) ; vérifié 29/11/2026
+- Publication (fragments, Version, Pages, aperçus, files d'attente des workflows) : `MAINTENANCE.md` (Workflows in detail, Pages, Preview, Version, Versions), `scripts/changes.py`, `dev/lots/publication.md` puis `dev/lots/publication-2.md` (modèle C) ; vérifié 29/11/2026
 - Nom de domaine du site (recherche ouverte le 26/11 par une autre conversation) : projet claude.ai, claude/awesome-lego-nom-de-domaine.md ; vérifié 26/11/2026
 - Statistiques de visite (outils comparés, décision de n'en rien poser) : projet claude.ai, claude/awesome-lego-statistiques.md ; vérifié 25/11/2026
 - Reprises des demandes #13 à #27 (causes mesurées) et durée des workflows : section « Conflits » ci-dessous (mesure d'un sous-agent par l'API, 26/11) ; vérifié 26/11/2026
 - Audit tous azimuts du 26/11 (34 constats) : corps de la demande #28 pour ce qui est corrigé, lignes AL-57 à AL-64 de `dev/registre.md` pour le reste ; gardes-fous mécaniques : skill `audit-depot` (enregistrée le 26/11) ; vérifié 26/11/2026
 - Journal détaillé jusqu'à la v4.2 : projet claude.ai, claude/archive/awesome-lego-journal-2026-11-26.md ; vérifié 26/11/2026
-- Gardes-fous mécaniques et correcteur hebdomadaire (ce que chaque contrôle voit, ses listes blanches, ses pages de calibrage) : `MAINTENANCE.md`, sections Check, Render et Tidy ; cahier du lot : `dev/lots/gardes-fous.md` ; vérifié 28/11/2026
-- Accès des machines (robots.txt, sitemap, llms.txt, liste Markdown `index.md`, JSON-LD, contrôle `machine_access`) et mesure du rendu à l'avance : `dev/lots/acces-machines.md` (28/11), `MAINTENANCE.md` (The website) ; vérifié 28/11/2026
+- Gardes-fous mécaniques et correcteur hebdomadaire (ce que chaque contrôle voit, ses listes blanches, ses pages de calibrage) : `MAINTENANCE.md`, sections Check, Render et Tidy ; cahier du lot : `dev/lots/gardes-fous.md` ; vérifié 29/11/2026
+- Accès des machines (robots.txt, sitemap, llms.txt, liste Markdown `index.md`, JSON-LD, contrôle `machine_access`) et mesure du rendu à l'avance : `dev/lots/acces-machines.md` (28/11), `MAINTENANCE.md` (The website) ; vérifié 29/11/2026
 - Réglages GitHub à poser, Renovate, uv, contrôles à géométrie variable : skill `document-versionne`, « Travaillé dans GitHub » et « Dépôt sur GitHub » ; vérifié 26/11/2026
 
 ## État
