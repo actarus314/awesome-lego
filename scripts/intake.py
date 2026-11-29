@@ -40,9 +40,8 @@ FORMS = {
         "title": re.compile(r"\s*fix\s*:", re.I),
         "headings": ("### Entry name", "### What is wrong, and the correct information"),
         "comment": (
-            "Thank you for the report. It is checked at the source during the next monthly review ([schedule]({schedule})); "
-            "the pull request that corrects the entry closes this issue when it is merged, or the reason it stays as it is "
-            "is written here. A source can be added in a comment until then."
+            "Thank you for the report. It is checked at the source during the next monthly review ([schedule]({schedule})), "
+            "then answered here as [the contributing guide]({rules}) says. A source can be added in a comment until then."
         ),
     },
 }

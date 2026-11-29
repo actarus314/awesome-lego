@@ -62,7 +62,7 @@ class Kind(unittest.TestCase):
     def test_fix_form(self):
         label, comment = intake.plan(event("fix: Brick Architect", FIX_BODY))
         self.assertEqual(label, "correction")
-        self.assertIn("corrects the entry", comment)
+        self.assertIn(intake.RULES, comment)
 
     def test_label_alone_is_enough(self):
         self.assertTrue(intake.plan(event("Something", "free text", labels=["correction"]))[1])

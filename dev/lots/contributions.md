@@ -22,7 +22,7 @@ Pas à pas suivi, qui devient la procédure de `MAINTENANCE.md` : doublon cherch
 Se corrigent : tout constat qui touche le tri des tickets, la sécurité du workflow (texte du ticket injecté, droits plus larges que `issues: write`), la consigne de la revue, ou une régression de Check et Render. Les autres suivent l'étape 3 de la clôture de `passation`.
 
 ## Type
-Correctif (fragment `patch` : une phrase de la page À propos change) ; relecture ciblée Sonnet ; demande « À valider par Romain » (workflow nouveau).
+Mineur (fragment `minor` depuis le 29/11 : accueil automatique des tickets et règles d'admission nouvelles) ; relecture ciblée Sonnet ; demande « À valider par Romain » (workflow nouveau).
 
 ## Ticket #65, pas à pas (28/11, 22 h 15 à 23 h 05)
 Contrôles fixés par Romain à 22 h 24 : « Le fait que ce soit proposé par son auteur ne me pose pas de problème, de même que ce soit un truc payant. En revanche, il faut vérifier si ça fonctionne bien, si ce n'est pas un scam ou redondant par exemple. » Ils remplacent la règle « jugée sans son offre payante » écrite plus tôt dans ce lot.
