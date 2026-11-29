@@ -33,7 +33,7 @@ Priorités : P0 sécurité ou perte, P1 fausse une décision, P2 fiabilité, P3 
 | a-propos | AL-84, AL-85 | `site-src/about.*`, `site-src/style.css`, `scripts/build.py`, `scripts/previews.py`, `.github/workflows/preview.yml`, `contributing.md`, `tests/`, `MAINTENANCE.md` | — | fait v4.11 : demande #61 fusionnée par Romain le 28/11 à 21 h 52 ; aperçus par commit : #62 à #64 ; suite : AL-86 |
 | contributions | AL-87, AL-88, AL-91 | `.github/workflows/intake.yml`, `scripts/intake.py`, `scripts/suggestions.py`, `tests/test_intake.py`, `tests/test_suggestions.py`, `tests/budgets.json`, `MAINTENANCE.md`, `contributing.md`, `site-src/about.json`, `dev/consigne-revue.md`, `dev/lots/contributions.md`, `changes/` | — | reste : AL-88 (réponse au #65, sur l'accord de Romain) ; demande #67 fusionnée, v4.12 : `dev/lots/contributions.md` |
 | premier-ecran | AL-82 | `scripts/build.py`, `scripts/measure_speed.py`, `scripts/hygiene.py`, `site-src/index.html`, `site-src/app.js`, `site-src/style.css`, `tests/test_build.py`, `tests/css-states.txt`, `MAINTENANCE.md`, `changes/` | — | fait v4.13 : demande #68 fusionnée par Romain le 29/11 à 17 h 38 ; `dev/lots/premier-ecran.md` ; suite : AL-93 |
-| garde-attente | AL-93 | `scripts/check_site.py`, `tests/`, `MAINTENANCE.md`, `changes/` | — | fait 29/11 : demande #69 fusionnée par Romain à 19 h 41 (fragment `none`, cité par la prochaine version) ; `dev/lots/garde-attente.md` ; arrivé : `dev/contexte.md` ; suite : AL-94 |
+| garde-attente | AL-93 | `scripts/check_site.py`, `tests/`, `MAINTENANCE.md`, `changes/` | — | reste : clôture à réécrire (bloc Registre du commit a46aab4 illisible) ; `dev/lots/garde-attente.md` |
 
 ## Gestes et décisions de Romain
 
