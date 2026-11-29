@@ -1,4 +1,4 @@
-# Awesome LEGO — contexte (révisé en place le 29/11/2026 à 19 h 45 ; v4.13 en ligne, notes dans `dev/` depuis la #29)
+# Awesome LEGO — contexte (révisé en place le 29/11/2026 à 19 h 50 ; v4.13 en ligne, notes dans `dev/` depuis la #29)
 
 *Maintainer's working notes, in French (state, decisions, pitfalls). The open items are in `dev/registre.md`.*
 
