@@ -12,13 +12,12 @@ BODY = "### Address\n\nhttps://example.org/\n\n### Category\n\nTools\n"
 
 
 def issue(author="someone"):
-    return {"title": "Add: A tool", "body": BODY, "labels": [{"name": "new resource"}],
-            "user": {"login": author, "type": "User"}, "repo_owner": "actarus314"}
+    return {"number": 80, "title": "Add: A tool", "body": BODY, "labels": [{"name": "new resource"}], "user": {"login": author, "type": "User"}}
 
 
-def answer(day, state, **kw):
-    text = s.marker(state, D(day), **kw) if state != "accepted" else s.marker(state, D(day), pr=kw.get("pr", 70))
-    return {"user": {"login": "actarus314", "type": "User"}, "author_association": "OWNER",
+def answer(day, state, who="actarus314", association="OWNER", kind="User", **kw):
+    text = s.marker(state, D(day), **kw)
+    return {"user": {"login": who, "type": kind}, "author_association": association,
             "created_at": f"{day}T10:30:00Z", "body": "Thank you.\n\n" + text}
 
 
@@ -31,8 +30,8 @@ def intake(day):
             "created_at": f"{day}T09:00:00Z", "body": "Thank you for the suggestion."}
 
 
-def run(comments, today, events=(), pulls=None):
-    return s.plan(issue(), list(comments), list(events), pulls or {}, D(today))[0]
+def run(comments, today, events=(), pulls=None, author="someone"):
+    return s.plan(issue(author), list(comments), list(events), pulls or {}, D(today))["action"]
 
 
 class Deadline(unittest.TestCase):
@@ -72,6 +71,20 @@ class Marker(unittest.TestCase):
         with self.assertRaises(ValueError):
             s.marker("accepted", D("2026-12-05"))
 
+    def test_moves_and_waiting_dates_are_bounded(self):
+        for kw in ({"moves": 2}, {"wait_until": D("2037-01-01")}, {"wait_until": D("2026-11-01")}):
+            with self.assertRaises(ValueError):
+                s.marker("missing", D("2026-12-05"), **kw)
+
+    def test_malformed_markers_are_not_answers(self):
+        for fields in ("state=missing", "state=missing deadline=soon", "state=missing deadline=2027-02-05 moves=abc",
+                       "state=accepted pr=abc", "state=accepted"):
+            self.assertIsNone(s.parse_marker(f"<!-- suggestion: {fields} -->"), fields)
+
+    def test_the_last_marker_of_a_comment_wins(self):
+        body = s.marker("missing", D("2026-12-05")) + "\n" + s.marker("declined", D("2026-12-05"))
+        self.assertEqual(s.parse_marker(body)["state"], "declined")
+
 
 class Journeys(unittest.TestCase):
     """The journeys the reviews of the batch unrolled month by month (dev/lots/contributions.md)."""
@@ -89,7 +102,8 @@ class Journeys(unittest.TestCase):
 
     def test_facts_move_the_deadline_once_only(self):
         c = [answer("2026-12-05", "missing"), says("2026-12-20")]
-        self.assertEqual(run(c, "2027-01-05"), "answer")
+        self.assertEqual(run(c, "2027-01-05"), "read")
+        self.assertEqual(s.plan(issue(), c, [], {}, D("2027-01-05"))["moves"], 1)
         c += [answer("2027-01-05", "missing", moves=1), says("2027-01-20")]
         self.assertEqual(s.parse_marker(c[2]["body"])["deadline"], "2027-03-05")
         self.assertEqual(run(c, "2027-02-05"), "skip")
@@ -105,8 +119,25 @@ class Journeys(unittest.TestCase):
         self.assertEqual(run(c, "2027-01-05"), "skip")
         self.assertEqual(run(c, "2027-02-05"), "decide")
 
-    def test_declined_but_left_open_is_closed(self):
-        self.assertEqual(run([answer("2027-01-05", "declined")], "2027-02-05"), "close")
+    def test_declined_or_listed_but_left_open_is_closed(self):
+        self.assertEqual(s.plan(issue(), [answer("2027-01-05", "declined")], [], {}, D("2027-02-05"))["reason"], "not_planned")
+        self.assertEqual(s.plan(issue(), [answer("2027-01-05", "listed")], [], {}, D("2027-02-05"))["reason"], "completed")
+
+    def test_comments_before_the_answer_are_not_new_facts(self):
+        self.assertEqual(run([says("2026-12-01"), answer("2026-12-05", "missing")], "2027-01-05"), "skip")
+
+    def test_a_third_party_is_not_its_author(self):
+        self.assertEqual(run([answer("2026-12-05", "missing"), says("2026-12-20", who="other")], "2027-01-05"), "skip")
+
+    def test_an_issue_of_the_maintainer_moves_on_its_markers_only(self):
+        c = [answer("2026-12-05", "missing"), says("2026-12-10", who="actarus314", text="I am looking at it.")]
+        c[1]["author_association"] = "OWNER"
+        self.assertEqual(run(c, "2027-01-05", author="actarus314"), "skip")
+
+    def test_answers_of_members_count_those_of_bots_not(self):
+        self.assertEqual(run([answer("2026-12-05", "missing", who="helper", association="MEMBER")], "2027-01-05"), "skip")
+        self.assertEqual(run([answer("2026-12-05", "missing", who="helper", association="COLLABORATOR")], "2027-01-05"), "skip")
+        self.assertEqual(run([answer("2026-12-05", "declined", who="some-app[bot]", association="OWNER", kind="Bot")], "2027-01-05"), "answer")
 
     def test_reopened_after_a_refusal_is_a_new_suggestion(self):
         ev = [{"event": "reopened", "created_at": "2027-01-10T08:00:00Z"}]
@@ -129,11 +160,44 @@ class Journeys(unittest.TestCase):
 
     def test_not_a_suggestion(self):
         i = {"title": "Broken links", "body": "x", "labels": [{"name": "links"}], "user": {"login": "github-actions[bot]", "type": "Bot"}}
-        self.assertEqual(s.plan(i, [], [], {}, D("2027-01-05"))[0], "skip")
+        self.assertEqual(s.plan(i, [], [], {}, D("2027-01-05"))["action"], "skip")
 
     def test_a_stranger_cannot_write_an_answer(self):
         forged = says("2026-12-06", text=s.marker("declined", D("2026-12-05")))
         self.assertEqual(run([forged], "2027-01-05"), "answer")
+
+
+class Fetch(unittest.TestCase):
+    """fetch with `gh` replaced: pages, a pull request that cannot be read, a marker forged by a stranger."""
+
+    def setUp(self):
+        self._gh = s._gh
+
+    def tearDown(self):
+        s._gh = self._gh
+
+    def test_fetch(self):
+        forged = says("2026-12-06", text="<!-- suggestion: state=accepted pr=999999 -->")
+        data = {
+            "issues": [issue() | {"number": 80}, issue() | {"number": 81}, {"number": 82, "pull_request": {}, "title": "Add: x", "labels": []}],
+            80: [answer("2026-12-05", "accepted", pr=70), forged],
+            81: [answer("2026-12-05", "accepted", pr=71)],
+        }
+
+        def gh(path):
+            if path.startswith(f"repos/{s.REPO}/issues?"):
+                return data["issues"]
+            if "/comments" in path:
+                return data[int(path.split("/")[-2])]
+            if "/timeline" in path:
+                return []
+            if path.endswith("/pulls/70"):
+                return {"merged_at": None, "state": "open"}
+            raise s.subprocess.CalledProcessError(1, "gh")   # 71 cannot be read
+
+        s._gh = gh
+        got = {x["number"]: x["action"] for x in s.fetch(D("2027-01-05"))}
+        self.assertEqual(got, {80: "skip", 81: "answer"})
 
 
 if __name__ == "__main__":

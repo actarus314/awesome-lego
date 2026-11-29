@@ -8,19 +8,23 @@ this script writes and reads:
     <!-- suggestion: state=missing deadline=2027-02-05 moves=0 -->
 
 `state` is listed, accepted (with `pr=<n>`), declined or missing (with `deadline` and `moves`, the times the deadline was
-moved after facts from the author: at most once). A comment without a marker is not an answer (the acknowledgement of
-Intake, a word of the maintainer).
+moved after facts from the author: at most once). Only a comment of the maintainer's account (OWNER, MEMBER or
+COLLABORATOR, not a bot: the review posts as the maintainer, checked on 29 Nov 2026) can be an answer; a comment without a
+valid marker is not one (the acknowledgement of Intake, a word of the maintainer, a marker forged by a stranger).
 
 Usage:
-  suggestions.py plan [--today YYYY-MM-DD]        one line of JSON per open suggestion: number, action, why
+  suggestions.py plan [--today YYYY-MM-DD]        one line of JSON per open suggestion: number, action, why, and for an
+                                                   answer the options of its marker (`moves`); today: Paris time
   suggestions.py marker STATE --answered YYYY-MM-DD [--wait-until YYYY-MM-DD] [--moves N] [--pr N]
                                                    the lines that end an answer: "Deadline: ..." and the marker
 
-Actions: answer (first answer, or again), decide (accepted or declined, never missing), close (the answer closes it but
-it is open; `completed` when its pull request was merged), skip (nothing to do today).
+Actions: answer (first answer, or again), read (comments of its author since the last answer: facts get an answer with
+`--moves 1`, anything else nothing), decide (accepted or declined, never missing), close (the answer closes it but it is
+open; `reason` gives the state_reason), skip (nothing to do today).
 """
 import argparse
 import datetime as dt
+import zoneinfo
 import json
 import pathlib
 import re
@@ -37,12 +41,21 @@ MARKER = re.compile(r"<!-- suggestion: (?P<fields>[a-z0-9=\- ]+) -->")
 
 
 def parse_marker(body):
-    """The fields of the last marker of a comment, or None."""
+    """The fields of the last marker of a comment, checked; None when there is none or it is malformed."""
     found = MARKER.findall(body or "")
     if not found:
         return None
     fields = dict(f.split("=", 1) for f in found[-1].split() if "=" in f)
-    return fields if fields.get("state") in STATES else None
+    state = fields.get("state")
+    if state == "missing":
+        try:
+            dt.date.fromisoformat(fields.get("deadline", ""))
+        except ValueError:
+            return None
+        return fields if fields.get("moves", "0") in ("0", "1") else None
+    if state == "accepted":
+        return fields if fields.get("pr", "").isdigit() else None
+    return fields if state in ("listed", "declined") else None
 
 
 def reviews_after(day):
@@ -73,6 +86,10 @@ def marker(state, answered, wait_until=None, moves=0, pr=None):
     """The lines that end an answer of this state."""
     if state not in STATES:
         raise ValueError(state)
+    if moves not in (0, 1):
+        raise ValueError("a deadline moves once at most")
+    if wait_until and not answered < wait_until <= answered + dt.timedelta(days=92):
+        raise ValueError("--wait-until: the day a resource reaches three months online, after the answer and within three months")
     if state == "missing":
         d = deadline(answered, wait_until)
         return f"Deadline: {in_letters(d.isoformat(), 'en')}\n<!-- suggestion: state=missing deadline={d.isoformat()} moves={moves} -->"
@@ -87,74 +104,83 @@ def _day(stamp):
     return dt.date.fromisoformat(stamp[:10])
 
 
+STAFF = ("OWNER", "MEMBER", "COLLABORATOR")
+
+
+def is_answer(c):
+    """A comment of the maintainer's account, not a bot, with a valid marker."""
+    return c.get("author_association") in STAFF and c["user"].get("type") != "Bot" and parse_marker(c.get("body")) is not None
+
+
 def plan(issue, comments, events, pulls, today):
-    """(action, why) for one open issue. `comments` and `events` oldest first; `pulls`: number -> {merged, state}."""
+    """{action, why[, reason, moves]} for one open issue. `comments` and `events` oldest first; `pulls`: number -> {merged,
+    state}, a pull request that could not be read being absent."""
     if not kind(issue):
-        return "skip", "not a suggestion"
-    staff = {issue.get("repo_owner")} | {c["user"]["login"] for c in comments if c.get("author_association") in ("OWNER", "MEMBER", "COLLABORATOR")}
-    answers = [(c, parse_marker(c.get("body"))) for c in comments if c["user"]["login"] in staff and c["user"].get("type") != "Bot"]
-    answers = [(c, f) for c, f in answers if f]
+        return {"action": "skip", "why": "not a suggestion"}
+    answers = [c for c in comments if is_answer(c)]
     if not answers:
-        return "answer", "no answer yet"
-    last, f = answers[-1]
-    at = last["created_at"]
-    if any(e.get("event") == "reopened" and e["created_at"] > at for e in events):
-        return "answer", "reopened after its last answer: a new suggestion"
+        return {"action": "answer", "why": "no answer yet", "moves": 0}
+    last = answers[-1]
+    f, at = parse_marker(last["body"]), last["created_at"]
+    if any(e.get("event") == "reopened" and (e.get("created_at") or "") > at for e in events):
+        return {"action": "answer", "why": "reopened after its last answer: a new suggestion", "moves": 0}
     state = f["state"]
     if state in ("listed", "declined"):
-        return "close", f"answered {state} but still open"
+        return {"action": "close", "why": f"answered {state} but still open", "reason": "completed" if state == "listed" else "not_planned"}
     if state == "accepted":
-        p = pulls.get(int(f.get("pr", 0) or 0))
+        p = pulls.get(int(f["pr"]))
         if p is None:
-            return "answer", "accepted, but its pull request cannot be found"
+            return {"action": "answer", "why": f"accepted, but pull request #{f['pr']} cannot be read", "moves": 0}
         if p.get("merged"):
-            return "close", "accepted and merged, but still open (completed)"
+            return {"action": "close", "why": "accepted and merged, but still open", "reason": "completed"}
         if p.get("state") == "closed":
-            return "answer", "accepted, but its pull request was closed without being merged"
-        return "skip", "accepted, its pull request is open"
+            return {"action": "answer", "why": "accepted, but its pull request was closed without being merged", "moves": 0}
+        return {"action": "skip", "why": "accepted, its pull request is open"}
     due = dt.date.fromisoformat(f["deadline"])
     if due <= today:
-        return "decide", f"deadline {due.isoformat()} reached: accepted or declined with what is known"
+        return {"action": "decide", "why": f"deadline {due.isoformat()} reached: accepted or declined with what is known"}
     author = issue["user"]["login"]
-    facts = [c for c in comments if c["user"]["login"] == author and c["created_at"] > at]
-    if facts and int(f.get("moves", 0)) < 1:
-        return "answer", f"facts from its author since {_day(at).isoformat()}: a new answer with a new deadline (moves=1)"
-    if facts:
-        return "skip", f"facts from its author, deadline already moved once: decided on {due.isoformat()}"
-    return "skip", f"waits for its deadline, {due.isoformat()}"
+    said = [c for c in comments if c["user"]["login"] == author and c.get("author_association") not in STAFF and c["created_at"] > at]
+    if said and f.get("moves", "0") == "0":
+        return {"action": "read", "why": f"{len(said)} comment(s) of its author since {_day(at).isoformat()}: facts get a new answer", "moves": 1}
+    if said:
+        return {"action": "skip", "why": f"comments of its author, deadline already moved once: decided on {due.isoformat()}"}
+    return {"action": "skip", "why": f"waits for its deadline, {due.isoformat()}"}
 
 
 def _gh(path):
+    """One object, or every item of a paginated list (`--slurp` gives a list of pages)."""
+    if "?" not in path:
+        return json.loads(subprocess.run(["gh", "api", path], check=True, capture_output=True, text=True).stdout)
     out = subprocess.run(["gh", "api", "--paginate", "--slurp", path], check=True, capture_output=True, text=True).stdout
-    pages = json.loads(out)
-    return [x for page in pages for x in page] if pages and isinstance(pages[0], list) else pages
+    return [x for page in json.loads(out) for x in page]
 
 
 def fetch(today):
     """One plan per open suggestion of the repository (network: `gh api`)."""
-    owner = REPO.split("/")[0]
     for issue in _gh(f"repos/{REPO}/issues?state=open&per_page=100"):
         if issue.get("pull_request") or not kind(issue):
             continue
         n = issue["number"]
-        issue["repo_owner"] = owner
         comments = _gh(f"repos/{REPO}/issues/{n}/comments?per_page=100")
         events = _gh(f"repos/{REPO}/issues/{n}/timeline?per_page=100")
         pulls = {}
         for c in comments:
-            f = parse_marker(c.get("body"))
-            if f and f.get("pr", "").isdigit():
-                p = json.loads(subprocess.run(["gh", "api", f"repos/{REPO}/pulls/{f['pr']}"], check=True, capture_output=True, text=True).stdout)
-                pulls[int(f["pr"])] = {"merged": bool(p.get("merged_at")), "state": p.get("state")}
-        action, why = plan(issue, comments, events, pulls, today)
-        yield {"number": n, "form": kind(issue), "label": FORMS[kind(issue)]["label"], "action": action, "why": why}
+            if is_answer(c) and parse_marker(c["body"])["state"] == "accepted":
+                pr = int(parse_marker(c["body"])["pr"])
+                try:
+                    p = _gh(f"repos/{REPO}/pulls/{pr}")
+                except (subprocess.CalledProcessError, ValueError):
+                    continue   # a pull request that cannot be read: the issue is answered again
+                pulls[pr] = {"merged": bool(p.get("merged_at")), "state": p.get("state")}
+        yield {"number": n, "form": kind(issue), "label": FORMS[kind(issue)]["label"], **plan(issue, comments, events, pulls, today)}
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("plan")
-    p.add_argument("--today", type=dt.date.fromisoformat, default=dt.date.today())
+    p.add_argument("--today", type=dt.date.fromisoformat, default=dt.datetime.now(zoneinfo.ZoneInfo("Europe/Paris")).date())
     m = sub.add_parser("marker")
     m.add_argument("state", choices=STATES)
     m.add_argument("--answered", type=dt.date.fromisoformat, required=True)
