@@ -556,12 +556,12 @@ def main():
             at = pg.evaluate("(()=>{try{return JSON.parse(sessionStorage.getItem('langpos'))}catch(e){return null}})()") or {}
             go = held_goto(pg, pg.evaluate("document.getElementById('langbtn').href"))
             let_go(pg, go, out, case)
-            near = f"()=>{{const e=document.getElementById({json.dumps(at.get('id', ''))});return !!e&&!!e.offsetParent&&Math.abs(e.getBoundingClientRect().top-{at.get('dy', 0)})<=4}}"
+            near = "([id,dy])=>{const e=document.getElementById(id);return !!e&&!!e.offsetParent&&Math.abs(e.getBoundingClientRect().top-dy)<=4}"  # dy is negative for an element cut by the top of the view
             if not at.get("id"):
                 out.append((WAIT, case, "the change of language keeps no place"))
             else:
                 try:
-                    pg.wait_for_function(near, timeout=4000)
+                    pg.wait_for_function(near, arg=[at["id"], at["dy"]], timeout=4000)
                 except PlaywrightTimeout:
                     out.append((WAIT, case, f"#{at['id']} not back at {at['dy']} px after the change of language"))
         else:  # "no layout shift W×H": nothing moves while the list arrives, the hidden footer included, up to 2 s after it
