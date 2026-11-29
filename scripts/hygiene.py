@@ -5,7 +5,7 @@ What an audit used to find by hand and a script can see fails here, with a messa
 - Python: ruff (unused names and imports, syntax errors) and vulture (functions, classes, variables and attributes
   of the scripts that nothing uses; unused arguments and unreachable code of the tests);
 - strings of site-src/strings.json that no page, script or template reads;
-- fields of the data block of the page that app.js never reads;
+- fields of the data blocks of the page that app.js never reads;
 - workflows: every job has `timeout-minutes`; every workflow started by pull requests has a `concurrency` group;
 - weight budgets of the files served (tests/budgets.json), checked when site/ is built;
 - the files for robots, language models and agents (robots.txt, sitemap.xml, llms.txt, the Markdown lists, data.json): built,
@@ -67,7 +67,7 @@ def unread_strings(strings=None, code=None):
 
 
 def unread_fields(blob_keys=None, code=None):
-    """Fields of an entry in the data block of the page that app.js never reads (r.x, r[L].x, r['x']).
+    """Fields of an entry in the data blocks of the page that app.js never reads (r.x, r[L].x, r['x']).
     Limit: a field counts as read when its last part (`summary` of `en.summary`) is read anywhere in app.js or header.js."""
     if blob_keys is None:
         sys.path.insert(0, str(ROOT / "scripts"))
@@ -78,9 +78,9 @@ def unread_fields(blob_keys=None, code=None):
             data = build.site_data(cats, {})
         data["version"] = "0"
         page = build.page("en", data)
-        blob = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', page, re.S).group(1).replace("\\u003c", "<"))
+        block = lambda i: json.loads(re.search(r'<script id="%s" type="application/json">(.*?)</script>' % i, page, re.S).group(1).replace("\\u003c", "<"))
         blob_keys = set()
-        for r in blob["resources"]:
+        for r in block("data")["resources"] + block("late"):  # the two data blocks of the page: the first one, and the texts of the cards at the end
             blob_keys |= {k for k in r if k != "en"} | {"en." + k for k in r.get("en", {})}
     code = code if code is not None else (SITE_SRC / "app.js").read_text(encoding="utf-8") + (SITE_SRC / "header.js").read_text(encoding="utf-8")
     def read(k):
@@ -182,7 +182,7 @@ def machine_access(site=None):
 def main():
     problems = [] if "--skip-tools" in sys.argv else tools()
     problems += [f"site-src/strings.json: `{k}` is read by no page, script or template: remove it, or read it" for k in unread_strings()]
-    problems += [f"data block of the page: `{k}` is sent but app.js never reads it: leave it out in build.py (PAGE_UNREAD), or read it"
+    problems += [f"data blocks of the page: `{k}` is sent but app.js never reads it: leave it out in build.py (PAGE_UNREAD), or read it"
                  for k in unread_fields()]
     problems += workflows()
     problems += budgets()

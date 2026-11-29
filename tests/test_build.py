@@ -149,9 +149,37 @@ class Pages(unittest.TestCase):
 
     def test_data_block_cannot_close_the_script(self):
         for doc in self.pages.values():
-            i = doc.index('<script id="data" type="application/json">')  # the data block ends at the first "</": it must hold no "<"
-            j = doc.index("</", i + 1)
-            self.assertEqual(doc[j:j + 9], "</script>")
+            for b in ("data", "late"):
+                i = doc.index(f'<script id="{b}" type="application/json">')  # a data block ends at the first "</": it must hold no "<"
+                j = doc.index("</", i + 1)
+                self.assertEqual(doc[j:j + 9], "</script>")
+
+    def test_first_screen_does_not_wait_for_the_cards(self):  # dev/lots/premier-ecran.md: the texts of the cards in a second block, after the script
+        for name, doc in self.pages.items():
+            lang = "fr" if "fr" in name else "en"
+            block = lambda b: json.loads(re.search(f'<script id="{b}" type="application/json">(.*?)</script>', doc, re.S).group(1))
+            first, late = block("data")["resources"], block("late")
+            self.assertEqual(len(first), len(late), name)  # one entry each, in the same order: app.js merges them by position
+            for r, x in zip(first, late):
+                self.assertFalse(build.PAGE_LATE & set(r) or build.PAGE_LATE_TEXTS & set(r[lang]), r["id"])
+                self.assertLessEqual(set(x) - {lang}, build.PAGE_LATE, r["id"])
+                self.assertLessEqual(set(x[lang]), build.PAGE_LATE_TEXTS, r["id"])
+            self.assertTrue(all("summary" in x[lang] and "url" in x for x in late), name)
+            self.assertLess(doc.index('<script id="data"'), doc.index("const late="), name)  # the script comes after the first block,
+            self.assertLess(doc.index("const late="), doc.index('<script id="late"'), name)  # the second block after the script
+            self.assertLess(doc.index('id="theme"'), doc.index("const setT="), name)  # the header's script right after the header
+            self.assertLess(doc.index("const setT="), doc.index('<script id="data"'), name)
+
+    def test_icons_of_where_to_start_preloaded(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            cats, _ = build.load()
+            data = build.site_data(cats, {})
+        want = {j.get("icon") or j["category"] for j in data["journeys"]}
+        for name, doc in self.pages.items():
+            got = set(re.findall(r'<link rel="preload" href="(?:\.\./)?media/icons/([\w-]+)\.svg" as="image"', doc))
+            self.assertEqual(got, want, name)
+            for i in got:
+                self.assertTrue((build.ROOT / "media" / "icons" / f"{i}.svg").is_file(), i)
 
 
 class MachineFiles(unittest.TestCase):
