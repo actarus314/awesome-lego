@@ -37,6 +37,28 @@ Un état de `scripts/check_site.py` (et sa ligne dans `MAINTENANCE.md`, section 
 - Durée ajoutée à Check : mesurée, à dire dans la demande ; l'attente retenue la plus courte qui reste sûre.
 - Constats corrigés dans le lot : ceux qui touchent un cas ci-dessus, l'étalon, ou une régression de Check (durée, faux positif) ; les autres suivent l'étape 3 de la clôture de `passation`.
 
-## Mesures
+## Approche (29/11)
 
-À remplir.
+- Retenue commandée par le contrôle, pas par une durée : la page demandée avec `?hold=<jeton>` est envoyée jusqu'au bloc `late`, le reste quand le cas a joué ses gestes (`held`, `wait_context`, `held_goto`, `let_go` de `scripts/check_site.py` ; 20 s au plus, `HOLD_MAX`). Rien n'attend 3 s : chaque cas dure le temps de ses gestes, et un cas dont le bloc serait arrivé avant les gestes le dit (« this case sees nothing »).
+- `details.json` retenu par Playwright (`page.route`) dans le cas 5, pour qu'il arrive après le clic et avant le bloc ; dans les cas 2 et 3, jusqu'à la lecture de l'état (arrivé après le mode marque, il redessine la bannière et le titre perd le focus : défaut de la page, AL-94).
+- Défilement sans animation (`reduced_motion`) : la place se lit aussitôt.
+- Calibration à chaque passage : le cas 1 rejoué sur une page dont `update0` ne remet plus `PEND` à zéro (`PLANT`, texte remplacé à l'envoi, politique de sécurité de la page contournée pour ce seul cas) doit échouer par un constat sur ce que fait la page (un « sees nothing » ou un « stopped » ne compte pas) ; si le texte de `PLANT` n'est plus dans la page, le contrôle le dit.
+- Un geste impossible (élément absent, délai dépassé, 10 s au plus) donne un constat « stopped » de son cas, les autres cas continuent, et toute page retenue est relâchée.
+- Un état par cas, partagé entre les navigateurs comme les autres (`--jobs`) ; pas dans `--data-only` (une demande de données seules ne change aucun script) ; `--wait-only` les lance seuls (étalon), exclusif de `--quick` et de `--data-only`.
+
+## Mesures (29/11, session distante, 2 processeurs)
+
+- Étalon (`dev/lots/garde-attente/etalon.py`, 2 min 5 s ; depuis la relecture, chaque défaut attendu dans son cas, par un constat sur ce que fait la page) : dépôt (v4.13) vert ; chacun des huit défauts réintroduits dans une copie reconstruite fait échouer son cas, avec son message : `PEND=null` retiré de `update0` (cas 1), de `show` (cas 6), garde de `PEND` retirée de `det` (cas 5), `setURL` retiré de l'attente d'`openEntry` (cas 4), pied de page caché jusqu'à `ready` seulement (cas 9 : décalage 0.071 à 1440x2200, 0.072 à 3840x2160), en plus du cahier : recherche tapée oubliée à l'arrivée du bloc (cas 7), ligne « tout » sans attente (cas 3), `placeBack` retiré de `late` (cas 8 ; trouvé par la relecture).
+- Stabilité : `--wait-only` vert 7 fois sur 7 (dont `--dejavu` et `--jobs 1`), 12.5 s environ, calibration des sondes comprise ; après les corrections, 6 fois sur 6 sous charge (trois boucles actives, `--jobs 6`). Un échec du cas 2 (focus perdu) vu une fois avant les corrections : `details.json` arrivé après le mode marque (AL-94), écarté du cas.
+- Durée ajoutée à la passe complète : 179 s contre 171 s sur `main` (+8 s, +5 %, une mesure de chaque) ; sur GitHub, étape `check_site.py` de Render : 131 s (5b3367d) puis 92 s (6ee199b) sur la #69, contre 92 à 122 s sur les quatre derniers passages de `main` : écart dans le bruit des passages.
+- Erreur vue par Render sur ef9d1e2 : la place gardée au changement de langue est négative sur les exécuteurs (élément coupé par le haut de la vue), et `top--12` écrit dans le script de la page était une erreur de syntaxe ; valeurs passées en argument (5b3367d).
+
+## Critère de correction de la relecture (écrit avant elle)
+
+Constats corrigés dans le lot : ceux qui touchent un des neuf cas, l'étalon ou la calibration, ou une régression de Render (durée, faux positif, cas instable) ; les autres suivent l'étape 3 de la clôture de `passation`.
+
+## Relecture (ciblée Sonnet, 29/11, sur ef9d1e2)
+
+Aucun bloquant ; quatre « à corriger », tous dans le critère (cas, calibration, étalon) : gestes sans garde (un élément absent arrêtait tout le passage par une trace et gardait une page retenue 20 s), `--data-only --wait-only` vert sans rien jouer, calibration satisfaite par n'importe quel constat, étalon qui ne vérifiait pas le cas de chaque défaut : corrigés. Mineurs corrigés d'un geste sûr : page sans second bloc retenue 20 s au lieu d'être envoyée, fils du serveur non démons, compte « 12 cases » (12 états), champs de l'index absents de `summary_word`, étalon sans site construit ni nettoyage sur exception. Écarté : `#q=COBI` écrit en dur (même usage que les états existants ; sans COBI le cas dit qu'il ne voit rien). Le relecteur a fait échouer le cas 8 en retirant `placeBack` : défaut ajouté à l'étalon.
+
+Contre-vérification (Sonnet, sur 6ee199b) : les sept corrections tiennent (dont la ligne « marque » qui perd le focus quand `details.json` arrive après le mode marque, reproduite : AL-94) ; `--wait-only` vert 14 fois sur 14, sous charge comprise ; aucun bloquant ni « à corriger ». Mineurs corrigés d'un geste sûr : traces d'asyncio sur la sortie d'erreur (requêtes de `details.json` jamais terminées, désormais interrompues à la fin du cas, après la lecture de ses erreurs), étalon muet sur un dépôt rouge, étalon sur un `site/` périmé (reconstruit à chaque passage), marques « sees nothing » écrites deux fois (`SEES_NOTHING` du script, lu par l'étalon). Écarté : mots de `KW` et textes de la page absents de `summary_word` (latent : ces mots sont dans plusieurs résumés, jamais retenus).
