@@ -12,8 +12,8 @@ Ligne : AL-82 de `dev/registre.md`, réorientée par Romain le 29/11 à 13 h 25 
 
 ## Voies comparées
 
-- **Retenue : la construction écrit le premier écran** (`scripts/build.py`), comme elle écrit déjà les textes `data-t` (`static_texts`) : date, chiffres, compte, texte d'aide de la recherche, « Par où commencer » pour le pays par défaut de la page (`fr/` : France ; `en/` : aucun pays, le classement mondial), et la mise en page de départ égale à celle que `app.js` posera, par feuille de style pour chaque largeur ; `header.js` monte juste après l'en-tête. La logique est écrite deux fois (Python et `app.js`) : Check compare, pour chaque page et son pays par défaut, ce que la construction écrit et ce que le script dessine, et échoue au premier écart.
-- Écartée : séparer les données (un bloc léger pour le premier écran avant `app.js`, le reste après) : une seule logique, mais `app.js` coupé en deux temps, refonte large ; gain borné par le bloc léger.
+- **Retenue (29/11, après essai) : deux blocs de données.** Le premier bloc, puis `app.js`, en tête de ce que le navigateur reçoit ; `url`, `contact`, `same`, `sources` et le résumé (`PAGE_LATE`, `PAGE_LATE_TEXTS` de `scripts/build.py` : ce que seules les cartes et l'index de recherche lisent) dans un second bloc en fin de page, fusionné par position à `DOMContentLoaded` ; la liste, l'index de recherche, une fiche ouverte et la place gardée au changement de langue attendent ce bloc. Toute la logique reste dans `app.js`, une seule fois, et le premier écran est juste pour tous les pays. `header.js` monte juste après l'en-tête ; les icônes de « Par où commencer » sont demandées dès l'en-tête de la page (`preload_icons`), sans quoi elles arrivaient en dernier (essai : 1.3 s à 1440 px sans elles). Avant `app.js` : 82 ko compressés au lieu de 168.
+- Écartée après essai : la construction écrit le premier écran (prototype du 29/11 : paraît vers 0.34 s) : « Par où commencer » dépend du pays et de la langue du visiteur (15 versions différentes sur 17 langues de navigateur essayées), une version écrite d'avance aurait changé à l'arrivée du script pour la plupart des visiteurs, et la logique aurait été écrite deux fois.
 - Écartée : rendre le premier écran par un navigateur pendant la construction : un navigateur dans chaque construction (Version, Pages, aperçus, Check).
 - Écartée : la liste à l'avance (AL-82 d'origine) : hors du premier écran, page +59 %, recherche utilisable +0.7 s.
 
@@ -25,8 +25,18 @@ Ligne : AL-82 de `dev/registre.md`, réorientée par Romain le 29/11 à 13 h 25 
 
 ## Mesures
 
-Avant (`main` à 10da71c, v4.12, 5 passages, 4G lente, processeur ×4) : à remplir.
+`scripts/measure_speed.py`, 5 passages, médianes, plus lente des deux pages ; avant : `main` à 0751517 (v4.12), après : branche `premier-ecran` à 1c2ff82.
+
+| Mesure | Avant | Après | Écart |
+|---|---|---|---|
+| Premier écran, 390 px | 1587 ms | 1024 ms | −35 % |
+| Premier écran, 1440 px | 1846 ms | 1060 ms | −43 % |
+| Liste, 390 px | 1488 ms | 1284 ms | −14 % |
+| Décalage de mise en page | 0 | 0 | — |
+| Attente, prise de focus, recherche (tâche la plus longue) | moins de 50 à 56 ms | moins de 50 à 56 ms | — |
+
+Étalon de correction : la page finale (annuaire rempli, forces et faiblesses lues, Observatoire, titre, adresse, focus, défilement) identique avant et après pour 14 arrivées (accueil, recherches, filtres, fiche, Observatoire, tableau, marque) à 390 et 1440 px, en anglais et en français, langues de navigateur variées : 28 cas sur 28 identiques (script de la session, hors dépôt).
 
 ## Limites connues
 
-- Un visiteur d'un autre pays que celui de la page voit les lignes de « Par où commencer » changer à l'arrivée du script.
+- Pendant la seconde qui suit le premier écran, la liste est vide et la recherche attend le second bloc : un mot tapé avant est cherché à son arrivée.
