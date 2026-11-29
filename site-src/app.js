@@ -47,7 +47,7 @@ const linked=(r,b)=>b===(LEGO||{}).id?!!r.operator&&r.id!==b:(r.brands||[]).incl
 let ms=null,msN=0;  // the search index and how many entries it holds
 // strengths and weaknesses: details.json, read when the browser is idle, or as soon as a card is unfolded or the search used
 R.forEach(r=>{r[L].strengths=[];r[L].weaknesses=[]});let detP=null,DET=false,LATE=false,PEND=null;  // LATE: the second data block (texts of the cards) merged; PEND: what the visitor asked for meanwhile that needs the cards, done once it is
-const det=()=>detP||(detP=fetch('details.json').then(x=>{if(!x.ok)throw x.status;return x.json()}).then(d=>{R.forEach(r=>{const v=d[r.id];if(v){r[L].strengths=v[0];r[L].weaknesses=v[1]}});DET=true;if(ms){ms=null;if(st.q.trim()){setQuery(st.q);update(false)}}else if(BM)update(false);idle(indexIdle)}).catch(()=>{detP=null}));
+const det=()=>detP||(detP=fetch('details.json').then(x=>{if(!x.ok)throw x.status;return x.json()}).then(d=>{R.forEach(r=>{const v=d[r.id];if(v){r[L].strengths=v[0];r[L].weaknesses=v[1]}});DET=true;if(ms){ms=null;if(st.q.trim()){setQuery(st.q);update(false)}}else if(BM){const p=PEND;update(false);PEND=p}idle(indexIdle)}).catch(()=>{detP=null}));
 // the index: built in parts while the browser is idle, once details.json is read; a search that comes first adds what is left at once
 function index(k=R.length){if(!ms){msN=0;ms=new MiniSearch({fields:['name','summary','strengths','weaknesses','group','covers','countries','city','size','brands','cat'],storeFields:[],
  processTerm:w=>fold(w),searchOptions:{boost:{name:4,brands:3,cat:3,group:2},prefix:true,fuzzy:0.2,combineWith:'AND'}})}
@@ -270,7 +270,7 @@ let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{hdr();
 // two views: directory, observatory; the address keeps the view
 const VIEWS={dir:document.getElementById('view-dir'),obs:document.getElementById('view-obs')};let cur='dir';
 const viewOf=h=>h==='#observatory'?'obs':'dir';
-function show(view,first){const was=cur;cur=view;if(view==='dir')requestAnimationFrame(()=>measureBar());document.title=view==='dir'?TITLE0:t('nav_'+view)+' · '+TITLE0;Object.entries(VIEWS).forEach(([k,el])=>el.hidden=k!==view);document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.dataset.view===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+function show(view,first){if(!first)PEND=null;const was=cur;cur=view;if(view==='dir')requestAnimationFrame(()=>measureBar());document.title=view==='dir'?TITLE0:t('nav_'+view)+' · '+TITLE0;Object.entries(VIEWS).forEach(([k,el])=>el.hidden=k!==view);document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.dataset.view===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  if(view==='obs'){if(!drawn)drawInsights();else{vPulse();vPassion()}}if(!first&&was!==view)scrollTo({top:0})}  // no forced layout on the first display
 document.getElementById('skip').onclick=e=>{e.preventDefault();toDir();const q=document.getElementById('q');q.scrollIntoView({block:'center'});q.focus()};
 document.querySelector('nav.tabs a[data-view=obs]').addEventListener('click',saveY);
