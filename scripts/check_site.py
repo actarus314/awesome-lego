@@ -21,7 +21,8 @@ themes. Fails on:
   move as the list arrives (1440x2200 and 3840x2160 included); calibrated at each run on a page whose filter no longer replaces the
   action left waiting (PLANT); --wait-only runs these checks alone (not in --data-only runs);
 - details.json arriving later (it redraws the list, AL-94): after a line "brand" of "Where to start", on an unfolded card of a brand mode,
-  during a search, the focus, the unfolded card and the place on the page must stay; run with the checks of the wait;
+  during a search, in the table, the focus, the unfolded card and the place on the page must stay, and a click that redraws the list
+  meanwhile stops the page there; run with the checks of the wait;
 - phones (640 px and less): the search bar on more than two lines, a field under 16 px (a phone zooms into it);
 - dead CSS: a selector that matches nothing in any view and state checked, unless tests/css-states.txt names its
   state (not in --data-only runs);
@@ -36,6 +37,7 @@ Needs `pip install playwright`, `playwright install chromium` (or --chrome) and 
 (found in node_modules/ by default). Exit status 1 on any failure.
 """
 import argparse
+import collections
 import functools
 import http.server
 import itertools
@@ -159,8 +161,8 @@ COUNT = "parseInt(document.getElementById('count').textContent)"
 STOPPED = "stopped: "  # a gesture that could not be played
 SEES_NOTHING = ("sees nothing", STOPPED)  # findings that say a case could not play, not what the page did (read by dev/lots/garde-attente/etalon.py too)
 # details.json arriving later: the element followed (focus, else none), its card or the banner, its top in the view, its card unfolded and filled
-FOLLOW = r"""()=>{const a=document.activeElement,u=a&&a!==document.body?a.closest('article.card[id]')||a.closest('.banner'):null;if(!u)return null;
-const c=[...u.querySelectorAll('a[href],button,summary,input,select,[tabindex]')],d=u.querySelector('details[data-d]'),k=u.id?'#'+u.id:'.banner';
+FOLLOW = r"""()=>{const a=document.activeElement,u=a&&a!==document.body?a.closest('article.card[id],tr[data-go],.banner,details.more,.missl'):null;if(!u)return null;
+const c=[...u.querySelectorAll('a[href],button,summary,input,select,[tabindex]')],d=u.querySelector('details[data-d]'),k=u.id?'#'+u.id:u.dataset.go?`tr[data-go="${u.dataset.go}"]`:'.'+u.classList[0];
 return {focus:k+' '+(a.id?'#'+a.id:a.tagName.toLowerCase()+' '+c.indexOf(a)),unit:k,top:Math.round(u.getBoundingClientRect().top),open:!!(d&&d.open)}}"""
 UNIT = r"""(k)=>{const u=document.querySelector(k),d=u&&u.querySelector('details[data-d]'),b=document.querySelector('.banner details[open]');
 return u&&{top:Math.round(u.getBoundingClientRect().top),open:!!(d&&d.open),filled:!!(d&&d.dataset.f),banner:!b||!!b.dataset.f}}"""
@@ -184,6 +186,19 @@ def summary_word(site, lang):
         if len(ids) == 1 and w not in other:
             return w, next(iter(ids))
     raise SystemExit("no word found only in one summary")
+
+
+def common_word(site, lang):
+    """A word of many summaries that is not a brand's name: a search for it draws more cards than the first screen holds."""
+    import unicodedata
+    fold = lambda x: unicodedata.normalize("NFD", x.lower()).encode("ascii", "ignore").decode()
+    data = json.loads((site / "data.json").read_text(encoding="utf-8"))
+    names = {fold(n) for b in data["brands"] for n in [b["name"], *b.get("aka", [])]}
+    seen = collections.Counter(w for r in data["resources"] for w in set(re.findall(r"[a-z]{7,}", fold(r[lang]["summary"]))))
+    for w, n in seen.most_common():
+        if n >= 30 and w not in names:
+            return w
+    raise SystemExit("no word in 30 summaries or more")
 
 
 def details_word(site, lang):
@@ -553,18 +568,21 @@ def main():
                     out.append((WAIT, case, f"#entry={rid} not opened (address {pg.evaluate('location.hash') or 'empty'})"))
             elif case in LATER:  # details.json held, the gesture played, then details.json let go: it redraws the list, which keeps the focus, the unfolded card and the place
                 pg.route("**/details.json", lambda r: parked.append(r))
-                pg.goto(base + ("#q=COBI" if case == "details.json on a card in brand mode" else ""))
+                word = common_word(Path(a.site), "en")
+                pg.goto(base + {"details.json on a card in brand mode": "#q=COBI", "details.json in the table": f"#view=table&q={word}"}.get(case, ""))
                 pg.wait_for_selector("html.late", state="attached")
                 pg.wait_for_timeout(300)
                 if case == "details.json after a brand line":  # brandMode puts the focus on the brand's title
                     pg.click("#journeys a[data-brand]")
                 else:  # a link of a card focused, its strengths and weaknesses unfolded: in brand mode the 21st card that has some (below the first screen), in a search the result
-                    if case == "details.json during a search":
-                        word, rid = summary_word(Path(a.site), "en")
+                    if case == "details.json during a search":  # typed: the index of the search is built without the strengths and weaknesses, then again with them
                         pg.fill("#q", word)
-                        pg.wait_for_function(FOUND, arg=rid, timeout=5000)
-                    pg.evaluate("()=>{const cs=[...document.querySelectorAll('#list article.card[id]:not([data-ph])')],w=cs.filter(c=>c.querySelector('details[data-d]')),c=w[Math.min(20,w.length-1)]||cs[0];if(!c)return;"
-                                "c.scrollIntoView({block:'center'});const d=c.querySelector('details[data-d]');if(d)d.open=true;c.querySelector('a[href]').focus()}")
+                        pg.wait_for_function("()=>!!document.querySelector('#list .rk')&&document.querySelectorAll('#list article.card[id]').length>24", timeout=5000)
+                    if case == "details.json in the table":  # the link of the 13th row
+                        pg.evaluate("()=>{const r=document.querySelectorAll('#list tr[data-go] a[href]');const x=r[Math.min(12,r.length-1)];if(x){x.scrollIntoView({block:'center'});x.focus()}}")
+                    else:
+                        pg.evaluate("()=>{const cs=[...document.querySelectorAll('#list article.card[id]:not([data-ph])')],w=cs.filter(c=>c.querySelector('details[data-d]')),c=w[Math.min(20,w.length-1)]||cs[0];if(!c)return;"
+                                    "c.scrollIntoView({block:'center'});const d=c.querySelector('details[data-d]');if(d)d.open=true;c.querySelector('a[href]').focus()}")
                 pg.wait_for_timeout(300)
                 for _ in range(200):  # details.json asked for: the browser idle, or a card unfolded
                     if parked:
@@ -586,6 +604,13 @@ def main():
                         out.append((LATE_DET, case, f"the strengths and weaknesses of {before['unit']} {'folded' if not after['open'] else 'not filled'} after details.json (want unfolded and filled)"))
                     if after and not after["banner"]:
                         out.append((LATE_DET, case, "the strengths and weaknesses of the brand unfolded but not filled after details.json"))
+                    if case == "details.json on a card in brand mode":  # a redraw of the list while the place is still held (a click of a script: no pointer event stops the hold): the page stops there
+                        pg.evaluate("()=>document.getElementById('reset').click()")
+                        pg.wait_for_timeout(150)
+                        y0 = pg.evaluate("scrollY")
+                        pg.wait_for_timeout(1500)
+                        if abs(pg.evaluate("scrollY") - y0) > 2:
+                            out.append((LATE_DET, case, f"the page goes on scrolling after a click that redraws the list ({y0} to {pg.evaluate('scrollY')} px in 1.5 s; want still)"))
             elif case == "a view after an entry":  # an entry, then the Observatory tab: the view wins
                 go = goto(base)
                 pg.click("#journeys a[data-go]")
@@ -644,9 +669,10 @@ def main():
         return out + [("script error", case, e[:160]) for e in seen]
 
     LATE_DET = "details.json arriving later"
-    LATER = ["details.json after a brand line", "details.json on a card in brand mode", "details.json during a search"]
+    LATER = ["details.json after a brand line", "details.json on a card in brand mode", "details.json during a search", "details.json in the table"]
     WAIT_SIZES = {"a brand line": (390, 844), "a category line": (390, 844), "a link to an entry": (390, 844), "a change of language": (390, 844),
                   "details.json after a brand line": (390, 844), "details.json on a card in brand mode": (1440, 900), "details.json during a search": (390, 844),
+                  "details.json in the table": (1440, 900),
                   **{f"no layout shift {w}×{h}": (w, h) for w, h in ((390, 844), (1440, 900), (1440, 2200), (3840, 2160))}}
     WAIT_CASES = ["a filter after an entry", "a brand line", "a category line", "a link to an entry", "an entry in brand mode", "a view after an entry",
                   "a search typed", "a change of language", *[k for k in WAIT_SIZES if k.startswith("no layout")], *LATER]

@@ -16,9 +16,12 @@ DET = "const p=PEND;if(ms){ms=null;if(st.q.trim()){setQuery(st.q);keepView(()=>u
 DEFAUTS = [  # nom, texte du dépôt, texte du défaut, cas attendu, mot du constat attendu
     ("redessin sans keepView (main avant le lot)", DET, "if(ms){ms=null;if(st.q.trim()){setQuery(st.q);update(false)}}else if(BM){const p=PEND;update(false);PEND=p}",
      "details.json after a brand line", "focus on"),
-    ("focus non rendu", "if(n&&n.tagName===ft&&document.activeElement!==n)n.focus({preventScroll:true})", "", "details.json on a card in brand mode", "focus on"),
+    ("focus non rendu", "if(n&&n.tagName===fTag&&document.activeElement!==n)n.focus({preventScroll:true})", "", "details.json on a card in brand mode", "focus on"),
     ("carte dépliée non rouverte", "if(d)d.open=true});  // filled by fillD", "});  // filled by fillD", "details.json on a card in brand mode", "folded"),
     ("place non tenue", "if(s)holdAt(s,top)}", "}", "details.json on a card in brand mode", "moved from"),
+    ("place non tenue, en recherche", "if(s)holdAt(s,top)}", "}", "details.json during a search", "moved from"),
+    ("lignes du tableau sans clé", "UNITS='article.card[id],tr[data-go],", "UNITS='article.card[id],", "details.json in the table", "focus on"),
+    ("tenue sans arrêt (élément retiré, clic)", "if(HOLD!==h||!el.isConnected||", "if(HOLD!==h||", "details.json on a card in brand mode", "goes on scrolling"),
 ]
 
 
