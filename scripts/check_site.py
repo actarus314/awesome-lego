@@ -15,6 +15,11 @@ themes. Fails on:
 - search: a word found only in the strengths or weaknesses of an entry (details.json, read after the page) must find it;
 - the list drawn in parts (app.js, fillAll): every card drawn in the end; before that, printing, a link to one entry,
   a search typed at once and the change of language find every card where it should be (phone width, both languages);
+- the wait for the second data block (#late, PAGE_LATE of scripts/build.py): the home page sent up to that block, the visitor's gestures
+  played meanwhile (an entry, then a filter or a view; a line of "Where to start"; a link to an entry; details.json read in brand mode;
+  a search typed; a change of language), then the rest sent: the page must do what was asked last, keep the address, and nothing may
+  move as the list arrives (1440x2200 and 3840x2160 included); calibrated at each run on a page whose filter no longer replaces the
+  action left waiting (PLANT); --wait-only runs these checks alone (not in --data-only runs);
 - phones (640 px and less): the search bar on more than two lines, a field under 16 px (a phone zooms into it);
 - dead CSS: a selector that matches nothing in any view and state checked, unless tests/css-states.txt names its
   state (not in --data-only runs);
@@ -23,7 +28,7 @@ themes. Fails on:
   not a conformance target: the 13 px studs of the category map are accepted, and marks told apart by colour
   alone (WCAG 1.4.1) are not checked (decision of 24/11/2026).
 
-Usage: python3 scripts/check_site.py [--site site] [--quick | --data-only] [--jobs N] [--chrome /path/to/chrome] [--axe path/to/axe.min.js]
+Usage: python3 scripts/check_site.py [--site site] [--quick | --data-only | --wait-only] [--jobs N] [--chrome /path/to/chrome] [--axe path/to/axe.min.js]
 Each width, theme and language opens in its own browser context; --jobs browsers (one per processor by default) take them in turn.
 Needs `pip install playwright`, `playwright install chromium` (or --chrome) and `npm install axe-core`
 (found in node_modules/ by default). Exit status 1 on any failure.
@@ -31,6 +36,7 @@ Needs `pip install playwright`, `playwright install chromium` (or --chrome) and 
 import argparse
 import functools
 import http.server
+import itertools
 import json
 import re
 import os
@@ -39,6 +45,7 @@ import tempfile
 import socketserver
 import sys
 import threading
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -140,6 +147,32 @@ for(const e of document.querySelectorAll('input:not([type=checkbox]):not([type=r
 return out}"""
 
 
+# the wait for the second data block (#late, PAGE_LATE of scripts/build.py): the page is sent up to that block, the visitor's gestures are played,
+# then the rest is sent; what the visitor asked for meanwhile is what the page shows once the block is in
+HOLD_MAX = 20  # s: a held page is sent whole after this, whatever the check does
+SHIFT = "window.__s=0;new PerformanceObserver(l=>{for(const e of l.getEntries())if(!e.hadRecentInput)window.__s+=e.value}).observe({type:'layout-shift',buffered:true});"
+PLANT = (b"function update0(all){PEND=null;", b"function update0(all){")  # calibration: a filter no longer replaces the action left waiting (case 1 must fail)
+DIR_IN_VIEW = "(()=>{const t=document.getElementById('directory').getBoundingClientRect().top;return scrollY>0&&t>=-2&&t<innerHeight/2})()"
+COUNT = "parseInt(document.getElementById('count').textContent)"
+
+
+def summary_word(site, lang):
+    """A word of the summary of one entry that no other text the search reads holds (the summary comes with the second data block)."""
+    import unicodedata
+    fold = lambda x: unicodedata.normalize("NFD", x.lower()).encode("ascii", "ignore").decode()
+    rows = json.loads((site / "data.json").read_text(encoding="utf-8"))["resources"]
+    other = fold(" ".join(" ".join([r["name"], r[lang]["group"], " ".join(r[lang]["strengths"] + r[lang]["weaknesses"]), str(r[lang].get("size", "")),
+                                    str(r.get("city") or ""), " ".join(r.get("brands") or [])]) for r in rows))
+    words = {}
+    for r in rows:
+        for w in set(re.findall(r"[a-z]{8,}", fold(r[lang]["summary"]))):
+            words.setdefault(w, set()).add(r["id"])
+    for w, ids in sorted(words.items()):
+        if len(ids) == 1 and w not in other:
+            return w, next(iter(ids))
+    raise SystemExit("no word found only in one summary")
+
+
 def details_word(site, lang):
     """A word of the strengths or weaknesses of one entry that no other text of the directory holds."""
     import re
@@ -167,6 +200,7 @@ def main():
     ap.add_argument("--no-axe", action="store_true", help="layout checks only")
     ap.add_argument("--data-only", action="store_true", help="for a change of data alone (workflow Render): layout at 1440, 390 and 320 px in the light theme, "
                     "no accessibility pass; colours, controls and landmarks come from the source of the website, not from the data")
+    ap.add_argument("--wait-only", action="store_true", help="the checks of the wait for the second data block alone (their own calibration, a defect planted in a copy)")
     ap.add_argument("--dejavu", action="store_true", help="draw system-ui and sans-serif with DejaVu Sans, as on the Ubuntu runners of GitHub Actions (wider than most desktop fonts)")
     ap.add_argument("--axe", default=str(ROOT / "node_modules" / "axe-core" / "axe.min.js"), help="axe-core build (npm install axe-core)")
     ap.add_argument("--jobs", type=int, default=min(8, getattr(os, "process_cpu_count", os.cpu_count)() or 1), help="browsers run side by side (default: one per processor, 8 at most)")
@@ -182,6 +216,30 @@ def main():
                 super().handle()
             except (BrokenPipeError, ConnectionResetError):
                 pass  # the browser closed a page while a file was being sent
+
+        def do_GET(self):
+            u = urllib.parse.urlsplit(self.path)
+            hold = held.get(urllib.parse.parse_qs(u.query).get("hold", [""])[0])
+            if not hold:
+                return super().do_GET()
+            p = Path(self.translate_path(u.path))
+            body = (p / "index.html" if p.is_dir() else p).read_bytes()
+            go, plant = hold
+            if plant:
+                if body.count(plant[0]) == 1:
+                    body = body.replace(*plant)
+                else:
+                    record("wait calibration", [("wait for the second data block", "PLANT", "the defect to plant is not in the page once: update PLANT in scripts/check_site.py")])
+            cut = body.find(b'<script id="late"')
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body[:max(cut, 0)])  # no second data block: the page whole at once, which the check reports
+            self.wfile.flush()
+            go.wait(HOLD_MAX)
+            self.wfile.write(body[max(cut, 0):])
+    held = {}  # "?hold=<token>" of a page address → (event that lets the rest of the page go, defect planted or None)
     h = functools.partial(Quiet, directory=a.site)
     class Server(socketserver.ThreadingTCPServer):
         request_queue_size = 128  # several browsers open their connections at once
@@ -375,6 +433,159 @@ def main():
         record(where, out + [("script error", "", e[:160]) for e in errs])
         c.close()
 
+    tokens = itertools.count(1)
+    WAIT = "wait for the second data block"
+
+    def wait_context(b, w, h, plant=None):
+        """A browser context (English, no animated scroll: the place is read at once) and its page; held_goto opens a page in it."""
+        mobile = w < 700
+        c = b.new_context(viewport={"width": w, "height": h}, locale="en-GB", is_mobile=mobile, has_touch=mobile, reduced_motion="reduce",
+                          bypass_csp=bool(plant))  # a planted defect changes the script, whose hash the page's security policy names
+        c.add_init_script(SHIFT + "addEventListener('securitypolicyviolation',e=>console.error('CSP '+e.violatedDirective+' '+e.blockedURI))")
+        pg = c.new_page()
+        errs = []
+        pg.on("pageerror", lambda e: errs.append(str(e)))
+        pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
+        return c, pg, errs
+
+    def held_goto(pg, url, plant=None):
+        """Opens the page at url, sent up to its second data block; returns what lets the rest go."""
+        tok, go = str(next(tokens)), threading.Event()
+        held[tok] = (go, plant)
+        u = urllib.parse.urlsplit(url)
+        pg.goto(urllib.parse.urlunsplit((u.scheme, u.netloc, u.path, f"hold={tok}", u.fragment)), wait_until="commit")
+        pg.wait_for_selector("html.ready", state="attached")
+        return go
+
+    def let_go(pg, go, out, case):
+        """The rest of the page sent; the gestures must have been played before it, else the case sees nothing."""
+        if pg.evaluate("document.documentElement.classList.contains('late')"):
+            out.append((WAIT, case, "the second data block was there before the gestures: this case sees nothing"))
+        go.set()
+        pg.wait_for_selector("html.late", state="attached", timeout=10000)
+        pg.wait_for_timeout(300)  # what was left waiting runs as the block is merged (late); frames and focus settle
+
+    def wait_case(b, case, plant=None):
+        """One case of the wait: gestures while the second data block is held back, the state once it is in. Returns the findings."""
+        out = []
+        w, h = WAIT_SIZES.get(case, (1440, 900))
+        c, pg, errs = wait_context(b, w, h, plant)
+        hp = lambda k: pg.evaluate(f"new URLSearchParams(location.hash.slice(1)).get({json.dumps(k)})")
+        if case == "a filter after an entry":  # an entry of "Where to start", then a category of the filters: the filter wins
+            go = held_goto(pg, base, plant)
+            pg.click("#journeys a[data-go]")
+            cat = pg.evaluate("(()=>{const b=document.querySelector('#f-cat [data-cat]');if(!b)return '';b.click();return b.dataset.cat})()")
+            let_go(pg, go, out, case)
+            got, n = pg.evaluate(f"[location.hash,{COUNT},!!document.querySelector('.card.focus')]"), sum(r["cat"] == cat for r in rows)
+            if not cat:
+                out.append((WAIT, case, "no category button to press: this case sees nothing"))
+            elif got != [f"#cat={cat}", n, False]:
+                out.append((WAIT, case, f"{got[0] or 'no address'}, {got[1]} shown{', an entry opened' if got[2] else ''} (want #cat={cat}, {n}, no entry opened)"))
+        elif case in ("a brand line", "a category line"):  # a line of "Where to start" that leads to the directory: scrolled there, the brand's title focused
+            go = held_goto(pg, base)
+            sel = "#journeys a[data-brand]" if case == "a brand line" else "#journeys li.all a[data-cat]"
+            want = pg.evaluate(f"(()=>{{const a=document.querySelector({json.dumps(sel)});return a?a.dataset.brand||a.dataset.cat:''}})()")
+            if want:
+                pg.click(sel)
+            let_go(pg, go, out, case)
+            if not want:
+                out.append((WAIT, case, f"no {sel} to click: this case sees nothing"))
+            elif case == "a brand line":
+                got, name = [hp("q"), pg.evaluate("(document.activeElement||{}).id"), pg.evaluate(DIR_IN_VIEW)], byid[want]["name"]
+                if got != [name, "bn-h", True]:
+                    out.append((WAIT, case, f"search {got[0]!r}, focus on {got[1] or 'nothing'}{'' if got[2] else ', directory out of view'} (want {name!r}, #bn-h, the directory in view)"))
+            elif [hp("cat"), pg.evaluate(DIR_IN_VIEW)] != [want, True]:
+                out.append((WAIT, case, f"category {hp('cat')!r}{'' if pg.evaluate(DIR_IN_VIEW) else ', directory out of view'} (want {want!r}, the directory in view)"))
+        elif case == "a link to an entry":  # #entry=<id>: the address kept while waiting (and the other language's link), the entry opened after
+            rid = rows[-1]["id"]
+            go = held_goto(pg, f"{base}#entry={rid}")
+            pg.wait_for_timeout(200)
+            during = pg.evaluate("[location.hash,document.getElementById('langbtn').getAttribute('href')]")
+            let_go(pg, go, out, case)
+            if not all(x.endswith(f"#entry={rid}") for x in during):
+                out.append((WAIT, case, f"while waiting, address {during[0] or 'empty'} and link of the other language {during[1]} (want #entry={rid} in both)"))
+            if not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
+                out.append((WAIT, case, f"#entry={rid} not opened once the block is in (address {pg.evaluate('location.hash') or 'empty'})"))
+        elif case == "an entry in brand mode":  # an entry clicked, then details.json read in brand mode, both while waiting: the entry still opens
+            parked = []
+            pg.route("**/details.json", lambda r: parked.append(r))  # details.json held back too, so that it comes after the click
+            go = held_goto(pg, f"{base}#q=COBI")
+            rid = pg.evaluate("(document.querySelector('#journeys a[data-go]')||{dataset:{}}).dataset.go||''")
+            if rid:
+                pg.click("#journeys a[data-go]")
+            for _ in range(200):
+                if parked:
+                    break
+                pg.wait_for_timeout(50)
+            if parked:
+                parked[0].continue_()
+                pg.wait_for_function("()=>performance.getEntriesByType('resource').some(e=>e.name.endsWith('/details.json')&&e.responseEnd>0)", timeout=10000)
+                pg.wait_for_timeout(100)
+            let_go(pg, go, out, case)
+            if not rid or not parked:
+                out.append((WAIT, case, "no entry to click" if not rid else "details.json not read while waiting: this case sees nothing"))
+            elif not pg.evaluate(f"location.hash==='#entry={rid}'&&!!document.querySelector('#r-{rid}.focus')"):
+                out.append((WAIT, case, f"#entry={rid} not opened (address {pg.evaluate('location.hash') or 'empty'})"))
+        elif case == "a view after an entry":  # an entry, then the Observatory tab: the view wins
+            go = held_goto(pg, base)
+            pg.click("#journeys a[data-go]")
+            pg.click("a[data-view=obs]")
+            let_go(pg, go, out, case)
+            got = pg.evaluate("[location.hash,document.getElementById('view-dir').hidden]")
+            if got != ["#observatory", True]:
+                out.append((WAIT, case, f"address {got[0] or 'empty'}{', directory shown' if not got[1] else ''} (want #observatory, the directory hidden)"))
+        elif case == "a search typed":  # a word of one summary (second data block) typed while waiting: searched once the block is in
+            word, rid = summary_word(Path(a.site), "en")
+            go = held_goto(pg, base)
+            pg.fill("#q", word)
+            pg.wait_for_timeout(200)  # the search bar waits 120 ms after the last key
+            let_go(pg, go, out, case)
+            try:
+                pg.wait_for_function(FOUND, arg=rid, timeout=5000)
+            except PlaywrightTimeout:
+                out.append((WAIT, case, f"'{word}', only in the summary of {rid}, typed while waiting, does not find it ({pg.evaluate(COUNT)} shown)"))
+        elif case == "a change of language":  # the place kept by the change of language comes back once the other page's block is in
+            rid = rows[-1]["id"]
+            pg.goto(base)
+            pg.wait_for_selector("html.late", state="attached")
+            filled(pg, f"en wait: {case}")
+            pg.evaluate(f"document.getElementById('r-{rid}').scrollIntoView({{block:'start'}})")
+            pg.wait_for_timeout(300)
+            pg.evaluate("document.getElementById('langbtn').addEventListener('click',e=>e.preventDefault(),{once:true})")  # after the page's own handler, which keeps the place
+            pg.click("#langbtn")
+            at = pg.evaluate("(()=>{try{return JSON.parse(sessionStorage.getItem('langpos'))}catch(e){return null}})()") or {}
+            go = held_goto(pg, pg.evaluate("document.getElementById('langbtn').href"))
+            let_go(pg, go, out, case)
+            near = f"()=>{{const e=document.getElementById({json.dumps(at.get('id', ''))});return !!e&&!!e.offsetParent&&Math.abs(e.getBoundingClientRect().top-{at.get('dy', 0)})<=4}}"
+            if not at.get("id"):
+                out.append((WAIT, case, "the change of language keeps no place"))
+            else:
+                try:
+                    pg.wait_for_function(near, timeout=4000)
+                except PlaywrightTimeout:
+                    out.append((WAIT, case, f"#{at['id']} not back at {at['dy']} px after the change of language"))
+        else:  # "no layout shift W×H": nothing moves while the list arrives, the hidden footer included, up to 2 s after it
+            go = held_goto(pg, base)
+            pg.wait_for_timeout(500)
+            let_go(pg, go, out, case)
+            pg.wait_for_timeout(2000)
+            s = pg.evaluate("window.__s")
+            if s > 0.001:
+                out.append((WAIT, case, f"layout shift {s:.3f} as the list arrives (want 0)"))
+        c.close()
+        return out + [("script error", case, e[:160]) for e in errs]
+
+    WAIT_SIZES = {"a brand line": (390, 844), "a category line": (390, 844), "a link to an entry": (390, 844), "a change of language": (390, 844),
+                  **{f"no layout shift {w}×{h}": (w, h) for w, h in ((390, 844), (1440, 900), (1440, 2200), (3840, 2160))}}
+    WAIT_CASES = ["a filter after an entry", "a brand line", "a category line", "a link to an entry", "an entry in brand mode", "a view after an entry",
+                  "a search typed", "a change of language", *[k for k in WAIT_SIZES if k.startswith("no layout")]]
+
+    def waiting(b, case):
+        if case != "calibration":
+            record(f"en wait: {case}", wait_case(b, case))
+        elif not any(k == WAIT for k, _, _ in wait_case(b, "a filter after an entry", PLANT)):  # the same case on a page whose filter no longer replaces the action left waiting
+            record("wait calibration", [(WAIT, "PLANT", "a filter that no longer replaces the action left waiting is not seen: the checks of the wait see nothing")])
+
     def access(b, lang, root, w, theme):
         # accessibility: axe-core injected into the page (the page's own security policy is bypassed for that only)
         mobile = w < 700
@@ -403,20 +614,24 @@ def main():
     langs = (("en", ""), ("fr", "fr/"))
     jobs = []  # longest first, so that no long job starts last
     axe = Path(a.axe)
-    if a.no_axe or a.data_only:
+    if a.no_axe or a.data_only or a.wait_only:
         pass
     elif not axe.exists():
         record("setup", [("accessibility", "", f"axe-core not found at {axe}: npm install axe-core")])
     else:
         jobs += [(access, lang, root, w, theme) for lang, root in langs for w in (1440, 390) for theme in ("light", "dark")]
     jobs += [(layout, lang, root, w, theme) for lang, root in langs for w in widths for theme in ("light", "dark")
-             if not (theme == "dark" and (a.data_only or w not in (1440, 390)))]  # colours do not depend on the width; layout is checked in light
-    jobs += [(search, lang, root, *details_word(Path(a.site), lang)) for lang, root in langs]  # in the main thread: its SystemExit must stop the run
+             if not a.wait_only and not (theme == "dark" and (a.data_only or w not in (1440, 390)))]  # colours do not depend on the width; layout is checked in light
+    if not a.data_only:  # the wait depends on the script of the page, not on the data
+        summary_word(Path(a.site), "en")  # in the main thread: its SystemExit must stop the run
+        jobs += [(waiting, case) for case in ["calibration", *WAIT_CASES]]
+    jobs += [(search, lang, root, *details_word(Path(a.site), lang)) for lang, root in langs if not a.wait_only]  # in the main thread: its SystemExit must stop the run
     site_data = json.loads((Path(a.site) / "data.json").read_text(encoding="utf-8"))
     rows, cats = site_data["resources"], [c["id"] for c in site_data["categories"]]
+    byid = {r["id"]: r for r in rows}
     total, lastname = len(rows), rows[-1]["name"]
     mid = next(r["id"] for r in rows if r["cat"] == cats[len(cats) // 2])  # beyond the first cards, with categories below it
-    jobs += [(parts, lang, root, rows[-1]["id"], mid) for lang, root in langs]
+    jobs += [(parts, lang, root, rows[-1]["id"], mid) for lang, root in langs if not a.wait_only]
     todo = queue.Queue()
     for j in jobs:
         todo.put(j)
@@ -449,7 +664,7 @@ def main():
     if errors:
         raise errors[0]
     srv.shutdown()
-    if not a.data_only:
+    if not (a.data_only or a.wait_only):
         known = {re.split(r"\s+#\s", l)[0].strip() for l in (ROOT / "tests" / "css-states.txt").read_text(encoding="utf-8").splitlines()
                  if l.strip() and not l.startswith("# ")}  # "selector   # state"; a line starting "# " is a comment
         record("css", [("CSS matching nothing", x, "in no view or state checked: remove it, or name its state in tests/css-states.txt")
@@ -481,7 +696,9 @@ def main():
         if len(v) > 12:
             print(f"   … {len(v) - 12} more")
     if not by:
-        print(f"✓ rendering: {len(widths)} widths, {'1 theme' if a.data_only else '2 themes'}, 2 languages, {len(STATES) + 1} views" + (" (data only: no accessibility pass)" if a.data_only else ""))
+        print(f"✓ wait for the second data block: {len(WAIT_CASES)} cases and their calibration" if a.wait_only else
+              f"✓ rendering: {len(widths)} widths, {'1 theme' if a.data_only else '2 themes'}, 2 languages, {len(STATES) + 1} views"
+              + (" (data only: no accessibility pass, no wait)" if a.data_only else f", the wait for the second data block ({len(WAIT_CASES)} cases)"))
     return 1 if by else 0
 
 

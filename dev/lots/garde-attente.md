@@ -37,6 +37,21 @@ Un état de `scripts/check_site.py` (et sa ligne dans `MAINTENANCE.md`, section 
 - Durée ajoutée à Check : mesurée, à dire dans la demande ; l'attente retenue la plus courte qui reste sûre.
 - Constats corrigés dans le lot : ceux qui touchent un cas ci-dessus, l'étalon, ou une régression de Check (durée, faux positif) ; les autres suivent l'étape 3 de la clôture de `passation`.
 
-## Mesures
+## Approche (29/11)
 
-À remplir.
+- Retenue commandée par le contrôle, pas par une durée : la page demandée avec `?hold=<jeton>` est envoyée jusqu'au bloc `late`, le reste quand le cas a joué ses gestes (`held`, `wait_context`, `held_goto`, `let_go` de `scripts/check_site.py` ; 20 s au plus, `HOLD_MAX`). Rien n'attend 3 s : chaque cas dure le temps de ses gestes, et un cas dont le bloc serait arrivé avant les gestes le dit (« this case sees nothing »).
+- `details.json` retenu par Playwright (`page.route`) dans le cas 5, pour qu'il arrive après le clic et avant le bloc.
+- Défilement sans animation (`reduced_motion`) : la place se lit aussitôt.
+- Calibration à chaque passage : le cas 1 rejoué sur une page dont `update0` ne remet plus `PEND` à zéro (`PLANT`, texte remplacé à l'envoi, politique de sécurité de la page contournée pour ce seul cas) doit échouer ; si le texte de `PLANT` n'est plus dans la page, le contrôle le dit.
+- Un état par cas, partagé entre les navigateurs comme les autres (`--jobs`) ; pas dans `--data-only` (une demande de données seules ne change aucun script) ; `--wait-only` les lance seuls (étalon).
+
+## Mesures (29/11, session distante, 2 processeurs)
+
+- Étalon (`dev/lots/garde-attente/etalon.py`, 1 min 51 s) : dépôt (v4.13) vert ; chacun des sept défauts réintroduits dans une copie reconstruite fait échouer son cas, avec son message : `PEND=null` retiré de `update0` (cas 1), de `show` (cas 6), garde de `PEND` retirée de `det` (cas 5), `setURL` retiré de l'attente d'`openEntry` (cas 4), pied de page caché jusqu'à `ready` seulement (cas 9 : décalage 0.071 à 1440x2200, 0.072 à 3840x2160), en plus du cahier : recherche tapée oubliée à l'arrivée du bloc (cas 7), ligne « tout » sans attente (cas 3).
+- Cas 8 (changement de langue) : aucun défaut planté ne le fait échouer dans l'étalon ; il garde le chemin `placeBack` après une attente réelle.
+- Stabilité : `--wait-only` vert 7 fois sur 7 (dont `--dejavu` et `--jobs 1`), 12.5 s environ, calibration des sondes comprise.
+- Durée ajoutée à la passe complète : 179 s contre 171 s sur `main` (+8 s, +5 %, une mesure de chaque) ; sur GitHub (4 processeurs) : passage Render de la demande, à lire.
+
+## Critère de correction de la relecture (écrit avant elle)
+
+Constats corrigés dans le lot : ceux qui touchent un des neuf cas, l'étalon ou la calibration, ou une régression de Render (durée, faux positif, cas instable) ; les autres suivent l'étape 3 de la clôture de `passation`.
