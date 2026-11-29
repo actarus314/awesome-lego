@@ -18,10 +18,10 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build import PAGES, REPO  # noqa: E402  (the one place of each address)
+from build import PAGES, REPO_URL  # noqa: E402  (the one place of each address)
 
 RULES = f"{PAGES}about/#selection"
-SCHEDULE = f"https://github.com/{REPO}/blob/main/MAINTENANCE.md#scheduled-runs"
+SCHEDULE = f"{REPO_URL}/blob/main/MAINTENANCE.md#scheduled-runs"
 STAFF = {"OWNER", "MEMBER", "COLLABORATOR"}
 
 FORMS = {

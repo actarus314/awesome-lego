@@ -1,3 +1,3 @@
-type: patch
+type: minor
 
-Suggestions: each issue opened from a form gets its label and a first answer at once, and the monthly review answers every open one after checking that it adds something, works as described, can be trusted and has been online for three months. The about page lists these rules.
+Suggestions: each issue opened from a form gets its label and a first answer at once, and the monthly review answers each open one after checking that it adds something, works as described, can be trusted and has been online for three months. The about page lists these rules.

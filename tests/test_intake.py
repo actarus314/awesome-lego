@@ -122,7 +122,8 @@ class Workflow(unittest.TestCase):
     def test_the_workflow_reads_nothing_of_the_issue_but_its_number(self):
         y = (ROOT / ".github" / "workflows" / "intake.yml").read_text(encoding="utf-8")
         self.assertEqual(set(re.findall(r"github\.event\.issue\.?[\w.]*", y)), {"github.event.issue.number"})
-        self.assertNotIn("github.event.comment", y)
+        for whole in ("github.event.comment", "github.event.sender", "toJSON(github.event", "github.event)"):
+            self.assertNotIn(whole, y)
         self.assertIn("issues: write", y)
         self.assertNotIn("contents: write", y)
 

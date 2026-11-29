@@ -34,7 +34,7 @@ flowchart LR
 | **Data fixes** | when **Links** ends, except a dry run | moved addresses, past event dates | pull request **Data fixes** |
 | **Version** | after each push to `main` (not one that changes `dev/` alone) | assembles the fragments of `changes/` into the next version | the commit **vX.Y** or **vX.Y.Z** on `main`, when something gives a number |
 | **Data report** | the 4th of each month, 03:41 | monthly report for the review | issue **Monthly data report** |
-| Review pass (language model) | the 5th of each month, 10:13 Paris time | full review of the data; answer to each open suggestion | pull request **Monthly review YYYY-MM**; a comment on each suggestion, closed when declined |
+| Review pass (language model) | the 5th of each month, 10:13 Paris time | full review of the data; answer to each open suggestion | pull request **Monthly review YYYY-MM**; a comment on each suggestion, closed when declined or already listed |
 | **Workflow audit** | Mondays 05:37 | security audit of the workflows | alerts in the **Security** tab |
 | **Scorecard** | Tuesdays 04:43, every push to `main` | score of the repository practices | alerts in the **Security** tab, score at `api.scorecard.dev` |
 | **Fuzzing** | Thursdays 03:29 | the fuzz targets of `fuzz/` for 10 minutes: scripts that read third-party pages, feeds and answers | a failed run, the inputs found as an artefact; the corpus kept as an artefact |
@@ -158,7 +158,7 @@ How, task by task:
 
 ### Review pass (language model)
 - Scheduled task outside this repository; never pushes to `main`.
-- Answers the open issues labelled `new resource` or `correction`, or titled `Add:` or `Fix:`, first, outside its cap of 10 additions, the same way as **A suggestion by hand** (above): accepted ones enter its pull request with `Closes #<n>`, declined ones get their reason and are closed as *not planned*, unclear ones stay open with what is missing; an issue already answered is answered again only on new facts.
+- Answers the open issues labelled `new resource` or `correction`, or titled `Add:` or `Fix:`, first, outside its cap of 10 additions, the same way as **A suggestion by hand** (above): accepted ones enter its pull request with `Closes #<n>`, declined ones get their reason and are closed as *not planned*, unclear ones stay open with what is missing; an issue already answered is read again on new facts from its author, on the date it was set to be read again, or after two reviews without the answer asked, then declined; only an accepted issue whose entry passes the checks gets `Closes #<n>`.
 - Reads every entry at its source and corrects it; adds missing resources; finds feeds (`scripts/discover_feeds.py`); reads `brands`, `funding`, `makers` and `audience` again at the source; reviews the ranks of each group and the needs of "Where to start"; writes the French texts of entries proposed in English.
 - Recounts the fan communities per country from the LEGO Fan CoLab directory; renews population figures in January.
 - Writes the fragment `changes/review-YYYY-MM.md` (type `minor`) from the draft of `scripts/changelog.py` and opens **Monthly review YYYY-MM**; **Version** gives the number after the merge.
