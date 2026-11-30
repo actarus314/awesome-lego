@@ -6,8 +6,8 @@
 #sugg [role="option"]:hover                     # suggestions while typing
 #sugg [role="option"][aria-selected="true"]     # a suggestion chosen with the keyboard
 #sugg mark                                      # the typed letters within a suggestion
-.banner:not(:has(.logo)) .bt > .meta            # brand mode of a brand without a logo
-.banner:not(:has(.logo)) .bt > h3               # brand mode of a brand without a logo
+.banner.nologo .bt > .meta                      # brand mode of a brand without a logo
+.banner.nologo .bt > h3                         # brand mode of a brand without a logo
 .bar:not(.open) .fsum:not([hidden])             # filters chosen while the bar is folded
 .brand svg.hop                                  # the logo's hop of the Brick Vault code
 .card.focus                                     # a card opened by a link (#entry=)
