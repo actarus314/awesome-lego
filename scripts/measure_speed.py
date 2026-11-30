@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Speed of the built website (site/) on a slow phone: the time until the first screen is complete, and until the directory's list is displayed.
 
-What it takes for a change to be kept: MAINTENANCE.md, "The website" (the rule of 10 %). Conditions: Chromium, processor slowed 4 times, slow 4G network (150 ms
+What it takes for a change to be kept: MAINTENANCE.md, "The website" (the rule of speed, decision of 30 Nov 2026). Conditions: Chromium, processor slowed 4 times, slow 4G network (150 ms
 round trip, 1.6 Mbit/s down, 750 kbit/s up), files compressed with gzip as GitHub Pages sends them, empty cache, a 390 px wide phone; each page loaded 5 times, the median
 kept. Measured on every load:
 - first screen: from the start of the navigation to the last change of the image of the screen (the browser's own screen capture, compared to the pixel), watched until

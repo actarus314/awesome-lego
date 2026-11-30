@@ -375,7 +375,7 @@ const STD=document.getElementById('startd'),STH=document.getElementById('start')
 let STAUTO=false;STD.addEventListener('toggle',()=>{if(!MQ.matches||STAUTO){STAUTO=false;return}stOpen=STD.open;try{if(stOpen)localStorage.removeItem('awl-start');else localStorage.setItem('awl-start','folded')}catch(e){}});  // phones: "Where to start" can be folded, and stays folded on the next visits
 function layout(){const m=MQ.matches,all=document.getElementById('all'),parts=[document.getElementById('map'),mg,document.getElementById('mapkey')],a=document.documentElement.classList.contains('ready')?anchor():null;
  if(m){STD.querySelector('summary').append(STH);STD.append(JR);STD.hidden=false;if(STD.open!==stOpen){STAUTO=true;STD.open=stOpen}}else{STD.before(STH,JR);STD.hidden=true}
- if(m){MAPD.querySelector('summary').append(parts[0]);MAPD.append(parts[1],parts[2]);all.before(MAPD);document.querySelector('.bar').after(INTRO);MAPD.open=mapOpen;barH()}
+ if(m){MAPD.querySelector('summary').append(parts[0]);MAPD.append(parts[1],parts[2]);all.before(MAPD);document.querySelector('.bar').after(INTRO);MAPD.open=mapOpen;requestAnimationFrame(()=>setTimeout(barH))}  // read after the first paint: --lead-top only sets where a jump stops, and reading the bar there would force a layout of the page being built
  else{MAPD.remove();all.before(...parts);DIRH.before(INTRO)}
  DIRH.classList.toggle('vh',m);all.hidden=!m;lead();
  const el=a&&document.getElementById(a.id);if(el&&el.offsetParent)scrollBy(0,el.getBoundingClientRect().top-a.dy)}  // a turn of the phone keeps the same element in view

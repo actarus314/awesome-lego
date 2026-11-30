@@ -614,18 +614,26 @@ def source(name):
     return text[:-1] if text.endswith("\n") else text
 
 
+def script(name):
+    """A script of site-src/ as it is served: without its comment lines (`//` first on the line) and its end-of-line comments
+    (two spaces, then `// `), a convention of the source; nothing else changes. tests/test_build.py checks with terser that the
+    program stays the same (lot vitesse-fine: 4 KB less compressed on the home pages)."""
+    lines = (re.sub(r"  // .*$", "", line).rstrip() for line in source(name).split("\n") if not line.lstrip().startswith("//"))
+    return "\n".join(lines)
+
+
 def assemble():
     """The page template, put together from its parts: index.html (skeleton, head scripts, vault hint script),
     style.css, app.js (the page's script) and strings.json (interface strings in English and French, the table S
     of app.js), plus the shared header (header.html, header.js). Plain text insertion, no modules: the page served is one file per language, as before."""
-    return shared((SRC / "index.html").read_text(encoding="utf-8")).replace("{{APP}}", source("app.js").replace("{{STRINGS}}", source("strings.json"), 1), 1)
+    return shared((SRC / "index.html").read_text(encoding="utf-8")).replace("{{APP}}", script("app.js").replace("{{STRINGS}}", source("strings.json"), 1), 1)
 
 
 def shared(tpl):
     """The parts every page of the website shares: style.css, the header (header.html) and its script (header.js), the footer
     with the hidden way to the Brick Vault (footer.html). Their placeholders: HOME (the directory page of the language), ROOT
     (the root of the website), ABOUT and ABOUTCUR (the about page, and the mark of the current page on it)."""
-    return (tpl.replace("{{STYLE}}", source("style.css"), 1).replace("{{HEADER}}", source("header.html"), 1).replace("{{HEADERJS}}", source("header.js"), 1)
+    return (tpl.replace("{{STYLE}}", source("style.css"), 1).replace("{{HEADER}}", source("header.html"), 1).replace("{{HEADERJS}}", script("header.js"), 1)
             .replace("{{FOOTER}}", source("footer.html"), 1))
 
 
