@@ -710,5 +710,30 @@ class ReadmeImage(unittest.TestCase):
         self.assertEqual(len(build.check_readme_images("0.1")), len(build.README_IMAGES))
 
 
+class ServedScripts(unittest.TestCase):
+    """build.script() only takes comments out of the scripts served (lot vitesse-fine): terser, from the npm packages of the
+    checks, prints the same program from the source and from what is served. Skipped where terser or node is missing (npm ci),
+    never on GitHub, whose Check installs it."""
+    def test_same_program(self):
+        import os
+        import subprocess
+        terser = ROOT / "node_modules" / ".bin" / "terser"
+        if not terser.exists() or not shutil.which("node"):
+            if os.environ.get("GITHUB_ACTIONS"):
+                self.fail("terser or node missing: Check runs npm ci before the tests")
+            self.skipTest("terser or node not installed (npm ci)")
+        d = Path(tempfile.mkdtemp())
+        try:
+            for name in ("app.js", "header.js"):
+                (d / "source.js").write_text(build.source(name).replace("{{STRINGS}}", "{}"), encoding="utf-8")
+                (d / "served.js").write_text(build.script(name).replace("{{STRINGS}}", "{}"), encoding="utf-8")
+                out = [subprocess.run([str(terser), str(d / f), "--beautify", "--comments", "false"], capture_output=True, text=True, check=True).stdout
+                       for f in ("source.js", "served.js")]
+                self.assertEqual(out[0], out[1], f"site-src/{name}: build.script() changed more than its comments")
+                self.assertLess(len(build.script(name)), len(build.source(name)), f"site-src/{name}: no comment taken out")
+        finally:
+            shutil.rmtree(d)
+
+
 if __name__ == "__main__":
     unittest.main()
