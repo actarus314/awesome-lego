@@ -60,4 +60,17 @@ Demande de l'Observatoire : critères à écrire ici avant son travail.
 
 ## Mesures
 
-À remplir.
+Demande de l'annuaire : #77 (30/11). Formes à choisir : 83df98e (carte ouverte, comme la v4.13.2), 4010703 (carte repliée), e1e1fff (carte repliée et « Par où commencer » en lignes) ; compléments à garder quelle que soit la forme : 64c75dd, 4b0cb2c, 9f751c5 (une forme écartée se retire par l'annulation de son commit).
+
+| Première fiche (px) | en 320 | en 390 | en 1280 | en 1440 | fr 320 | fr 390 | fr 1280 | fr 1440 |
+|---|---|---|---|---|---|---|---|---|
+| v4.13.2 | 2069 | 1917 | 2086 | 1968 | 2150 | 1942 | 2080 | 1968 |
+| carte ouverte | 2067 | 1889 | 2082 | 1964 | 2148 | 1940 | 2076 | 1964 |
+| carte repliée | 2067 | 1889 | 1401 | 1358 | 2148 | 1940 | 1412 | 1358 |
+| repliée, lignes | 2067 | 1889 | 1276 | 1276 | 2148 | 1940 | 1307 | 1276 |
+
+- Libellés des tuiles à 320 px : « ressources » à 4.1 px du bord avant 4b0cb2c, 6.8 px après (10.5 px sous 360 px de large) ; autres libellés à 7 px au moins.
+- Vitesse (`measure_speed.py --runs 3` trois fois alternées, tête contre 19968af) : série 1, une mesure au-delà de son écart (`fr 1440 list` +54 ms, écart 32), non retrouvée par la série 2 (+26, écart 33) ; le relecteur trouve `en 1440 list` +40 ms sur une série, non retrouvé dans les deux séries du chef de projet (−19, +12) : aucune perte retenue.
+- AL-97 : cas « #langbtn in brand mode » de `check_site.py`, rouge sur 19968af (bloc replié, carte à 18 px), vert sur la branche ; reproduction à 390 px : carte à 15896 px au lieu de 245 avant, 245 après.
+- AL-46 : `#` vide de la page À propos non reproduit (0 et 600 px, 1280 et 390 px) ; `pt` et `es` laissés tels quels (décision du 24/11, codes de langue sans infobulle ; aucun visiteur ne les a signalés).
+- Étalons garde-attente 8 sur 8 et focus-marque 7 sur 7, `check_site.py` avec et sans `--dejavu` vert, sur la tête après les corrections de la relecture.
