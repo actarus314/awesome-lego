@@ -478,6 +478,8 @@ def main():
             pg.wait_for_selector("html[lang=fr].ready", state="attached")
             pg.wait_for_timeout(3000)
             top = pg.evaluate(f"(()=>{{const e=document.getElementById({json.dumps(at.get('id', ''))});return e&&e.offsetParent?Math.round(e.getBoundingClientRect().top):null}})()")
+            if not pg.evaluate("!!document.querySelector('#list details.more[open]')"):
+                out.append(("list in parts", "#langbtn in brand mode", 'after the change of language, the block "more" is folded'))
             if not at.get("id"):
                 out.append(("list in parts", "#langbtn in brand mode", "the change of language keeps no place"))
             elif top is None or abs(top - at["dy"]) > 4:
