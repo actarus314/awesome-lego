@@ -4,6 +4,13 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.13.3 — 2026-11-30
+Website: rebuilt with updated dependencies or files, nothing a visitor reads changes.
+
+Checks: Render installs the packages it keeps from one week to the next even when one is newer than its pair on the runner, instead of repairing for about 70 seconds.
+
+Checks: the audit of the workflows can be run by hand, as Pages and Tidy can, when a scheduled run does not come.
+
 ## v4.13.2 — 2026-11-30
 Website: the scripts of the pages are served without their comments, 4 KB less to download on the home pages, and phones read the height of the bar after the first paint.
 
