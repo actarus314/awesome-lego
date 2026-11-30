@@ -1,4 +1,4 @@
-# Awesome LEGO — contexte (révisé en place le 30/11/2026 à 13 h 40 ; v4.13.1 en ligne, notes dans `dev/` depuis la #29)
+# Awesome LEGO — contexte (révisé en place le 30/11/2026 à 15 h 35 ; v4.13.1 en ligne, notes dans `dev/` depuis la #29)
 
 *Maintainer's working notes, in French (state, decisions, pitfalls). The open items are in `dev/registre.md`.*
 
@@ -89,6 +89,7 @@ Annuaire public du monde de la brique, né d'une mesure du 23/11/2026 faite pour
 - Les sous-agents ont l'outil des documents du projet claude.ai (lecture et écriture vues le 26/11).
 
 ## Décisions de Romain (une ligne chacune ; le détail est dans les demandes et l'historique)
+- 30/11, 13 h 37 (AL-98, AL-99, #73, `dev/lots/vitesse-fine.md`) : la règle des 10 % du 24/11 est remplacée : un changement de vitesse est gardé s'il ne perd nulle part au-delà du bruit et gagne sur les deux pages, ou gagne des octets ; ni dépendance ni étape ajoutée aux workflows qui publient (`MAINTENANCE.md`, Speed).
 - 28/11, 22 h 08 à 22 h 31 (AL-87, AL-88, #67, `dev/lots/contributions.md`) : traitement automatisé des tickets des contributeurs et cas manuel montré sur #65 ; une ressource proposée par son auteur ou payante est admise, à condition de vérifier qu'elle fonctionne, que ce n'est pas une arnaque et qu'elle n'est pas redondante, critères « qui ne sont que des idées » à compléter par une recherche.
 - 29/11, 10 h 40 (AL-87, #67, `dev/lots/contributions-criteres.md`) : critères d'admission d'un ticket, « Socle + règles strictes » : redondance, fonctionnement, confiance, ancienneté de trois mois, propositions en série, refus d'un ticket écrit entièrement par une machine (`contributing.md`, « How a suggestion is checked »).
 - 29/11, 11 h 20 (AL-87, #67) : « Reconcevoir » après deux constats de non-convergence : règles des propositions écrites seulement dans `contributing.md` (« How a suggestion is checked », « How it is answered ») ; `MAINTENANCE.md`, Intake, la consigne et la page À propos y renvoient.
