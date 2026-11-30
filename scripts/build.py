@@ -616,8 +616,8 @@ def source(name):
 
 def script(name):
     """A script of site-src/ as it is served: without its comment lines (`//` first on the line) and its end-of-line comments
-    (two spaces, then `// `), a convention of the source; nothing else changes. tests/test_build.py checks with terser that the
-    program stays the same (lot vitesse-fine: 4 KB less compressed on the home pages)."""
+    (two spaces, then `// `), a convention of the source, and the spaces at the end of each line; tests/test_build.py checks with
+    terser that the program stays the same (lot vitesse-fine: 4 KB less compressed on the home pages)."""
     lines = (re.sub(r"  // .*$", "", line).rstrip() for line in source(name).split("\n") if not line.lstrip().startswith("//"))
     return "\n".join(lines)
 
@@ -625,7 +625,7 @@ def script(name):
 def assemble():
     """The page template, put together from its parts: index.html (skeleton, head scripts, vault hint script),
     style.css, app.js (the page's script) and strings.json (interface strings in English and French, the table S
-    of app.js), plus the shared header (header.html, header.js). Plain text insertion, no modules: the page served is one file per language, as before."""
+    of app.js), plus the shared header (header.html, header.js). Plain text insertion, no modules (the scripts without their comments: script()): the page served is one file per language, as before."""
     return shared((SRC / "index.html").read_text(encoding="utf-8")).replace("{{APP}}", script("app.js").replace("{{STRINGS}}", source("strings.json"), 1), 1)
 
 

@@ -710,7 +710,6 @@ class ReadmeImage(unittest.TestCase):
         self.assertEqual(len(build.check_readme_images("0.1")), len(build.README_IMAGES))
 
 
-
 class ServedScripts(unittest.TestCase):
     """build.script() only takes comments out of the scripts served (lot vitesse-fine): terser, from the npm packages of the
     checks, prints the same program from the source and from what is served. Skipped where terser is not installed (npm ci),
@@ -719,10 +718,10 @@ class ServedScripts(unittest.TestCase):
         import os
         import subprocess
         terser = ROOT / "node_modules" / ".bin" / "terser"
-        if not terser.exists():
+        if not terser.exists() or not shutil.which("node"):
             if os.environ.get("GITHUB_ACTIONS"):
-                self.fail("terser missing: Check runs npm ci before the tests")
-            self.skipTest("terser not installed (npm ci)")
+                self.fail("terser or node missing: Check runs npm ci before the tests")
+            self.skipTest("terser or node not installed (npm ci)")
         d = Path(tempfile.mkdtemp())
         try:
             for name in ("app.js", "header.js"):
