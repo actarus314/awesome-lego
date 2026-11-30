@@ -7,6 +7,7 @@ on:
     paths: [".github/workflows/**"]
   schedule:
     - cron: "37 5 * * 1"   # Mondays: new advisories on the actions in use
+  workflow_dispatch:   # by hand when a scheduled run did not come (AL-101)
 permissions: {}
 concurrency:
   group: zizmor-${{ github.event_name == 'pull_request' && github.ref || github.sha }}   # one group per pull request; on main and on schedule, one per run

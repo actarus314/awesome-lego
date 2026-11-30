@@ -40,7 +40,7 @@ flowchart LR
 | **Fuzzing** | Thursdays 03:29 | the fuzz targets of `fuzz/` for 10 minutes: scripts that read third-party pages, feeds and answers | a failed run, the inputs found as an artefact; the corpus kept as an artefact |
 | **Tidy** | Mondays 06:41 | fixes that need no judgement: unused Python imports, lossless compression of the PNG files of `media/` (README images excepted) | pull request **Tidy**, only when a file changed |
 
-Started by hand (**Run workflow**): **Pages**, **Links** (with *dry run*), **Data fixes**, **Data report**, **Render**, **Tidy**, **Version** (also rebuilds the generated files without a number), **Release** (notes of the releases), **Fuzzing**.
+Started by hand (**Run workflow**): **Pages**, **Links** (with *dry run*), **Data fixes**, **Data report**, **Render**, **Tidy**, **Version** (also rebuilds the generated files without a number), **Release** (notes of the releases), **Fuzzing**, **Workflow audit**.
 
 ## On each pull request
 
