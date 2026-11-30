@@ -25,7 +25,7 @@ const root=document.documentElement,ic=p=>`<svg width="16" height="16" viewBox="
 document.addEventListener('themechange',()=>{if(drawn)vBrands()});  // colours chosen by contrast are chosen again (header.js)
 const LB=document.getElementById('langbtn'),LB0=LB.getAttribute('href');
 LB.onclick=()=>{try{localStorage.setItem('lang',L==='fr'?'en':'fr')}catch(e){}LB.href=LB0+location.hash;  // the other language opens where the visitor is: same view, search and filters
- const a=anchor();try{if(a&&scrollY>0)sessionStorage.setItem('langpos',JSON.stringify({...a,map:MQ.matches&&MAPD.open,more:!!document.querySelector('#list details.more[open]')}))}catch(e){}};  // and at the same place on the page: the first element in view, the map and the list of other entries of a brand open if they were
+ const a=anchor();try{if(a&&scrollY>0)sessionStorage.setItem('langpos',JSON.stringify({...a,map:MAPD.open,more:!!document.querySelector('#list details.more[open]')}))}catch(e){}};  // and at the same place on the page: the first element in view, the map and the list of other entries of a brand open if they were
 function anchor(){const top=hdr()+(document.querySelector('.bar')&&!document.getElementById('view-dir').hidden?document.querySelector('.bar').offsetHeight:0),ids=[...document.querySelectorAll('main [id]')].filter(e=>!e.querySelector('[id]')&&e.offsetParent&&!e.closest('.bar')&&!(e.closest('details:not([open])')&&!e.closest('summary'))),el=ids.find(e=>{const r=e.getBoundingClientRect();return r.top<=top+2&&r.bottom>top+40})||ids.find(e=>e.getBoundingClientRect().top>=top-2);
  return el?{id:el.id,dy:Math.round(el.getBoundingClientRect().top)}:null}  // the element across the top of the view under the header and the bar (a tall map, a card), else the first one below
 // back to the top: a floating button once the visitor has scrolled past one screen (request of 25/11/2026)
@@ -365,29 +365,30 @@ drawNeeds();
 document.getElementById('journeys').onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();if(!LATE&&(a.dataset.cat||a.dataset.crit)){PEND=()=>a.click();return}if(a.dataset.go)openEntry(a.dataset.go);else if(a.dataset.brand)brandMode(a.dataset.brand);else if(a.dataset.cat||a.dataset.crit){go(()=>{resetAll();if(a.dataset.cat)st.cat.add(a.dataset.cat);else st[a.dataset.crit]=true;update()});toList()}};
 const landing=new URLSearchParams(location.hash.slice(1)).get('entry');  // #entry=<id>: a link to one entry (feed, outside pages)
 // phones: the search bar comes right after the title, then "Where to start" and the map, folded, as a lead-in to "All resources";
-// a search, a filter or a brand puts the results right under the bar, without the lead-in. Wide screens keep "Where to start" and the open map above the directory.
+// a search, a filter or a brand puts the results right under the bar, without the lead-in. Wide screens keep "Where to start" and the folded map above the directory.
 const MQ=matchMedia('(max-width:640px)'),INTRO=document.getElementById('intro'),MAPD=document.getElementById('mapd'),DIRH=document.getElementById('directory');
 const LIST=document.getElementById('list');LIST.tabIndex=-1;
-let mapOpen=location.hash==='#map';MAPD.addEventListener('toggle',()=>{if(MQ.matches)mapOpen=MAPD.open});  // a link to the map opens it; the visitor's choice survives a turn of the phone
+let mapOpen=location.hash==='#map';MAPD.addEventListener('toggle',()=>{mapOpen=MAPD.open});  // a link to the map opens it; the visitor's choice survives a turn of the phone
 function barH(){root.style.setProperty('--lead-top',document.querySelector('.bar').offsetHeight+'px')}  // the headings of the lead-in stop under the sticky bar (scroll-padding already counts the header)
 function lead(){const busy=MQ.matches&&!!(st.q.trim()||nActive()||BM);if(INTRO.hidden!==busy){const past=DIRH.getBoundingClientRect().top<0,had=INTRO.contains(document.activeElement);INTRO.hidden=busy;if(past){DIRH.scrollIntoView();fy=scrollY}if(had)LIST.focus({preventScroll:true})}}  // focus left in the lead-in goes to the results
 const STD=document.getElementById('startd'),STH=document.getElementById('start'),JR=document.getElementById('journeys');let stOpen=true;try{stOpen=localStorage.getItem('awl-start')!=='folded'}catch(e){}
 let STAUTO=false;STD.addEventListener('toggle',()=>{if(!MQ.matches||STAUTO){STAUTO=false;return}stOpen=STD.open;try{if(stOpen)localStorage.removeItem('awl-start');else localStorage.setItem('awl-start','folded')}catch(e){}});  // phones: "Where to start" can be folded, and stays folded on the next visits
 function layout(){const m=MQ.matches,all=document.getElementById('all'),parts=[document.getElementById('map'),mg,document.getElementById('mapkey')],a=document.documentElement.classList.contains('ready')?anchor():null;
  if(m){STD.querySelector('summary').append(STH);STD.append(JR);STD.hidden=false;if(STD.open!==stOpen){STAUTO=true;STD.open=stOpen}}else{STD.before(STH,JR);STD.hidden=true}
- if(m){MAPD.querySelector('summary').append(parts[0]);MAPD.append(parts[1],parts[2]);all.before(MAPD);document.querySelector('.bar').after(INTRO);MAPD.open=mapOpen;requestAnimationFrame(()=>setTimeout(barH))}  // read after the first paint: --lead-top only sets where a jump stops, and reading the bar there would force a layout of the page being built
- else{MAPD.remove();all.before(...parts);DIRH.before(INTRO)}
+ MAPD.querySelector('summary').append(parts[0]);MAPD.append(parts[1],parts[2]);all.before(MAPD);MAPD.open=mapOpen;  // the map is folded on every screen, open on a link to it or on the visitor's choice
+ if(m){document.querySelector('.bar').after(INTRO);requestAnimationFrame(()=>setTimeout(barH))}  // read after the first paint: --lead-top only sets where a jump stops, and reading the bar there would force a layout of the page being built
+ else DIRH.before(INTRO)
  DIRH.classList.toggle('vh',m);all.hidden=!m;lead();
  const el=a&&document.getElementById(a.id);if(el&&el.offsetParent)scrollBy(0,el.getBoundingClientRect().top-a.dy)}  // a turn of the phone keeps the same element in view
 layout();MQ.addEventListener('change',layout);
-function toMap(){const t=MQ.matches?MAPD:document.getElementById('map');if(MQ.matches){MAPD.open=mapOpen=true;barH()}t.scrollIntoView()}
+function toMap(){MAPD.open=mapOpen=true;if(MQ.matches){barH();MAPD.scrollIntoView()}else document.getElementById('map').scrollIntoView()}
 addEventListener('hashchange',()=>{if(location.hash==='#map')toMap()});
 addEventListener('popstate',e=>{const h=location.hash,v=viewOf(h),y=e.state&&e.state.y;if(h==='#map'||h==='#top')return;
  if(v!=='dir'){if(cur!==v)show(v)}else{if(cur!=='dir')show('dir');const id=new URLSearchParams(h.slice(1)).get('entry');resetAll();st.view='cards';readHash();if(id)openEntry(id,true,y!=null);else update()}
  LB.href=LB0+location.hash;if(y!=null){fillAll();let stop=false;const halt=()=>{stop=true};['wheel','touchstart','keydown'].forEach(k=>addEventListener(k,halt,{once:true,passive:true}));const put=n=>{if(stop)return;scrollTo(0,y);if(n)requestAnimationFrame(()=>put(n-1))};setTimeout(()=>put(20),0)}});  // Back and Forward, within the directory and between the views: the state of that step, at its place
 const v0=viewOf(location.hash);cur=v0;readHash();update();show(v0,true);if(landing)openEntry(landing,true);document.documentElement.classList.add('ready');if(location.hash==='#map')requestAnimationFrame(toMap);
 const LP=(()=>{try{const p=JSON.parse(sessionStorage.getItem('langpos')||'null');sessionStorage.removeItem('langpos');return p}catch(e){return null}})();
-const placeBack=()=>{try{const p=LP;if(p&&p.map&&MQ.matches)MAPD.open=mapOpen=true;if(!p)return;fillAll();if(p.more&&!DET&&!p.w){p.w=1;det().then(placeBack);return}const m=p.more&&LIST.querySelector('details.more');if(m)m.open=true;const el=document.getElementById(p.id);if(el&&!landing)holdAt(el,p.dy)}catch(e){}};  // the place kept by the change of language, once the cards are drawn (late); again as the cards and charts above get their real height;
+const placeBack=()=>{try{const p=LP;if(p&&p.map)MAPD.open=mapOpen=true;if(!p)return;fillAll();if(p.more&&!DET&&!p.w){p.w=1;det().then(placeBack);return}const m=p.more&&LIST.querySelector('details.more');if(m)m.open=true;const el=document.getElementById(p.id);if(el&&!landing)holdAt(el,p.dy)}catch(e){}};  // the place kept by the change of language, once the cards are drawn (late); again as the cards and charts above get their real height;
 // in brand mode, the list of other entries is drawn once details.json is read (it searches their strengths and weaknesses): the place waits for it (AL-97)
 // the second data block (PAGE_LATE of scripts/build.py: what only the cards and the search index read), at the end of the page: merged once the page has
 // arrived, then the list drawn, what the visitor asked for meanwhile done and the search index started; the first screen did not wait for it
