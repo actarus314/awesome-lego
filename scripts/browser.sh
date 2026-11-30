@@ -20,7 +20,9 @@ if [ "${KEPT_THIS_WEEK:-}" = true ] && compgen -G "$kept/*.deb" > /dev/null; the
     cur=$(dpkg-query -W -f='${Version}' "$pkg" 2>/dev/null || true)
     if [ -z "$cur" ] || dpkg --compare-versions "$ver" gt "$cur"; then newer+=("$f"); fi
   done
-  if [ ${#newer[@]} -eq 0 ] || sudo dpkg -i "${newer[@]}" > /dev/null; then direct=true; fi
+  # --auto-deconfigure: a kept package newer than its pair on the image (libasound2-data 1.2.15.3-1ubuntu1.2 against libasound2t64
+  # 1.1, week 49 of 2026) is otherwise refused, and the repair by apt-get install -f below cost about 70 s (AL-100)
+  if [ ${#newer[@]} -eq 0 ] || sudo dpkg -i --auto-deconfigure "${newer[@]}" > /dev/null; then direct=true; fi
   lap "kept packages installed with dpkg ($direct)"
 fi
 python3 -m playwright install --only-shell chromium   # check_site.py and readme_image.py launch the headless shell only
