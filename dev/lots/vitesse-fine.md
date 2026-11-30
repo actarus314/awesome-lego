@@ -57,6 +57,8 @@ fr 1440 shift           9 |       0 [    0-    0] |       0 [    0-    0] |     
 
 ## Mesures de la variante livrée (demande #73)
 
+Contrôles sur ce build (ac394d5 ; les commits suivants ne changent pas la page servie, octets identiques) : `python3 scripts/check_site.py` avec et sans `--dejavu` verts, étalons `dev/lots/garde-attente/etalon.py` (8 défauts) et `dev/lots/focus-marque/etalon.py` (7 défauts) verts, test `ServedScripts` vu en échec sur une règle qui coupait aussi les `//` des adresses.
+
 Build de la branche (`script()` en Python, `barH` différée) contre `main` à f517df4, `--runs 3` trois fois en alternance, 9 passages de chaque, deux séries. Octets compressés (gzip 6) : accueil anglais 164181 → 159814, français 168393 → 163975.
 
 Série 1 (14 h 10 à 14 h 35) :
