@@ -712,7 +712,7 @@ class ReadmeImage(unittest.TestCase):
 
 class ServedScripts(unittest.TestCase):
     """build.script() only takes comments out of the scripts served (lot vitesse-fine): terser, from the npm packages of the
-    checks, prints the same program from the source and from what is served. Skipped where terser is not installed (npm ci),
+    checks, prints the same program from the source and from what is served. Skipped where terser or node is missing (npm ci),
     never on GitHub, whose Check installs it."""
     def test_same_program(self):
         import os
