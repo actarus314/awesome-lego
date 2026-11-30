@@ -35,12 +35,12 @@ flowchart LR
 | **Version** | after each push to `main` (not one that changes `dev/` alone) | assembles the fragments of `changes/` into the next version | the commit **vX.Y** or **vX.Y.Z** on `main`, when something gives a number |
 | **Data report** | the 4th of each month, 03:41 | monthly report for the review | issue **Monthly data report** |
 | Review pass (language model) | the 5th of each month, 10:13 Paris time | full review of the data; answer to each open suggestion | pull request **Monthly review YYYY-MM**; the answer on each suggestion (`contributing.md`, "How it is answered") |
-| **Workflow audit** | Mondays 05:37, or by hand (Run workflow) | security audit of the workflows | alerts in the **Security** tab |
+| **Workflow audit** | Mondays 05:37 | security audit of the workflows | alerts in the **Security** tab |
 | **Scorecard** | Tuesdays 04:43, every push to `main` | score of the repository practices | alerts in the **Security** tab, score at `api.scorecard.dev` |
 | **Fuzzing** | Thursdays 03:29 | the fuzz targets of `fuzz/` for 10 minutes: scripts that read third-party pages, feeds and answers | a failed run, the inputs found as an artefact; the corpus kept as an artefact |
 | **Tidy** | Mondays 06:41 | fixes that need no judgement: unused Python imports, lossless compression of the PNG files of `media/` (README images excepted) | pull request **Tidy**, only when a file changed |
 
-Started by hand (**Run workflow**): **Pages**, **Links** (with *dry run*), **Data fixes**, **Data report**, **Render**, **Tidy**, **Version** (also rebuilds the generated files without a number), **Release** (notes of the releases), **Fuzzing**.
+Started by hand (**Run workflow**): **Pages**, **Links** (with *dry run*), **Data fixes**, **Data report**, **Render**, **Tidy**, **Version** (also rebuilds the generated files without a number), **Release** (notes of the releases), **Fuzzing**, **Workflow audit**.
 
 ## On each pull request
 
