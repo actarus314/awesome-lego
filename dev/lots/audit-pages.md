@@ -31,9 +31,32 @@ Observatoire (la page qui fait le moins « générée », grâce à de vrais gra
 - AL-46, mineurs des relectures de la v4.0, chacun dans la demande de sa page : cercles de « Dernier signe de vie » petits au doigt, graphique entre 480 et 640 px (Observatoire) ; libellés des chiffres à 1.5 px du bord à 320 px, lien de catégorie gris, `:has()` avant Firefox 121, étiquettes `pt` et `es` (annuaire, à situer) ; survol d'onglet sur l'en-tête des aperçus (`scripts/previews.py`) ; `#` vide du bouton de langue de la page À propos. Un point qui ne se reproduit plus sur la v4.13.2 se clôt comme tel.
 - AL-97 : changement de langue après avoir ouvert le bloc « more » d'un mode marque et défilé dedans : le bloc revient fermé, la carte repère est dans un bloc fermé, la place est perdue (`placeBack`, `site-src/app.js` ; même chose avant la #70). Avec la demande de l'annuaire.
 
-## Étalon et critère (à écrire avant le travail)
+## Revérification sur la v4.13.2 (30/11, 15 h 56, site construit en local, Chromium de Playwright, captures à 320, 390 et 1280 px, clair et sombre, en anglais et en français)
 
-Captures avant et après de chaque bloc touché, à 320, 390 et 1280 px, clair et sombre ; `python3 scripts/check_site.py` avec et sans `--dejavu` ; les étalons des lots garde-attente et focus-marque si `site-src/app.js` change ; `scripts/measure_speed.py` selon la règle de vitesse si le premier écran change. Critère de correction des relectures : à écrire ici avant la première relecture.
+1. Marques de gabarit : **toujours là** — barre jaune (`border-left` de `h2`) sur « Where to start », « Map of the brick world », « Directory » ; majuscules à chasse fixe sur les quatre tuiles de chiffres, les libellés des filtres (« CATEGORIES », « SCOPE », « CRITERIA »), la zone des cartes (« OFFICIAL LEGO », « EUROPE, AMERICA »), les en-têtes du tableau et de la recherche ; ligne de date « … on 25 Nov 2026 · activity read on 30 Nov 2026 ». Les tuiles ont en plus un filet de couleur en haut.
+2. Distance avant la première fiche à 1280 px : **2086 px** (2080 en français) : chiffres, « Where to start » (11 besoins, 3 rangées), carte du monde ouverte (≈ 650 px), barre de recherche et filtres. Téléphone : 2069 px à 320, 1917 à 390, « Par où commencer » ouvert et carte repliée (forme gardée).
+3. Case vide à 1280 px : **ne se reproduit plus** (quatre tuiles depuis la v4.4) : clos comme tel.
+4. Observatoire sans ouverture : **toujours** (la page commence par « Beyond the directory »).
+5. « Maker not established » : **toujours** 19 noms en couleur d'accent, en une ligne continue.
+6. En-têtes coupés sur téléphone : **toujours** (« BOU-TIQUES », « COMPA-RA-TEURS », « COMMU-NAUTÉS » à 320 px en français).
+7. Étiquettes du nuage qui se chevauchent sur téléphone : **ne se reproduit plus** (un nom posé sur un autre texte est retiré depuis la v4.4, son point garde l'infobulle) ; à 390 px, un point bleu isolé (Nouvelle-Zélande) reste sans nom : à regarder dans la demande de l'Observatoire.
+
+AL-46, pour l'annuaire : libellés des tuiles à **2.5 px** du bord droit à 320 px (« RESOURCES », « CATÉGORIES », « RESSOURCES », 7 px à gauche) : se reproduit ; `:has()` toujours seul responsable de la colonne du bandeau d'une marque sans logo (`.banner:not(:has(.logo))`) ; lien de catégorie en fin de ligne de « Par où commencer » toujours gris sans soulignement ; bouton de langue de la page À propos : `href` réel (`../fr/about/`), le `#` vide est à rejouer au clic.
+
+## Critères d'acceptation (écrits le 30/11 à 16 h 00, avant le travail ; tirés de la demande de Romain du 30/11 à 15 h 45, de ses décisions du 28/11 sur la page À propos et de la règle de vitesse du 30/11)
+
+Demande de l'annuaire :
+- **A1** Les trois marques de gabarit du point 1 sont retirées de l'annuaire (titres de section sans barre, libellés en casse de phrase dans la police du texte, ligne de date sans point médian), comme sur la page À propos ; preuve : captures avant et après, et recherche dans `site-src/style.css` des règles retirées.
+- **A2** Sur grand écran, la première fiche arrive plus haut qu'avant (2086 px à 1280), en variantes s'il y a un choix de forme (`Preview-compare:`) ; preuve : mesure par script de la position de la première carte, avant et après, à 1280 et 1440 px, en anglais et en français.
+- **A3** Téléphone (320 à 390 px) sans régression, élément par élément, face à la v4.13.2 : même ordre des blocs, « Par où commencer » et carte gardés dans leur forme, première fiche pas plus bas qu'avant ; preuve : captures avant et après, mesure de la première carte.
+- **A4** Mode sombre : le texte reste sur le fond, les tuiles, encarts et cartes gardent leur fond de carte ; preuve : captures sombres.
+- **A5** AL-97 : après un changement de langue avec le bloc « more » d'un mode marque ouvert et défilé, le bloc revient ouvert et la carte repère à sa place (écart de 2 px au plus) ; preuve : un cas nouveau dans le contrôle, rouge sur la v4.13.2, vert après.
+- **A6** AL-46, points de l'annuaire et des pages communes : libellés des tuiles à au moins 6 px du bord à 320 px dans les deux langues (mesure) ; colonne du bandeau d'une marque sans logo tenue sans `:has()` ; lien de catégorie de « Par où commencer » lisible comme un lien ; `#` vide du bouton de langue de la page À propos et survol d'onglet de l'en-tête des aperçus corrigés ou clos s'ils ne se reproduisent plus ; étiquettes `pt` et `es` : tranchées dans la demande, avec leur raison.
+- **A7** Contrôles verts : `scripts/check_site.py` avec et sans `--dejavu`, étalons des lots garde-attente et focus-marque (si `site-src/app.js` change), `scripts/measure_speed.py` selon la règle de vitesse (le premier écran change), tests, `build.py --check`, `hygiene.py`, `changes.py check` ; fragment `minor`.
+
+Demande de l'Observatoire : critères à écrire ici avant son travail.
+
+**Critère de correction des relectures** : se corrigent les constats qui touchent un critère A1 à A7, l'étalon d'un contrôle, ou une régression (téléphone, mode sombre, vitesse, place gardée) ; les autres suivent l'étape 3 de la clôture (geste sûr, ligne du registre, écart motivé).
 
 ## Mesures
 

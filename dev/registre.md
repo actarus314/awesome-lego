@@ -36,7 +36,7 @@ Priorités : P0 sécurité ou perte, P1 fausse une décision, P2 fiabilité, P3 
 | garde-attente | AL-93 | `scripts/check_site.py`, `tests/`, `MAINTENANCE.md`, `changes/` | — | fait 29/11 : demande #69 fusionnée par Romain à 19 h 41 (fragment `none`, cité par la prochaine version) ; `dev/lots/garde-attente.md` ; arrivé : `dev/contexte.md` ; suite : AL-94 |
 | focus-marque | AL-94 | `site-src/app.js`, `scripts/check_site.py`, `MAINTENANCE.md`, `changes/`, `dev/lots/focus-marque/`, `dev/lots/garde-attente/etalon.py` | — | fait v4.13.1 : demande #70 fusionnée par Romain le 29/11 à 22 h 53 ; `dev/lots/focus-marque.md` ; suite : AL-96 |
 | vitesse-fine | AL-98, AL-99 | `site-src/app.js`, `scripts/build.py`, `scripts/measure_speed.py`, `tests/test_build.py`, `MAINTENANCE.md`, `changes/` | — | fait v4.13.2 : demande #73 fusionnée par Romain le 30/11 à 14 h 47 ; `dev/lots/vitesse-fine.md` ; suite : AL-100 |
-| audit-pages | AL-86, AL-46, AL-97 | `site-src/`, `scripts/build.py`, `scripts/previews.py`, `scripts/check_site.py`, `tests/`, `MAINTENANCE.md`, `changes/` (une demande par page, l'annuaire puis l'Observatoire) | — | préparé : `dev/lots/audit-pages.md` (lancé par Romain le 30/11 à 15 h 45) |
+| audit-pages | AL-86, AL-46, AL-97 | `site-src/`, `scripts/build.py`, `scripts/previews.py`, `scripts/check_site.py`, `tests/`, `MAINTENANCE.md`, `changes/` (une demande par page, l'annuaire puis l'Observatoire) | — | en cours (30/11 15:54) : `dev/lots/audit-pages.md` (lancé par Romain le 30/11 à 15 h 45) |
 
 ## Gestes et décisions de Romain
 
