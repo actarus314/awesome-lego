@@ -4,6 +4,11 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.13.2 — 2026-11-30
+Website: the scripts of the pages are served without their comments, 4 KB less to download on the home pages, and phones read the height of the bar after the first paint.
+
+Checks: the weight budgets of the about pages measured again with their 5 % margin, which the redesigns had used up; the version number in them, 2 bytes longer since v4.13.1, made Check fail on main.
+
 ## v4.13.1 — 2026-11-29
 Website: when the strengths and weaknesses arrive after a brand, a search or the table is shown, the focus, an unfolded card and the place on the page stay where they were. Checks: Render plays that arrival, and a redraw of the list meanwhile.
 
