@@ -2461,7 +2461,7 @@ kind = "read"
 [[resource]]
 id = "brickfact-age-guide"
 name = "Brickfact: LEGO age guide"
-url = "https://brickfact.com/en-gb/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co"
+url = "https://brickfact.com/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co"
 group = "news-and-reviews"
 covers = ["official", "learning"]
 languages = ["en", "fr", "de"]

@@ -2390,7 +2390,7 @@ kind = "read"
 [[resource]]
 id = "bricks-4-kidz"
 name = "Bricks 4 Kidz"
-url = "https://www.bricks4kidz.com/"
+url = "https://bricks4kidz.com/"
 group = "education-and-competitions"
 rank = {FR = 2, GB = 2}
 rank_reason_en = "Largest network of children's brick workshops, camps and parties, with its own French and British sites; read on 25 Nov 2026."

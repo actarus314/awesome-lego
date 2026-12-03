@@ -2771,7 +2771,7 @@ kind = "indexed"
 [[resource]]
 id = "fani-klockow-kalendarz-2027"
 name = "Fani Klocków: kalendarz klockowych eventów 2027"
-url = "https://faniklockow.pl/2026/10/17/kalendarz-klockowych-eventow-w-polsce-2027-rok/"
+url = "https://faniklockow.pl/2026/11/29/kalendarz-klockowych-eventow-w-polsce-2027-rok/"
 group = "calendars"
 rank = {PL = 1}
 rank_reason_en = "Agenda for 2027 posted on 17 Oct 2026 with 5 events, each with date, venue, organiser, description and ticket price."
@@ -2829,7 +2829,7 @@ kind = "read"
 [[resource]]
 id = "brick-convention"
 name = "Brick Convention"
-url = "https://brickconvention.com/"
+url = "https://www.brickconvention.com/"
 group = "conventions"
 covers = ["events"]
 languages = ["en"]
@@ -2909,7 +2909,7 @@ kind = "official"
 [[resource]]
 id = "national-brick-events"
 name = "National Brick Events"
-url = "https://nationalbrickevents.co.uk/"
+url = "https://www.nationalbrickevents.co.uk/"
 group = "conventions"
 rank = {GB = 5}
 rank_reason_en = "Touring family brick shows with about twelve dates announced up to Jan 2027 and a children's play area; read on 25 Nov 2026."
@@ -2930,7 +2930,6 @@ last_activity = "2026-11-25"
 checked = "2026-11-25"
 added = "2026-11-25"
 confidence = "high"
-next_date = "2026-11-29"
 recurrence_en = "Touring: several shows a month across the United Kingdom"
 recurrence_fr = "Itinérant : plusieurs salons par mois au Royaume-Uni"
 
