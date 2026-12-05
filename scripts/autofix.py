@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-UA = "Mozilla/5.0 (compatible; awesome-lego-autofix/1.0; +https://github.com/actarus314/awesome-lego)"
+UA = "Mozilla/5.0 (compatible; awesome-lego-autofix/1.0; +https://github.com/bowler-hats/awesome-lego)"
 TODAY = dt.date.today().isoformat()
 
 

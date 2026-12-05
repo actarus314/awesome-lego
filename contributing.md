@@ -2,7 +2,7 @@
 
 This list aims to be accurate and current, and complete where no reference exists. Every entry is checked at its source. Contributions are written in English. The website is bilingual: an entry proposed without French texts is accepted (the build warns « French translation missing »), shown in English on the French page, and the monthly review adds the French texts.
 
-**Suggest without editing files:** open an issue with the [Add a resource](https://github.com/actarus314/awesome-lego/issues/new?template=add-resource.yml) or [Fix an entry](https://github.com/actarus314/awesome-lego/issues/new?template=fix-entry.yml) form. A maintainer writes the entry: each suggestion is read at its source during the monthly review and answered in its issue, as "How it is answered" says below.
+**Suggest without editing files:** open an issue with the [Add a resource](https://github.com/bowler-hats/awesome-lego/issues/new?template=add-resource.yml) or [Fix an entry](https://github.com/bowler-hats/awesome-lego/issues/new?template=fix-entry.yml) form. A maintainer writes the entry: each suggestion is read at its source during the monthly review and answered in its issue, as "How it is answered" says below.
 
 **How a suggestion is checked** (a new resource; a correction is checked at its source), whoever suggests it and whether it is paid or not; these rules are written here only, and the monthly review and a maintainer by hand apply them:
 - **Not redundant:** it gives what no entry of its group gives; a derivative or a copy says what it changes.

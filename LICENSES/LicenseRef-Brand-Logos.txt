@@ -9,7 +9,7 @@ its website. Each file was taken from the brand's own website, from the logo of 
 LEGO, the LEGO logo and the brick configuration are trademarks of the LEGO Group, which does not sponsor, authorize
 or endorse this website. The same holds for every other brand named or shown here.
 
-An owner who wants a logo removed can open an issue: https://github.com/actarus314/awesome-lego/issues
+An owner who wants a logo removed can open an issue: https://github.com/bowler-hats/awesome-lego/issues
 
 Sources:
 - 12go.png: https://12gobuilds.com/ (file https://12gobuilds.com/cdn/shop/files/386A5867-D415-473A-8A7A-98654AC9D123.png), read on 2026-11-25

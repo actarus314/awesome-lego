@@ -46,7 +46,7 @@ from refresh import LIMIT, cut, date_en  # noqa: E402  (one way of writing a dat
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LINE = re.compile(r"^\* \[[^\]]+\] <(?P<url>[^>]+)> \(at (?P<at>\d+:\d+)\) \| (?P<why>.*)$")
 FILE = re.compile(r"^### (?:Errors|Timeouts) in (?P<file>\S+)")
-UA = "awesome-lego-links/1.0 (+https://github.com/actarus314/awesome-lego)"
+UA = "awesome-lego-links/1.0 (+https://github.com/bowler-hats/awesome-lego)"
 API = "https://api.globalping.io/v1"
 ACCEPT = {401, 403, 405, 429}   # as lychee in links.yml: a bot check, another method, a rate limit
 PROBES = [{"magic": "europe+eyeball", "limit": 2}, {"magic": "north america+eyeball", "limit": 1}]

@@ -188,6 +188,7 @@ class MachineFiles(unittest.TestCase):
     def setUpClass(cls):
         with contextlib.redirect_stdout(io.StringIO()):
             cls.cats, _ = build.load()
+            cls.plain = {key: build.readme(cls.cats, key[1], key[0]) for key in build.FILES}  # before the website data and the web mode
             cls.data = build.site_data(cls.cats, build.metrics())
         cls.data["version"] = (ROOT / "VERSION").read_text().strip()
         cls.md = {lang: build.readme(cls.cats, lang, "full", web=cls.data) for lang in build.LANGS}
@@ -205,8 +206,8 @@ class MachineFiles(unittest.TestCase):
         self.assertNotIn("Couvre LEGO officiel", self.md["fr"])  # in a French sentence, "de marque LEGO"
 
     def test_repository_lists_unchanged_by_the_web_mode(self):
-        for (kind, lang), f in build.FILES.items():
-            self.assertEqual(build.readme(self.cats, lang, kind), (ROOT / f).read_text(encoding="utf-8"), f)
+        for (kind, lang), f in build.FILES.items():  # not the committed file: a pull request that changes the lists leaves it to Version
+            self.assertEqual(build.readme(self.cats, lang, kind), self.plain[kind, lang], f)
 
     def test_llms_txt_follows_the_convention(self):  # llmstxt.org: H1, summary in a quotation, H2 lists of "[name](url): notes", Optional last
         lines = build.llms_txt(self.data).splitlines()
