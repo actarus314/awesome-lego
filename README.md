@@ -1,4 +1,4 @@
-# <a href="https://scorecard.dev/viewer/?uri=github.com/actarus314/awesome-lego"><img align="right" src="https://img.shields.io/ossf-scorecard/github.com/actarus314/awesome-lego?label=scorecard" alt="OpenSSF Scorecard" height="20" hspace="2"></a><a href="https://www.bestpractices.dev/projects/17176"><img align="right" src="https://img.shields.io/cii/level/17176?label=best%20practices" alt="OpenSSF Best Practices" height="20" hspace="2"></a>Awesome LEGO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# <a href="https://scorecard.dev/viewer/?uri=github.com/bowler-hats/awesome-lego"><img align="right" src="https://img.shields.io/ossf-scorecard/github.com/bowler-hats/awesome-lego?label=scorecard" alt="OpenSSF Scorecard" height="20" hspace="2"></a><a href="https://www.bestpractices.dev/projects/17176"><img align="right" src="https://img.shields.io/cii/level/17176?label=best%20practices" alt="OpenSSF Best Practices" height="20" hspace="2"></a>Awesome LEGO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <a href="https://3001.club/"><img src="media/logo.svg" align="right" width="120" alt="Awesome LEGO logo"></a>
 
