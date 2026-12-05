@@ -45,19 +45,24 @@ countries = ["FR"]
 ships_to_france = true
 summary_en = "Full catalogue, exclusives, gift cards and Pick a Brick from the manufacturer; delivers only to addresses in France."
 summary_fr = "Catalogue complet, exclusivités, cartes-cadeaux et Pick a Brick, vendus par le fabricant ; livraison uniquement vers des adresses en France."
-strengths_en = ["Shipping 5.95 € up to 55 €, free from 55 €; standard delivery 2 to 5 working days; 1-day delivery at 15 €", "Exclusives and recent sets; extended return period for orders placed at the end of the year", "Per a third-party survey, cheapest for 19 % of the sets it sells"]
-strengths_fr = ["Port de 5.95 € jusqu'à 55 €, gratuit dès 55 € ; livraison standard de 2 à 5 jours ouvrables ; livraison en 1 jour à 15 €", "Exclusivités et sets récents ; délai de retour prolongé pour les commandes passées en fin d'année", "Selon un relevé tiers, la moins chère sur 19 % des sets vendus"]
+strengths_en = ["Prices include taxes; shipping is added: 5.95 € up to 55 €, free from 55 €; standard delivery 2 to 5 working days; 1-day delivery at 15 €", "Exclusives and recent sets; extended return period for orders placed at the end of the year", "Per a third-party survey, cheapest for 19 % of the sets it sells"]
+strengths_fr = ["Prix taxes comprises ; port ajouté : 5.95 € jusqu'à 55 €, gratuit dès 55 € ; livraison standard de 2 à 5 jours ouvrables ; livraison en 1 jour à 15 €", "Exclusivités et sets récents ; délai de retour prolongé pour les commandes passées en fin d'année", "Selon un relevé tiers, la moins chère sur 19 % des sets vendus"]
 weaknesses_en = ["Sold at reference price: per a third-party survey only 2 % of sets are below the official price, against 21 to 28 % at large retailers", "No delivery to post office boxes, hotels, parcel forwarding services, Monaco, Andorra or overseas territories"]
 weaknesses_fr = ["Vente au tarif de référence : selon un relevé tiers, 2 % des sets seulement sont sous le prix officiel, contre 21 à 28 % chez les grandes enseignes", "Pas de livraison vers les boîtes postales, hôtels, services de réexpédition, Monaco, Andorre et l'outre-mer"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/fr-fr/page/shipping-handling"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.lego.com/fr-fr/page/terms-and-conditions"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -71,29 +76,34 @@ name = "LToys"
 url = "https://www.ltoys.lu/fr"
 group = "official-lego"
 rank = {intl = 2, FR = 2, DE = 1, BE = 2, NL = 2, LU = 1, AT = 1}
-rank_reason_en = "Delivers to 6 countries (Luxembourg, France, Belgium, Germany, the Netherlands, Austria) the official LEGO range and 5 alternative brands, with more than 1000 products and a physical store in Niederanven."
-rank_reason_fr = "Livre dans 6 pays (Luxembourg, France, Belgique, Allemagne, Pays-Bas, Autriche) la gamme de marque LEGO et 5 marques alternatives, avec plus de 1000 produits et un magasin à Niederanven."
+rank_reason_en = "Ships to the European Union (free standard delivery from 100 € to 6 countries: Luxembourg, France, Belgium, Germany, the Netherlands, Austria) the official LEGO range and 5 alternative brands, with more than 1000 products and a physical store in Niederanven."
+rank_reason_fr = "Expédie dans l'Union européenne (livraison standard gratuite dès 100 € vers 6 pays : Luxembourg, France, Belgique, Allemagne, Pays-Bas, Autriche) la gamme de marque LEGO et 5 marques alternatives, avec plus de 1000 produits et un magasin à Niederanven."
 covers = ["official", "alternative"]
 languages = ["fr", "en", "de"]
 countries = ["LU", "FR", "BE", "DE", "NL", "AT"]
 ships_to_france = true
-summary_en = "Store in Niederanven of LTOYS S.A R.L. (founded 2017); official LEGO range plus COBI, CaDA, Pantasy, Lumibricks, Blokees and die-cast cars."
-summary_fr = "Magasin à Niederanven de LTOYS S.A R.L. (fondée en 2017) ; gamme de marque LEGO, plus COBI, CaDA, Pantasy, Lumibricks, Blokees et voitures miniatures."
-strengths_en = ["Free standard delivery from 100 € to France, Luxembourg, Belgium, Germany, the Netherlands and Austria; standard 3 to 6 days, premium 1 to 3 days", "Prices include taxes; older sets and compatible brands in stock", "Physical store open Tuesday to Saturday, 10:00 to 18:00"]
-strengths_fr = ["Livraison standard gratuite dès 100 € vers la France, le Luxembourg, la Belgique, l'Allemagne, les Pays-Bas et l'Autriche ; standard de 3 à 6 jours, premium de 1 à 3 jours", "Prix taxes comprises ; sets anciens et marques compatibles en stock", "Magasin ouvert du mardi au samedi, de 10 h à 18 h"]
+summary_en = "Company founded in 2017 with a store in Niederanven; official LEGO range plus COBI, CaDA, Pantasy, Lumibricks, Blokees and die-cast cars."
+summary_fr = "Société fondée en 2017 avec un magasin à Niederanven ; gamme de marque LEGO, plus COBI, CaDA, Pantasy, Lumibricks, Blokees et voitures miniatures."
+strengths_en = ["Online orders shipped insured to all European Union countries, others on request; free standard delivery from 100 € to France, Luxembourg, Belgium, Germany, the Netherlands and Austria; standard 3 to 6 days, premium 1 to 3 days", "Prices include taxes; older sets and compatible brands in stock", "Physical store open Tuesday to Saturday, 10:00 to 18:00"]
+strengths_fr = ["Commandes en ligne expédiées assurées vers tous les pays de l'Union européenne, autres pays sur demande ; livraison standard gratuite dès 100 € vers la France, le Luxembourg, la Belgique, l'Allemagne, les Pays-Bas et l'Autriche ; standard de 3 à 6 jours, premium de 1 à 3 jours", "Prix taxes comprises ; sets anciens et marques compatibles en stock", "Magasin ouvert du mardi au samedi, de 10 h à 18 h"]
 weaknesses_en = ["Shipping cost under 100 € not published on the page read", "Per a third-party survey, no discount on official LEGO (1 % of sets below the official price)"]
 weaknesses_fr = ["Port sous 100 € non publié sur la page lue", "Selon un relevé tiers, aucune remise sur les produits de marque LEGO (1 % des sets sous le prix officiel)"]
 size = [{n = 1000, unit = "products", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
-brands = ["cobi", "cada", "pantasy", "lumibricks", "blokees", "brixies", "mattel-brick-shop", "revell-brick-system"]
+brands = ["cobi", "cada", "pantasy", "lumibricks", "blokees"]
 
 [[resource.sources]]
 url = "https://www.ltoys.lu/fr"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.ltoys.lu/fr/shipping"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -107,8 +117,8 @@ name = "Baustein Store"
 url = "https://bausteinstore.de"
 group = "official-lego"
 rank = {intl = 5, DE = 2, FR = 3}
-rank_reason_en = "German shop delivering by DHL across the European Union and Monaco, to France in 3 to 4 days with tracking and no minimum order, at a flat 16.49 € per order outside Germany."
-rank_reason_fr = "Boutique allemande livrant par DHL dans l'Union européenne et à Monaco, vers la France en 3 à 4 jours avec suivi et sans minimum de commande, à 16.49 € forfaitaires par commande hors Allemagne."
+rank_reason_en = "German shop delivering by DHL across the European Union and Monaco, to France in 3 to 4 days with tracking and no minimum order, at a flat 16.49 € per order outside Germany, taxes included."
+rank_reason_fr = "Boutique allemande livrant par DHL dans l'Union européenne et à Monaco, vers la France en 3 à 4 jours avec suivi et sans minimum de commande, à 16.49 € forfaitaires par commande hors Allemagne, taxes comprises."
 covers = ["official"]
 languages = ["de"]
 countries = ["DE", "FR"]
@@ -117,17 +127,17 @@ summary_en = "Delivery by DHL across the European Union and Monaco."
 summary_fr = "Livraison par DHL dans toute l'Union européenne et à Monaco."
 strengths_en = ["Delivery to France in 3 to 4 days with tracking", "No minimum order, shipping not folded into product prices (as stated by the shop)"]
 strengths_fr = ["Livraison vers la France en 3 à 4 jours avec suivi", "Pas de minimum de commande, port non intégré aux prix des produits (déclaration de la boutique)"]
-weaknesses_en = ["Flat shipping of 16.49 € per order to the European Union, against 4.99 € within Germany: high for a small order; no free shipping threshold"]
-weaknesses_fr = ["Port forfaitaire de 16.49 € par commande vers l'Union européenne, contre 4.99 € en Allemagne : élevé pour une petite commande ; pas de seuil de gratuité"]
+weaknesses_en = ["Flat shipping of 16.49 € per order to the European Union, against 4.99 € within Germany, taxes included: high for a small order; no free shipping threshold"]
+weaknesses_fr = ["Port forfaitaire de 16.49 € par commande vers l'Union européenne, contre 4.99 € en Allemagne, taxes comprises : élevé pour une petite commande ; pas de seuil de gratuité"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://bausteinstore.de/versand/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -136,27 +146,32 @@ name = "idee+spiel (duo idee+spiel)"
 url = "https://www.ideeundspiel.com"
 group = "official-lego"
 rank = {DE = 3}
-rank_reason_en = "Online shop of a toy retail cooperative of about 640 shareholders and more than 1000 affiliated stores in Germany, Austria, Belgium and Italy; low confidence, shipping outside Germany not established."
-rank_reason_fr = "Boutique en ligne d'une coopérative de jouets d'environ 640 associés et de plus de 1000 magasins affiliés en Allemagne, en Autriche, en Belgique et en Italie ; confiance faible, livraison hors d'Allemagne non établie."
+rank_reason_en = "Marketplace platform of a toy retail cooperative of about 640 shareholders and more than 1000 affiliated stores in Germany, Austria, Belgium and Italy; low confidence, delivery set per retailer and shipping outside Germany not established."
+rank_reason_fr = "Plateforme de vente d'une coopérative de jouets d'environ 640 associés et de plus de 1000 magasins affiliés en Allemagne, en Autriche, en Belgique et en Italie ; confiance faible, livraison fixée par détaillant et livraison hors d'Allemagne non établie."
 covers = ["official"]
 languages = ["de"]
 countries = ["DE"]
-summary_en = "Online shop of a toy retail cooperative formed by the merger of duo and idee+spiel on 1 Jan 2026; delivery to France not established."
-summary_fr = "Boutique en ligne d'une coopérative de détaillants de jouets issue de la fusion de duo et idee+spiel au 1er janv. 2026 ; livraison vers la France non établie."
+summary_en = "Marketplace platform of a toy retail cooperative formed by the merger of duo and idee+spiel on 1 Jan 2026; each affiliated retailer sets its own delivery, shown in the basket."
+summary_fr = "Plateforme de vente d'une coopérative de détaillants de jouets issue de la fusion de duo et idee+spiel au 1er janv. 2026 ; chaque détaillant affilié fixe sa livraison, affichée dans le panier."
 strengths_en = ["Cooperative of about 640 shareholders and more than 1000 affiliated stores in Germany, Austria, Belgium and Italy (as stated by the cooperative)"]
 strengths_fr = ["Coopérative d'environ 640 associés et de plus de 1000 points de vente affiliés en Allemagne, Autriche, Belgique et Italie (déclaration de la coopérative)"]
-weaknesses_en = ["Shipping to France not published on the pages read; a price comparator lists 5.90 € for Germany only"]
-weaknesses_fr = ["Livraison vers la France non publiée sur les pages lues ; un comparateur indique 5.90 € pour l'Allemagne seulement"]
+weaknesses_en = ["Delivery options and prices are set by each affiliated retailer and shown only in the basket; delivery to France not stated"]
+weaknesses_fr = ["Options et tarifs de livraison fixés par chaque détaillant affilié et affichés seulement dans le panier ; livraison vers la France non indiquée"]
 size = [{n = 1000, unit = "shops", approx = "more-than"}]
 status = "active"
 last_activity = "2026-11-09"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 
 [[resource.sources]]
 url = "https://www.ideeundspiel.com/l/ueber-uns/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.ideeundspiel.com/l/bestellablauf/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -170,29 +185,34 @@ name = "Brickmo"
 url = "https://www.brickmo.com/fr/"
 group = "alternative-brands"
 rank = {intl = 5, FR = 4, DE = 5, AT = 1}
-rank_reason_en = "Official LEGO and 6 alternative brands, published shipping to France of 9.95 € by DHL or 10.95 € by GLS; Trustpilot scores of 3.4 on 10 reviews and 3.6 on 12 reviews, not re-read."
-rank_reason_fr = "Sets de marque LEGO et 6 marques alternatives, port vers la France publié de 9.95 € par DHL ou 10.95 € par GLS ; notes Trustpilot de 3.4 sur 10 avis et de 3.6 sur 12 avis, non relues."
+rank_reason_en = "Official LEGO and more than 10 alternative brands, published shipping to France of 10.95 € by DHL or GLS, taxes included in prices; Trustpilot scores of 3.4 on 10 reviews and 3.6 on 12 reviews, not re-read."
+rank_reason_fr = "Sets de marque LEGO et plus de 10 marques alternatives, port vers la France publié de 10.95 € par DHL ou GLS, taxes comprises dans les prix ; notes Trustpilot de 3.4 sur 10 avis et de 3.6 sur 12 avis, non relues."
 covers = ["official", "alternative"]
 languages = ["de", "fr", "en"]
 countries = ["AT", "FR", "DE"]
 ships_to_france = true
 summary_en = "Store of Scalemo GmbH with official LEGO and alternative brands (Cobi, CaDA, Sluban, Wange, Xingbao, Jekca)."
 summary_fr = "Boutique de Scalemo GmbH proposant des sets de marque LEGO et des marques alternatives (Cobi, CaDA, Sluban, Wange, Xingbao, Jekca)."
-strengths_en = ["Published shipping to France: 9.95 € by DHL or 10.95 € by GLS", "Often among the lowest prices on some official LEGO sets (third-party price check, 22 Oct 2026)"]
-strengths_fr = ["Port vers la France publié : 9.95 € par DHL ou 10.95 € par GLS", "Souvent parmi les prix les plus bas sur certains sets de marque LEGO (relevé tiers du 22 oct. 2026)"]
+strengths_en = ["Prices include taxes; published shipping to France: 10.95 € by DHL or GLS", "Often among the lowest prices on some official LEGO sets (third-party price check, 22 Oct 2026)"]
+strengths_fr = ["Prix taxes comprises ; port vers la France publié : 10.95 € par DHL ou GLS", "Souvent parmi les prix les plus bas sur certains sets de marque LEGO (relevé tiers du 22 oct. 2026)"]
 weaknesses_en = ["Surcharge of 3.50 € on orders under 24 € on top of the usual shipping", "Weak Trustpilot scores on few reviews: 3.4 on 10 (English) and 3.6 on 12 (French), not re-read"]
 weaknesses_fr = ["Supplément de 3.50 € sous 24 € de commande, en plus du port habituel", "Notes Trustpilot faibles sur peu d'avis : 3.4 sur 10 (anglais) et 3.6 sur 12 (français), non relu"]
 status = "active"
 last_activity = "2026-08-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
-brands = ["cobi", "cada", "wange", "sluban", "mould-king", "bluebrixx", "pantasy", "reobrix", "sembo-block", "xingbao", "jiestar", "lumibricks", "mattel-brick-shop", "revell-brick-system"]
+brands = ["cobi", "cada", "wange", "sluban", "bluebrixx", "buildarmy", "lumibricks", "jekca", "jiestar", "mattel-brick-shop", "mould-king", "pantasy", "rastar", "reobrix", "revell-brick-system", "sembo-block", "xingbao"]
 
 [[resource.sources]]
 url = "https://www.brickmo.com/fr/frais-d-envoi"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
+
+[[resource.sources]]
+url = "https://www.brickmo.com/fr/other-brands/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://fr.trustpilot.com/review/brickmo.com"
@@ -205,29 +225,29 @@ name = "KBS Shop"
 url = "https://kbs-shop.com"
 group = "alternative-brands"
 rank = {intl = 1, FR = 2, BE = 1, DE = 1}
-rank_reason_en = "Technical and remote-controlled models of 6 brands (349 sets), shipping to France 4.95 € in 1 to 3 days, missing parts sent free of charge, rating 4.73 on 712 reviews on Trusted Shops (figure supplied, not re-checked)."
-rank_reason_fr = "Modèles techniques et télécommandés de 6 marques (349 sets), port vers la France 4.95 € en 1 à 3 jours, pièces manquantes envoyées gratuitement, note de 4.73 sur 712 avis sur Trusted Shops (chiffre fourni, non revérifié)."
+rank_reason_en = "Technical and remote-controlled models of 6 brands (349 sets), shipping to France 4.95 € in 1 to 3 days, missing parts sent free of charge, rating 4.72 shown on its own pages (not re-checked elsewhere)."
+rank_reason_fr = "Modèles techniques et télécommandés de 6 marques (349 sets), port vers la France 4.95 € en 1 à 3 jours, pièces manquantes envoyées gratuitement, note de 4.72 affichée sur ses propres pages (non revérifiée ailleurs)."
 covers = ["alternative"]
 languages = ["de", "fr", "en"]
 countries = ["DE", "FR", "BE"]
 ships_to_france = true
 summary_en = "Technical and remote-controlled bricks: Mould King, CaDA, Reobrix, Wange, Jie Star, Panlos."
 summary_fr = "Briques techniques et télécommandées : Mould King, CaDA, Reobrix, Wange, Jie Star, Panlos."
-strengths_en = ["Shipping to France 4.95 €, delivery 1 to 3 days; orders processed within 12 working hours", "Missing parts sent free of charge, 30-day returns (as stated by the shop)", "Trustpilot-type rating 4.73 on 712 reviews on Trusted Shops (figure supplied, not re-checked)"]
-strengths_fr = ["Port vers la France de 4.95 €, délai de 1 à 3 jours ; commandes traitées sous 12 heures ouvrables", "Pièces manquantes envoyées gratuitement, retour sous 30 jours (selon la boutique)", "Note de type Trustpilot de 4.73 sur 712 avis sur Trusted Shops (chiffre fourni, non revérifié)"]
+strengths_en = ["Prices include taxes; shipping to France 4.95 €, delivery 1 to 3 days; orders processed within 12 working hours", "Missing parts sent free of charge, 30-day returns (as stated by the shop)", "Rating 4.72 shown on the shop's own pages (not independent)"]
+strengths_fr = ["Prix taxes comprises ; port vers la France de 4.95 €, délai de 1 à 3 jours ; commandes traitées sous 12 heures ouvrables", "Pièces manquantes envoyées gratuitement, retour sous 30 jours (selon la boutique)", "Note de 4.72 affichée sur les pages de la boutique (non indépendante)"]
 weaknesses_en = ["Catalogue centred on technical and remote-controlled models, little architecture", "Free-shipping threshold for France not published (99 € for Germany)"]
 weaknesses_fr = ["Catalogue centré sur le technique et le télécommandé, peu d'architecture", "Seuil de port offert pour la France non publié (99 € pour l'Allemagne)"]
 size = [{n = 349, unit = "sets"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
-brands = ["cada", "mould-king", "reobrix", "xingbao", "jiestar", "wange", "mork", "panlos"]
+brands = ["cada", "mould-king", "reobrix", "xingbao", "jiestar", "wange", "mork", "panlos", "bole-brick"]
 
 [[resource.sources]]
 url = "https://kbs-shop.com/pages/versand-lieferung"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -245,24 +265,24 @@ summary_en = "Mould King, Cobi, Wange, Sembo, Balody and others from Lonestar-Br
 summary_fr = "Mould King, Cobi, Wange, Sembo, Balody et d'autres, vendus par Lonestar-Bricks GmbH, avec entrepôt propre à Berlin."
 strengths_en = ["Dispatch on the next working day by DHL", "Free shipping from 50 € within Germany; 14-day returns", "Rating 4.7 out of 5 on 499 reviews shown on the home page (stated by the shop)"]
 strengths_fr = ["Expédition le jour ouvrable suivant par DHL", "Port offert dès 50 € en Allemagne ; retour sous 14 jours", "Note de 4.7 sur 5 pour 499 avis affichés sur la page d'accueil (selon la boutique)"]
-weaknesses_en = ["Shipping to France not published and cost not published (9.95 € estimated, as for the listed European Union countries); the page asks to contact the shop if a country is not connected", "No pre-orders and no restocking of unavailable items"]
-weaknesses_fr = ["Livraison vers la France non publiée et port non publié (9.95 € estimé, comme pour les pays de l'Union européenne listés) ; la page invite à contacter la boutique si le pays n'est pas relié", "Pas de précommande ni de réassort des articles indisponibles"]
+weaknesses_en = ["France not among the countries listed at 9.95 € per delivery (Austria, the Netherlands, Sweden, Czechia, Denmark, Italy, Poland, Slovakia, Luxembourg); the page asks to contact the shop if a country is not connected", "No pre-orders and no restocking of unavailable items", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["France absente des pays listés à 9.95 € par livraison (Autriche, Pays-Bas, Suède, Tchéquie, Danemark, Italie, Pologne, Slovaquie, Luxembourg) ; la page invite à contacter la boutique si le pays n'est pas relié", "Pas de précommande ni de réassort des articles indisponibles", "Statut fiscal des prix non indiqué sur les pages lues"]
 status = "active"
 last_activity = "2026-11-17"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
-brands = ["mould-king", "cobi", "jiestar", "sembo-block", "reobrix", "loz", "wange", "pantasy", "nanoblock"]
+brands = ["mould-king", "cobi", "jiestar", "sembo-block", "reobrix", "loz", "wange", "pantasy", "nanoblock", "jaki"]
 
 [[resource.sources]]
 url = "https://www.bausteinreich.de/policies/shipping-policy"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.bausteinreich.de/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "bluebrixx-shop"
@@ -280,19 +300,24 @@ summary_en = "Own sets under licences not held by LEGO (Stargate, RoboCop, emerg
 summary_fr = "Sets propres sous licences que LEGO ne détient pas (Stargate, RoboCop, véhicules d'urgence) ; marque et distributeur exploités par BB Services GmbH, Flörsheim am Main."
 strengths_en = ["Shipping to France 9.95 €, free from 99 €; European taxes included", "Original licences not available from official LEGO", "Missing parts replaced free of charge (stated by the shop)"]
 strengths_fr = ["Port vers la France de 9.95 €, offert dès 99 € ; taxes européennes incluses", "Licences originales que le groupe LEGO ne propose pas", "Pièces manquantes remplacées gratuitement (selon la boutique)"]
-weaknesses_en = ["Independent test of Mar 2026: uneven colours, variable clutch power, few printed parts (third-party source)", "Hybrid role (brand and reseller of other brands); possible withdrawal of minifigure sets linked to a dispute with the LEGO group (stated by the shop)", "The help page gives a 199 € free-shipping threshold for Germany against 99 € on the legal page", "Pages for other brands (COBI, Mould King, Panlos, Reobrix, Wange) showed no product when read on 24 Nov 2026"]
-weaknesses_fr = ["Test indépendant de mars 2026 : teintes irrégulières, force d'emboîtement variable, peu de pièces imprimées (source tierce)", "Rôle hybride (marque et revendeur d'autres marques) ; risque de retrait de sets de figurines lié à un litige avec le groupe LEGO (selon la boutique)", "La page d'aide indique un seuil de gratuité de 199 € pour l'Allemagne contre 99 € sur la page légale", "Pages d'autres marques (COBI, Mould King, Panlos, Reobrix, Wange) sans aucun produit à la lecture du 24 nov. 2026"]
+weaknesses_en = ["Independent test of Mar 2026: uneven colours, variable clutch power, few printed parts (third-party source)", "Hybrid role (brand and reseller of other brands); possible withdrawal of minifigure sets linked to a dispute with the LEGO group (stated by the shop)", "The help page gives a 199 € free-shipping threshold for Germany against 99 € on the legal page"]
+weaknesses_fr = ["Test indépendant de mars 2026 : teintes irrégulières, force d'emboîtement variable, peu de pièces imprimées (source tierce)", "Rôle hybride (marque et revendeur d'autres marques) ; risque de retrait de sets de figurines lié à un litige avec le groupe LEGO (selon la boutique)", "La page d'aide indique un seuil de gratuité de 199 € pour l'Allemagne contre 99 € sur la page légale"]
 status = "active"
 last_activity = "2026-10-14"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
-brands = ["bluebrixx"]
+brands = ["bluebrixx", "cobi", "mould-king", "reobrix", "lumibricks", "pantasy", "bryx", "revell-brick-system"]
 
 [[resource.sources]]
 url = "https://www.bluebrixx.com/fr/informations-legales/livraison-et-paiement/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
+
+[[resource.sources]]
+url = "https://www.bluebrixx.com/fr/marques/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://labriquelibre.fr/marques/bluebrixx/"
@@ -304,8 +329,8 @@ id = "spielzeug-fuchs"
 name = "Spielzeug-Fuchs"
 url = "https://spielzeug-fuchs.de"
 rank = {DE = 3}
-rank_reason_en = "More than 2000 sets from more than 20 brands (COBI 517, Mould King 258, CaDA 207, Pantasy 189 on the home page), dispatch by DHL in 1 to 3 working days; shipping to France not published."
-rank_reason_fr = "Plus de 2000 sets de plus de 20 marques (COBI 517, Mould King 258, CaDA 207, Pantasy 189 sur la page d'accueil), expédition par DHL en 1 à 3 jours ouvrables ; port vers la France non publié."
+rank_reason_en = "More than 2000 sets from more than 20 brands, dispatch by DHL in 1 to 3 working days; shipping to France not published."
+rank_reason_fr = "Plus de 2000 sets de plus de 20 marques, expédition par DHL en 1 à 3 jours ouvrables ; port vers la France non publié."
 size = [{n = 2000, unit = "sets", approx = "more-than"}, {n = 20, unit = "brands", approx = "more-than"}]
 feed = "https://spielzeug-fuchs.de/feed/"
 group = "alternative-brands"
@@ -314,26 +339,26 @@ languages = ["de"]
 countries = ["DE"]
 summary_en = "Catalogue of COBI, CaDA, Mould King, Pantasy, Lumibricks, Reobrix and other brands."
 summary_fr = "Catalogue de COBI, CaDA, Mould King, Pantasy, Lumibricks, Reobrix et d'autres marques."
-strengths_en = ["Large catalogue: COBI 517 sets, Mould King 258, CaDA 207, Pantasy 189 (home page counts)", "Dispatch by DHL; delivery 1 to 3 working days"]
-strengths_fr = ["Catalogue large : COBI 517 sets, Mould King 258, CaDA 207, Pantasy 189 (comptes de la page d'accueil)", "Expédition par DHL ; livraison de 1 à 3 jours ouvrables"]
+strengths_en = ["Large catalogue with brand pages for COBI, Mould King, CaDA, Pantasy, Lumibricks and Reobrix, among others", "Dispatch by DHL; delivery 1 to 3 working days (stated on product pages)", "Prices include 19 % tax (stated on product pages)"]
+strengths_fr = ["Catalogue large avec des pages de marques pour COBI, Mould King, CaDA, Pantasy, Lumibricks et Reobrix, entre autres", "Expédition par DHL ; livraison de 1 à 3 jours ouvrables (indiquée sur les fiches produits)", "Prix incluant 19 % de taxe (indiqué sur les fiches produits)"]
 weaknesses_en = ["Shipping page gives 4.95 € per order and free shipping from 50 € within Germany; shipping to France not published", "Content site mixed with the shop"]
 weaknesses_fr = ["La page de livraison indique 4.95 € par commande et un port offert dès 50 € en Allemagne ; livraison vers la France non publiée", "Site de contenu mêlé à la boutique"]
 status = "active"
 last_activity = "2026-10-10"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
-brands = ["cobi", "cada", "mould-king", "pantasy", "lumibricks", "reobrix", "brixies", "bryx", "sluban", "revell-brick-system"]
+brands = ["cobi", "cada", "mould-king", "pantasy", "lumibricks", "reobrix", "brixies", "bryx", "sluban", "revell-brick-system", "buildarmy", "rastar", "kiddicraft", "stone-heap"]
 
 [[resource.sources]]
 url = "https://spielzeug-fuchs.de/versandarten/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://spielzeug-fuchs.de/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "brickcoast"
@@ -347,8 +372,8 @@ summary_en = "Online and physical store in Castrop-Rauxel (Steinebande GmbH): of
 summary_fr = "Boutique en ligne et magasin à Castrop-Rauxel (Steinebande GmbH) : produits de marque LEGO, Mould King et Cobi."
 strengths_en = ["Review rating 4.6 on 27 reviews (erfahrungen.app, 27 Oct 2026)"]
 strengths_fr = ["Note de 4.6 sur 27 avis (erfahrungen.app, 27 oct. 2026)"]
-weaknesses_en = ["Delivery outside Germany only on request per a price-comparison listing: not suited to a direct order to France", "One very negative verified review about service", "Site not read directly; data not re-read"]
-weaknesses_fr = ["Livraison hors Allemagne uniquement sur demande selon un comparateur : non adapté à une commande directe vers la France", "Un avis vérifié très négatif sur le service", "Site non lu directement ; données non relues"]
+weaknesses_en = ["Delivery outside Germany only on request per a price-comparison listing: not suited to a direct order to France", "One very negative verified review about service"]
+weaknesses_fr = ["Livraison hors Allemagne uniquement sur demande selon un comparateur : non adapté à une commande directe vers la France", "Un avis vérifié très négatif sur le service"]
 status = "active"
 last_activity = "2026-10-27"
 checked = "2026-11-23"
@@ -379,20 +404,25 @@ languages = ["nl"]
 countries = ["NL", "BE", "DE"]
 summary_en = "Sets, and parts sold separately in a section of loose parts; shop based in Kuinre."
 summary_fr = "Des sets, et des pièces vendues séparément dans une rubrique de pièces détachées ; boutique installée à Kuinre."
-strengths_en = ["Orders before 15:30 shipped the same day when in stock", "Free shipping from 75 € in the Netherlands and from 125 € in Belgium and Germany"]
-strengths_fr = ["Commandes avant 15 h 30 expédiées le jour même si en stock", "Port offert dès 75 € aux Pays-Bas et dès 125 € en Belgique et en Allemagne"]
-weaknesses_en = ["France not named: other countries on request, cost calculated at checkout"]
-weaknesses_fr = ["France non nommée : autres pays sur demande, tarif calculé à la caisse"]
+strengths_en = ["Orders before 15:30 shipped the same day when in stock", "Free shipping from 75 € in the Netherlands and from 125 € in Belgium and Germany; prices include taxes (terms of sale)"]
+strengths_fr = ["Commandes avant 15 h 30 expédiées le jour même si en stock", "Port offert dès 75 € aux Pays-Bas et dès 125 € en Belgique et en Allemagne ; prix taxes comprises (conditions de vente)"]
+weaknesses_en = ["France not named: other European countries calculated at checkout, outside Europe on request"]
+weaknesses_fr = ["France non nommée : autres pays européens calculés à la caisse, hors d'Europe sur demande"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
-brands = ["cada", "mould-king", "pantasy", "reobrix", "jiestar"]
+brands = ["cada", "mould-king", "pantasy", "reobrix", "jiestar", "lumibricks"]
 
 [[resource.sources]]
 url = "https://brickparts.nl/bestel-betaal-ontvang/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://brickparts.nl/algemene-voorwaarden/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -410,21 +440,26 @@ languages = ["de"]
 countries = ["DE"]
 summary_en = "Buys and resells LEGO; also sells official LEGO, Mould King, CaDA, Reobrix, Panlos and Cobi, online and in a store in Duisburg."
 summary_fr = "Rachète et revend du LEGO ; vend aussi des produits de marque LEGO, Mould King, CaDA, Reobrix, Panlos et Cobi, en ligne et dans un magasin à Duisbourg."
-strengths_en = ["Free shipping from 150 € (shown on the home page)", "Wide catalogue"]
-strengths_fr = ["Port offert dès 150 € (affiché en page d'accueil)", "Catalogue large"]
-weaknesses_en = ["Shipping conditions page not readable: delivery to France not established", "Reviews: 5.0 on 70 Google reviews (19 Oct 2026, single portal)"]
-weaknesses_fr = ["Page des conditions d'expédition illisible : livraison vers la France non établie", "Avis : 5.0 sur 70 avis Google (19 oct. 2026, un seul portail)"]
+strengths_en = ["Prices include taxes; free shipping within Germany from 150 € (shown on the home page)", "Wide catalogue"]
+strengths_fr = ["Prix taxes comprises ; port offert en Allemagne dès 150 € (affiché en page d'accueil)", "Catalogue large"]
+weaknesses_en = ["Shipping conditions page published without readable content: France is offered in the country selector (with Belgium, Germany, Italy, the Netherlands, Austria and Hungary) but delivery terms to France are not stated", "Reviews: 5.0 on 70 Google reviews (19 Oct 2026, single portal)"]
+weaknesses_fr = ["Page des conditions d'expédition publiée sans contenu lisible : la France figure dans le sélecteur de pays (avec la Belgique, l'Allemagne, l'Italie, les Pays-Bas, l'Autriche et la Hongrie) mais les conditions de livraison vers la France ne sont pas indiquées", "Avis : 5.0 sur 70 avis Google (19 oct. 2026, un seul portail)"]
 status = "active"
 last_activity = "2026-10-19"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 brands = ["cobi", "cada", "mould-king", "reobrix", "lumibricks", "mork", "panlos"]
 
 [[resource.sources]]
 url = "https://www.misterbrixx.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
+
+[[resource.sources]]
+url = "https://www.misterbrixx.de/pages/versandbedingungen"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "brickeez"
@@ -445,15 +480,15 @@ strengths_fr = ["Expédition depuis la France sous 1 à 2 jours ouvrés", "Point
 weaknesses_en = ["Reviews on the site carry no numeric rating; one customer reports a gift card not received (stated by the shop)", "Delivery times are indicative and not guaranteed, except Chronopost express (24 to 48 hours)"]
 weaknesses_fr = ["Avis du site sans note chiffrée ; un client signale une carte-cadeau non reçue (selon la boutique)", "Délais indicatifs et non garantis, sauf la livraison express Chronopost (24 à 48 heures)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi", "cada", "pantasy", "lumibricks"]
 
 [[resource.sources]]
 url = "https://www.brickeez.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -467,28 +502,28 @@ name = "Blouge Brick Store"
 url = "https://blouge-brickstore.fr"
 group = "alternative-brands"
 rank = {BE = 5, LU = 1}
-rank_reason_en = "Store in Lille with stock in France, free pick-up point delivery from 55 € in France, Belgium and Luxembourg (stated by the shop); small business founded in 2023, rating shown on its own site."
-rank_reason_fr = "Magasin à Lille avec stock en France, livraison gratuite en point relais dès 55 € en France, en Belgique et au Luxembourg (indiquée par la boutique) ; petite entreprise fondée en 2023, note affichée sur son propre site."
+rank_reason_en = "Store in Lille with stock in France, free pick-up point delivery from 55 € in metropolitan France and the Benelux (stated by the shop); small business founded in 2023, rating shown on its own site."
+rank_reason_fr = "Magasin à Lille avec stock en France, livraison gratuite en point relais dès 55 € en France métropolitaine et au Benelux (indiquée par la boutique) ; petite entreprise fondée en 2023, note affichée sur son propre site."
 covers = ["alternative"]
 languages = ["fr"]
-countries = ["FR", "BE", "LU"]
+countries = ["FR", "BE", "LU", "NL"]
 ships_to_france = true
 summary_en = "Compatible bricks (Pantasy, CaDA, LOZ, FunWhole) from a Lille store; products stated to meet CE and EN71 standards, sets delivered in sealed original boxes."
 summary_fr = "Briques compatibles (Pantasy, CaDA, LOZ, FunWhole) d'une boutique lilloise ; produits annoncés conformes aux normes CE et EN71, sets livrés en boîte d'origine scellée."
-strengths_en = ["Free pick-up point delivery from 55 € in France, Belgium and Luxembourg (stated by the shop)", "Stock in France; home delivery 2 to 4 working days (stated by the shop)", "Products come mainly from China or Poland, stated on the frequently asked questions page"]
-strengths_fr = ["Livraison en point relais offerte dès 55 € en France, Belgique et Luxembourg (selon la boutique)", "Stock en France ; livraison à domicile de 2 à 4 jours ouvrables (selon la boutique)", "Produits venant principalement de Chine ou de Pologne, indiqué dans la foire aux questions"]
-weaknesses_en = ["Small business founded in 2023", "Rating 4.9 on 75 reviews displayed on the shop's own site: not independent"]
-weaknesses_fr = ["Petite structure fondée en 2023", "Note de 4.9 sur 75 avis affichés sur le site de la boutique : non indépendants"]
+strengths_en = ["Free pick-up point delivery from 55 € to metropolitan France and the Benelux (stated by the shop)", "Stock in France; home delivery 2 to 4 working days (stated by the shop)", "Products come mainly from China or Poland, stated on the frequently asked questions page"]
+strengths_fr = ["Livraison en point relais offerte dès 55 € vers la France métropolitaine et le Benelux (selon la boutique)", "Stock en France ; livraison à domicile de 2 à 4 jours ouvrables (selon la boutique)", "Produits venant principalement de Chine ou de Pologne, indiqué dans la foire aux questions"]
+weaknesses_en = ["Small business founded in 2023", "Rating 4.9 on 75 reviews displayed on the shop's own site: not independent", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Petite structure fondée en 2023", "Note de 4.9 sur 75 avis affichés sur le site de la boutique : non indépendants", "Statut fiscal des prix non indiqué sur les pages lues"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
-brands = ["cada", "cobi", "pantasy", "lumibricks", "mould-king", "jiestar", "keeppley", "loz", "wange", "gobricks"]
+brands = ["cada", "cobi", "pantasy", "lumibricks", "mould-king", "jiestar", "keeppley", "loz", "wange", "gobricks", "bole-brick"]
 
 [[resource.sources]]
 url = "https://blouge-brickstore.fr/pages/faq"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -507,15 +542,15 @@ strengths_fr = ["Depuis les entrepôts américain et européen : livraison moyen
 weaknesses_en = ["From the China warehouse: 10 to 18 working days by air, 35 to 60 by sea", "Automatic trust scores reported unfavourably by a third party (FranceVerif, ScamDoc), not re-read"]
 weaknesses_fr = ["Depuis l'entrepôt en Chine : 10 à 18 jours ouvrables par avion, 35 à 60 par mer", "Scores de confiance automatiques jugés défavorables par un tiers (FranceVerif, ScamDoc), non relus"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["jiestar", "mork", "reobrix", "mould-king", "xingbao", "lumibricks", "panlos", "pantasy", "sembo-block", "sluban"]
 
 [[resource.sources]]
 url = "https://www.barweer.com/pages/shipping-policy"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -539,15 +574,15 @@ strengths_fr = ["Livraison gratuite vers la France annoncée, 10 à 15 jours ; p
 weaknesses_en = ["Contradiction: prices with taxes, but customs duties or taxes are payable by the customer if due", "Other countries 15 to 25 days; no original box; no independent reviews found"]
 weaknesses_fr = ["Contradiction : prix taxes comprises, mais droits de douane ou taxes à la charge du client s'ils sont dus", "Autres pays de 15 à 25 jours ; pas de boîte d'origine ; avis indépendants non trouvés"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cada", "lumibricks", "keeppley", "loz", "panlos", "pantasy", "sembo-block", "sluban", "jiestar"]
 
 [[resource.sources]]
 url = "https://afobrick.com/pages/shipping-policy"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -566,15 +601,15 @@ strengths_fr = ["Taxes européennes incluses dans les prix ; pièces manquantes 
 weaknesses_en = ["Processing 5 to 10 working days, then 4 to 17 days to European countries", "Shipping cost depends on weight; France rate not published; no independent reviews found"]
 weaknesses_fr = ["Traitement de 5 à 10 jours ouvrables puis 4 à 17 jours vers les pays européens", "Port selon le poids ; tarif France non publié ; avis indépendants non trouvés"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["gobricks"]
 
 [[resource.sources]]
 url = "https://joygobricks.com/pages/shipping-policy"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -588,20 +623,20 @@ countries = ["international"]
 ships_to_france = true
 summary_en = "Bricks shipped from China to the rest of the world."
 summary_fr = "Briques expédiées depuis la Chine vers le reste du monde."
-strengths_en = ["Compensation of 1.2 times the price paid in store credit if tracking stalls for more than 60 days", "Under 2 kg: standard about 8 to 12 days, economic about 12 to 25 days"]
-strengths_fr = ["Compensation de 1.2 fois le prix payé en crédit boutique si le suivi stagne plus de 60 jours", "Moins de 2 kg : standard d'environ 8 à 12 jours, économique d'environ 12 à 25 jours"]
-weaknesses_en = ["Large items by sea freight: 40 to 70 days", "Items of one order often tracked separately; European Union duties included in shipping not re-confirmed; no independent reviews found"]
-weaknesses_fr = ["Gros articles par fret maritime : 40 à 70 jours", "Articles d'une même commande souvent suivis séparément ; droits européens inclus dans le port non reconfirmés ; avis indépendants non trouvés"]
+strengths_en = ["Compensation of 1.2 times the price paid in store credit if tracking stalls for more than 60 days", "Under 2 kg: standard about 8 to 12 days, economic about 12 to 25 days", "Import duties and taxes for the European Union included in the shipping charge (stated)"]
+strengths_fr = ["Compensation de 1.2 fois le prix payé en crédit boutique si le suivi stagne plus de 60 jours", "Moins de 2 kg : standard d'environ 8 à 12 jours, économique d'environ 12 à 25 jours", "Droits et taxes d'importation de l'Union européenne inclus dans le port (indiqué)"]
+weaknesses_en = ["Large items by sea freight: 40 to 70 days", "Items of one order often tracked separately; no independent reviews found"]
+weaknesses_fr = ["Gros articles par fret maritime : 40 à 70 jours", "Articles d'une même commande souvent suivis séparément ; avis indépendants non trouvés"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["lumibricks", "reobrix", "jiestar", "cada", "gobricks", "im-master", "keeppley", "loz", "mork", "mould-king", "panlos", "pantasy", "sembo-block", "sluban", "wange", "xingbao", "jmbricklayer"]
 
 [[resource.sources]]
 url = "https://www.chowbrick.com/art/shipping-amp-order-tracking_a0003.html"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -616,18 +651,23 @@ summary_en = "Multi-brand range, more than 60 brands in its menu (CaDA, Mould Ki
 summary_fr = "Gamme multimarque, plus de 60 marques au menu (CaDA, Mould King, Pantasy, Sembo, Keeppley et autres), prix en dollars ; certains sets CaDA proposés en version « entrepôt européen »."
 strengths_en = ["European Union warehouse versions with original box on some CaDA sets"]
 strengths_fr = ["Versions « entrepôt européen » avec boîte d'origine sur certains sets CaDA"]
-weaknesses_en = ["Prices in United States dollars; shipping conditions to France not read; no independent reviews found", "Site notes that custom build sets are not assembly-verified by the factory"]
-weaknesses_fr = ["Prix en dollars ; conditions d'expédition vers la France non lues ; avis indépendants non trouvés", "Le site indique que les sets de créations originales ne sont pas vérifiés à l'assemblage par l'usine"]
+weaknesses_en = ["Prices in United States dollars; the shipping policy says shipping cost includes taxes and customs fees, overseas delivery 7 to 16 days, France not named; no independent reviews found", "Site notes that custom build sets are not assembly-verified by the factory"]
+weaknesses_fr = ["Prix en dollars ; la politique d'expédition indique que le port comprend taxes et frais de douane, livraison à l'étranger de 7 à 16 jours, France non nommée ; avis indépendants non trouvés", "Le site indique que les sets de créations originales ne sont pas vérifiés à l'assemblage par l'usine"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
-brands = ["mould-king", "pantasy", "cada", "sluban", "sembo-block", "lumibricks", "keeppley", "panlos", "jiestar", "reobrix", "mork", "jmbricklayer", "wange", "xingbao", "loz"]
+brands = ["mould-king", "pantasy", "cada", "sluban", "sembo-block", "lumibricks", "keeppley", "panlos", "jiestar", "reobrix", "mork", "jmbricklayer", "wange", "xingbao", "loz", "gobricks"]
+
+[[resource.sources]]
+url = "https://yourwobb.com/pages/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://yourwobb.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -646,15 +686,20 @@ weaknesses_en = ["Recent review reports an undelivered order and unanswered emai
 weaknesses_fr = ["Un avis récent signale une commande non livrée et des courriels sans réponse (27 oct. 2026)", "Un client en Allemagne a payé 13.32 € de frais de douane", "Livraison vers la France non publiée"]
 status = "active"
 last_activity = "2026-10-30"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
-brands = ["gobricks", "wange"]
+brands = ["gobricks"]
 
 [[resource.sources]]
 url = "https://bricksbulk.fr/pages/contact-us"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
+
+[[resource.sources]]
+url = "https://bricksbulk.com/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://au.trustpilot.com/review/mygobricks.com"
@@ -675,20 +720,20 @@ countries = ["FR", "MC"]
 ships_to_france = true
 summary_en = "COBI and Reobrix; states it was the first distributor to introduce COBI in France (2012)."
 summary_fr = "COBI et Reobrix ; se déclare premier distributeur de COBI en France (2012)."
-strengths_en = ["Shipping to France and Monaco 5 € per order up to 69 €, free from 69 €", "Discounted items with damaged boxes, about 10 % off"]
-strengths_fr = ["Port vers la France et Monaco de 5 € par commande jusqu'à 69 €, offert dès 69 €", "Articles à boîte abîmée soldés, environ 10 % de remise"]
-weaknesses_en = ["Narrow range: mainly COBI and Reobrix", "No independent reviews read"]
-weaknesses_fr = ["Gamme étroite : principalement COBI et Reobrix", "Avis indépendants non lus"]
+strengths_en = ["Shipping to France and Monaco 5 € per order up to 69 €, free from 69 €; 8 € per order in the euro zone and the United Kingdom", "Discounted items with damaged boxes, about 10 % off"]
+strengths_fr = ["Port vers la France et Monaco de 5 € par commande jusqu'à 69 €, offert dès 69 € ; 8 € par commande dans la zone euro et au Royaume-Uni", "Articles à boîte abîmée soldés, environ 10 % de remise"]
+weaknesses_en = ["Narrow range: mainly COBI and Reobrix", "No independent reviews read", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Gamme étroite : principalement COBI et Reobrix", "Avis indépendants non lus", "Statut fiscal des prix non indiqué sur les pages lues"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cobi", "reobrix", "sluban"]
 
 [[resource.sources]]
 url = "https://www.warbrix.fr/en"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -702,20 +747,20 @@ countries = ["international"]
 ships_to_france = true
 summary_en = "Historical military models, licensed cars, ships and aircraft from the manufacturer COBI S.A. (Warsaw), shipping across the European Union."
 summary_fr = "Modèles militaires historiques, voitures sous licence, navires et avions du fabricant COBI S.A. (Varsovie), livrés dans toute l'Union européenne."
-strengths_en = ["Official source for new releases, restocks and a missing-parts service", "Parcels ship from within the European Union: no import customs for France (third-party guide)"]
-strengths_fr = ["Source officielle pour les nouveautés, réassorts et service de pièces manquantes", "Colis expédiés depuis l'Union européenne : pas de douane à l'import pour la France (guide tiers)"]
-weaknesses_en = ["Shipping cost calculated at checkout, not published; a third-party guide reports free shipping from 89 € in the European Union", "Single brand"]
-weaknesses_fr = ["Port calculé à la caisse, non publié ; un guide tiers indique le port offert dès 89 € dans l'Union européenne", "Une seule marque"]
+strengths_en = ["Official source for new releases, restocks and a missing-parts service", "Parcels ship from within the European Union: no import customs for France (third-party guide)", "Prices shown with taxes included; shipping calculated at checkout and shown before payment"]
+strengths_fr = ["Source officielle pour les nouveautés, réassorts et service de pièces manquantes", "Colis expédiés depuis l'Union européenne : pas de douane à l'import pour la France (guide tiers)", "Prix affichés taxes comprises ; port calculé à la caisse et affiché avant le paiement"]
+weaknesses_en = ["Shipping cost calculated at checkout, not published; a third-party guide reports free shipping from 89 € in the European Union (tax status not stated)", "Single brand"]
+weaknesses_fr = ["Port calculé à la caisse, non publié ; un guide tiers indique le port offert dès 89 € dans l'Union européenne (statut fiscal non indiqué)", "Une seule marque"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cobi"]
 
 [[resource.sources]]
 url = "https://cobi.com/fr-fr/pages/faq"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -739,8 +784,8 @@ summary_en = "Marketplace and direct sales: official LEGO sold directly and by t
 summary_fr = "Place de marché et vente directe : produits de marque LEGO vendus en direct et par des tiers, plus quelques marques alternatives."
 strengths_en = ["Per a third-party survey (15 Sep 2026), lowest price on 48 % of tracked LEGO sets, median discount 28 % below the official price", "Free delivery from 35 € or with Prime (third-party guide)"]
 strengths_fr = ["Selon un relevé tiers (15 sept. 2026), prix le plus bas sur 48 % des sets LEGO suivis, remise médiane de 28 % sous le prix officiel", "Livraison offerte dès 35 € ou avec Prime (guide tiers)"]
-weaknesses_en = ["Prices change several times a day; third-party sellers sometimes above the official price", "Page not read directly; data not re-read"]
-weaknesses_fr = ["Prix changeant plusieurs fois par jour ; vendeurs tiers parfois au-dessus du prix officiel", "Page non lue directement ; données non relues"]
+weaknesses_en = ["Prices change several times a day; third-party sellers sometimes above the official price"]
+weaknesses_fr = ["Prix changeant plusieurs fois par jour ; vendeurs tiers parfois au-dessus du prix officiel"]
 status = "active"
 last_activity = "2026-09-15"
 checked = "2026-11-23"
@@ -768,17 +813,17 @@ summary_en = "Large official LEGO range delivered to France, from the electronic
 summary_fr = "Large rayon de produits de marque LEGO livré en France par le revendeur d'informatique Alternate GmbH."
 strengths_en = ["Per a third-party survey, 99 % of sets below the official price, cheapest on 39 % of sets, median discount 26.8 %", "Trustpilot 4.3 on 1396 reviews (14 Nov 2026)"]
 strengths_fr = ["Selon un relevé tiers, 99 % des sets sous le prix officiel, la moins chère sur 39 % des sets, remise médiane de 26.8 %", "Trustpilot 4.3 sur 1396 avis (14 nov. 2026)"]
-weaknesses_en = ["Standard shipping 10.98 € per parcel, cited as high; individually shipped goods charged per parcel", "No pick-up point; slow after-sales service in recent reviews (stated by the shop)"]
-weaknesses_fr = ["Port standard de 10.98 € par colis, cité comme élevé ; marchandises expédiées séparément facturées par colis", "Pas de point relais ; service après-vente lent dans des avis récents (selon la boutique)"]
+weaknesses_en = ["Standard shipping 10.98 € per parcel, taxes included (stated), cited as high; individually shipped goods charged per parcel", "No pick-up point; slow after-sales service in recent reviews (stated by the shop)"]
+weaknesses_fr = ["Port standard de 10.98 € par colis, taxes comprises (indiqué), cité comme élevé ; marchandises expédiées séparément facturées par colis", "Pas de point relais ; service après-vente lent dans des avis récents (selon la boutique)"]
 status = "active"
-last_activity = "2026-11-20"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.alternate.fr/AIDE/Envoi-livraison"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -799,17 +844,17 @@ summary_en = "Wide LEGO catalogue and a marketplace in a large store run by Digi
 summary_fr = "Catalogue LEGO très large et place de marché, dans une grande boutique en ligne exploitée par Digitec Galaxus AG (Suisse)."
 strengths_en = ["Free shipping to France from 39 €, otherwise 3.90 €; in-stock items shipped by DHL then handed to La Poste / Colissimo"]
 strengths_fr = ["Livraison gratuite en France dès 39 €, sinon 3.90 € ; produits en stock expédiés par DHL puis remis à La Poste / Colissimo"]
-weaknesses_en = ["Per a third-party survey, median discount only 9.5 %, 69 % of sets below the official price (third-party seller products)", "Third-party sellers may ship with other carriers and separate fees"]
-weaknesses_fr = ["Selon un relevé tiers, remise médiane de 9.5 % seulement, 69 % des sets sous le prix officiel (produits de vendeurs tiers)", "Les vendeurs tiers peuvent expédier avec d'autres transporteurs, frais distincts"]
+weaknesses_en = ["Per a third-party survey, median discount only 9.5 %, 69 % of sets below the official price (third-party seller products)", "Third-party sellers may ship with other carriers and separate fees", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Selon un relevé tiers, remise médiane de 9.5 % seulement, 69 % des sets sous le prix officiel (produits de vendeurs tiers)", "Les vendeurs tiers peuvent expédier avec d'autres transporteurs, frais distincts", "Statut fiscal des prix non indiqué sur les pages lues"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.galaxus.fr/fr/guide/28"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -831,19 +876,19 @@ countries = ["FR"]
 ships_to_france = true
 summary_en = "Marketplace and direct sales of the JD.com group, opened in France on 16 Mar 2026, with LEGO among launch brands."
 summary_fr = "Place de marché et vente directe du groupe JD.com, ouverte en France le 16 mars 2026, avec LEGO parmi les marques de lancement."
-strengths_en = ["Free shipping from 29 €, otherwise 3.99 € (items sold and shipped by Joybuy)", "Per a third-party survey, 97 % of sets below the official price, median discount 23.6 %", "Trustpilot 4.6 on 20086 reviews (23 Nov 2026)"]
-strengths_fr = ["Livraison offerte dès 29 €, sinon 3.99 € (produits vendus et expédiés par Joybuy)", "Selon un relevé tiers, 97 % des sets sous le prix officiel, remise médiane de 23.6 %", "Trustpilot 4.6 sur 20086 avis (23 nov. 2026)"]
-weaknesses_en = ["Recent retailer (Mar 2026); delays and damaged parcels cited in reviews (stated by the shop)", "Third-party sellers have separate shipping fees, calculated separately"]
-weaknesses_fr = ["Enseigne récente (mars 2026) ; retards et colis abîmés cités dans les avis (selon la boutique)", "Les vendeurs tiers ont des frais de port distincts, calculés séparément"]
+strengths_en = ["Free shipping from 29 €, otherwise 3.99 € (items sold and shipped by Joybuy); delivery in France 2 to 7 working days via logistics partners", "Per a third-party survey, 97 % of sets below the official price, median discount 23.6 %", "Trustpilot 4.6 on 20086 reviews (23 Nov 2026)"]
+strengths_fr = ["Livraison offerte dès 29 €, sinon 3.99 € (produits vendus et expédiés par Joybuy) ; livraison en France de 2 à 7 jours ouvrés via des partenaires logistiques", "Selon un relevé tiers, 97 % des sets sous le prix officiel, remise médiane de 23.6 %", "Trustpilot 4.6 sur 20086 avis (23 nov. 2026)"]
+weaknesses_en = ["Recent retailer (Mar 2026); delays and damaged parcels cited in reviews (stated by the shop)", "Third-party sellers have separate shipping fees, calculated separately", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Enseigne récente (mars 2026) ; retards et colis abîmés cités dans les avis (selon la boutique)", "Les vendeurs tiers ont des frais de port distincts, calculés séparément", "Statut fiscal des prix non indiqué sur les pages lues"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.joybuy.fr/help/shipping-fee"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -872,13 +917,13 @@ weaknesses_en = ["No free-shipping threshold read; cost calculated at the basket
 weaknesses_fr = ["Aucun seuil de gratuité lu ; port calculé au panier, non publié", "Colis abîmés et délais imprécis dans des avis ; non spécialiste de LEGO"]
 status = "active"
 last_activity = "2026-11-11"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.tradeinn.com/kidinn/en/help/st"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -897,8 +942,8 @@ summary_en = "Chain with online and in-store sales, both direct and through a ma
 summary_fr = "Enseigne en ligne et en magasin, avec vente directe et place de marché."
 strengths_en = ["Per a third-party survey, median discount 25 %, 92 % of sets below the official price", "Trustpilot 4.1 on 290179 reviews (22 Nov 2026)"]
 strengths_fr = ["Selon un relevé tiers, remise médiane de 25 %, 92 % des sets sous le prix officiel", "Trustpilot 4.1 sur 290179 avis (22 nov. 2026)"]
-weaknesses_en = ["Cheapest on only 10 % of sets (third-party survey)", "Reviews cite logistics, packaging and delays", "Data not re-read"]
-weaknesses_fr = ["Moins chère sur 10 % des sets seulement (relevé tiers)", "Avis citant la logistique, les emballages et les délais", "Données non relues"]
+weaknesses_en = ["Cheapest on only 10 % of sets (third-party survey)", "Reviews cite logistics, packaging and delays"]
+weaknesses_fr = ["Moins chère sur 10 % des sets seulement (relevé tiers)", "Avis citant la logistique, les emballages et les délais"]
 status = "active"
 last_activity = "2026-11-22"
 checked = "2026-11-23"
@@ -1002,19 +1047,24 @@ countries = ["FR"]
 ships_to_france = true
 summary_en = "Toy chain, online and in store, selling official LEGO."
 summary_fr = "Chaîne de jouets, en ligne et en magasin, vendant des produits de marque LEGO."
-strengths_en = ["Trustpilot 3.9 on 102746 reviews (12 Nov 2026)"]
-strengths_fr = ["Trustpilot 3.9 sur 102746 avis (12 nov. 2026)"]
+strengths_en = ["More than 240 stores in France and Switzerland (stated on the home page)", "Trustpilot 3.9 on 102746 reviews (12 Nov 2026)"]
+strengths_fr = ["Plus de 240 magasins en France et en Suisse (indiqué en page d'accueil)", "Trustpilot 3.9 sur 102746 avis (12 nov. 2026)"]
 weaknesses_en = ["No price feed at comparators; shipping and delivery times not read"]
 weaknesses_fr = ["Pas de flux de prix chez les comparateurs ; port et délais non relevés"]
 status = "active"
 last_activity = "2026-11-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
+
+[[resource.sources]]
+url = "https://www.king-jouet.com/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://brickmitri.com/comparateur-lego/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1056,8 +1106,8 @@ summary_en = "Cultural and creative-leisure chain, online and in store, with a L
 summary_fr = "Enseigne culturelle et de loisirs créatifs, en ligne et en magasin, avec rayon LEGO."
 strengths_en = ["Prices present in comparator feeds"]
 strengths_fr = ["Prix présents dans les flux de comparateurs"]
-weaknesses_en = ["Trustpilot 1.6 on 938 reviews, old reading (27 Jul 2025), 78 % one-star: lost orders, one parcel per item, stock-outs; figure possibly outdated"]
-weaknesses_fr = ["Trustpilot 1.6 sur 938 avis, relevé ancien (27 juil. 2025), 78 % d'avis à une étoile : commandes perdues, un colis par article, ruptures ; chiffre peut-être périmé"]
+weaknesses_en = ["Reviews on Trustpilot criticise lost orders, one parcel per item and stock-outs (reading of 27 Jul 2025, possibly outdated)"]
+weaknesses_fr = ["Avis Trustpilot critiquant commandes perdues, un colis par article et ruptures (relevé du 27 juil. 2025, peut-être périmé)"]
 status = "active"
 last_activity = "2025-09-06"
 checked = "2026-11-23"
@@ -1075,39 +1125,46 @@ name = "Brickitalia"
 url = "https://www.brickitalia.com/"
 group = "official-lego"
 rank = {IT = 1}
-rank_reason_en = "Only Italian shop of the group, with loose parts (about 50000) and minifigures besides about 250 sets; delivery conditions outside Italy not read."
-rank_reason_fr = "Seule boutique italienne du groupe, avec des pièces détachées (environ 50000) et des minifigurines en plus d'environ 250 sets ; conditions de livraison hors d'Italie non lues."
+rank_reason_en = "Only Italian shop of the group, with loose parts (about 50000) and minifigures besides about 250 sets; flat 13 € shipping outside Italy, France not named."
+rank_reason_fr = "Seule boutique italienne du groupe, avec des pièces détachées (environ 50000) et des minifigurines en plus d'environ 250 sets ; port forfaitaire de 13 € hors d'Italie, France non nommée."
 covers = ["official", "parts", "minifigures"]
 languages = ["it"]
 countries = ["IT"]
 summary_en = "Aimed at collectors and builders; sets, loose parts and minifigures."
 summary_fr = "Destinée aux collectionneurs et aux constructeurs ; sets, pièces détachées et minifigures."
-strengths_en = ["Loose parts and minifigures besides sets", "Black Friday promotion announced until 27 Nov 2026"]
-strengths_fr = ["Pièces détachées et minifigures en plus des sets", "Promotion Black Friday annoncée jusqu'au 27 nov. 2026"]
-weaknesses_en = ["Delivery conditions outside Italy not read"]
-weaknesses_fr = ["Conditions de livraison hors d'Italie non lues"]
+strengths_en = ["Loose parts and minifigures besides sets", "Tracked express courier in Italy 6.50 €, free from 40 €, delivery 2 to 3 working days after dispatch; flat 13 € for shipments outside Italy"]
+strengths_fr = ["Pièces détachées et minifigurines en plus des sets", "Coursier express suivi en Italie à 6.50 €, gratuit dès 40 €, livraison de 2 à 3 jours ouvrables après expédition ; 13 € forfaitaires hors d'Italie"]
+weaknesses_en = ["Shipping page names no country outside Italy: France not named", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["La page de livraison ne nomme aucun pays hors d'Italie : France non nommée", "Statut fiscal des prix non indiqué sur les pages lues"]
 size = [{n = 250, unit = "sets", approx = "about"}, {n = 50000, unit = "parts", approx = "about"}]
+ships_to_france = true
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.brickitalia.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickitalia.com/spedizioni"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 rank = {intl = 4, NL = 1, BE = 1}
 rank_reason_en = "Hard-to-find sets, sets with box damage, loose parts and minifigures, delivered by GLS in 1 working day in the Netherlands and in 1 to 2 in Belgium; delivery to France is a pilot."
 rank_reason_fr = "Sets difficiles à trouver, sets à boîte abîmée, pièces détachées et minifigurines, livrés par GLS en 1 jour ouvrable aux Pays-Bas et en 1 à 2 en Belgique ; la livraison vers la France est un essai."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "unieke-bricks"
 name = "Unieke Bricks"
 url = "https://uniekebricks.nl/"
+feed = "https://uniekebricks.nl/feed/"
 group = "official-lego"
 covers = ["official", "parts", "minifigures"]
 languages = ["nl"]
@@ -1115,16 +1172,16 @@ countries = ["NL", "BE"]
 ships_to_france = true
 summary_en = "Hard-to-find sets, a category of sets with box damage, loose parts and minifigures; free gift wrapping, showroom by appointment only, same-day dispatch when ordered before 14:00 on working days."
 summary_fr = "Sets difficiles à trouver, catégorie de sets à boîte abîmée, pièces détachées et minifigurines ; emballage cadeau gratuit, showroom sur rendez-vous, expédition le jour même avant 14 h les jours ouvrables."
-strengths_en = ["Shipping 5.95 € in the Netherlands and 8.95 € to Belgium, free from 150 €; delivery by GLS in 1 working day in the Netherlands and 1 to 2 in Belgium", "Delivery to Germany, France, Italy and Luxembourg tested in a pilot since 19 Jun 2026, rates shown in the cart", "Prices shown including taxes; free gift wrapping"]
-strengths_fr = ["Port de 5.95 € aux Pays-Bas et de 8.95 € vers la Belgique, gratuit dès 150 € ; livraison par GLS en 1 jour ouvrable aux Pays-Bas et en 1 à 2 jours en Belgique", "Livraison vers l'Allemagne, la France, l'Italie et le Luxembourg à l'essai depuis le 19 juin 2026, tarifs affichés dans le panier", "Prix affichés taxes comprises ; emballage cadeau gratuit"]
+strengths_en = ["Shipping 5.95 € in the Netherlands and 8.95 € to Belgium, taxes included, free from 150 €; delivery by GLS in 1 working day in the Netherlands and 1 to 2 in Belgium", "Delivery to Germany, France, Italy and Luxembourg tested in a pilot since 19 Jun 2026, rates shown in the cart", "Prices shown including taxes; free gift wrapping"]
+strengths_fr = ["Port de 5.95 € aux Pays-Bas et de 8.95 € vers la Belgique, taxes comprises, gratuit dès 150 € ; livraison par GLS en 1 jour ouvrable aux Pays-Bas et en 1 à 2 jours en Belgique", "Livraison vers l'Allemagne, la France, l'Italie et le Luxembourg à l'essai depuis le 19 juin 2026, tarifs affichés dans le panier", "Prix affichés taxes comprises ; emballage cadeau gratuit"]
 weaknesses_en = ["Delivery to France is a pilot: rates only visible in the cart", "Showroom closed at the reading, open by appointment only"]
 weaknesses_fr = ["Livraison vers la France à l'essai : tarifs visibles seulement dans le panier", "Showroom fermé à la lecture, accessible uniquement sur rendez-vous"]
-last_activity = "2026-11-24"
+last_activity = "2026-12-05"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://uniekebricks.nl/verzendkosten/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1137,7 +1194,7 @@ rank = {PL = 1}
 rank_reason_en = "Own store in Łódź with free pick-up and same-day delivery there, delivery by InPost and DPD and a 30-day right of return; delivery limited to Poland."
 rank_reason_fr = "Magasin propre à Łódź avec retrait gratuit et livraison le jour même sur place, livraison par InPost et DPD et droit de retour de 30 jours ; livraison limitée à la Pologne."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "planeta-klockow"
 name = "Planeta Klocków"
@@ -1149,29 +1206,29 @@ countries = ["PL"]
 ships_to_france = false
 summary_en = "Own store with same-day delivery in Łódź for orders paid between 9:00 and 14:00; orders placed before 14:00 ship the same day elsewhere in the country."
 summary_fr = "Magasin propre et livraison le jour même à Łódź pour les commandes payées entre 9 h et 14 h ; commandes passées avant 14 h expédiées le jour même ailleurs dans le pays."
-strengths_en = ["Store at ul. Wygodna 23 in Łódź, open Monday to Friday 8:00 to 15:00, free pick-up", "Delivery by InPost parcel locker from 9.99 zł, by InPost courier 14.99 zł, by DPD courier 15.99 zł (prepayment)", "30-day right of return stated; LEGO catalogue of July to Dec 2026 offered"]
-strengths_fr = ["Magasin au ul. Wygodna 23 à Łódź, ouvert du lundi au vendredi de 8 h à 15 h, retrait gratuit", "Livraison en consigne InPost dès 9.99 zł, par coursier InPost 14.99 zł, par coursier DPD 15.99 zł (paiement d'avance)", "Droit de retour de 30 jours annoncé ; catalogue de juillet à déc. 2026 proposé"]
+strengths_en = ["Store at ul. Wygodna 23 in Łódź, open Monday to Friday 8:00 to 15:00, free pick-up", "Prices in złoty include taxes; delivery by InPost parcel locker from 9.99 zł, by InPost courier 14.99 zł, by DPD courier 15.99 zł (prepayment)", "30-day right of return stated"]
+strengths_fr = ["Magasin au ul. Wygodna 23 à Łódź, ouvert du lundi au vendredi de 8 h à 15 h, retrait gratuit", "Prix en złoty taxes comprises ; livraison en consigne InPost dès 9.99 zł, par coursier InPost 14.99 zł, par coursier DPD 15.99 zł (paiement d'avance)", "Droit de retour de 30 jours annoncé"]
 weaknesses_en = ["Delivery limited to Poland", "Same-day delivery only for postcodes 90 to 94 in Łódź, at 27.99 zł"]
 weaknesses_fr = ["Livraison limitée à la Pologne", "Livraison le jour même réservée aux codes postaux 90 à 94 de Łódź, à 27.99 zł"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://planetaklockow.pl/koszty-dostawy"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://planetaklockow.pl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 rank = {PL = 2}
-rank_reason_en = "Store in Kraków with free pick-up, 1419 products listed by release year and published rates for DPD courier and pick-up point; delivery outside Poland not stated."
-rank_reason_fr = "Magasin à Cracovie avec retrait gratuit, 1419 produits listés par année de sortie et tarifs publiés pour le coursier DPD et le point relais ; livraison hors de Pologne non indiquée."
+rank_reason_en = "Store in Kraków with free pick-up, products listed by release year and published rates for DPD courier and pick-up point; delivery outside Poland not stated."
+rank_reason_fr = "Magasin à Cracovie avec retrait gratuit, produits listés par année de sortie et tarifs publiés pour le coursier DPD et le point relais ; livraison hors de Pologne non indiquée."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "klockowo"
 name = "Klockowo.pl"
@@ -1180,18 +1237,18 @@ group = "official-lego"
 covers = ["official"]
 languages = ["pl"]
 countries = ["PL"]
-summary_en = "Store in Kraków with free pick-up; products browsable by release year (1419 listed, 321 of 2026 and 320 of 2025), plus 299 Playmobil items."
-summary_fr = "Magasin à Kraków avec retrait gratuit ; produits classés par année de sortie (1419 listés, dont 321 de 2026 et 320 de 2025), plus 299 articles Playmobil."
+summary_en = "Store in Kraków with free pick-up; products browsable by release year, plus Playmobil items."
+summary_fr = "Magasin à Kraków avec retrait gratuit ; produits classés par année de sortie, plus des articles Playmobil."
 strengths_en = ["Store at ul. Borkowska 3, open Tuesday to Friday 10:00 to 18:00 and Saturday 10:00 to 14:00", "DPD courier 13 zł (prepayment), DPD pick-up point 12 zł; parcel locker pick-up free from 150 zł"]
 strengths_fr = ["Magasin au ul. Borkowska 3, ouvert du mardi au vendredi de 10 h à 18 h et le samedi de 10 h à 14 h", "Coursier DPD 13 zł (paiement d'avance), point relais DPD 12 zł ; retrait en consigne gratuit dès 150 zł"]
-weaknesses_en = ["Delivery outside Poland not stated on the shipping page", "Shipping rates published in złoty only"]
-weaknesses_fr = ["Livraison hors de Pologne non indiquée sur la page des frais de port", "Frais de port publiés en złoty seulement"]
-last_activity = "2026-11-25"
+weaknesses_en = ["Delivery outside Poland not stated on the shipping page", "Shipping rates published in złoty only; tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Livraison hors de Pologne non indiquée sur la page des frais de port", "Frais de port publiés en złoty seulement ; statut fiscal des prix non indiqué sur les pages lues"]
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://klockowo.pl/koszty-dostawy,p5.html"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1201,10 +1258,10 @@ kind = "official"
 
 [[resource]]
 rank = {DE = 4}
-rank_reason_en = "961 products listed, PlayPoints loyalty scheme, Click and Collect and personal delivery in Berlin; delivery within Germany only."
-rank_reason_fr = "961 produits listés, programme de fidélité PlayPoints, Click and Collect et livraison en personne à Berlin ; livraison en Allemagne seulement."
+rank_reason_en = "PlayPoints loyalty scheme, Click and Collect and personal delivery in Berlin; delivery within Germany only."
+rank_reason_fr = "Programme de fidélité PlayPoints, Click and Collect et livraison en personne à Berlin ; livraison en Allemagne seulement."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "playzeug"
 name = "Playzeug"
@@ -1214,19 +1271,19 @@ covers = ["official"]
 languages = ["de"]
 countries = ["DE"]
 ships_to_france = false
-summary_en = "PlayPoints loyalty scheme, Click and Collect and personal delivery in Berlin and its surroundings; 961 products listed; founded in Nov 2022 by one person."
-summary_fr = "Programme de fidélité PlayPoints, Click and Collect et livraison personnelle à Berlin et alentours ; 961 produits listés ; fondée en nov. 2022 par une seule personne."
+summary_en = "PlayPoints loyalty scheme, Click and Collect and personal delivery in Berlin and its surroundings; founded in Nov 2022 by one person."
+summary_fr = "Programme de fidélité PlayPoints, Click and Collect et livraison personnelle à Berlin et alentours ; fondée en nov. 2022 par une seule personne."
 strengths_en = ["GLS standard shipping free from 300 € within Germany; small parcels from 3.49 €; express in 1 working day", "Delivery time shown on each product page"]
 strengths_fr = ["Livraison standard GLS gratuite dès 300 € en Allemagne ; petits colis dès 3.49 € ; express en 1 jour ouvrable", "Délai de livraison affiché sur chaque fiche produit"]
-weaknesses_en = ["Delivery within Germany only", "Personal delivery costs from 0 € to 79.90 € depending on the postcode"]
-weaknesses_fr = ["Livraison en Allemagne uniquement", "La livraison personnelle coûte de 0 € à 79.90 € selon le code postal"]
-size = [{n = 961, unit = "products"}]
-last_activity = "2026-11-25"
+weaknesses_en = ["Delivery within Germany only; personal delivery costs from 0 € to 79.90 € depending on the postcode", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Livraison en Allemagne uniquement ; la livraison personnelle coûte de 0 € à 79.90 € selon le code postal", "Statut fiscal des prix non indiqué sur les pages lues"]
+size = [{n = 1082, unit = "products"}]
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.playzeug.de/pages/versand"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1239,7 +1296,7 @@ rank = {DE = 5}
 rank_reason_en = "Non-profit inclusion enterprise with Click and Collect and delivery by DHL or DPD in 2 to 3 working days; delivery within Germany only."
 rank_reason_fr = "Entreprise d'inclusion à but non lucratif avec Click and Collect et livraison par DHL ou DPD en 2 à 3 jours ouvrables ; livraison en Allemagne seulement."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "steinehelden"
 name = "Steinehelden"
@@ -1251,16 +1308,16 @@ countries = ["DE"]
 ships_to_france = false
 summary_en = "Run as a non-profit inclusion enterprise employing people with and without disabilities; Click and Collect and store delivery; also sells Pokémon cards and books."
 summary_fr = "Exploité comme entreprise d'inclusion à but non lucratif employant des personnes avec et sans handicap ; Click and Collect et livraison en magasin ; vend aussi des cartes Pokémon et des livres."
-strengths_en = ["Delivery by DHL or DPD in 2 to 3 working days; priority handling by DHL for 1.50 € more", "Purchase on invoice possible for businesses on request"]
-strengths_fr = ["Livraison par DHL ou DPD en 2 à 3 jours ouvrables ; traitement prioritaire par DHL pour 1.50 € de plus", "Achat sur facture possible pour les entreprises sur demande"]
+strengths_en = ["Prices include taxes, shipping added; delivery by DHL or DPD in 2 to 3 working days; priority handling by DHL for 1.50 € more", "Purchase on invoice possible for businesses on request"]
+strengths_fr = ["Prix taxes comprises, port ajouté ; livraison par DHL ou DPD en 2 à 3 jours ouvrables ; traitement prioritaire par DHL pour 1.50 € de plus", "Achat sur facture possible pour les entreprises sur demande"]
 weaknesses_en = ["Delivery within Germany only: no delivery to other countries"]
 weaknesses_fr = ["Livraison en Allemagne uniquement : aucune livraison vers d'autres pays"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://steinehelden.de/Informationen/Versand/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1273,7 +1330,7 @@ rank = {intl = 3, GB = 1}
 rank_reason_en = "More than 4500 brand new sealed retired sets online, trade-in of boxed sets for credit and two stores (Aylesbury and Glasgow); international delivery only on a custom quote."
 rank_reason_fr = "Plus de 4500 sets retirés neufs et scellés en ligne, reprise de sets en boîte contre crédit et deux magasins (Aylesbury et Glasgow) ; livraison internationale seulement sur devis."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "retiredsets"
 name = "Retiredsets.co.uk"
@@ -1286,15 +1343,15 @@ summary_en = "Brand new sealed retired sets (over 4500 online), trade-in of boxe
 summary_fr = "Sets retirés neufs et scellés (plus de 4500 en ligne), reprise de sets en boîte contre un crédit, Click and Collect et club de collectionneurs ; magasins à Aylesbury et à Glasgow."
 strengths_en = ["Free tracked shipping on orders over £75", "Opening hours shown for the Glasgow store: Monday to Friday 10:00 to 17:00, Saturday 9:00 to 17:00, Sunday 10:00 to 16:00"]
 strengths_fr = ["Livraison suivie gratuite dès £75", "Horaires indiqués pour le magasin de Glasgow : du lundi au vendredi de 10 h à 17 h, samedi de 9 h à 17 h, dimanche de 10 h à 16 h"]
-weaknesses_en = ["International delivery on a custom quote after an order with store pickup: no published rate"]
-weaknesses_fr = ["Livraison internationale sur devis après une commande en retrait magasin : aucun tarif publié"]
+weaknesses_en = ["International delivery on a custom quote after an order with store pickup: no published rate", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Livraison internationale sur devis après une commande en retrait magasin : aucun tarif publié", "Statut fiscal des prix non indiqué sur les pages lues"]
 size = [{n = 4500, unit = "sets", approx = "more-than"}]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://retiredsets.co.uk/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1307,7 +1364,7 @@ rank = {ZA = 1}
 rank_reason_en = "Run by the Great Yellow Brick Company, licensed operator since 2017, with stores in Johannesburg, Pretoria, Cape Town and Durban and free delivery on all online orders; only shop of the group in South Africa."
 rank_reason_fr = "Tenue par la Great Yellow Brick Company, opérateur sous licence depuis 2017, avec des magasins à Johannesburg, Pretoria, Le Cap et Durban et la livraison gratuite sur toutes les commandes en ligne ; seule boutique du groupe en Afrique du Sud."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "lego-certified-store-za"
 name = "LEGO Certified Store South Africa"
@@ -1320,16 +1377,16 @@ countries = ["ZA"]
 ships_to_france = false
 summary_en = "Run by the Great Yellow Brick Company, licensed operator since 2017, with free delivery on every online order and Click and Collect; stores in Johannesburg, Pretoria, Cape Town and Durban."
 summary_fr = "Exploitée par la Great Yellow Brick Company, opérateur sous licence depuis 2017, avec livraison gratuite sur toute commande en ligne et Click and Collect ; magasins à Johannesburg, Pretoria, Le Cap et Durban."
-strengths_en = ["Free delivery on all online orders, no minimum; 2 to 5 business days", "Brick Rewards points; 30 % off selected sets from 1 to 29 Nov 2026"]
-strengths_fr = ["Livraison gratuite sur toutes les commandes en ligne, sans minimum ; 2 à 5 jours ouvrables", "Points Brick Rewards ; 30 % de remise sur une sélection de sets du 1er au 29 nov. 2026"]
+strengths_en = ["Free delivery on all online orders, no minimum; 2 to 5 business days", "Brick Rewards points"]
+strengths_fr = ["Livraison gratuite sur toutes les commandes en ligne, sans minimum ; 2 à 5 jours ouvrables", "Points Brick Rewards"]
 weaknesses_en = ["Delivery only within South Africa", "Some items available in store only"]
 weaknesses_fr = ["Livraison uniquement en Afrique du Sud", "Certains articles disponibles en magasin seulement"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://lego-gybc.co.za/pages/shipping-handling"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1342,7 +1399,7 @@ rank = {GB = 2}
 rank_reason_en = "Sets from Lumibricks, CaDA, Pantasy and Sluban with free standard shipping from £30; abroad an estimated £14.99 to £23.99, France in the country list."
 rank_reason_fr = "Sets de Lumibricks, CaDA, Pantasy et Sluban avec port standard gratuit dès £30 ; à l'étranger de £14.99 à £23.99 estimés, France dans la liste des pays."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "bricknique"
 name = "Bricknique"
@@ -1356,20 +1413,20 @@ summary_en = "Price promise, free standard shipping from £30 and a sales line s
 summary_fr = "Promesse de prix, livraison standard gratuite dès £30 et ligne de vente tenue de 12 h à 17 h en semaine ; sets de Lumibricks, CaDA, Pantasy et Sluban."
 strengths_en = ["Express tracked shipping £5.99 within the United Kingdom", "Delivery abroad at an estimated £14.99 to £23.99; France in the country list", "Customer reviews dated up to 18 Nov 2026"]
 strengths_fr = ["Livraison express suivie £5.99 au Royaume-Uni", "Livraison à l'étranger à un tarif estimé de £14.99 à £23.99 ; France dans la liste des pays", "Avis clients datés jusqu'au 18 nov. 2026"]
-weaknesses_en = ["International shipping is an estimate: the exact charge is emailed when it is higher"]
-weaknesses_fr = ["Port international estimé : le montant exact est envoyé par courriel s'il est plus élevé"]
+weaknesses_en = ["International shipping is an estimate: the exact charge is emailed when it is higher", "Prices shown exclude taxes (stated by the shop)"]
+weaknesses_fr = ["Port international estimé : le montant exact est envoyé par courriel s'il est plus élevé", "Prix affichés hors taxes (selon la boutique)"]
 brands = ["lumibricks", "cada", "pantasy", "sluban"]
-last_activity = "2026-11-18"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://bricknique.com/policies/shipping-policy"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://bricknique.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1377,7 +1434,7 @@ rank = {GB = 1}
 rank_reason_en = "Retail outlet in Driffield with stock held in the country, a spare and missing parts service and 13339 models and accessories sold since Mar 2022; European orders ship by DPD with duties paid, France included."
 rank_reason_fr = "Point de vente à Driffield avec stock détenu dans le pays, service de pièces de rechange et manquantes et 13339 modèles et accessoires vendus depuis mars 2022 ; commandes européennes expédiées par DPD, droits payés, France comprise."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "building-block-world"
 name = "Building Block World"
@@ -1389,64 +1446,65 @@ countries = ["GB"]
 ships_to_france = true
 summary_en = "Retail outlet in Driffield open Thursday to Monday, stock held in the country with next-day delivery, and a spare and missing parts service; 13339 models and accessories sold since Mar 2022."
 summary_fr = "Point de vente à Driffield ouvert du jeudi au lundi, stock dans le pays livré le lendemain, service de pièces de rechange et manquantes ; 13339 modèles et accessoires vendus depuis mars 2022."
-strengths_en = ["Ships from Driffield, East Yorkshire, without dropshipping (stated)", "European orders ship by DPD with duties paid; France in the country list", "Delivery by Evri in 4 to 5 days or by DHL in 2 days"]
-strengths_fr = ["Expédition depuis Driffield, East Yorkshire, sans livraison directe par un tiers (déclaré)", "Commandes européennes expédiées par DPD, droits de douane payés ; France dans la liste des pays", "Livraison par Evri en 4 à 5 jours ou par DHL en 2 jours"]
+strengths_en = ["Ships from Driffield, East Yorkshire, without dropshipping (stated)", "European orders ship by DPD with duties paid; France in the country list", "Delivery by Evri in 4 to 5 days or by DHL in 2 days; prices include tax (cart notice)"]
+strengths_fr = ["Expédition depuis Driffield, East Yorkshire, sans livraison directe par un tiers (déclaré)", "Commandes européennes expédiées par DPD, droits de douane payés ; France dans la liste des pays", "Livraison par Evri en 4 à 5 jours ou par DHL en 2 jours ; prix taxes comprises (avis du panier)"]
 weaknesses_en = ["European countries are added gradually; others on request"]
 weaknesses_fr = ["Pays européens ajoutés progressivement ; les autres sur demande"]
 brands = ["mould-king", "cada"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://bbworld.co.uk/pages/faq"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://bbworld.co.uk/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 rank = {IT = 1}
-rank_reason_en = "Only Italian shop of the group: store in Santarcangelo di Romagna with in-store pick-up and a blog, selling CaDA, Mould King, Reobrix, Sembo Block, Rastar and Wange; delivery outside Italy on request."
-rank_reason_fr = "Seule boutique italienne du groupe : magasin à Santarcangelo di Romagna avec retrait en magasin et un blog, vendant CaDA, Mould King, Reobrix, Sembo Block, Rastar et Wange ; livraison hors d'Italie sur demande."
+rank_reason_en = "Only Italian shop of the group: store in Santarcangelo di Romagna with in-store pick-up and a blog, selling CaDA, Mould King, Reobrix, Sembo Block, Rastar and Wange; shipping page covers Italy only."
+rank_reason_fr = "Seule boutique italienne du groupe : magasin à Santarcangelo di Romagna avec retrait en magasin et un blog, vendant CaDA, Mould King, Reobrix, Sembo Block, Rastar et Wange ; page de livraison limitée à l'Italie."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "mattoncini-compatibili"
 name = "Mattoncini Compatibili"
 url = "https://www.mattoncinicompatibili.it/"
+feed = "https://www.mattoncinicompatibili.it/feed/"
 group = "alternative-brands"
 covers = ["alternative"]
 languages = ["it"]
 countries = ["IT"]
 summary_en = "Store in Santarcangelo di Romagna with in-store pick-up, gifts with a personal dedication and a blog; CaDA, Mould King, Reobrix, Sembo Block, Rastar and Wange; part of the Sherwood Store network."
 summary_fr = "Magasin à Santarcangelo di Romagna avec retrait sur place, cadeaux avec dédicace personnelle et blog ; CaDA, Mould King, Reobrix, Sembo Block, Rastar et Wange ; membre du réseau Sherwood Store."
-strengths_en = ["Free shipping for all of Nov 2026, otherwise by BRT from 5.90 €", "Store open Monday to Saturday 9:00 to 12:30 and 16:00 to 19:00"]
-strengths_fr = ["Livraison gratuite pendant tout nov. 2026, sinon par BRT dès 5.90 €", "Magasin ouvert du lundi au samedi de 9 h à 12 h 30 et de 16 h à 19 h"]
-weaknesses_en = ["Delivery outside Italy quoted on request, customs charges possible", "Latest blog article dated 19 May 2025"]
-weaknesses_fr = ["Livraison hors d'Italie sur devis, droits de douane possibles", "Dernier article du blog daté du 19 mai 2025"]
+strengths_en = ["Shipping by BRT from 5.90 €, taxes included, delivery in 24 to 48 working hours", "Store open Monday to Saturday 9:00 to 12:30 and 16:00 to 19:00"]
+strengths_fr = ["Livraison par BRT dès 5.90 €, taxes comprises, en 24 à 48 heures ouvrables", "Magasin ouvert du lundi au samedi de 9 h à 12 h 30 et de 16 h à 19 h"]
+weaknesses_en = ["Shipping page covers Italy only: delivery outside Italy not stated", "Latest blog article dated 19 May 2025"]
+weaknesses_fr = ["La page de livraison ne couvre que l'Italie : livraison hors d'Italie non indiquée", "Dernier article du blog daté du 19 mai 2025"]
 brands = ["cada", "jiestar", "mould-king", "rastar", "reobrix", "sembo-block", "wange"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.mattoncinicompatibili.it/spedizioni-pacchi-mattoncini-compatibili/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.mattoncinicompatibili.it/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 rank = {intl = 4, ES = 1}
-rank_reason_en = "Ships in original boxes with brand guides and a builder quiz, 309 customer reviews (latest 18 Nov 2026) and free shipping from 120 € to the European Union, France included."
-rank_reason_fr = "Expédie en boîtes d'origine, avec des guides de marques et un quiz du constructeur, 309 avis clients (dernier du 18 nov. 2026) et la livraison gratuite dès 120 € dans l'Union européenne, France comprise."
+rank_reason_en = "Ships in original boxes with brand guides and a builder quiz, free shipping from 120 € to the European Union, France included, delivered in 5 to 7 working days from a Madrid warehouse."
+rank_reason_fr = "Expédie en boîtes d'origine, avec des guides de marques et un quiz du constructeur, livraison gratuite dès 120 € dans l'Union européenne, France comprise, en 5 à 7 jours ouvrables depuis un entrepôt de Madrid."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "latericius"
 name = "Latericius"
@@ -1458,22 +1516,27 @@ countries = ["ES"]
 ships_to_france = true
 summary_en = "Ships in original boxes, with brand guides, a builder quiz and TOP 10 packs; its founder presents it as the country's only shop specialised in quality compatible bricks."
 summary_fr = "Expédie dans les boîtes d'origine, avec guides des marques, test du constructeur et packs TOP 10 ; son fondateur la présente comme la seule boutique du pays spécialisée dans les briques compatibles de qualité."
-strengths_en = ["Free shipping from 65 € in mainland Spain and from 120 € in the European Union, France included", "309 customer reviews, latest dated 18 Nov 2026", "Returns extended until 31 Jan for Christmas"]
-strengths_fr = ["Livraison gratuite dès 65 € en Espagne continentale et dès 120 € dans l'Union européenne, France comprise", "309 avis clients, le dernier daté du 18 nov. 2026", "Retours prolongés jusqu'au 31 janv. pour Noël"]
-weaknesses_en = ["Free shipping threshold to the European Union (120 €) higher than in mainland Spain (65 €)"]
-weaknesses_fr = ["Seuil de livraison gratuite vers l'Union européenne (120 €) plus élevé qu'en Espagne continentale (65 €)"]
-brands = ["pantasy", "cada", "mould-king", "cobi", "lumibricks", "sluban"]
-last_activity = "2026-11-18"
-confidence = "medium"
+strengths_en = ["Free shipping from 65 € in mainland Spain and from 120 € in the European Union, France included; European Union delivery 5 to 7 working days (standard 9.95 € below the threshold)", "Customer reviews shown on the shop's own site, latest dated 27 Nov 2026"]
+strengths_fr = ["Livraison gratuite dès 65 € en Espagne continentale et dès 120 € dans l'Union européenne, France comprise ; livraison dans l'Union européenne de 5 à 7 jours ouvrables (standard à 9.95 € sous le seuil)", "Avis clients affichés sur le site de la boutique, le dernier daté du 27 nov. 2026"]
+weaknesses_en = ["Free shipping threshold to the European Union (120 €) higher than in mainland Spain (65 €)", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Seuil de livraison gratuite vers l'Union européenne (120 €) plus élevé qu'en Espagne continentale (65 €)", "Statut fiscal des prix non indiqué sur les pages lues"]
+brands = ["pantasy", "cada", "mould-king", "cobi", "lumibricks", "sluban", "mork"]
+last_activity = "2026-11-27"
+confidence = "high"
 
 [[resource.sources]]
-url = "https://latericius.com/"
-date = "2026-11-25"
+url = "https://latericius.com/policies/shipping-policy"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://latericius.com/pages/about-us"
-date = "2026-11-25"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://latericius.com/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1481,11 +1544,12 @@ rank = {ES = 2}
 rank_reason_en = "Sells LEGO and compatible bricks together, takes custom-design orders and publishes buying guides; free shipping from 99 € to France and seven other European countries."
 rank_reason_fr = "Vend ensemble des sets de marque LEGO et des briques compatibles, prend des commandes de créations sur mesure et publie des guides d'achat ; livraison gratuite dès 99 € vers la France et sept autres pays européens."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "todobloque"
 name = "TodoBloque"
 url = "https://todobloque.es/"
+feed = "https://todobloque.es/feed/"
 group = "alternative-brands"
 covers = ["alternative", "official"]
 languages = ["es"]
@@ -1493,30 +1557,30 @@ countries = ["ES"]
 ships_to_france = true
 summary_en = "Sells LEGO and compatible bricks together, takes custom-design orders and publishes buying guides on its blog; free shipping to France and seven other European countries from 99 €."
 summary_fr = "LEGO et briques compatibles vendus ensemble, commandes de créations sur mesure, guides d'achat sur le blog ; livraison gratuite vers la France et sept autres pays européens dès 99 €."
-strengths_en = ["Free shipping from 50 € in mainland Spain, from 99 € to the Balearic Islands and to Portugal, France, Germany, Italy, the Netherlands, Belgium, Luxembourg and Austria", "Delivery by TIPSA from stock in Spain"]
-strengths_fr = ["Livraison gratuite dès 50 € en Espagne continentale, dès 99 € vers les îles Baléares, le Portugal, la France, l'Allemagne, l'Italie, les Pays-Bas, la Belgique, le Luxembourg et l'Autriche", "Livraison par TIPSA depuis le stock en Espagne"]
+strengths_en = ["Prices include taxes (stated on product listings); free shipping from 50 € in mainland Spain, from 99 € to the Balearic Islands and to Portugal, France, Germany, Italy, the Netherlands, Belgium, Luxembourg and Austria", "Delivery by TIPSA from stock in Spain"]
+strengths_fr = ["Prix taxes comprises (indiqué sur les fiches) ; livraison gratuite dès 50 € en Espagne continentale, dès 99 € vers les îles Baléares, le Portugal, la France, l'Allemagne, l'Italie, les Pays-Bas, la Belgique, le Luxembourg et l'Autriche", "Livraison par TIPSA depuis le stock en Espagne"]
 weaknesses_en = ["Special rates for the Canary Islands, other European countries and the United States, not published on the page read"]
 weaknesses_fr = ["Tarifs spéciaux pour les îles Canaries, les autres pays européens et les États-Unis, non publiés sur la page lue"]
-brands = ["cada", "pantasy", "xingbao"]
-last_activity = "2026-11-25"
+brands = ["cada", "pantasy", "xingbao", "mould-king", "lumibricks", "reobrix"]
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://todobloque.es/nuestro-envio/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://todobloque.es/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 rank = {CH = 1}
-rank_reason_en = "Only Swiss shop of the group: stock held in Zürich, delivery in 2 to 3 working days with free shipping, but only 10 products listed on 25 Nov 2026."
-rank_reason_fr = "Seule boutique suisse du groupe : stock détenu à Zurich, livraison en 2 à 3 jours ouvrables avec port gratuit, mais 10 produits seulement listés le 25 nov. 2026."
+rank_reason_en = "Only Swiss shop of the group: stock held in Switzerland, delivery in 2 to 3 working days, but only 10 products listed on 5 Dec 2026."
+rank_reason_fr = "Seule boutique suisse du groupe : stock détenu en Suisse, livraison en 2 à 3 jours ouvrables, mais 10 produits seulement listés le 5 déc. 2026."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "swissbrixx"
 name = "Swissbrixx"
@@ -1526,25 +1590,25 @@ covers = ["alternative"]
 languages = ["de"]
 countries = ["CH"]
 ships_to_france = false
-summary_en = "Stock held in Zürich, delivered in 2 to 3 working days with free shipping; Reobrix, CaDA, Mould King and COBI, more brands announced."
-summary_fr = "Stock détenu à Zürich, livré en 2 à 3 jours ouvrables avec livraison gratuite ; Reobrix, CaDA, Mould King et COBI, d'autres marques annoncées."
-strengths_en = ["All orders shipped from the Swiss stock, no dropshipping (stated)", "Product list refreshed on 25 Nov 2026"]
-strengths_fr = ["Toutes les commandes expédiées depuis le stock suisse, sans livraison directe par un tiers (déclaré)", "Liste de produits mise à jour le 25 nov. 2026"]
+summary_en = "Stock held in Switzerland, delivered in 2 to 3 working days; Reobrix, CaDA, Mould King and COBI, more brands announced."
+summary_fr = "Stock détenu en Suisse, livré en 2 à 3 jours ouvrables ; Reobrix, CaDA, Mould King et COBI, d'autres marques annoncées."
+strengths_en = ["All orders shipped from the Swiss stock, no dropshipping (stated)", "Prices include taxes; shipping cost calculated at checkout"]
+strengths_fr = ["Toutes les commandes expédiées depuis le stock suisse, sans livraison directe par un tiers (déclaré)", "Prix taxes comprises ; port calculé à la caisse"]
 weaknesses_en = ["Only 10 products listed at the reading", "Newly launched shop; delivery within Switzerland only"]
 weaknesses_fr = ["10 produits seulement listés à la lecture", "Boutique récemment lancée ; livraison en Suisse uniquement"]
 size = [{n = 10, unit = "products"}]
 brands = ["reobrix", "cada", "mould-king", "cobi"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://swissbrixx.ch/policies/shipping-policy"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://swissbrixx.ch/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1552,7 +1616,7 @@ rank = {NL = 2, BE = 4}
 rank_reason_en = "Run by a couple from Brunssum since 2014, starting with a BrickLink store for loose parts, with customer reviews dated up to 8 Nov 2026; shipping 5.99 € in the Netherlands and 8.99 € to Belgium."
 rank_reason_fr = "Tenue par un couple de Brunssum depuis 2014, à partir d'une boutique BrickLink de pièces détachées, avec des avis clients datés jusqu'au 8 nov. 2026 ; port de 5.99 € aux Pays-Bas et de 8.99 € vers la Belgique."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "snoopys-brick-shop"
 name = "Snoopy's Brick Shop"
@@ -1563,8 +1627,8 @@ languages = ["nl"]
 countries = ["NL", "BE", "DE"]
 summary_en = "Run by a couple from Brunssum since 2014, starting with a BrickLink store for loose parts; stocks COBI, CaDA, FunWhole, Reobrix, Mould King and Brixies Plus."
 summary_fr = "Tenue par un couple de Brunssum depuis 2014, à partir d'une boutique BrickLink de pièces détachées ; propose COBI, CaDA, FunWhole, Reobrix, Mould King et Brixies Plus."
-strengths_en = ["Shipping 5.99 € in the Netherlands, free from 75 €; 8.99 € to Belgium and Germany, free from 150 €", "Customer reviews dated up to 8 Nov 2026", "Loose parts also sold through its BrickLink and Brick Owl stores"]
-strengths_fr = ["Port de 5.99 € aux Pays-Bas, gratuit dès 75 € ; 8.99 € vers la Belgique et l'Allemagne, gratuit dès 150 €", "Avis clients datés jusqu'au 8 nov. 2026", "Pièces détachées vendues aussi par ses boutiques BrickLink et Brick Owl"]
+strengths_en = ["Shipping 5.99 € in the Netherlands, free from 75 €; 8.99 € to Belgium and Germany, free from 150 €; shipping costs include taxes (stated)", "Customer reviews dated up to 8 Nov 2026", "Loose parts also sold through its BrickLink and Brick Owl stores"]
+strengths_fr = ["Port de 5.99 € aux Pays-Bas, gratuit dès 75 € ; 8.99 € vers la Belgique et l'Allemagne, gratuit dès 150 € ; frais de port taxes comprises (indiqué)", "Avis clients datés jusqu'au 8 nov. 2026", "Pièces détachées vendues aussi par ses boutiques BrickLink et Brick Owl"]
 weaknesses_en = ["Other countries of the European Union only on request: France not listed"]
 weaknesses_fr = ["Autres pays de l'Union européenne sur demande seulement : France non listée"]
 brands = ["cobi", "cada", "lumibricks", "reobrix", "mould-king", "brixies"]
@@ -1573,7 +1637,7 @@ confidence = "high"
 
 [[resource.sources]]
 url = "https://www.snoopysbrickshop.nl/courses/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1586,7 +1650,7 @@ rank = {NL = 3}
 rank_reason_en = "Lit sets from Lumibricks and FunWhole besides Pantasy and CaDA, shipping 6.95 € in the Netherlands and free from 100 €; does not serve France."
 rank_reason_fr = "Sets lumineux de Lumibricks et FunWhole, ainsi que Pantasy et CaDA, port de 6.95 € aux Pays-Bas et gratuit dès 100 € ; ne dessert pas la France."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "dutchfunbricks"
 name = "DutchFunBricks"
@@ -1596,19 +1660,19 @@ covers = ["alternative", "official"]
 languages = ["nl"]
 countries = ["NL", "BE", "DE"]
 ships_to_france = false
-summary_en = "Lit building sets from Lumibricks and FunWhole, with Pantasy and CaDA besides; Black Friday warehouse clearance running at the reading; ships by DHL from the Netherlands."
-summary_fr = "Sets de construction éclairés de Lumibricks et FunWhole, avec Pantasy et CaDA en plus ; déstockage Black Friday en cours à la lecture ; expédition par DHL depuis les Pays-Bas."
-strengths_en = ["Shipping 6.95 € in the Netherlands, free from 100 €", "Delivery to Belgium 18 € and to Germany 21.50 €"]
-strengths_fr = ["Port de 6.95 € aux Pays-Bas, gratuit dès 100 €", "Livraison vers la Belgique 18 € et vers l'Allemagne 21.50 €"]
+summary_en = "Lit building sets from Lumibricks and FunWhole, with Pantasy and CaDA besides; ships by DHL from the Netherlands."
+summary_fr = "Sets de construction éclairés de Lumibricks et FunWhole, avec Pantasy et CaDA en plus ; expédition par DHL depuis les Pays-Bas."
+strengths_en = ["Prices include taxes; shipping 6.95 € in the Netherlands, free from 100 €", "Delivery to Belgium 18 € and to Germany 21.50 €"]
+strengths_fr = ["Prix taxes comprises ; port de 6.95 € aux Pays-Bas, gratuit dès 100 €", "Livraison vers la Belgique 18 € et vers l'Allemagne 21.50 €"]
 weaknesses_en = ["No free shipping to Belgium and Germany; France not served"]
 weaknesses_fr = ["Pas de livraison gratuite vers la Belgique et l'Allemagne ; France non desservie"]
 brands = ["lumibricks", "pantasy", "cada"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.dutchfunbricks.nl/verzending/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1616,12 +1680,17 @@ url = "https://www.dutchfunbricks.nl/over-ons/"
 date = "2026-11-25"
 kind = "read"
 
+[[resource.sources]]
+url = "https://www.dutchfunbricks.nl/algemene-voorwaarden/"
+date = "2026-12-05"
+kind = "official"
+
 [[resource]]
 rank = {AU = 1}
 rank_reason_en = "Only Australian shop of the group: wide brand range (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange and others) with local stock, Click and Collect and a missing-bricks service; no international shipping."
 rank_reason_fr = "Seule boutique australienne du groupe : large gamme de marques (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange et d'autres) avec stock local, Click and Collect et service de briques manquantes ; pas de livraison à l'étranger."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "universal-bricks"
 name = "Universal Bricks"
@@ -1631,32 +1700,32 @@ covers = ["alternative"]
 languages = ["en"]
 countries = ["AU"]
 ships_to_france = false
-summary_en = "Wide brand range (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange and others) with Click and Collect and a missing-bricks service; VIP Black Friday sale at the reading."
-summary_fr = "Large éventail de marques (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange et d'autres) avec Click and Collect et service de pièces manquantes ; vente VIP Black Friday à la lecture."
+summary_en = "Wide brand range (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange and others) with Click and Collect and a missing-bricks service."
+summary_fr = "Large éventail de marques (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange et d'autres) avec Click and Collect et service de pièces manquantes."
 strengths_en = ["Pages for payment methods, returns and missing bricks published", "Local stock for Australian buyers"]
 strengths_fr = ["Pages publiées sur les moyens de paiement, les retours et les pièces manquantes", "Stock local pour les acheteurs australiens"]
 weaknesses_en = ["International shipping not available (stated)"]
 weaknesses_fr = ["Livraison internationale non disponible (déclaré)"]
 brands = ["cada", "cobi", "im-master", "jiestar", "lumibricks", "mould-king", "panlos", "pantasy", "sluban", "wange"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://universalbricks.com.au/pages/shipping-delivery"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://universalbricks.com.au/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 rank = {US = 1}
-rank_reason_en = "Only shop of the group listing the United States: 493 sets from 24 brands shipped from a warehouse in the United States, free shipping from $75 there; European warehouse announced, not open."
-rank_reason_fr = "Seule boutique du groupe qui liste les États-Unis : 493 sets de 24 marques expédiés depuis un entrepôt aux États-Unis, port gratuit dès $75 sur place ; entrepôt européen annoncé, non ouvert."
+rank_reason_en = "Only shop of the group listing the United States: 493 sets from 24 brands shipped from a warehouse in Indiana, free shipping from $75 there; a warehouse in Germany presented on the home page."
+rank_reason_fr = "Seule boutique du groupe qui liste les États-Unis : 493 sets de 24 marques expédiés depuis un entrepôt dans l'Indiana, port gratuit dès $75 sur place ; un entrepôt en Allemagne présenté en page d'accueil."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "bricksewer"
 name = "BrickSewer"
@@ -1666,23 +1735,97 @@ covers = ["alternative"]
 languages = ["en"]
 countries = ["US", "international"]
 ships_to_france = true
-summary_en = "493 sets from 24 brands, many tied to licensed characters (Yu-Gi-Oh!, SpongeBob SquarePants, Sanrio); ships from a warehouse in the United States, a European one announced."
-summary_fr = "493 sets de 24 marques, beaucoup liés à des personnages sous licence (Yu-Gi-Oh!, Bob l'éponge, Sanrio) ; expédie depuis un entrepôt aux États-Unis, un entrepôt européen annoncé."
+summary_en = "493 sets from 24 brands, many tied to licensed characters (Yu-Gi-Oh!, SpongeBob SquarePants, Sanrio); ships from a warehouse in Indiana, with a German warehouse presented on the home page."
+summary_fr = "493 sets de 24 marques, beaucoup liés à des personnages sous licence (Yu-Gi-Oh!, Bob l'éponge, Sanrio) ; expédie depuis un entrepôt dans l'Indiana, un entrepôt allemand présenté en page d'accueil."
 strengths_en = ["Free shipping from $75 in the United States", "Ships worldwide, typically about 2 weeks; factory-stock items ship from the maker in 7 to 20 business days", "Replacement form for missing or damaged parts"]
 strengths_fr = ["Livraison gratuite dès $75 aux États-Unis", "Expédie dans le monde entier, en général sous environ 2 semaines ; articles en stock usine expédiés par le fabricant en 7 à 20 jours ouvrables", "Formulaire de remplacement des pièces manquantes ou abîmées"]
-weaknesses_en = ["International shipping fees and import taxes paid by the customer", "European warehouse announced, not open at the reading"]
-weaknesses_fr = ["Frais de port internationaux et taxes d'importation à la charge du client", "Entrepôt européen annoncé, pas encore ouvert à la lecture"]
+weaknesses_en = ["International shipping fees and import taxes paid by the customer", "The FAQ says a European warehouse is still being built while the home page presents one in Germany", "Tax status of prices not stated on the pages read"]
+weaknesses_fr = ["Frais de port internationaux et taxes d'importation à la charge du client", "La foire aux questions indique qu'un entrepôt européen est en construction alors que la page d'accueil en présente un en Allemagne", "Statut fiscal des prix non indiqué sur les pages lues"]
 size = [{n = 493, unit = "sets"}, {n = 24, unit = "brands"}]
-brands = ["pantasy", "keeppley", "mould-king", "cada", "jiestar", "wange", "loz", "panlos", "sluban"]
-last_activity = "2026-11-25"
+brands = ["pantasy", "keeppley", "mould-king", "cada", "jiestar", "wange", "loz", "panlos", "sluban", "jaki", "insoon", "iambrick"]
+last_activity = "2026-12-05"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://bricksewer.com/pages/faq"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://bricksewer.com/pages/about-bricksewer"
 date = "2026-11-25"
 kind = "read"
+
+[[resource]]
+id = "lego-com-us"
+name = "LEGO.com (United States)"
+url = "https://www.lego.com/en-us"
+group = "official-lego"
+rank = {US = 1}
+rank_reason_en = "Shop of the manufacturer for the United States, with the full catalogue, exclusives, gift cards and Pick a Brick; free standard delivery from $35 and shipping within 3 to 5 business days."
+rank_reason_fr = "Boutique du fabricant pour les États-Unis, avec le catalogue complet, les exclusivités, les cartes-cadeaux et Pick a Brick ; livraison standard gratuite dès $35 et expédition sous 3 à 5 jours ouvrables."
+operator = "lego-group"
+covers = ["official"]
+languages = ["en", "es"]
+countries = ["US"]
+ships_to_france = false
+summary_en = "Full catalogue, exclusives, gift cards and Pick a Brick from the manufacturer, delivered to addresses in the United States."
+summary_fr = "Catalogue complet, exclusivités, cartes-cadeaux et Pick a Brick, vendus par le fabricant ; livraison vers des adresses aux États-Unis."
+strengths_en = ["Shipping $6.95 up to $34.99, free from $35 of merchandise; standard delivery 3 to 5 business days, 3 more for rural areas", "In-stock items ordered by 12:00 Eastern time ship the next business day"]
+strengths_fr = ["Port de $6.95 jusqu'à $34.99, gratuit dès $35 de marchandises ; livraison standard de 3 à 5 jours ouvrables, 3 de plus en zone rurale", "Articles en stock commandés avant 12 h, heure de l'Est, expédiés le jour ouvrable suivant"]
+weaknesses_en = ["Displayed prices exclude sales tax: an estimate is shown at checkout and the exact amount on the order confirmation; delivery costs are added to prices", "No delivery to freight forwarding services; orders to non-continental territories are shipped by the United States Postal Service without tracking"]
+weaknesses_fr = ["Prix affichés hors taxe de vente : une estimation figure à la caisse et le montant exact sur la confirmation de commande ; frais de livraison ajoutés aux prix", "Pas de livraison vers les services de réexpédition ; commandes vers les territoires non continentaux expédiées par le service postal des États-Unis, sans suivi"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://www.lego.com/en-us/page/shipping-handling"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.lego.com/en-us/page/terms-and-conditions"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "alt-brickz"
+name = "Alt Brickz"
+url = "https://www.altbrickz.com/"
+group = "alternative-brands"
+rank = {US = 2}
+rank_reason_en = "Sets in sealed original boxes with paper manuals, shipped from a warehouse in Pennsylvania without dropshipping, free shipping over $50; company behind the shop not named."
+rank_reason_fr = "Sets en boîte d'origine scellée avec notice papier, expédiés depuis un entrepôt de Pennsylvanie sans livraison directe par un tiers, port gratuit dès $50 ; société derrière la boutique non nommée."
+covers = ["alternative"]
+languages = ["en"]
+countries = ["US"]
+summary_en = "Sets in sealed original boxes with paper manuals, shipped from a warehouse in Pennsylvania without dropshipping; Mould King, CaDA, Reobrix, Wange, Jie Star and others."
+summary_fr = "Sets en boîte d'origine scellée avec notice papier, expédiés depuis un entrepôt de Pennsylvanie sans livraison directe par un tiers ; Mould King, CaDA, Reobrix, Wange, Jie Star et d'autres."
+strengths_en = ["Free shipping over $50; orders shipped within 24 hours from a warehouse in Pennsylvania (stated)", "Missing parts shipped at the shop's expense; 30-day returns"]
+strengths_fr = ["Livraison gratuite dès $50 ; commandes expédiées sous 24 heures depuis un entrepôt de Pennsylvanie (déclaré)", "Pièces manquantes expédiées aux frais de la boutique ; retours sous 30 jours"]
+weaknesses_en = ["Posted prices exclude taxes, shipping, handling and customs charges (terms of service)", "Delivery outside the United States not stated; company behind the shop not named, only a postal address in Drums, Pennsylvania"]
+weaknesses_fr = ["Prix affichés hors taxes, port, frais de traitement et frais de douane (conditions de service)", "Livraison hors des États-Unis non indiquée ; société exploitant la boutique non nommée, seulement une adresse postale à Drums, en Pennsylvanie"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "medium"
+brands = ["mould-king", "cada", "reobrix", "wange", "jiestar", "mork", "bole-brick"]
+
+[[resource.sources]]
+url = "https://www.altbrickz.com/pages/shipping-information"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.altbrickz.com/pages/faqs"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.altbrickz.com/policies/terms-of-service"
+date = "2026-12-05"
+kind = "official"

@@ -35,8 +35,8 @@ name = "awesome-lego (ad-si)"
 url = "https://github.com/ad-si/awesome-lego"
 group = "site-directories"
 rank = {intl = 1, en = 1}
-rank_reason_en = "About 90 entries in 17 sections on software, archives, libraries, blogs and games, under a CC0 licence; latest activity on 2 Nov 2026."
-rank_reason_fr = "Environ 90 entrées en 17 sections sur les logiciels, archives, bibliothèques, blogs et jeux, sous licence CC0 ; dernière activité le 2 nov. 2026."
+rank_reason_en = "Community-kept list of about 95 entries in 17 sections on software, archives, libraries, blogs and games, under a CC0 licence; last commit on 2 Nov 2026, adding inclusion criteria."
+rank_reason_fr = "Liste tenue par la communauté, d'environ 95 entrées en 17 sections sur les logiciels, archives, bibliothèques, blogs et jeux, sous licence CC0 ; dernier commit le 2 nov. 2026, qui ajoute des critères d'inclusion."
 covers = ["official", "custom-builds", "instructions", "news"]
 languages = ["en"]
 countries = ["international"]
@@ -44,19 +44,25 @@ summary_en = "LEGO software, archives, libraries, marketplaces, channels, books,
 summary_fr = "Logiciels LEGO, archives, bibliothèques, places de marché, chaînes, livres, blogs et jeux, rassemblés par la communauté."
 strengths_en = ["CC0 licence", "Covers LDraw, LeoCAD, LDCad, LPub, Mecabricks, Studio", "Organised in 17 sections"]
 strengths_fr = ["Licence CC0", "Couvre LDraw, LeoCAD, LDCad, LPub, Mecabricks, Studio", "Organisée en 17 sections"]
-weaknesses_en = ["Not oriented to prices or purchase; no alternative brands", "Several old entries (Peeron, minifigure catalog 1975 to 2015)"]
-weaknesses_fr = ["Non orientée prix ou achat ; pas de marques alternatives", "Plusieurs entrées anciennes (Peeron, catalogue de figurines 1975 à 2015)"]
-size = [{n = 90, unit = "entries", approx = "about"}]
+weaknesses_en = ["Not oriented to prices or purchase; only 6 competing brands, in a short section", "Several old entries (Peeron, minifigure catalog 1975 to 2015)"]
+weaknesses_fr = ["Non orientée prix ou achat ; seulement 6 marques concurrentes, dans une courte section", "Plusieurs entrées anciennes (Peeron, catalogue de figurines 1975 à 2015)"]
+size = [{n = 95, unit = "entries", approx = "about"}]
 status = "active"
 last_activity = "2026-11-02"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 github = "ad-si/awesome-lego"
+brands = ["airfix-quickbuild", "mattel-brick-shop"]
 
 [[resource.sources]]
 url = "https://github.com/ad-si/awesome-lego"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/ad-si/awesome-lego/commits/main/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -71,18 +77,24 @@ summary_en = "Short selection of official LEGO links, marketplaces, resources an
 summary_fr = "Courte sélection de liens vers des sites officiels du groupe LEGO, de places de marché, de ressources et de logiciels."
 strengths_en = ["Lists Digital Designer, Brickfact, Brickset, Rebrickable"]
 strengths_fr = ["Cite Digital Designer, Brickfact, Brickset, Rebrickable"]
-weaknesses_en = ["Little maintained; mentions Digital Designer as outdated", "No alternative brands or European comparators"]
-weaknesses_fr = ["Peu maintenue ; cite Digital Designer comme obsolète", "Ni marques alternatives ni comparateurs européens"]
+weaknesses_en = ["No commit since 27 Apr 2023; lists Digital Designer as outdated", "Short list; no alternative brands or European comparators"]
+weaknesses_fr = ["Aucun commit depuis le 27 avr. 2023 ; cite Digital Designer comme obsolète", "Liste courte ; ni marques alternatives ni comparateurs européens"]
 status = "inactive"
 last_activity = "2023-04-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 github = "brickventory/awesome-lego"
+brands = []
 
 [[resource.sources]]
 url = "https://github.com/brickventory/awesome-lego"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/brickventory/awesome-lego/commits/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -95,20 +107,26 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Curated machine-learning resources applied to LEGO bricks: part classification, datasets, applications such as Brickognize."
 summary_fr = "Ressources d'apprentissage automatique sélectionnées pour les briques LEGO : classification de pièces, jeux de données, applications dont Brickognize."
-strengths_en = ["Created 3 Feb 2022"]
-strengths_fr = ["Créée le 3 févr. 2022"]
-weaknesses_en = ["Technical niche"]
-weaknesses_fr = ["Créneau technique"]
+strengths_en = ["Created 3 Feb 2022", "Dated entries on part recognition applications and sorting machines"]
+strengths_fr = ["Créée le 3 févr. 2022", "Entrées datées sur les applications de reconnaissance de pièces et les machines de tri"]
+weaknesses_en = ["Technical niche", "Last commit on 6 Apr 2025"]
+weaknesses_fr = ["Créneau technique", "Dernier commit le 6 avr. 2025"]
 status = "inactive"
 last_activity = "2025-04-06"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 github = "360er0/awesome-lego-machine-learning"
+brands = []
 
 [[resource.sources]]
 url = "https://github.com/360er0/awesome-lego-machine-learning"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/360er0/awesome-lego-machine-learning/commits/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -123,19 +141,24 @@ summary_en = "LEGO-related business and service websites, mapped by category."
 summary_fr = "Sites commerciaux et de services liés à LEGO, classés par catégorie."
 strengths_en = ["66 categories; 1315 sites counted by category, as stated"]
 strengths_fr = ["66 catégories ; 1315 sites comptés par catégorie, selon le site"]
-weaknesses_en = ["Last update observed 26 Jan 2016 (first survey); likely outdated", "Focused on American and European shops"]
-weaknesses_fr = ["Dernière mise à jour observée le 26 janv. 2016 (première recherche) ; probablement périmé", "Centré sur les boutiques américaines et européennes"]
+weaknesses_en = ["Last update listed on 26 Jan 2016; likely outdated", "Focused on American and European shops"]
+weaknesses_fr = ["Dernière mise à jour indiquée le 26 janv. 2016 ; probablement périmé", "Centré sur les boutiques américaines et européennes"]
 size = [{n = 926, unit = "entries"}]
 status = "archived"
 last_activity = "2016-01-26"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://brickmap.info/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brickmap.info/updates.php"
+date = "2016-01-26"
 kind = "read"
 
 [[resource]]
@@ -144,28 +167,35 @@ name = "Brick Discovery"
 url = "https://www.brickdiscovery.com/buy-sell-invest/"
 group = "site-directories"
 rank = {intl = 4, en = 4}
-rank_reason_en = "Curated list of communities, shops, marketplaces, price trackers and tools with free or paid labels, with no update date shown; latest activity on 23 Nov 2026."
-rank_reason_fr = "Liste choisie de communautés, boutiques, places de marché, suivis de prix et outils avec des étiquettes gratuit ou payant, sans date de mise à jour affichée ; dernière activité le 23 nov. 2026."
+rank_reason_en = "Curated list of shops, marketplaces, price trackers and tools with free or paid labels, with no update date shown and descriptions drafted by artificial intelligence."
+rank_reason_fr = "Liste choisie de boutiques, places de marché, suivis de prix et outils avec étiquettes gratuit ou payant, sans date de mise à jour affichée et aux descriptions rédigées par intelligence artificielle."
+audience = ["adults"]
 covers = ["official", "alternative", "second-hand", "custom-builds", "minifigures"]
 languages = ["en"]
 countries = ["international"]
-summary_en = "Curated, with tags and free or paid labels: LEGO communities, shops, marketplaces, price trackers and tools."
-summary_fr = "Sélection commentée, avec étiquettes et mention gratuit ou payant : communautés LEGO, boutiques, places de marché, suivis de prix et outils."
-strengths_en = ["Includes European entries (AFOLs of Luxembourg, 1000steine.de)", "Only directory found citing Brickwatch"]
-strengths_fr = ["Contient des entrées européennes (AFOLs of Luxembourg, 1000steine.de)", "Seul annuaire trouvé citant Brickwatch"]
-weaknesses_en = ["No update date shown", "United States shops over-represented in the excerpt read"]
-weaknesses_fr = ["Aucune date de mise à jour affichée", "Boutiques américaines très présentes dans l'extrait lu"]
+summary_en = "Curated shops, marketplaces, price trackers, investment tools and calculators with tags and free or paid labels, for adult fans."
+summary_fr = "Sélection de boutiques, places de marché, suivis de prix, outils d'investissement et calculateurs avec étiquettes et mention gratuit ou payant, pour les fans adultes."
+strengths_en = ["Entries tagged by type, platform and free or paid access", "Includes European entries (AFOLs of Luxembourg, 1000steine.de)"]
+strengths_fr = ["Entrées étiquetées par type, plateforme et accès gratuit ou payant", "Contient des entrées européennes (AFOLs of Luxembourg, 1000steine.de)"]
+weaknesses_en = ["No update date shown", "Descriptions drafted by artificial intelligence and approved by the maker, who also runs the listed price tool Brick Budget"]
+weaknesses_fr = ["Aucune date de mise à jour affichée", "Descriptions rédigées par intelligence artificielle puis validées par l'éditeur, qui exploite aussi l'outil de prix Brick Budget, référencé"]
+size = [{n = 88, unit = "entries"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://www.brickdiscovery.com/buy-sell-invest/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickdiscovery.com/about/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "eurobricks-site-directory"
@@ -183,13 +213,13 @@ weaknesses_en = ["Opening post dated 7 Feb 2010; obsolete, many links likely dea
 weaknesses_fr = ["Message initial du 7 févr. 2010 ; obsolète, nombreux liens probablement morts"]
 status = "archived"
 last_activity = "2010-02-07"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/forums/topic/38481-lego-site-directory/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -208,13 +238,13 @@ weaknesses_en = ["No update date on the page", "Limited to API users"]
 weaknesses_fr = ["Aucune date de mise à jour sur la page", "Limitée aux utilisateurs de l'API"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://brickset.com/article/131478/app-directory"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -223,26 +253,27 @@ name = "Deparkatre clubs and associations directory"
 url = "https://deparkatre.fr/associations"
 group = "site-directories"
 rank = {fr = 1}
-rank_reason_en = "About 77 clubs (9 national, 20 regional, 48 local), with entries needing checking marked; latest activity on 23 Nov 2026."
-rank_reason_fr = "Environ 77 clubs (9 nationaux, 20 régionaux, 48 locaux), avec les entrées à vérifier signalées ; dernière activité le 23 nov. 2026."
+rank_reason_en = "95 clubs (9 national, 20 regional, 48 local, 18 outside France), with entries needing checking marked."
+rank_reason_fr = "95 clubs (9 nationaux, 20 régionaux, 48 locaux, 18 hors de France), avec les entrées à vérifier signalées."
 covers = ["official", "custom-builds", "news"]
 languages = ["fr"]
 countries = ["FR"]
 summary_en = "LEGO user groups, clubs and online communities, national, regional and local, in France, Europe and elsewhere."
 summary_fr = "Groupes d'utilisateurs LEGO, clubs et communautés en ligne, de portée nationale, régionale et locale, en France, en Europe et ailleurs."
-strengths_en = ["About 77 clubs: 9 national, 20 regional, 48 local", "Marks entries whose activity needs checking"]
-strengths_fr = ["Environ 77 clubs : 9 nationaux, 20 régionaux, 48 locaux", "Signale les entrées dont l'activité reste à vérifier"]
-weaknesses_en = ["No update date shown; some entries flagged unverified by the directory itself"]
-weaknesses_fr = ["Aucune date de mise à jour affichée ; certaines entrées signalées non vérifiées par l'annuaire lui-même"]
+strengths_en = ["95 clubs: 9 national, 20 regional, 48 local, 18 international", "Marks entries whose activity needs checking"]
+strengths_fr = ["95 clubs : 9 nationaux, 20 régionaux, 48 locaux, 18 internationaux", "Signale les entrées dont l'activité reste à vérifier"]
+weaknesses_en = ["No update date shown; some entries flagged unverified by the directory itself", "Published by an independent French shop"]
+weaknesses_fr = ["Aucune date de mise à jour affichée ; certaines entrées signalées non vérifiées par l'annuaire lui-même", "Publié par une boutique française indépendante"]
+size = [{n = 95, unit = "clubs"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://deparkatre.fr/associations"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -251,9 +282,10 @@ name = "LEGO Fan CoLab community directory"
 url = "https://fancolab.lego.com/communities/"
 group = "site-directories"
 rank = {intl = 2, en = 2}
-rank_reason_en = "Official source listing fan communities recognised by LEGO, French associations among them, limited to recognised communities; latest activity on 23 Nov 2026."
-rank_reason_fr = "Source officielle listant les communautés de fans reconnues par LEGO, dont des associations françaises, limitée aux communautés reconnues ; dernière activité le 23 nov. 2026."
+rank_reason_en = "Official source listing 179 fan communities recognised by LEGO, French associations among them, limited to recognised communities."
+rank_reason_fr = "Source officielle listant 179 communautés de fans reconnues par LEGO, dont des associations françaises, limitée aux communautés reconnues."
 operator = "lego-group"
+audience = ["adults"]
 covers = ["official", "news"]
 languages = ["en"]
 countries = ["international"]
@@ -261,18 +293,24 @@ summary_en = "Fan communities recognised by LEGO, French associations among them
 summary_fr = "Communautés de fans reconnues par LEGO, dont des associations françaises."
 strengths_en = ["Official source; includes French entries such as Brick Team Aquitaine"]
 strengths_fr = ["Source officielle ; contient des entrées françaises comme Brick Team Aquitaine"]
-weaknesses_en = ["Limited to communities recognised by LEGO", "No update date read"]
-weaknesses_fr = ["Limité aux communautés reconnues par LEGO", "Aucune date de mise à jour lue"]
+weaknesses_en = ["Limited to communities recognised by LEGO", "Home page announces more than 200 recognised communities against 179 listed; no update date shown"]
+weaknesses_fr = ["Limité aux communautés reconnues par LEGO", "La page d'accueil annonce plus de 200 communautés reconnues pour 179 listées ; aucune date de mise à jour affichée"]
+size = [{n = 179, unit = "communities"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://fancolab.lego.com/communities/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://fancolab.lego.com/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "spielzeug-fuchs-price-platforms"
@@ -280,28 +318,28 @@ name = "Spielzeug-Fuchs: price comparison platforms for building bricks"
 url = "https://spielzeug-fuchs.de/klemmbaustein-preisvergleichsplattformen/"
 group = "site-directories"
 rank = {de = 2}
-rank_reason_en = "Single German table of price comparison platforms for LEGO and compatible bricks, from a retailer-affiliated blog; page not re-read in this review."
-rank_reason_fr = "Tableau unique en allemand des plateformes de comparaison de prix pour les briques LEGO et compatibles, d'un blog lié à un revendeur ; page non relue dans cette revue."
+rank_reason_en = "German guide with a comparison table of price platforms for LEGO and compatible bricks, revised on 10 Oct 2026; published by a toy shop."
+rank_reason_fr = "Guide en allemand avec tableau comparatif de plateformes de prix pour LEGO et briques compatibles, révisé le 10 oct. 2026 ; publié par une boutique de jouets."
 covers = ["official", "alternative"]
 languages = ["de"]
 countries = ["DE"]
 summary_en = "Guide in German with a table of price comparison platforms for LEGO and compatible bricks (Brickfact, BrickLink, Brickmerge, BrickEconomy and others)."
 summary_fr = "Guide en allemand avec tableau des plateformes de comparaison de prix pour LEGO et briques compatibles (Brickfact, BrickLink, Brickmerge, BrickEconomy et d'autres)."
-strengths_en = ["Single table covering LEGO and compatible bricks"]
-strengths_fr = ["Tableau unique couvrant LEGO et briques compatibles"]
-weaknesses_en = ["Page not re-read in this review; publisher is a retailer-affiliated blog"]
-weaknesses_fr = ["Page non relue pendant cette revue ; éditeur de type blog commercial"]
+strengths_en = ["Comparison table plus a section per platform, for official LEGO and compatible bricks"]
+strengths_fr = ["Tableau comparatif et une section par plateforme, pour les sets de marque LEGO et les briques compatibles"]
+weaknesses_en = ["Published by a toy shop (Spielzeug-Fuchs)", "Several platform descriptions rest on the platforms' own statements"]
+weaknesses_fr = ["Publié par une boutique de jouets (Spielzeug-Fuchs)", "Plusieurs descriptions reposent sur les déclarations des plateformes elles-mêmes"]
 status = "active"
 last_activity = "2026-10-10"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
-brands = []
+confidence = "high"
+brands = ["bluebrixx", "cada", "cobi", "mould-king"]
 
 [[resource.sources]]
 url = "https://spielzeug-fuchs.de/klemmbaustein-preisvergleichsplattformen/"
 date = "2026-10-10"
-kind = "indexed"
+kind = "read"
 
 [[resource]]
 id = "bricktubed-channels"
@@ -314,30 +352,36 @@ rank_reason_fr = "429 chaînes avec abonnés, vues, nombre de vidéos, pays, der
 covers = ["official", "alternative", "news"]
 languages = ["en"]
 countries = ["international"]
-summary_en = "Subscribers, views, video count, country, last video and active status for each LEGO YouTube channel; a podcast page also exists."
-summary_fr = "Abonnés, vues, nombre de vidéos, pays, dernière vidéo et statut pour chaque chaîne YouTube LEGO ; une page de podcasts existe aussi."
+summary_en = "Subscribers, views, video count, country, last video and active status for each LEGO YouTube channel."
+summary_fr = "Abonnés, vues, nombre de vidéos, pays, dernière vidéo et statut pour chaque chaîne YouTube LEGO."
 strengths_en = ["429 channels", "Last video date per channel"]
 strengths_fr = ["429 chaînes", "Date de la dernière vidéo par chaîne"]
-weaknesses_en = ["Global scope, few French or German channels flagged"]
-weaknesses_fr = ["Portée mondiale, peu de chaînes françaises ou allemandes signalées"]
+weaknesses_en = ["Mostly channels of the United States; few French or German ones; many without a country", "Header date (27 Jul 2026) older than the latest video dates in the table"]
+weaknesses_fr = ["Surtout des chaînes des États-Unis ; peu de chaînes françaises ou allemandes ; beaucoup sans pays", "Date de l'en-tête (27 juil. 2026) antérieure aux dernières dates de vidéo du tableau"]
+size = [{n = 429, unit = "entries"}]
 status = "active"
-last_activity = "2026-07-27"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://bricktubed.com/channels/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://bricktubed.com/about/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "deparkatre-influenceurs"
 name = "Deparkatre LEGO influencer directory"
 url = "https://deparkatre.fr/influenceurs"
 group = "channel-lists"
-rank = {intl = 3, fr = 1}
+rank = {intl = 4, fr = 1}
 rank_reason_en = "30 YouTube channels, 30 Instagram accounts and 93 other profiles on an interactive map, with no update date shown."
 rank_reason_fr = "30 chaînes YouTube, 30 comptes Instagram et 93 autres profils sur une carte interactive, sans date de mise à jour affichée."
 covers = ["official", "alternative", "news"]
@@ -351,14 +395,14 @@ weaknesses_en = ["No update date shown", "Mostly official-LEGO content, little o
 weaknesses_fr = ["Aucune date de mise à jour affichée", "Surtout du contenu de marque LEGO, peu sur les marques alternatives"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://deparkatre.fr/influenceurs"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -378,7 +422,7 @@ weaknesses_en = ["Seven posts, created 7 Apr 2024; last post May 2024"]
 weaknesses_fr = ["Sept messages, créé le 7 avr. 2024 ; dernier message en mai 2024"]
 status = "inactive"
 last_activity = "2024-05-04"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -392,28 +436,29 @@ id = "feedspot-lego-podcasts"
 name = "Feedspot LEGO podcasts"
 url = "https://podcast.feedspot.com/lego_podcasts/"
 group = "channel-lists"
-rank = {intl = 4, en = 3}
-rank_reason_en = "59 podcasts in an automatically generated ranking; page not re-read in this review."
-rank_reason_fr = "59 podcasts dans un classement généré automatiquement ; page non relue dans cette revue."
+rank = {intl = 5, en = 4}
+rank_reason_en = "59 podcasts in an automatically generated ranking, updated on 1 Dec 2026."
+rank_reason_fr = "59 podcasts dans un classement généré automatiquement, mis à jour le 1er déc. 2026."
 covers = ["official", "news"]
 languages = ["en"]
 countries = ["international"]
-summary_en = "Automatically generated ranking of LEGO podcasts."
-summary_fr = "Généré automatiquement, ce classement porte sur les podcasts LEGO."
-strengths_en = ["59 podcasts listed"]
-strengths_fr = ["59 podcasts listés"]
-weaknesses_en = ["Page not re-read in this review"]
-weaknesses_fr = ["Page non relue pendant cette revue"]
+summary_en = "Automatically generated ranking of LEGO podcasts with Apple ratings and estimated listeners, offered as a podcast outreach database."
+summary_fr = "Classement généré automatiquement de podcasts LEGO avec notes Apple et estimation d'auditeurs, présenté comme base de prospection de podcasts."
+strengths_en = ["Rating, episode length and format shown for each podcast"]
+strengths_fr = ["Note, durée des épisodes et format affichés pour chaque podcast"]
+weaknesses_en = ["Offered as an outreach database (contact export for sale)", "Generated automatically, with no editorial selection"]
+weaknesses_fr = ["Présenté comme base de prospection (export de contacts payant)", "Généré automatiquement, sans sélection éditoriale"]
+size = [{n = 59, unit = "entries"}]
 status = "active"
-last_activity = "2026-10-31"
-checked = "2026-11-23"
+last_activity = "2026-12-01"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://podcast.feedspot.com/lego_podcasts/"
-date = "2026-10-31"
-kind = "indexed"
+date = "2026-12-01"
+kind = "read"
 
 [[resource]]
 id = "wikipedia-de-klemmbausteinhersteller"
@@ -434,10 +479,10 @@ weaknesses_en = ["German only", "Encyclopedic, no prices or quality ratings"]
 weaknesses_fr = ["En allemand uniquement", "Encyclopédique, sans prix ni évaluation de qualité"]
 status = "active"
 last_activity = "2026-09-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
-brands = ["cobi", "bluebrixx", "cada", "mould-king", "pantasy", "lumibricks", "xingbao", "jiestar", "sembo-block", "keeppley", "wange", "mork", "sluban", "mattel-brick-shop", "panlos", "brixies", "loz"]
+brands = ["cobi", "bluebrixx", "cada", "mould-king", "pantasy", "lumibricks", "xingbao", "jiestar", "sembo-block", "wange", "mork", "sluban", "mattel-brick-shop", "panlos", "brixies", "loz", "kiddicraft", "insoon", "zuru-max-build-more", "airfix-quickbuild", "playtive-clippys", "simba-blox"]
 
 [[resource.sources]]
 url = "https://de.wikipedia.org/wiki/Liste_von_Klemmbausteinherstellern"
@@ -450,22 +495,25 @@ name = "Klemmbaustein Hersteller Lexikon (Steine-Kanal)"
 url = "https://www.steine-kanal.de/klemmbaustein-hersteller-lexikon/"
 group = "brand-lists"
 rank = {intl = 3, de = 2}
-rank_reason_en = "About 100 established brands by country with themes and notes, updated on 7 Nov 2025."
-rank_reason_fr = "Environ 100 marques établies par pays avec thèmes et notes, mise à jour le 7 nov. 2025."
+rank_reason_en = "About 90 established brands with country and theme notes, excluding copy brands; revised on 7 Nov 2025."
+rank_reason_fr = "Environ 90 marques établies avec pays et thèmes, hors marques de copies ; révisé le 7 nov. 2025."
 covers = ["official", "alternative"]
 languages = ["de"]
 countries = ["international"]
-summary_en = "Lexicon of established brick manufacturers by country, in German, with themes and notes; excludes copy brands."
-summary_fr = "Lexique en allemand de fabricants de briques établis, par pays, avec thèmes et remarques ; exclut les marques de copies."
-strengths_en = ["About 100 brands including European ones (Cobi, BlueBrixx, Modbrix, OpenBricks)", "Published 29 Oct 2025, updated 7 Nov 2025"]
-strengths_fr = ["Environ 100 marques dont européennes (Cobi, BlueBrixx, Modbrix, OpenBricks)", "Publié le 29 oct. 2025, mis à jour le 7 nov. 2025"]
-weaknesses_en = ["Short notes only; no update since 7 Nov 2025 observed"]
-weaknesses_fr = ["Notes courtes seulement ; aucune mise à jour depuis le 7 nov. 2025 observée"]
-status = "slow"
+summary_en = "Lexicon of established brick manufacturers, in German, with country and theme notes; excludes copy brands and short-lived brands."
+summary_fr = "Lexique en allemand de fabricants de briques établis, avec pays et thèmes ; exclut les marques de copies et les marques éphémères."
+strengths_en = ["About 90 brands including European ones (Cobi, BlueBrixx, Modbrix, OpenBricks)", "Published 29 Oct 2025, revised 7 Nov 2025"]
+strengths_fr = ["Environ 90 marques dont européennes (Cobi, BlueBrixx, Modbrix, OpenBricks)", "Publié le 29 oct. 2025, révisé le 7 nov. 2025"]
+weaknesses_en = ["Short notes only; no revision since 7 Nov 2025 observed", "Mixes brick makers with accessory makers, store brands and toddler blocks; omits recent brands (Eikee, GULY, IAMBRICK, JMBricklayer)"]
+weaknesses_fr = ["Notes courtes seulement ; aucune révision depuis le 7 nov. 2025 observée", "Mêle fabricants de briques, fabricants d'accessoires, marques de distributeurs et briques pour petits enfants ; omet des marques récentes (Eikee, GULY, IAMBRICK, JMBricklayer)"]
+size = [{n = 90, unit = "brands", approx = "about"}]
+status = "active"
+regime = "work"
 last_activity = "2025-11-07"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
+brands = ["bluebrixx", "bryx", "buildarmy", "cada", "cobi", "brixies", "jekca", "jiestar", "keeppley", "kiddicraft", "loz", "lumibricks", "mattel-brick-shop", "mork", "mould-king", "nanoblock", "panlos", "pantasy", "playtive-clippys", "reobrix", "sembo-block", "simba-blox", "sluban", "stone-heap", "wange", "xingbao", "zuru-max-build-more"]
 
 [[resource.sources]]
 url = "https://www.steine-kanal.de/klemmbaustein-hersteller-lexikon/"
@@ -478,8 +526,8 @@ name = "Klemmbaustein Hersteller (Spielzeug-Fuchs)"
 url = "https://spielzeug-fuchs.de/klemmbaustein-hersteller/"
 group = "brand-lists"
 rank = {intl = 4, de = 3}
-rank_reason_en = "Table of brick brands with set maker, brick maker, country and remarks; undated page."
-rank_reason_fr = "Tableau de marques de briques avec fabricant de sets, fabricant de briques, pays et remarques ; page non datée."
+rank_reason_en = "Table of 85 brick brands with set maker, brick maker, country and remarks; revised on 15 Feb 2025."
+rank_reason_fr = "Tableau de 85 marques de briques avec fabricant de sets, fabricant de briques, pays et remarques ; révisé le 15 févr. 2025."
 covers = ["official", "alternative"]
 languages = ["de"]
 countries = ["international"]
@@ -487,18 +535,20 @@ summary_en = "Table, in German, of brick brands with set maker, brick maker, cou
 summary_fr = "Tableau en allemand de marques de briques avec fabricant des sets, fabricant des briques, pays et remarques."
 strengths_en = ["Brick-maker column helps identify shared factories"]
 strengths_fr = ["La colonne du fabricant des briques aide à repérer les usines communes"]
-weaknesses_en = ["Undated page"]
-weaknesses_fr = ["Page non datée"]
+weaknesses_en = ["Revised on 15 Feb 2025; still lists Funwhole, the former name of Lumibricks", "Published by a toy shop (Spielzeug-Fuchs)"]
+weaknesses_fr = ["Révisé le 15 févr. 2025 ; cite encore Funwhole, ancien nom de Lumibricks", "Publié par une boutique de jouets (Spielzeug-Fuchs)"]
+size = [{n = 85, unit = "brands"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+regime = "work"
+last_activity = "2025-02-15"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
-brands = ["bluebrixx", "bryx", "cada", "cobi", "lumibricks", "jiestar", "mattel-brick-shop", "mould-king", "panlos", "pantasy", "keeppley", "rastar", "reobrix", "sembo-block", "sluban", "wange", "xingbao"]
+confidence = "high"
+brands = ["airfix-quickbuild", "bluebrixx", "bryx", "cada", "cobi", "jiestar", "kiddicraft", "lumibricks", "mattel-brick-shop", "mould-king", "panlos", "pantasy", "playtive-clippys", "rastar", "reobrix", "sembo-block", "simba-blox", "sluban", "stone-heap", "wange", "xingbao", "zuru-max-build-more"]
 
 [[resource.sources]]
 url = "https://spielzeug-fuchs.de/klemmbaustein-hersteller/"
-date = "2026-11-23"
+date = "2025-02-15"
 kind = "read"
 
 [[resource]]
@@ -514,20 +564,21 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Pages comparing building block brands by origin, quality and collection size, with set counts."
 summary_fr = "Pages de marques comparant les marques de briques par origine, qualité et taille de gamme, avec nombre de sets."
-strengths_en = ["32 brands with set counts (CaDA 101, DK 129, Eikee 44)"]
-strengths_fr = ["32 marques avec nombre de sets (CaDA 101, DK 129, Eikee 44)"]
+strengths_en = ["32 brands with set counts (CaDA 101, DK 130, Eikee 45)"]
+strengths_fr = ["32 marques avec nombre de sets (CaDA 101, DK 130, Eikee 45)"]
 weaknesses_en = ["Brand count smaller than German lists", "Update date not shown"]
 weaknesses_fr = ["Moins de marques que les listes allemandes", "Date de mise à jour non affichée"]
 size = [{n = 32, unit = "brands"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+brands = ["12go", "cada", "eikee", "iambrick", "jaki", "jiestar", "jmbricklayer", "keeppley", "lumibricks", "mork", "mould-king", "panlos", "pantasy", "rastar", "reobrix", "sembo-block", "sluban", "xingbao"]
 
 [[resource.sources]]
 url = "https://other-bricks.com/en/brands/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -538,23 +589,25 @@ group = "brand-lists"
 covers = ["alternative"]
 languages = ["de"]
 countries = ["DE"]
-summary_en = "Overview of brick brands that reached the German market, in German, without claim to completeness."
-summary_fr = "Aperçu en allemand des marques de briques arrivées sur le marché allemand, sans prétention à l'exhaustivité."
-strengths_en = ["Lists each brand with at least one product on the German market"]
-strengths_fr = ["Liste chaque marque ayant au moins un produit sur le marché allemand"]
-weaknesses_en = ["Published 9 Mar 2022; not updated since as far as observed"]
-weaknesses_fr = ["Publié le 9 mars 2022 ; sans mise à jour observée depuis"]
-status = "inactive"
-last_activity = "2022-03-09"
-checked = "2026-11-23"
+summary_en = "Overview of brick brands that matter for the German market, in German, with part maker and quality notes; no claim to completeness."
+summary_fr = "Aperçu en allemand des marques de briques qui comptent sur le marché allemand, avec fabricant des pièces et appréciation de la qualité, sans prétention à l'exhaustivité."
+strengths_en = ["Part maker and brick quality given for each brand"]
+strengths_fr = ["Fabricant des pièces et qualité des briques indiqués pour chaque marque"]
+weaknesses_en = ["Published 9 Mar 2022, last modified 18 Oct 2024", "Quality ratings are the author's subjective impression, as the page states"]
+weaknesses_fr = ["Publié le 9 mars 2022, dernière modification le 18 oct. 2024", "Les évaluations de qualité sont l'impression subjective de l'auteur, comme la page le précise"]
+size = [{n = 17, unit = "brands"}]
+status = "archived"
+regime = "work"
+last_activity = "2024-10-18"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
-brands = ["bluebrixx", "cada", "cobi", "mattel-brick-shop", "mould-king", "panlos", "keeppley", "sembo-block", "sluban", "wange", "xingbao"]
+confidence = "high"
+brands = ["simba-blox", "bluebrixx", "cada", "cobi", "kiddicraft", "mattel-brick-shop", "mould-king", "panlos", "playtive-clippys", "sembo-block", "sluban", "wange", "xingbao"]
 
 [[resource.sources]]
 url = "https://baustein.info/welt-des-steins/"
-date = "2022-03-09"
-kind = "indexed"
+date = "2024-10-18"
+kind = "read"
 
 [[resource]]
 id = "promoklocki-youtuberzy"
@@ -575,13 +628,13 @@ weaknesses_en = ["Date of the counts not stated", "Includes channels aimed at ch
 weaknesses_fr = ["Date des chiffres non indiquée", "Inclut des chaînes destinées aux enfants"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://promoklocki.pl/polscy-lego-youtuberzy"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -603,13 +656,14 @@ weaknesses_en = ["No publication date on the page"]
 weaknesses_fr = ["Aucune date de publication sur la page"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://kostky.eu/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -618,27 +672,27 @@ name = "Avenue de la brique - Associations de fans de LEGO"
 url = "https://www.avenuedelabrique.com/associations-lego"
 group = "site-directories"
 rank = {fr = 2}
-rank_reason_en = "About 80 associations in France, Belgium and Switzerland, each with its own page, website, contact and past exhibitions; latest activity on 23 Nov 2026."
-rank_reason_fr = "Environ 80 associations en France, en Belgique et en Suisse, chacune avec sa page, son site, son contact et ses expositions passées ; dernière activité le 23 nov. 2026."
+rank_reason_en = "82 associations in France, Belgium, Switzerland and Luxembourg, each with its own page, website and contact."
+rank_reason_fr = "82 associations en France, en Belgique, en Suisse et au Luxembourg, chacune avec sa page, son site et son contact."
 covers = ["clubs", "official", "events"]
 languages = ["fr"]
-countries = ["FR", "BE", "CH"]
-summary_en = "Fan associations, each with its own page and exhibitions, across France, Belgium and Switzerland."
-summary_fr = "Associations de fans avec une fiche et des expositions pour chacune, en France, en Belgique et en Suisse."
-strengths_en = ["Free to read", "One page per association with website, contact and past exhibitions", "Covers many small local French associations"]
-strengths_fr = ["Gratuit", "Une fiche par association avec site, contact et expositions passées", "Couvre de nombreuses petites associations locales françaises"]
-weaknesses_en = ["Per-association activity is not dated on the list page", "Funding by advertising and affiliate links, not checked in this review"]
-weaknesses_fr = ["L'activité de chaque association n'est pas datée sur la page de liste", "Financement par la publicité et des liens d'affiliation, non vérifié dans cette revue"]
-size = [{n = 80, unit = "associations", approx = "about"}]
+countries = ["FR", "BE", "CH", "LU"]
+summary_en = "Fan associations, each with its own page, across France, Belgium, Switzerland and Luxembourg."
+summary_fr = "Associations de fans avec une fiche pour chacune, en France, en Belgique, en Suisse et au Luxembourg."
+strengths_en = ["Free to read", "One page per association with website and contact", "Covers many small local French associations"]
+strengths_fr = ["Gratuit", "Une fiche par association avec site et contact", "Couvre de nombreuses petites associations locales françaises"]
+weaknesses_en = ["Per-association activity is not dated on the list page", "Published by a price comparator of LEGO sets (Avenue de la brique)"]
+weaknesses_fr = ["L'activité de chaque association n'est pas datée sur la page de liste", "Publié par un comparateur de prix de sets LEGO (Avenue de la brique)"]
+size = [{n = 82, unit = "associations"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.avenuedelabrique.com/associations-lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -647,27 +701,32 @@ name = "Deparkatre: LEGO creators and designers directory"
 url = "https://deparkatre.fr/en/lego-creators"
 group = "site-directories"
 rank = {fr = 3}
-rank_reason_en = "61 entries of certified professionals, artists, custom-build creators and studios, community-submitted and not all verified."
-rank_reason_fr = "61 entrées de professionnels certifiés, artistes, créateurs de constructions originales et studios, proposées par la communauté et non toutes vérifiées."
+rank_reason_en = "111 entries of certified professionals, artists, studios and platform designers, community-submitted and not all verified."
+rank_reason_fr = "111 entrées de professionnels certifiés, artistes, studios et concepteurs de plateformes, proposées par la communauté et non toutes vérifiées."
 covers = ["learning", "official", "custom-builds"]
 languages = ["fr", "en"]
 countries = ["FR"]
-summary_en = "LEGO Certified Professionals, artists, custom-build creators, designers and studios, with profiles and locations."
-summary_fr = "LEGO Certified Professionals, artistes, créateurs de créations originales, concepteurs et studios, avec profils et localisations."
-strengths_en = ["Strong coverage of French creators", "Profiles split in three sections of 20, 14 and 27"]
-strengths_fr = ["Bonne couverture des créateurs français", "Fiches réparties en trois sections de 20, 14 et 27"]
+summary_en = "LEGO Certified Professionals, artists, custom-build creators, designers, studios and platform designers, with profiles and locations."
+summary_fr = "LEGO Certified Professionals, artistes, créateurs de créations originales, concepteurs, studios et concepteurs de plateformes, avec profils et localisations."
+strengths_en = ["Four sections: 20 certified professionals, 14 artists, 27 designers and studios, 50 platform designers"]
+strengths_fr = ["Quatre sections : 20 professionnels certifiés, 14 artistes, 27 concepteurs et studios, 50 concepteurs de plateformes"]
 weaknesses_en = ["Lists 20 certified professionals while the official LEGO list shows 27", "Entries are community-submitted and not all verified"]
 weaknesses_fr = ["Liste 20 professionnels certifiés alors que la liste officielle du groupe LEGO en montre 27", "Fiches proposées par la communauté et non toutes vérifiées"]
-size = [{n = 61, unit = "entries"}]
+size = [{n = 111, unit = "entries"}]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://deparkatre.fr/en/lego-creators"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.lego.com/en-us/aboutus/lego-certified-professionals"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "lakea-store-list"
@@ -675,27 +734,27 @@ name = "Lakea: store list by shipping country"
 url = "https://lakea.net/retailers"
 group = "site-directories"
 rank = {intl = 5, en = 5, fr = 4, de = 1, nl = 1}
-rank_reason_en = "83 stores tracked in 31 countries, filtered by shipping country and refreshed minutes before the reading on 25 Nov 2026; sets of the LEGO brand only, alternative brands not covered."
-rank_reason_fr = "83 boutiques suivies dans 31 pays, filtrées par pays de livraison et actualisées quelques minutes avant la lecture du 25 nov. 2026 ; sets de marque LEGO seulement, marques alternatives non couvertes."
+rank_reason_en = "87 stores tracked in 31 countries, filtered by shipping country and refreshed several times a day, but official LEGO sets only; some links are affiliate links."
+rank_reason_fr = "87 boutiques suivies dans 31 pays, filtrées par pays de livraison et actualisées plusieurs fois par jour, mais sets de marque LEGO seulement ; certains liens sont des liens d'affiliation."
 covers = ["official"]
 languages = ["en", "fr", "de", "nl"]
 countries = ["international"]
-summary_en = "Each store with its tracked sets, share in stock and a data-quality score, filtered by shipping country, refreshed minutes before the reading."
-summary_fr = "Chaque boutique avec ses sets suivis, sa part en stock et une note de qualité des données, filtrée par pays de livraison, actualisée quelques minutes avant la lecture."
-strengths_en = ["83 stores tracked in 31 countries, with 108380 sets and 85940 live offers", "Country filter shows which stores ship there, independent specialists included", "Free to read"]
-strengths_fr = ["83 boutiques suivies dans 31 pays, avec 108380 sets et 85940 offres en cours", "Le filtre par pays montre quelles boutiques y livrent, spécialistes indépendants compris", "Lecture gratuite"]
-weaknesses_en = ["Official LEGO only: alternative brands not covered", "Stores can join as partners for a monthly fee (12 € for the first 3 months, then 9.99 €)"]
-weaknesses_fr = ["Sets de marque LEGO seulement : marques alternatives non couvertes", "Les boutiques peuvent devenir partenaires moyennant un abonnement mensuel (12 € les 3 premiers mois, puis 9.99 €)"]
-size = [{n = 83, unit = "shops"}, {n = 31, unit = "countries"}]
+summary_en = "Each store with its tracked sets, share in stock and a data-quality score, filtered by shipping country, refreshed several times a day."
+summary_fr = "Chaque boutique avec ses sets suivis, sa part en stock et une note de qualité des données, filtrée par pays de livraison, actualisée plusieurs fois par jour."
+strengths_en = ["Country filter shows which stores ship there, independent specialists included", "Share in stock and data-quality score for each store", "Free to read"]
+strengths_fr = ["Le filtre par pays montre quelles boutiques y livrent, spécialistes indépendants compris", "Part en stock et note de qualité des données pour chaque boutique", "Lecture gratuite"]
+weaknesses_en = ["Official LEGO only: alternative brands not covered", "Some links are affiliate links; stores can join as partners for a monthly fee (12 € for the first 3 months, then 9.99 €)"]
+weaknesses_fr = ["Sets de marque LEGO seulement : marques alternatives non couvertes", "Certains liens sont des liens d'affiliation ; les boutiques peuvent devenir partenaires moyennant un abonnement mensuel (12 € les 3 premiers mois, puis 9.99 €)"]
+size = [{n = 87, unit = "shops"}, {n = 31, unit = "countries"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://lakea.net/retailers"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -703,34 +762,29 @@ id = "feedspot-lego-youtube"
 name = "Feedspot LEGO YouTubers"
 url = "https://videos.feedspot.com/lego_youtube_channels/"
 group = "channel-lists"
-rank = {intl = 2, en = 2}
-rank_reason_en = "100 YouTubers with subscriber figures, ordered by following and engagement and updated on 2 Jul 2026."
-rank_reason_fr = "100 YouTubeurs avec leurs chiffres d'abonnés, classés par audience et engagement et mis à jour le 2 juil. 2026."
+rank = {intl = 3, en = 3}
+rank_reason_en = "100 YouTubers with subscriber figures, ordered by following and engagement and updated on 3 Dec 2026."
+rank_reason_fr = "100 YouTubeurs avec leurs chiffres d'abonnés, classés par audience et engagement et mis à jour le 3 déc. 2026."
 covers = ["official", "alternative", "news"]
 languages = ["en"]
 countries = ["international"]
-summary_en = "100 YouTubers with subscriber figures, ordered by following and engagement; updated on 2 Jul 2026."
-summary_fr = "100 youtubeurs avec le nombre d'abonnés, ordonnés selon l'audience et l'engagement ; mis à jour le 2 juil. 2026."
+summary_en = "Ordered by following and engagement, with subscriber figures and creator descriptions; presented as a database for outreach campaigns."
+summary_fr = "Classement par audience et engagement avec nombre d'abonnés et description des créateurs ; présenté comme base pour des campagnes de prospection."
 strengths_en = ["100 channels with subscriber figures", "Includes Brick Experiment Channel and Brick Technology"]
 strengths_fr = ["100 chaînes avec le nombre d'abonnés", "Contient Brick Experiment Channel et Brick Technology"]
-weaknesses_en = ["Last update 2 Jul 2026", "Offered as an outreach database (contact export for sale)"]
-weaknesses_fr = ["Dernière mise à jour le 2 juil. 2026", "Présentée comme base de prospection (export de contacts payant)"]
+weaknesses_en = ["Offered as an outreach database (contact export for sale)", "Mixes fan channels with official LEGO ones (LEGO Official Youtube Channel, The LEGO Group)"]
+weaknesses_fr = ["Présentée comme base de prospection (export de contacts payant)", "Mêle chaînes de fans et chaînes du groupe LEGO (LEGO Official Youtube Channel, The LEGO Group)"]
 status = "active"
-last_activity = "2026-07-02"
-checked = "2026-11-25"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-25"
-confidence = "medium"
+confidence = "high"
 size = [{n = 100, unit = "entries"}]
 brands = []
 
 [[resource.sources]]
 url = "https://videos.feedspot.com/lego_youtube_channels/"
-date = "2026-07-02"
-kind = "read"
-
-[[resource.sources]]
-url = "https://videos.feedspot.com/"
-date = "2026-11-25"
+date = "2026-12-03"
 kind = "read"
 
 [[resource]]
@@ -738,7 +792,7 @@ id = "podcast-de-lego"
 name = "podcast.de: LEGO podcasts"
 url = "https://www.podcast.de/podcasts/lego"
 group = "channel-lists"
-rank = {intl = 5, de = 1}
+rank = {de = 1}
 rank_reason_en = "49 German-language podcasts with the latest episode shown, the newest dated 23 Nov 2026, in an unvetted automatic index."
 rank_reason_fr = "49 podcasts en allemand avec le dernier épisode affiché, le plus récent daté du 23 nov. 2026, dans un index automatique non trié."
 covers = ["news", "official"]
@@ -752,15 +806,15 @@ weaknesses_en = ["Unvetted: includes game tips, workshop-method shows and entrie
 weaknesses_fr = ["Non trié : contient des astuces de jeu vidéo, des émissions de méthode d'atelier et des entrées sans rapport avec les fans adultes", "Entrées non classées par pertinence"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
-confidence = "medium"
+confidence = "high"
 size = [{n = 49, unit = "entries"}]
 brands = []
 
 [[resource.sources]]
 url = "https://www.podcast.de/podcasts/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -782,9 +836,9 @@ weaknesses_en = ["Not updated since publication on 27 Dec 2024", "Activity of th
 weaknesses_fr = ["Non mis à jour depuis la publication du 27 déc. 2024", "Activité des podcasts listés non revérifiée par l'article"]
 status = "active"
 last_activity = "2024-12-27"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
-confidence = "medium"
+confidence = "high"
 regime = "work"
 size = [{n = 6, unit = "entries"}]
 brands = []
@@ -805,8 +859,9 @@ name = "Brick Discovery: Community & Events"
 url = "https://www.brickdiscovery.com/community-events/"
 group = "site-directories"
 rank = {intl = 3, en = 3}
-rank_reason_en = "171 forums, Discords, podcasts and event pages tagged by language and cost, with no update date shown; read on 25 Nov 2026."
-rank_reason_fr = "171 forums, serveurs Discord, podcasts et pages d'événements étiquetés par langue et par coût, sans date de mise à jour affichée ; lu le 25 nov. 2026."
+rank_reason_en = "171 forums, Discords, podcasts and event pages tagged by language and cost, with no update date shown; read on 5 Dec 2026."
+rank_reason_fr = "171 forums, serveurs Discord, podcasts et pages d'événements étiquetés par langue et par coût, sans date de mise à jour affichée ; lu le 5 déc. 2026."
+audience = ["adults"]
 covers = ["clubs", "events", "news"]
 languages = ["en"]
 countries = ["international"]
@@ -814,17 +869,122 @@ summary_en = "Curated listing of 171 forums, Discords, podcasts and event pages,
 summary_fr = "Sélection commentée de 171 forums, serveurs Discord, podcasts et pages d'événements, étiquetés par langue et par coût, avec une catégorie pour les communautés soutenues officiellement."
 strengths_en = ["Categories: Community (166), Events and Exhibitions (40), Officially Supported (3)", "Entries in several languages, including German"]
 strengths_fr = ["Catégories : Communauté (166), Événements et expositions (40), Soutenues officiellement (3)", "Entrées en plusieurs langues, dont l'allemand"]
-weaknesses_en = ["No update date shown", "Entries mix Discord servers, Facebook groups and event pages"]
-weaknesses_fr = ["Aucune date de mise à jour affichée", "Les entrées mêlent serveurs Discord, groupes Facebook et pages d'événements"]
+weaknesses_en = ["No update date shown", "Entries mix Discord servers, Facebook groups and event pages", "Descriptions drafted by artificial intelligence and approved by the maker"]
+weaknesses_fr = ["Aucune date de mise à jour affichée", "Les entrées mêlent serveurs Discord, groupes Facebook et pages d'événements", "Descriptions rédigées par intelligence artificielle puis validées par l'éditeur"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
-confidence = "medium"
+confidence = "high"
 size = [{n = 171, unit = "entries"}]
 brands = []
 
 [[resource.sources]]
 url = "https://www.brickdiscovery.com/community-events/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickdiscovery.com/about/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "bricktubed-podcasts"
+name = "BrickTubed podcast directory"
+url = "https://bricktubed.com/podcasts-2/"
+group = "channel-lists"
+covers = ["official", "news"]
+languages = ["en"]
+countries = ["international"]
+summary_en = "Host, average views over the last 4 months, latest episode date and active status for each listed LEGO podcast."
+summary_fr = "Animateur, moyenne de vues sur les 4 derniers mois, date du dernier épisode et statut pour chaque podcast LEGO listé."
+strengths_en = ["Latest episode date and active status for each podcast", "Average views over the last 4 months"]
+strengths_fr = ["Date du dernier épisode et statut pour chaque podcast", "Moyenne de vues sur les 4 derniers mois"]
+weaknesses_en = ["Short list next to the channel directory", "Most listed podcasts are marked inactive"]
+weaknesses_fr = ["Liste courte à côté de l'annuaire de chaînes", "La plupart des podcasts listés sont marqués inactifs"]
+size = [{n = 33, unit = "entries"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+brands = []
+
+[[resource.sources]]
+url = "https://bricktubed.com/podcasts-2/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://bricktubed.com/about/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "brick-discovery-watch-listen"
+name = "Brick Discovery: Watch & Listen"
+url = "https://www.brickdiscovery.com/watch-listen/"
+group = "channel-lists"
+audience = ["adults"]
+covers = ["official", "news"]
+languages = ["en"]
+countries = ["international"]
+summary_en = "Selection for adult fans, tagged by topic and free or paid, of YouTube channels and podcasts, with some German and Dutch-language shows."
+summary_fr = "Sélection pour fans adultes, étiquetée par thème et par mention gratuit ou payant, de chaînes YouTube et de podcasts, dont des émissions en allemand et en néerlandais."
+strengths_en = ["Two categories: YouTube channels and podcasts", "Entries tagged by topic and free or paid access"]
+strengths_fr = ["Deux catégories : chaînes YouTube et podcasts", "Entrées étiquetées par thème et accès gratuit ou payant"]
+weaknesses_en = ["No update date shown", "Descriptions drafted by artificial intelligence and approved by the maker"]
+weaknesses_fr = ["Aucune date de mise à jour affichée", "Descriptions rédigées par intelligence artificielle puis validées par l'éditeur"]
+size = [{n = 72, unit = "entries"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+brands = []
+
+[[resource.sources]]
+url = "https://www.brickdiscovery.com/watch-listen/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickdiscovery.com/about/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "lego-fan-colab-creators"
+name = "LEGO Fan CoLab creator directory"
+url = "https://fancolab.lego.com/creators"
+group = "channel-lists"
+rank = {intl = 2, en = 2}
+rank_reason_en = "Official directory of 139 creators recognised by LEGO, from 32 countries, with a profile for each; limited to recognised creators."
+rank_reason_fr = "Annuaire officiel de 139 créateurs reconnus par LEGO, de 32 pays, avec une fiche pour chacun ; limité aux créateurs reconnus."
+operator = "lego-group"
+covers = ["official", "news"]
+languages = ["en"]
+countries = ["international"]
+summary_en = "Creators recognised by LEGO, each with a profile giving language, channel focus and favourite themes: content creators, brickfilm makers, set reviewers, fan websites and magazines."
+summary_fr = "Créateurs reconnus par LEGO, chacun avec une fiche indiquant langue, orientation de la chaîne et thèmes favoris : créateurs de contenu, réalisateurs de films en briques, testeurs de sets, sites et magazines de fans."
+strengths_en = ["Official source; profiles with language, interest areas and favourite themes", "Creators from 32 countries, in 16 languages"]
+strengths_fr = ["Source officielle ; fiches avec langue, centres d'intérêt et thèmes favoris", "Créateurs de 32 pays, en 16 langues"]
+weaknesses_en = ["Limited to creators recognised by LEGO", "No update date shown"]
+weaknesses_fr = ["Limité aux créateurs reconnus par LEGO", "Aucune date de mise à jour affichée"]
+size = [{n = 139, unit = "entries"}, {n = 32, unit = "countries"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://fancolab.lego.com/creators"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://fancolab.lego.com/"
+date = "2026-12-05"
+kind = "official"

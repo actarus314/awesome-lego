@@ -57,14 +57,14 @@ strengths_fr = ["Rencontres ouvertes pour essayer avant d'adhérer", "Participat
 weaknesses_en = ["Forum, newsletter and some benefits are for members only"]
 weaknesses_fr = ["Forum, lettre d'information et certains avantages réservés aux membres"]
 status = "active"
-last_activity = "2026-08-12"
-checked = "2026-11-23"
+last_activity = "2026-11-18"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://brickish.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -78,28 +78,28 @@ name = "BeLUG"
 url = "https://www.belug.be/"
 group = "national-clubs"
 rank = {intl = 3, BE = 1}
-rank_reason_en = "Organiser of Brick Mania (Antwerpen, 21 and 22 Nov 2026) and present at fairs in Belgium and abroad; active on 22 Nov 2026, confidence high; only fiche of its group for Belgium."
-rank_reason_fr = "Organisateur de Brick Mania (Anvers, 21 et 22 nov. 2026) et présent dans des salons en Belgique et à l'étranger ; actif le 22 nov. 2026, confiance haute ; seule fiche de son groupe pour la Belgique."
+rank_reason_en = "Organiser of the Brick Mania fairs (Antwerp on 21 and 22 Nov 2026, Temploux announced for 21 and 22 Aug 2027) and present at fairs in Belgium and abroad; active on 22 Nov 2026, confidence high; only entry of its group for Belgium."
+rank_reason_fr = "Organisateur des salons Brick Mania (Anvers les 21 et 22 nov. 2026, Temploux annoncé les 21 et 22 août 2027) et présent dans des salons en Belgique et à l'étranger ; actif le 22 nov. 2026, confiance haute ; seule fiche de son groupe pour la Belgique."
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
-languages = ["nl", "en"]
+languages = ["nl", "fr", "en"]
 countries = ["BE"]
 access = "paid"
 summary_en = "Independent of the LEGO Group, for adult builders and collectors; present at fairs in Belgium and abroad and organiser of Brick Mania. Full name: Belgian LEGO User Group."
 summary_fr = "Indépendant du groupe LEGO, pour constructeurs et collectionneurs adultes ; présent dans des salons en Belgique et à l'étranger et organisateur de Brick Mania. Nom complet : Belgian LEGO User Group."
-strengths_en = ["Brick Mania Antwerpen held on 21 and 22 Nov 2026", "Members can buy LEGO on special terms at certain times"]
-strengths_fr = ["Brick Mania Antwerpen les 21 et 22 nov. 2026", "Les membres peuvent acheter des produits de marque LEGO à des conditions particulières à certaines périodes"]
-weaknesses_en = ["Site mainly in Dutch"]
-weaknesses_fr = ["Site principalement en néerlandais"]
+strengths_en = ["Brick Mania Temploux announced for 21 and 22 Aug 2027", "Members can buy LEGO on special terms at certain times"]
+strengths_fr = ["Brick Mania Temploux annoncé les 21 et 22 août 2027", "Les membres peuvent acheter des produits de marque LEGO à des conditions particulières à certaines périodes"]
+weaknesses_en = ["Most community discussion takes place on Facebook"]
+weaknesses_fr = ["Échanges de la communauté surtout sur Facebook"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.belug.be/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -108,7 +108,7 @@ name = "Byggepladen"
 url = "https://www.byggepladen.dk/"
 group = "national-clubs"
 rank = {intl = 5, DK = 1}
-rank_reason_en = "About 600 members according to the Fan CoLab directory, members' magazine issue 70 published on 17 Sep 2026, selected among 22 associations worldwide for a giant Modular building in 2027; only fiche of its group for Denmark."
+rank_reason_en = "About 600 members according to the Fan CoLab directory, members' magazine issue 70 published on 17 Sep 2026, selected among 22 associations worldwide for a giant Modular building in 2027; only entry of its group for Denmark."
 rank_reason_fr = "Environ 600 membres selon l'annuaire du Fan CoLab, magazine des membres numéro 70 publié le 17 sept. 2026, sélection parmi 22 associations dans le monde pour un bâtiment Modular géant en 2027 ; seule fiche de son groupe pour le Danemark."
 covers = ["clubs", "official", "events"]
 languages = ["da"]
@@ -118,12 +118,12 @@ summary_en = "Building meetings, exhibitions, a members' magazine and collaborat
 summary_fr = "Rencontres de construction, expositions, magazine des membres et projets collectifs pour fans adultes de LEGO ; l'association est choisie pour le Diner danois du projet international Modulars Around the World de 2027."
 strengths_en = ["Members' magazine Byggebladet, issue 70 published on 17 Sep 2026", "Selected among 22 associations worldwide for a giant Modular building in 2027"]
 strengths_fr = ["Magazine des membres Byggebladet, numéro 70 publié le 17 sept. 2026", "Sélection parmi 22 associations dans le monde pour un bâtiment Modular géant en 2027"]
-weaknesses_en = ["Site in Danish only", "Member count from the Fan CoLab directory"]
-weaknesses_fr = ["Site uniquement en danois", "Nombre de membres tiré de l'annuaire du Fan CoLab"]
+weaknesses_en = ["Site mainly in Danish, with an English page about the association", "Part of the content stays on the former site during a redesign", "Member count from the Fan CoLab directory"]
+weaknesses_fr = ["Site principalement en danois, avec une page en anglais sur l'association", "Une partie du contenu reste sur l'ancien site pendant une refonte", "Nombre de membres tiré de l'annuaire du Fan CoLab"]
 size = [{n = 600, unit = "members", approx = "about"}]
 status = "active"
 last_activity = "2026-09-17"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -143,8 +143,8 @@ name = "Swebrick"
 url = "https://swebrick.se/"
 group = "national-clubs"
 rank = {SE = 1}
-rank_reason_en = "Non-profit association and forum with a monthly vote for the best build and a main event (Swebrick '27) announced for 16 Apr; active on 14 Nov 2026, confidence high; only fiche of its group for Sweden."
-rank_reason_fr = "Association à but non lucratif et forum avec un vote mensuel de la meilleure création et un événement principal (Swebrick '27) annoncé pour le 16 avr. ; actif le 14 nov. 2026, confiance haute ; seule fiche de son groupe pour la Suède."
+rank_reason_en = "Non-profit association and forum with a monthly vote for the best build and a main event (Swebrick '27) announced for 16 Apr; active on 3 Dec 2026, confidence high; only entry of its group for Sweden."
+rank_reason_fr = "Association à but non lucratif et forum avec un vote mensuel de la meilleure création et un événement principal (Swebrick '27) annoncé pour le 16 avr. ; actif le 3 déc. 2026, confiance haute ; seule fiche de son groupe pour la Suède."
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
 languages = ["sv"]
@@ -157,14 +157,14 @@ strengths_fr = ["Forum actif en suédois avec création du mois", "Événement p
 weaknesses_en = ["Site in Swedish only"]
 weaknesses_fr = ["Site uniquement en suédois"]
 status = "active"
-last_activity = "2026-11-14"
-checked = "2026-11-23"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://swebrick.se/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -176,10 +176,11 @@ kind = "official"
 id = "itlug"
 name = "ItLUG"
 url = "https://itlug.org/"
+feed = "https://itlug.org/feed/"
 group = "national-clubs"
 rank = {intl = 2, IT = 1}
-rank_reason_en = "Founded in 1999 and legally constituted in Nov 2010, with a forum on construction techniques and a calendar of national and local events up to Jul 2027; active on 23 Nov 2026, confidence high; only fiche of its group for Italy."
-rank_reason_fr = "Fondée en 1999 et constituée légalement en nov. 2010, avec un forum de techniques de construction et un calendrier d'événements nationaux et locaux jusqu'en juil. 2027 ; active le 23 nov. 2026, confiance haute ; seule fiche de son groupe pour l'Italie."
+rank_reason_en = "Founded in 1999 and legally constituted in Nov 2010, with a forum on construction techniques and a calendar of national and local events up to Aug 2027; active on 23 Nov 2026, confidence high; only entry of its group for Italy."
+rank_reason_fr = "Fondée en 1999 et constituée légalement en nov. 2010, avec un forum de techniques de construction et un calendrier d'événements nationaux et locaux jusqu'en août 2027 ; active le 23 nov. 2026, confiance haute ; seule fiche de son groupe pour l'Italie."
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
 languages = ["it"]
@@ -187,19 +188,19 @@ countries = ["IT"]
 access = "paid"
 summary_en = "Founded in 1999 and legally constituted in Nov 2010; forum, national events and local exhibitions for adult LEGO fans. Full name: Italian LEGO Users Group."
 summary_fr = "Fondée en 1999 et constituée légalement en nov. 2010 ; forum, événements nationaux et expositions locales pour fans adultes de LEGO. Nom complet : Italian LEGO Users Group."
-strengths_en = ["Calendar of national and local events up to Jul 2027", "Forum for construction techniques and image sharing"]
-strengths_fr = ["Calendrier d'événements nationaux et locaux jusqu'en juil. 2027", "Forum de techniques de construction et de partage d'images"]
+strengths_en = ["Calendar of national and local events up to Aug 2027", "Forum for construction techniques and image sharing"]
+strengths_fr = ["Calendrier d'événements nationaux et locaux jusqu'en août 2027", "Forum de techniques de construction et de partage d'images"]
 weaknesses_en = ["Membership required to join the association"]
 weaknesses_fr = ["Adhésion nécessaire pour rejoindre l'association"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.itlug.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -223,18 +224,18 @@ weaknesses_en = ["Site in Spanish only"]
 weaknesses_fr = ["Site uniquement en espagnol"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.alebricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.alebricks.com/about/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -243,8 +244,8 @@ name = "HispaLUG"
 url = "https://hispalug.com/"
 group = "national-clubs"
 rank = {ES = 2}
-rank_reason_en = "Association founded in 2006 with a forum of more than 370000 messages and more than 100 active members according to the Fan CoLab directory; site not readable at the check and last forum message seen dated Dec 2025, so ranked after ALE!; confidence medium."
-rank_reason_fr = "Association fondée en 2006 avec un forum de plus de 370000 messages et plus de 100 membres actifs selon l'annuaire du Fan CoLab ; site illisible lors de la vérification et dernier message de forum observé en déc. 2025, d'où le rang derrière ALE! ; confiance moyenne."
+rank_reason_en = "Association founded in 2006 with a forum of more than 370000 messages and more than 100 active members according to the Fan CoLab directory; forum read on 5 Dec 2026 with its last message dated Dec 2025, so ranked after ALE!; confidence medium."
+rank_reason_fr = "Association fondée en 2006 avec un forum de plus de 370000 messages et plus de 100 membres actifs selon l'annuaire du Fan CoLab ; forum lu le 5 déc. 2026, dernier message daté de déc. 2025, d'où le rang derrière ALE! ; confiance moyenne."
 covers = ["clubs", "official"]
 languages = ["es"]
 countries = ["ES"]
@@ -252,22 +253,22 @@ summary_en = "Large public forum and events; non-profit association of LEGO fans
 summary_fr = "Grand forum public et événements ; association à but non lucratif de fans de LEGO fondée en 2006 et reconnue en 2010."
 strengths_en = ["Forum with more than 370000 messages", "More than 100 active members according to the Fan CoLab directory"]
 strengths_fr = ["Forum de plus de 370000 messages", "Plus de 100 membres actifs selon l'annuaire du Fan CoLab"]
-weaknesses_en = ["Site not readable at the time of the check; last forum message seen dates from Dec 2025"]
-weaknesses_fr = ["Site illisible lors de la vérification ; dernier message de forum observé en déc. 2025"]
+weaknesses_en = ["Last forum message seen dates from Dec 2025"]
+weaknesses_fr = ["Dernier message de forum observé en déc. 2025"]
 status = "active"
 last_activity = "2025-12-19"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://hispalug.com/foro/index.php"
 date = "2025-12-19"
-kind = "indexed"
+kind = "read"
 
 [[resource.sources]]
 url = "https://fancolab.lego.com/communities/463-hispalug/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -276,8 +277,8 @@ name = "LUGPol"
 url = "https://lugpol.pl/"
 group = "national-clubs"
 rank = {PL = 1}
-rank_reason_en = "Free forum with showcases of custom builds, set reviews, member competitions and yearly custom-build awards; last activity on 9 Nov 2026, confidence high."
-rank_reason_fr = "Forum gratuit avec présentation de créations originales, tests de sets, concours entre membres et prix annuels de la meilleure création originale ; dernière activité le 9 nov. 2026, confiance haute."
+rank_reason_en = "Free forum with showcases of custom builds, set reviews, member competitions and yearly custom-build awards; last activity on 5 Dec 2026, confidence high."
+rank_reason_fr = "Forum gratuit avec présentation de créations originales, tests de sets, concours entre membres et prix annuels de la meilleure création originale ; dernière activité le 5 déc. 2026, confiance haute."
 covers = ["clubs", "official", "custom-builds"]
 audience = ["adults"]
 languages = ["pl"]
@@ -290,14 +291,14 @@ strengths_fr = ["Messages de forum datés du dernier mois", "Prix annuels de la 
 weaknesses_en = ["Site in Polish only"]
 weaknesses_fr = ["Site uniquement en polonais"]
 status = "active"
-last_activity = "2026-11-09"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://lugpol.pl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -321,23 +322,24 @@ weaknesses_en = ["Site in Dutch only"]
 weaknesses_fr = ["Site uniquement en néerlandais"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lowlug.nl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
 id = "dutchbricks"
 name = "Dutchbricks"
 url = "https://www.dutchbricks.com/"
+feed = "https://www.dutchbricks.com/blog-feed.xml"
 group = "regional-clubs"
 rank = {NL = 1, BE = 1}
-rank_reason_en = "Association of the Dutch and Belgian Limburg Euroregion founded in 2015, recognised by the LEGO Group, more than 150 members and organiser of the Bricktopia events (Bricktopia World announced for 10 and 11 Apr 2027 in Maastricht); last activity on 23 Nov 2026, confidence high."
-rank_reason_fr = "Association de l'eurorégion du Limbourg néerlandais et belge fondée en 2015, reconnue par le groupe LEGO, plus de 150 membres et organisatrice des événements Bricktopia (Bricktopia World annoncé les 10 et 11 avr. 2027 à Maastricht) ; dernière activité le 23 nov. 2026, confiance haute."
+rank_reason_en = "Association of the Dutch and Belgian Limburg Euroregion founded in 2015, recognised by the LEGO Group, more than 150 members and organiser of the Bricktopia events (Bricktopia World announced for 10 and 11 Apr 2027 in Maastricht); last activity on 1 Dec 2026, confidence high."
+rank_reason_fr = "Association de l'eurorégion du Limbourg néerlandais et belge fondée en 2015, reconnue par le groupe LEGO, plus de 150 membres et organisatrice des événements Bricktopia (Bricktopia World annoncé les 10 et 11 avr. 2027 à Maastricht) ; dernière activité le 1er déc. 2026, confiance haute."
 covers = ["clubs", "official", "events"]
 audience = ["children", "adults"]
 languages = ["nl", "en"]
@@ -351,14 +353,14 @@ weaknesses_en = ["Site mainly in Dutch"]
 weaknesses_fr = ["Site principalement en néerlandais"]
 size = [{n = 150, unit = "members", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-01"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
-url = "https://www.dutchbricks.nl/"
-date = "2026-11-23"
+url = "https://www.dutchbricks.com/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -367,22 +369,22 @@ name = "LGOe - LEGO Gemeinschaft Österreich"
 url = "https://www.lgoe.at/"
 group = "national-clubs"
 rank = {AT = 1}
-rank_reason_en = "Model building with original LEGO parts, organiser of the Welt der Steine exhibitions, about 100 members, forum open to non-members, build contest and exhibitions announced for 2027; last activity on 24 Oct 2026, confidence high; only fiche of its group for Austria."
-rank_reason_fr = "Construction de modèles avec des pièces LEGO d'origine, organisatrice des expositions Welt der Steine, environ 100 membres, forum ouvert aux non-membres, concours de construction et expositions annoncés pour 2027 ; dernière activité le 24 oct. 2026, confiance haute ; seule fiche de son groupe pour l'Autriche."
+rank_reason_en = "Model building with original LEGO parts, organiser of the Welt der Steine exhibitions (Mondsee on 5 and 6 Dec 2026, several announced for 2027), about 100 members, forum open to non-members and a build contest running to Feb 2027; last activity on 5 Dec 2026, confidence high; only entry of its group for Austria."
+rank_reason_fr = "Construction de modèles avec des pièces LEGO d'origine, organisatrice des expositions Welt der Steine (Mondsee les 5 et 6 déc. 2026, plusieurs annoncées pour 2027), environ 100 membres, forum ouvert aux non-membres et concours de construction jusqu'en févr. 2027 ; dernière activité le 5 déc. 2026, confiance haute ; seule fiche de son groupe pour l'Autriche."
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
 languages = ["de"]
 countries = ["AT"]
 summary_en = "Specialised in model building with original LEGO parts; organiser of the Welt der Steine exhibitions; members across the country; free forum registration."
 summary_fr = "Spécialisée dans la construction de modèles avec des pièces LEGO d'origine ; organisatrice des expositions Welt der Steine ; membres dans tout le pays ; inscription gratuite au forum."
-strengths_en = ["Forum open to non-members", "Build contest and exhibitions announced for 2027"]
-strengths_fr = ["Forum ouvert aux non-membres", "Concours de construction et expositions annoncés pour 2027"]
+strengths_en = ["Forum open to non-members", "Build contest from Nov 2026 to Feb 2027 and exhibitions announced for 2027"]
+strengths_fr = ["Forum ouvert aux non-membres", "Concours de construction de nov. 2026 à févr. 2027 et expositions annoncées pour 2027"]
 weaknesses_en = ["Site in German only"]
 weaknesses_fr = ["Site uniquement en allemand"]
 size = [{n = 100, unit = "members", approx = "about"}]
 status = "active"
-last_activity = "2026-10-24"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Vienna"
@@ -391,13 +393,13 @@ city_local = "Wien"
 
 [[resource.sources]]
 url = "https://www.lgoe.at/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "info@lgoe.at"
 url = "https://www.lgoe.at/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "briques-unies"
@@ -420,13 +422,13 @@ weaknesses_en = ["Focus on exhibitions in its region"]
 weaknesses_fr = ["Activité centrée sur les expositions dans sa région"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://briques-unies.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -450,13 +452,13 @@ weaknesses_en = ["Membership terms not stated on the home page"]
 weaknesses_fr = ["Conditions d'adhésion absentes de la page d'accueil"]
 status = "active"
 last_activity = "2026-11-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://chtilug.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -465,32 +467,32 @@ name = "LUG'Est"
 url = "https://lugest.fr/"
 group = "regional-clubs"
 rank = {FR = 4}
-rank_reason_en = "Association (loi 1901) created in 2014 in Bourgogne-Franche-Comté and recognised by the LEGO Group, with exhibitions, hospital workshops, charity events and a public agenda; news dated up to 2 Nov 2026, confidence high."
-rank_reason_fr = "Association (loi 1901) créée en 2014 en Bourgogne-Franche-Comté et reconnue par le groupe LEGO, avec expositions, ateliers en milieu hospitalier, événements solidaires et agenda public ; actualités datées jusqu'au 2 nov. 2026, confiance haute."
+rank_reason_en = "Association (loi 1901) created in 2014 in Bourgogne-Franche-Comté and recognised by the LEGO Group, with exhibitions, hospital workshops, charity events and a public agenda; news dated up to 16 Nov 2026, confidence high."
+rank_reason_fr = "Association (loi 1901) créée en 2014 en Bourgogne-Franche-Comté et reconnue par le groupe LEGO, avec expositions, ateliers en milieu hospitalier, événements solidaires et agenda public ; actualités datées jusqu'au 16 nov. 2026, confiance haute."
 covers = ["clubs", "official", "events"]
 audience = ["children"]
 languages = ["fr"]
 countries = ["FR"]
 summary_en = "Organises exhibitions, hospital workshops and charity events; association (loi 1901) created in 2014 in Bourgogne-Franche-Comté and recognised by the LEGO Group."
 summary_fr = "Organise des expositions, des ateliers en milieu hospitalier et des événements solidaires ; association (loi 1901) créée en 2014 en Bourgogne-Franche-Comté et reconnue par le groupe LEGO."
-strengths_en = ["Dated news up to 2 Nov 2026", "Public agenda of past and upcoming exhibitions"]
-strengths_fr = ["Actualités datées jusqu'au 2 nov. 2026", "Agenda public des expositions passées et à venir"]
+strengths_en = ["Dated news up to 16 Nov 2026", "Public agenda of past and upcoming events"]
+strengths_fr = ["Actualités datées jusqu'au 16 nov. 2026", "Agenda public des événements passés et à venir"]
 weaknesses_en = ["Regional scope"]
 weaknesses_fr = ["Portée régionale"]
 status = "active"
-last_activity = "2026-11-02"
-checked = "2026-11-23"
+last_activity = "2026-11-16"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://lugest.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://lugest.fr/a-propos/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -513,13 +515,13 @@ weaknesses_en = ["Home page is an interactive page with little readable text; fa
 weaknesses_fr = ["La page d'accueil est interactive et contient peu de texte lisible ; les faits viennent surtout de tiers"]
 status = "active"
 last_activity = "2026-10-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://fanabriques.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -531,32 +533,30 @@ kind = "third-party"
 id = "french-brick-idf"
 name = "French'Brick - Île-de-France"
 url = "https://frenchbrickidf.forumgaming.fr/"
-feed = "https://frenchbrickidf.forumgaming.fr/feed/?f=27"
 group = "regional-clubs"
 covers = ["clubs", "official", "events"]
-audience = ["adults"]
 languages = ["fr"]
 countries = ["FR"]
-summary_en = "Forum and group purchases for its members; association (loi 1901) of the Paris region organising LEGO exhibitions."
-summary_fr = "Forum et achats groupés pour ses membres ; association (loi 1901) d'Île-de-France qui organise des expositions LEGO."
-strengths_en = ["Exhibition held in Nozay on 14 and 15 Nov 2026"]
-strengths_fr = ["Exposition tenue à Nozay les 14 et 15 nov. 2026"]
-weaknesses_en = ["Home page seen only through a search index; another address of the association returned an error"]
-weaknesses_fr = ["Page d'accueil vue seulement par un index de recherche ; une autre adresse de l'association a renvoyé une erreur"]
+summary_en = "Organises LEGO exhibitions in the Essonne, the latest in Nozay on 14 and 15 Nov 2026; its own site is a dormant forum, so recent facts come from the municipality."
+summary_fr = "Organise des expositions LEGO en Essonne, la dernière à Nozay les 14 et 15 nov. 2026 ; son site est un forum en sommeil, les faits récents venant de la commune."
+strengths_en = ["Exhibition held in Nozay on 14 and 15 Nov 2026, announced in the municipal bulletin"]
+strengths_fr = ["Exposition tenue à Nozay les 14 et 15 nov. 2026, annoncée dans le bulletin municipal"]
+weaknesses_en = ["Own site is a forum with no post since 2017 and a portal announcing an exhibition with no year", "Recent facts come from a third party"]
+weaknesses_fr = ["Le site de l'association est un forum sans message depuis 2017 et un portail qui annonce une exposition sans année", "Les faits récents viennent d'un tiers"]
 status = "active"
 last_activity = "2026-11-15"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://frenchbrickidf.forumgaming.fr/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
-url = "https://nozay91.fr/fr/ev/2297011/2015522/exposition-lego-1"
-date = "2026-11-14"
+url = "https://api.neopse.com/rest/site/files/download/2313388"
+date = "2026-11-02"
 kind = "third-party"
 
 [[resource]]
@@ -581,13 +581,13 @@ weaknesses_en = ["Site mainly in German"]
 weaknesses_fr = ["Site principalement en allemand"]
 status = "active"
 last_activity = "2026-11-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.bricking-bavaria.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -601,20 +601,20 @@ languages = ["de"]
 countries = ["DE"]
 summary_en = "Open gathering of brick fans around Karlsruhe with regular Stammtisch, exhibitions and project pages; collectors, custom builders and newcomers welcome."
 summary_fr = "Rencontre ouverte de fans de briques autour de Karlsruhe avec Stammtisch réguliers, expositions et pages de projets ; collectionneurs, créateurs et débutants bienvenus."
-strengths_en = ["Next Stammtisch announced for 1 Dec or 3 Dec 2026"]
-strengths_fr = ["Prochain Stammtisch annoncé le 1er déc. ou le 3 déc. 2026"]
+strengths_en = ["Pages for past exhibitions and projects"]
+strengths_fr = ["Pages pour les expositions et les projets passés"]
 weaknesses_en = ["Small local group, site in German only"]
 weaknesses_fr = ["Petit groupe local, site uniquement en allemand"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Karlsruhe"
 
 [[resource.sources]]
 url = "https://www.afol-stammtisch-ka.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -638,7 +638,7 @@ weaknesses_en = ["Venue details only on Meetup"]
 weaknesses_fr = ["Lieu précisé uniquement sur Meetup"]
 status = "active"
 last_activity = "2026-11-09"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "London"
@@ -646,13 +646,13 @@ city_fr = "Londres"
 
 [[resource.sources]]
 url = "https://www.londonafols.uk/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "lug@londonafols.co.uk"
 url = "https://www.londonafols.uk/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "tartan-lug"
@@ -676,13 +676,13 @@ weaknesses_en = ["Discussion takes place in closed Facebook and Discord groups"]
 weaknesses_fr = ["Les échanges se tiennent dans des groupes Facebook et Discord fermés"]
 status = "active"
 last_activity = "2026-08-31"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.tartanlug.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -706,19 +706,20 @@ weaknesses_en = ["Regional scope"]
 weaknesses_fr = ["Portée régionale"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.brickalleylug.co.uk/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
 id = "quelug"
 name = "QuéLUG"
 url = "https://quelug.org/"
+feed = "https://quelug.org/feed/"
 group = "regional-clubs"
 rank = {CA = 3}
 rank_reason_en = "Association of LEGO fans of Quebec, in French, with quarterly meetings, a forum, group orders and attendance at Canadian exhibitions; forum posts dated 25 Oct 2026, confidence high."
@@ -736,13 +737,13 @@ weaknesses_en = ["Outside Europe"]
 weaknesses_fr = ["Hors d'Europe"]
 status = "active"
 last_activity = "2026-10-25"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.quelug.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -772,7 +773,7 @@ weaknesses_en = ["Outside Europe"]
 weaknesses_fr = ["Hors d'Europe"]
 status = "active"
 last_activity = "2026-10-06"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -785,23 +786,24 @@ kind = "official"
 id = "bionilug"
 name = "BioniLUG"
 url = "https://bionilug.com/"
+feed = "https://bionilug.com/?feed=rss2"
 group = "online-clubs"
 rank = {intl = 1, en = 1}
-rank_reason_en = "User group recognised by the LEGO Group for fans of Bionicle and Constraction, with member spotlights and displays at fan conventions; member spotlight published in Sep 2026 (last activity on 22 Sep 2026), confidence high; dedicated to one theme."
-rank_reason_fr = "Groupe d'utilisateurs reconnu par le groupe LEGO pour les fans de Bionicle et de Constraction, avec portraits de membres et présence dans des conventions de fans ; portrait de membre publié en sept. 2026 (dernière activité le 22 sept. 2026), confiance haute ; consacré à un seul thème."
+rank_reason_en = "User group recognised by the LEGO Group for fans of Bionicle and Constraction, with member spotlights and displays at fan conventions; member spotlight published on 9 Nov 2026 (last activity on 9 Nov 2026), confidence high; dedicated to one theme."
+rank_reason_fr = "Groupe d'utilisateurs reconnu par le groupe LEGO pour les fans de Bionicle et de Constraction, avec portraits de membres et présence dans des conventions de fans ; portrait de membre publié le 9 nov. 2026 (dernière activité le 9 nov. 2026), confiance haute ; consacré à un seul thème."
 covers = ["clubs", "official", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
 access = "paid"
 summary_en = "Member spotlights and displays at fan conventions for fans of Bionicle and Constraction; user group recognised by the LEGO Group."
 summary_fr = "Portraits de membres et présence dans des conventions de fans de Bionicle et de Constraction ; groupe d'utilisateurs reconnu par le groupe LEGO."
-strengths_en = ["Dedicated to one theme", "Member spotlight published in Sep 2026"]
-strengths_fr = ["Consacré à un seul thème", "Portrait de membre publié en sept. 2026"]
+strengths_en = ["Dedicated to one theme", "Member spotlight published on 9 Nov 2026"]
+strengths_fr = ["Consacré à un seul thème", "Portrait de membre publié le 9 nov. 2026"]
 weaknesses_en = ["Narrow theme"]
 weaknesses_fr = ["Thème étroit"]
 status = "active"
-last_activity = "2026-09-22"
-checked = "2026-11-23"
+last_activity = "2026-11-09"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -831,7 +833,7 @@ weaknesses_en = ["Forum and Discord for members only", "Site in German only", "A
 weaknesses_fr = ["Forum et Discord réservés aux membres", "Site uniquement en allemand", "Cotisation annuelle de 24 euros, d'après un message de forum de 2023"]
 status = "active"
 last_activity = "2026-09-05"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -839,7 +841,7 @@ city = "Niederkreuzstetten"
 
 [[resource.sources]]
 url = "https://derhelfendestein.at/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -853,9 +855,10 @@ date = "2023-04-18"
 kind = "forum"
 
 [resource.contact]
+address = "Die Baustelle, Schulgasse 25, 2124 Niederkreuzstetten"
 email = "office@derhelfendestein.at"
-url = "https://derhelfendestein.at/"
-date = "2026-11-24"
+url = "https://derhelfendestein.at/impressum/"
+date = "2026-12-05"
 
 [[resource]]
 id = "noppenhelden"
@@ -876,20 +879,20 @@ strengths_fr = ["Messages datés de nov. 2026", "Rubriques de créations origina
 weaknesses_en = ["Low volume: most recent topics come from a single member", "Registration needed for full access"]
 weaknesses_fr = ["Faible volume : les sujets récents viennent d'un seul membre", "Inscription nécessaire pour un accès complet"]
 status = "active"
-last_activity = "2026-11-06"
-checked = "2026-11-23"
+last_activity = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["bluebrixx", "cada", "cobi", "mould-king", "sembo-block", "wange", "xingbao", "keeppley", "jiestar", "loz", "mattel-brick-shop"]
 
 [[resource.sources]]
 url = "https://noppenhelden.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://noppenhelden.de/forum/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -909,9 +912,9 @@ weaknesses_en = ["Regional activity"]
 weaknesses_fr = ["Activité régionale"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 city = "Le Grand-Quevilly"
 next_date = "2027-03-26"
 recurrence_en = "Several events per year"
@@ -919,13 +922,13 @@ recurrence_fr = "Plusieurs événements par an"
 
 [[resource.sources]]
 url = "https://www.lesbriquesenfolie.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.lesbriquesenfolie.fr/events/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brisy-expo-100-briques"
@@ -940,29 +943,28 @@ countries = ["FR"]
 access = "paid"
 summary_en = "Organises the Expo 100% Briques in Le Perray-en-Yvelines and takes part in other exhibitions and workshops; association of adult fans of LEGO in the Yvelines."
 summary_fr = "Organise l'Expo 100% Briques au Perray-en-Yvelines et participe à d'autres expositions et ateliers ; association d'adultes fans de LEGO dans les Yvelines."
-strengths_en = ["Next exhibition announced on the home page"]
-strengths_fr = ["Prochaine exposition annoncée sur la page d'accueil"]
+strengths_en = ["Workshops, animations and exhibitions reported on the home page"]
+strengths_fr = ["Ateliers, animations et expositions relatés sur la page d'accueil"]
 weaknesses_en = ["Local scale"]
 weaknesses_fr = ["Échelle locale"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Le Perray-en-Yvelines"
-next_date = "2026-11-28"
 recurrence_en = "Yearly, November"
 recurrence_fr = "Chaque année, en novembre"
 
 [[resource.sources]]
 url = "https://brisy.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "brisy.association@gmail.com"
 url = "https://brisy.fr/notre-association/contact/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "brickouest"
@@ -983,7 +985,7 @@ weaknesses_en = ["News mostly on Facebook"]
 weaknesses_fr = ["Actualités surtout sur Facebook"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Rennes"
@@ -992,13 +994,13 @@ recurrence_fr = "Plusieurs événements par an"
 
 [[resource.sources]]
 url = "https://brickouest.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "contact@brickouest.fr"
 url = "https://brickouest.fr/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "brikkelauget"
@@ -1006,8 +1008,8 @@ name = "Brikkelauget"
 url = "https://www.brikkelauget.no/"
 group = "national-clubs"
 rank = {NO = 1}
-rank_reason_en = "Described as the largest group of adult LEGO fans in Norway, with an active forum (topic replies on 23 Nov 2026) and a buy and sell section; confidence high; only fiche of its group for Norway."
-rank_reason_fr = "Présenté comme le plus grand groupe de fans adultes de LEGO de Norvège, avec un forum actif (réponses le 23 nov. 2026) et une section achat et vente ; confiance haute ; seule fiche de son groupe pour la Norvège."
+rank_reason_en = "Described as the largest group of adult LEGO fans in Norway, with an active forum (topic replies on 5 Dec 2026) and a buy and sell section; confidence high; only entry of its group for Norway."
+rank_reason_fr = "Présenté comme le plus grand groupe de fans adultes de LEGO de Norvège, avec un forum actif (réponses le 5 déc. 2026) et une section achat et vente ; confiance haute ; seule fiche de son groupe pour la Norvège."
 covers = ["clubs", "events", "second-hand"]
 audience = ["adults"]
 languages = ["no"]
@@ -1015,13 +1017,13 @@ countries = ["NO"]
 access = "paid"
 summary_en = "Described as the largest group of adult LEGO fans in Norway, with a public forum including a buy and sell section."
 summary_fr = "Présenté comme le plus grand groupe de fans adultes de LEGO de Norvège, avec un forum public comprenant une section achat et vente."
-strengths_en = ["Active forum (topic replies on 23 Nov 2026)", "Buy and sell section"]
-strengths_fr = ["Forum actif (réponses le 23 nov. 2026)", "Section achat et vente"]
+strengths_en = ["Active forum (topic replies on 5 Dec 2026)", "Buy and sell section"]
+strengths_fr = ["Forum actif (réponses le 5 déc. 2026)", "Section achat et vente"]
 weaknesses_en = ["Forum in Norwegian only"]
 weaknesses_fr = ["Forum uniquement en norvégien"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1032,17 +1034,18 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://www.brikkelauget.no/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 id = "palikkatakomo"
 name = "Palikkatakomo"
 url = "https://www.palikkatakomo.org/"
+feed = "https://www.palikkatakomo.org/atom/"
 group = "national-clubs"
 rank = {FI = 1}
-rank_reason_en = "Fan community and forum since 2008 supported by the registered association Palikkatakomo ry, recognised by the LEGO Group, with exhibitions and building contests; forum active on 22 Nov 2026, confidence medium; only fiche of its group for Finland."
-rank_reason_fr = "Communauté de fans et forum depuis 2008 soutenus par l'association enregistrée Palikkatakomo ry, reconnue par le groupe LEGO, avec expositions et concours de construction ; forum actif le 22 nov. 2026, confiance moyenne ; seule fiche de son groupe pour la Finlande."
+rank_reason_en = "Fan community and forum since 2008 supported by the registered association Palikkatakomo ry, recognised by the LEGO Group, with exhibitions and building contests; news feed updated on 3 Dec 2026, confidence medium; only entry of its group for Finland."
+rank_reason_fr = "Communauté de fans et forum depuis 2008 soutenus par l'association enregistrée Palikkatakomo ry, reconnue par le groupe LEGO, avec expositions et concours de construction ; flux d'actualités mis à jour le 3 déc. 2026, confiance moyenne ; seule fiche de son groupe pour la Finlande."
 covers = ["clubs", "events"]
 languages = ["fi"]
 countries = ["FI"]
@@ -1051,27 +1054,28 @@ summary_en = "Fan community and forum since 2008, supported by the registered as
 summary_fr = "Communauté de fans et forum depuis 2008, soutenus par l'association enregistrée Palikkatakomo ry, groupe d'utilisateurs reconnu par le groupe LEGO, avec expositions et concours de construction."
 strengths_en = ["Active forum with contests and collaborative builds", "Exhibition information (Jyväskylä Nov 2026, Helsinki 2027)"]
 strengths_fr = ["Forum actif avec concours et réalisations collectives", "Informations sur les expositions (Jyväskylä nov. 2026, Helsinki 2027)"]
-weaknesses_en = ["Forum in Finnish only", "Home page blocks automated readers with a challenge; read through another reader"]
-weaknesses_fr = ["Forum uniquement en finnois", "La page d'accueil bloque les lecteurs automatisés par un défi ; lue par un autre lecteur"]
+weaknesses_en = ["Forum in Finnish only"]
+weaknesses_fr = ["Forum uniquement en finnois"]
 status = "active"
-last_activity = "2026-11-22"
-checked = "2026-11-23"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.palikkatakomo.org/forum/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 id = "plug-pt"
 name = "PLUG - Associação Portuguesa de Utilizadores de LEGO"
 url = "https://forum.plug.pt/"
+feed = "https://forum.plug.pt/app.php/feed?sid=fb00e4934d4dae2591d2d6d124076b3b"
 group = "national-clubs"
 rank = {PT = 1}
-rank_reason_en = "Forum with an archive of 3659 custom build topics, an English-language board and a board for a LEGO ambassador; last activity on 30 Oct 2026, more recent than Comunidade 0937, though the news and reviews boards are stale; confidence medium."
-rank_reason_fr = "Forum avec une archive de 3659 sujets sur les créations originales, un espace en anglais et un espace pour un ambassadeur LEGO ; dernière activité le 30 oct. 2026, plus récente que celle de Comunidade 0937, malgré des forums d'actualités et de tests inactifs ; confiance moyenne."
+rank_reason_en = "Forum with an archive of 3659 custom build topics, an English-language board and a board for a LEGO ambassador; last activity on 4 Dec 2026, more recent than Comunidade 0937's portal, though the news and reviews boards are stale; confidence high."
+rank_reason_fr = "Forum avec une archive de 3659 sujets sur les créations originales, un espace en anglais et un espace pour un ambassadeur LEGO ; dernière activité le 4 déc. 2026, plus récente que celle du portail de Comunidade 0937, malgré des forums d'actualités et de tests inactifs ; confiance haute."
 covers = ["clubs", "events"]
 languages = ["pt", "en"]
 countries = ["PT"]
@@ -1080,17 +1084,17 @@ summary_en = "Forum for custom builds, events and general discussion, and a boar
 summary_fr = "Forum de créations originales, d'événements et de discussion générale, et espace pour un ambassadeur LEGO ; association d'utilisateurs LEGO."
 strengths_en = ["Large archive of custom build topics (3659 topics)", "English-language board for non-Portuguese speakers"]
 strengths_fr = ["Vaste archive de sujets sur les créations originales (3659 sujets)", "Espace en anglais pour les non-lusophones"]
-weaknesses_en = ["News board last post Jan 2025", "Reviews board last post Feb 2022", "Home page blocks automated readers with a challenge; read through another reader"]
-weaknesses_fr = ["Dernier message du forum d'actualités en janv. 2025", "Dernier message du forum de tests en févr. 2022", "La page d'accueil bloque les lecteurs automatisés par un défi ; lue par un autre lecteur"]
+weaknesses_en = ["News board last post Jan 2025", "Reviews board last post Feb 2022"]
+weaknesses_fr = ["Dernier message du forum d'actualités en janv. 2025", "Dernier message du forum de tests en févr. 2022"]
 status = "active"
-last_activity = "2026-10-30"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://forum.plug.pt/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1099,32 +1103,38 @@ name = "Comunidade 0937"
 url = "https://comunidade0937.com/portal/"
 group = "national-clubs"
 rank = {PT = 2}
-rank_reason_en = "Fan group founded in 2006 that organises exhibitions and meetings, with a forum and a monthly custom build selection and a yearly fan weekend; portal feed last updated on 3 Jun 2026; confidence high."
-rank_reason_fr = "Groupe de fans fondé en 2006 qui organise des expositions et des rencontres, avec un forum, une sélection mensuelle de créations originales et un week-end de fans annuel ; flux du portail mis à jour en dernier le 3 juin 2026 ; confiance haute."
+rank_reason_en = "Fan group founded in 2006 that organises exhibitions and meetings, with a forum of 1269 members and a monthly custom build selection and a yearly fan weekend; forum posts dated 4 Dec 2026 while the portal feed stopped on 3 Jun 2026; confidence high."
+rank_reason_fr = "Groupe de fans fondé en 2006 qui organise des expositions et des rencontres, avec un forum de 1269 membres, une sélection mensuelle de créations originales et un week-end de fans annuel ; messages de forum datés du 4 déc. 2026 alors que le flux du portail s'est arrêté le 3 juin 2026 ; confiance haute."
 covers = ["clubs", "events"]
 languages = ["pt"]
 countries = ["PT"]
-summary_en = "Organises exhibitions and meetings and runs an online discussion forum; LEGO fan group founded in 2006, announcing the Paredes de Coura Fan Weekend."
-summary_fr = "Organise des expositions et des rencontres et tient un forum de discussion en ligne ; groupe de fans de LEGO fondé en 2006, qui annonce le Paredes de Coura Fan Weekend."
-strengths_en = ["Forum with a monthly custom build selection", "Organiser of a yearly fan weekend"]
-strengths_fr = ["Forum avec une sélection mensuelle de créations originales", "Organisateur d'un week-end de fans annuel"]
-weaknesses_en = ["Portal posts less frequent (feed last updated 3 Jun 2026)"]
-weaknesses_fr = ["Publications du portail moins fréquentes (flux mis à jour le 3 juin 2026)"]
+summary_en = "Organises exhibitions and meetings, notably the Paredes de Coura Fan Weekend, and runs an active online forum; LEGO fan group founded in 2006."
+summary_fr = "Organise des expositions et des rencontres, notamment le Paredes de Coura Fan Weekend, et tient un forum en ligne actif ; groupe de fans de LEGO fondé en 2006."
+strengths_en = ["Forum with a monthly custom build selection and posts dated 4 Dec 2026", "Organiser of a yearly fan weekend"]
+strengths_fr = ["Forum avec une sélection mensuelle de créations originales et des messages datés du 4 déc. 2026", "Organisateur d'un week-end de fans annuel"]
+weaknesses_en = ["Portal posts are rare (last on 3 Jun 2026); most activity is in the forum"]
+weaknesses_fr = ["Publications du portail rares (la dernière le 3 juin 2026) ; l'activité est surtout dans le forum"]
+size = [{n = 1269, unit = "members"}]
 status = "active"
-last_activity = "2026-06-03"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 feed = "https://comunidade0937.com/portal/feed/"
 
 [[resource.sources]]
-url = "https://comunidade0937.com/portal/feed/"
-date = "2026-11-23"
+url = "https://comunidade0937.com/forum/index.php"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://comunidade0937.com/portal/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://comunidade0937.com/portal/feed/"
+date = "2026-06-03"
 kind = "read"
 
 [[resource]]
@@ -1149,23 +1159,23 @@ weaknesses_fr = ["Modèles surtout inspirés de matériel britannique, selon le 
 size = [{n = 60, unit = "members", approx = "more-than"}]
 status = "active"
 last_activity = "2026-10-15"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lukrailway.co.uk/news/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.lukrailway.co.uk/standards/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.lukrailway.co.uk/lego-train-clubs-worldwide/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1174,7 +1184,7 @@ name = "Noppenbahner"
 url = "https://noppenbahner.de/"
 group = "national-clubs"
 rank = {DE = 1}
-rank_reason_en = "Adult builders of LEGO trains in scale 1:45, 6 members, organiser of the yearly L-Gauge Meeting in Wörrstadt (2 and 3 May 2026, about 20 exhibitors from five countries) and co-founder of Open L-Gauge; latest post on 12 May 2026; only fiche of its group for Germany."
+rank_reason_en = "Adult builders of LEGO trains in scale 1:45, 6 members, organiser of the yearly L-Gauge Meeting in Wörrstadt (2 and 3 May 2026, about 20 exhibitors from five countries) and co-founder of Open L-Gauge; latest post on 12 May 2026; only entry of its group for Germany."
 rank_reason_fr = "Constructeurs adultes de trains LEGO à l'échelle 1:45, 6 membres, organisateur de la L-Gauge Meeting annuelle à Wörrstadt (2 et 3 mai 2026, environ 20 exposants de cinq pays) et cofondateur d'Open L-Gauge ; dernier article le 12 mai 2026 ; seule fiche de son groupe pour l'Allemagne."
 covers = ["clubs", "events", "instructions"]
 audience = ["adults"]
@@ -1189,14 +1199,14 @@ weaknesses_fr = ["Site uniquement en allemand", "Dernier article le 12 mai 2026 
 size = [{n = 6, unit = "members"}]
 status = "active"
 last_activity = "2026-05-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 feed = "https://noppenbahner.de/feed/"
 
 [[resource.sources]]
 url = "https://noppenbahner.de/das-team/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1224,13 +1234,13 @@ weaknesses_en = ["Own site rarely updated: pages last modified in Nov 2025", "Cl
 weaknesses_fr = ["Site propre rarement mis à jour : pages modifiées en dernier en nov. 2025", "Taille du club de 13 constructeurs tirée d'un entretien d'un site tiers (avr. 2026)"]
 status = "active"
 last_activity = "2026-04-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://llmtc.nl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1260,32 +1270,32 @@ weaknesses_en = ["Members of all ages, not only adults", "Regional scope"]
 weaknesses_fr = ["Membres de tous âges, pas seulement des adultes", "Portée régionale"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://baylug.org/frequently-asked-questions/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://baylug.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 email = "baylug2014@gmail.com"
 url = "https://baylug.org/contact-us/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "torolug"
 name = "ToroLUG"
 url = "https://torolug.ca/"
 rank = {CA = 5}
-rank_reason_en = "Toronto LEGO User Group for adult fans over 18, with regular meetings, collaborative displays and a public events calendar for the 2026 season; read through a search index because direct reading was refused, confidence medium."
-rank_reason_fr = "Toronto LEGO User Group pour fans adultes de plus de 18 ans, avec réunions régulières, expositions collaboratives et calendrier public d'événements pour la saison 2026 ; lu via un index de recherche, la lecture directe ayant été refusée ; confiance moyenne."
+rank_reason_en = "Toronto LEGO User Group for adult fans over 18, with regular meetings and collaborative displays; home and about pages read at the source on 5 Dec 2026, no upcoming event listed, confidence high."
+rank_reason_fr = "Toronto LEGO User Group pour fans adultes de plus de 18 ans, avec réunions régulières et expositions collaboratives ; pages d'accueil et de présentation lues à la source le 5 déc. 2026, aucun événement à venir listé, confiance haute."
 feed = "https://torolug.ca/feed/"
 group = "regional-clubs"
 covers = ["clubs", "events"]
@@ -1295,26 +1305,26 @@ countries = ["CA"]
 access = "paid"
 summary_en = "For adult fans over 18: regular meetings, collaborative displays and individual creations shown at conventions and shows in Ontario and beyond; full name Toronto LEGO User Group."
 summary_fr = "Pour fans adultes de plus de 18 ans : réunions régulières, expositions collaboratives et créations individuelles présentées dans des conventions et salons en Ontario et au-delà ; nom complet Toronto LEGO User Group."
-strengths_en = ["Public events calendar for the 2026 season", "Adults only"]
-strengths_fr = ["Calendrier public d'événements pour la saison 2026", "Réservé aux adultes"]
-weaknesses_en = ["Direct reading refused by the server (not acceptable response); read through a search index"]
-weaknesses_fr = ["Lecture directe refusée par le serveur (réponse non acceptable) ; lu via un index de recherche"]
+strengths_en = ["Adults only", "Meetings at various venues, open to all genres and building styles"]
+strengths_fr = ["Réservé aux adultes", "Réunions dans divers lieux, ouvertes à tous les genres et styles de construction"]
+weaknesses_en = ["No upcoming event listed on the home page"]
+weaknesses_fr = ["Aucun événement à venir listé sur la page d'accueil"]
 status = "active"
 last_activity = "2026-11-07"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 city = "Toronto"
 
 [[resource.sources]]
 url = "https://torolug.ca/about-us/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
-url = "https://torolug.ca/events/"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://torolug.ca/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "brisbricks"
@@ -1338,19 +1348,19 @@ weaknesses_en = ["Queensland scope", "Visitor figures from the group itself"]
 weaknesses_fr = ["Portée limitée au Queensland", "Chiffres de fréquentation issus du groupe lui-même"]
 status = "active"
 last_activity = "2026-07-03"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Brisbane"
 
 [[resource.sources]]
 url = "https://brisbricks.org/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brisbricks.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1373,14 +1383,14 @@ weaknesses_en = ["Home page is undated; last activity not observed precisely"]
 weaknesses_fr = ["Page d'accueil non datée ; dernière activité non observée précisément"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Sydney"
 
 [[resource.sources]]
 url = "https://www.sydlug.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1399,32 +1409,32 @@ countries = ["NZ"]
 access = "paid"
 summary_en = "Four branches (Wellington, Palmerston North, Hawke's Bay, Whanganui), organiser of New Zealand's brick shows and of an adult fans day drawing fans from across New Zealand and Australia; full name Wellington LEGO User Group."
 summary_fr = "Quatre antennes (Wellington, Palmerston North, Hawke's Bay, Whanganui), salons de la brique néo-zélandais et journée des fans adultes réunissant des fans de toute la Nouvelle-Zélande et d'Australie ; nom complet Wellington LEGO User Group."
-strengths_en = ["Next club days published for all four branches", "Brick show results and charity donations documented", "Free associate status"]
-strengths_fr = ["Prochaines journées de club publiées pour les quatre antennes", "Résultats des salons et dons caritatifs documentés", "Statut d'associé gratuit"]
+strengths_en = ["Club days for four branches, with dates to be confirmed on the home page", "Brick show results and charity donations documented", "Free associate status"]
+strengths_fr = ["Journées de club pour quatre antennes, dates à confirmer sur la page d'accueil", "Résultats des salons et dons caritatifs documentés", "Statut d'associé gratuit"]
 weaknesses_en = ["Lower North Island base", "Annual membership fee for adults and teenagers"]
 weaknesses_fr = ["Implantation dans le sud de l'île du Nord", "Cotisation annuelle pour les adultes et les adolescents"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Wellington"
 
 [[resource.sources]]
 url = "https://www.well-lug.nz/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.well-lug.nz/afol-day"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "WelTec Petone, 21 Kensington Ave (Room C110)"
 email = "contact@well-lug.nz"
 url = "https://www.well-lug.nz/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "aucklug"
@@ -1447,14 +1457,14 @@ weaknesses_en = ["Auckland scope", "Home page is undated; last activity not obse
 weaknesses_fr = ["Portée limitée à Auckland", "Page d'accueil non datée ; dernière activité non observée précisément", "Cotisation annuelle"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Auckland"
 
 [[resource.sources]]
 url = "https://www.aucklug.co.nz/membership"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1465,14 +1475,14 @@ kind = "official"
 [resource.contact]
 email = "info@aucklug.co.nz"
 url = "https://www.aucklug.co.nz/contact"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "zalug"
 name = "zaLUG"
 url = "https://www.zalug.co.za/"
 rank = {ZA = 1}
-rank_reason_en = "Meetings every second month, annual display at Clearwater Mall (59 members exhibited in 2023), stated as the first recognised user group of South Africa on the CapeLUG links page; last activity on 4 Nov 2026, confidence high; only fiche of its group for South Africa."
+rank_reason_en = "Meetings every second month, annual display at Clearwater Mall (59 members exhibited in 2023), stated as the first recognised user group of South Africa on the CapeLUG links page; last activity on 4 Nov 2026, confidence high; only entry of its group for South Africa."
 rank_reason_fr = "Réunions tous les deux mois, exposition annuelle à Clearwater Mall (59 membres ont exposé en 2023), présenté comme premier groupe reconnu d'Afrique du Sud sur la page de liens de CapeLUG ; dernière activité le 4 nov. 2026, confiance haute ; seule fiche de son groupe pour l'Afrique du Sud."
 feed = "https://www.zalug.co.za/feed/"
 group = "national-clubs"
@@ -1489,24 +1499,24 @@ weaknesses_en = ["Gauteng-centred despite the national name", "Annual membership
 weaknesses_fr = ["Centré sur le Gauteng malgré le nom national", "Cotisation annuelle de 600 ZAR, adhésion validée par le comité"]
 status = "active"
 last_activity = "2026-11-04"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.zalug.co.za/about-zalug/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.zalug.co.za/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 email = "membership@zalug.co.za"
 url = "https://www.zalug.co.za/contact/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "safols"
@@ -1530,49 +1540,48 @@ weaknesses_en = ["Website feed quiet since Mar 2026; most activity is on Faceboo
 weaknesses_fr = ["Flux du site calme depuis mars 2026 ; l'activité se passe surtout sur Facebook", "Nombre de membres indiqué par le groupe"]
 status = "slow"
 last_activity = "2026-03-13"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.safols.co.za/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.safols.co.za/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 id = "toscanabricks"
 name = "ToscanaBricks"
 url = "https://www.toscanabricks.it/"
+feed = "https://www.toscanabricks.it/feed/"
 group = "regional-clubs"
 rank = {IT = 1}
-rank_reason_en = "Users group of Tuscany recognised by the LEGO Group since 2014, organiser of Bricks in Florence Festival (ninth edition on 14 and 15 Nov 2026, more than 100 exhibitors announced) and of the Prato Brick Show; confidence medium, read through a search index."
-rank_reason_fr = "Groupe d'utilisateurs LEGO de Toscane reconnu par le groupe LEGO depuis 2014, organisateur du Bricks in Florence Festival (neuvième édition les 14 et 15 nov. 2026, plus de 100 exposants annoncés) et du Prato Brick Show ; confiance moyenne, lu via un index de recherche."
+rank_reason_en = "Users group of Tuscany recognised by the LEGO Group since 2014, organiser of Bricks in Florence Festival (ninth edition held on 14 and 15 Nov 2026, photo gallery published on 16 Nov 2026) and of the Prato Brick Show; read at the source on 5 Dec 2026, confidence high."
+rank_reason_fr = "Groupe d'utilisateurs LEGO de Toscane reconnu par le groupe LEGO depuis 2014, organisateur du Bricks in Florence Festival (neuvième édition tenue les 14 et 15 nov. 2026, galerie de photos publiée le 16 nov. 2026) et du Prato Brick Show ; lu à la source le 5 déc. 2026, confiance haute."
 covers = ["clubs", "events"]
 languages = ["it"]
 countries = ["IT"]
-summary_en = "Organiser of Bricks in Florence Festival (ninth edition on 14 and 15 Nov 2026) and of the Prato Brick Show; users group of Tuscany recognised by the LEGO Group since 2014."
-summary_fr = "Organisateur du Bricks in Florence Festival (neuvième édition les 14 et 15 nov. 2026) et du Prato Brick Show ; groupe d'utilisateurs LEGO de Toscane reconnu par le groupe LEGO depuis 2014."
-strengths_en = ["Bricks in Florence Festival: more than 100 exhibitors announced for 2026", "Charity donations of LEGO boxes with Fairy Bricks"]
-strengths_fr = ["Bricks in Florence Festival : plus de 100 exposants annoncés en 2026", "Dons de boîtes LEGO avec Fairy Bricks"]
-weaknesses_en = ["Direct reading blocked by a challenge page, not bypassed; read through a search index"]
-weaknesses_fr = ["Lecture directe bloquée par une page de défi, non contournée ; lu via un index de recherche"]
+summary_en = "Organiser of Bricks in Florence Festival (ninth edition in Nov 2026) and of the Prato Brick Show; users group of Tuscany recognised by the LEGO Group since 2014."
+summary_fr = "Organisateur du Bricks in Florence Festival (neuvième édition en nov. 2026) et du Prato Brick Show ; groupe d'utilisateurs LEGO de Toscane reconnu par le groupe LEGO depuis 2014."
+strengths_en = ["Bricks in Florence Festival 2026: more than 100 exhibitors announced, photo gallery published on 16 Nov 2026", "Charity donations of LEGO boxes with Fairy Bricks"]
+strengths_fr = ["Bricks in Florence Festival 2026 : plus de 100 exposants annoncés, galerie de photos publiée le 16 nov. 2026", "Dons de boîtes LEGO avec Fairy Bricks"]
 status = "active"
-last_activity = "2026-11-08"
-checked = "2026-11-23"
+last_activity = "2026-11-16"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 city = "Florence"
 city_local = "Firenze"
 
 [[resource.sources]]
-url = "https://www.toscanabricks.it/toscanabricks/"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://www.toscanabricks.it/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://toscananews.net/bricks-in-florence-festival-torna-il-festival-dedicato-al-mondo-lego/"
@@ -1585,7 +1594,7 @@ name = "FreeLUG"
 url = "https://www.freelug.org/"
 group = "national-clubs"
 rank = {FR = 1}
-rank_reason_en = "National non-profit association of LEGO fans since 2003, with a forum free to read, exhibitions and a regional network of members; confidence medium because the main site is protected against robots; only fiche of its group for France."
+rank_reason_en = "National non-profit association of LEGO fans since 2003, with a forum free to read, exhibitions and a regional network of members; confidence medium because the main site is protected against robots; only entry of its group for France."
 rank_reason_fr = "Association nationale à but non lucratif de passionnés de LEGO depuis 2003, avec un forum en lecture libre, des expositions et un réseau régional de membres ; confiance moyenne, le site principal étant protégé contre les robots ; seule fiche de son groupe pour la France."
 covers = ["official", "custom-builds"]
 languages = ["fr"]
@@ -1600,7 +1609,7 @@ weaknesses_fr = ["Centré sur les créations et les expositions plutôt que sur 
 size = [{n = 116, unit = "topics", approx = "about"}]
 status = "active"
 last_activity = "2026-11-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -1628,31 +1637,31 @@ languages = ["de"]
 countries = ["DE"]
 summary_en = "More than 500 members across northern Germany, in regional sections, with its own yearly exhibition in Kaltenkirchen (3407 visitors on 11 and 12 Apr 2026) and trips such as a Baltic Sea cruise."
 summary_fr = "Plus de 500 membres dans le nord de l'Allemagne, en sections régionales, une exposition annuelle à Kaltenkirchen (3407 visiteurs les 11 et 12 avr. 2026) et des sorties comme une croisière sur la Baltique."
-strengths_en = ["Recognised by the LEGO Group as a fan community, as stated on its page", "SteinHanse 2026 in Kaltenkirchen on 1200 square metres, 3407 visitors", "Presence at the Spielemesse in Hamburg from 27 to 29 Nov 2026"]
+strengths_en = ["Recognised by the LEGO Group as a fan community, as stated on its page", "SteinHanse 2026 in Kaltenkirchen on 1200 square metres, 3407 visitors", "Presence at the Spielemesse in Hamburg on 27 to 29 Nov 2026"]
 strengths_fr = ["Reconnue par le groupe LEGO comme communauté de fans, selon sa page", "SteinHanse 2026 à Kaltenkirchen sur 1200 mètres carrés, 3407 visiteurs", "Présence à la Spielemesse de Hambourg du 27 au 29 nov. 2026"]
 weaknesses_en = ["Site in German only", "A few members in the centre and the south of Germany and in Austria; activity mostly in the north"]
 weaknesses_fr = ["Site uniquement en allemand", "Quelques membres au centre et au sud de l'Allemagne et en Autriche ; activité surtout dans le nord"]
 size = [{n = 500, unit = "members", approx = "more-than"}]
 status = "active"
-last_activity = "2026-10-02"
-checked = "2026-11-25"
+last_activity = "2026-12-01"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://steinhanse.eu/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://steinhanse.eu/ueber-uns/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "info@steinhanse.eu"
 url = "https://steinhanse.eu/ueber-uns/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "schwabenstein-2x4"
@@ -1673,14 +1682,14 @@ weaknesses_en = ["The site loads its content dynamically and could not be read a
 weaknesses_fr = ["Le site charge son contenu dynamiquement et n'a pas pu être lu en texte : les faits viennent surtout de la page LinkedIn de l'association et des pages de la foire"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 city = "Stuttgart"
 
 [[resource.sources]]
 url = "https://schwabenstein.org/?rq_AppGuid=8B222E5EF537E0AA679BDB9E4DDA56ED208E9480&rq_TargetPageGuid=4B7DD6A458327ED7327C88FF23DB274F540680EE"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1708,13 +1717,13 @@ languages = ["de"]
 countries = ["DE"]
 summary_en = "Monthly Stammtisch open to everyone in Oldenburg, a youth group and three exhibitions of its own: Bricks am Meer, Hamme Bricks and Hygge Bricks; recognised by the LEGO Group."
 summary_fr = "Stammtisch mensuel ouvert à tous à Oldenbourg, un groupe de jeunes et trois expositions propres : Bricks am Meer, Hamme Bricks et Hygge Bricks ; reconnue par le groupe LEGO."
-strengths_en = ["Hamme Bricks on 19 and 20 Sep 2026 in Ritterhude, with about 60 exhibitors", "Hygge Bricks announced for 5 and 6 Dec 2026 in Edewecht", "Registered association since 4 Apr 2018, youth group Bricks Kids for five years"]
-strengths_fr = ["Hamme Bricks les 19 et 20 sept. 2026 à Ritterhude, avec environ 60 exposants", "Hygge Bricks annoncé les 5 et 6 déc. 2026 à Edewecht", "Association inscrite au registre depuis le 4 avr. 2018, groupe de jeunes Bricks Kids depuis cinq ans"]
+strengths_en = ["Hamme Bricks on 19 and 20 Sep 2026 in Ritterhude, with about 60 exhibitors", "Hygge Bricks on 5 and 6 Dec 2026 in Edewecht", "Registered association since 4 Apr 2018, youth group Bricks Kids for five years"]
+strengths_fr = ["Hamme Bricks les 19 et 20 sept. 2026 à Ritterhude, avec une soixantaine d'exposants", "Hygge Bricks les 5 et 6 déc. 2026 à Edewecht", "Association enregistrée depuis le 4 avr. 2018, groupe de jeunes Bricks Kids depuis cinq ans"]
 weaknesses_en = ["Site in German only", "Activity concentrated in the Oldenburg and East Frisia area"]
 weaknesses_fr = ["Site uniquement en allemand", "Activité concentrée autour d'Oldenbourg et de la Frise-Orientale"]
 status = "active"
 last_activity = "2026-11-07"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Oldenburg"
@@ -1722,12 +1731,12 @@ city_fr = "Oldenbourg"
 
 [[resource.sources]]
 url = "https://bricks-am-meer.de/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://bricks-am-meer.de/ueber-uns"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1751,14 +1760,14 @@ weaknesses_en = ["Site in German only", "Contact by form only"]
 weaknesses_fr = ["Site uniquement en allemand", "Contact par formulaire uniquement"]
 status = "active"
 last_activity = "2026-11-11"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Berlin"
 
 [[resource.sources]]
 url = "https://www.berliner-steinkultur.de/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1767,34 +1776,34 @@ name = "SEALUG - Seattle LEGO Users Group"
 url = "https://sealug.org/"
 group = "regional-clubs"
 rank = {US = 1}
-rank_reason_en = "More than 500 members and monthly meetings for 25 years according to a local newspaper of 2 Mar 2026 (figure from a third party), public calendar, open to anyone aged 18 and over; display on 7 Nov 2026, confidence high."
-rank_reason_fr = "Plus de 500 membres et des réunions mensuelles depuis 25 ans selon un journal local du 2 mars 2026 (chiffre d'un tiers), calendrier public, ouvert à toute personne de 18 ans et plus ; exposition le 7 nov. 2026, confiance haute."
+rank_reason_en = "More than 500 members and monthly meetings for 25 years according to a local newspaper of 2 Mar 2026 (figure from a third party), public calendar with meetings in Dec 2026 and Jan 2027, open to anyone aged 18 and over; confidence high."
+rank_reason_fr = "Plus de 500 membres et des réunions mensuelles depuis 25 ans selon un journal local du 2 mars 2026 (chiffre d'un tiers), calendrier public avec réunions en déc. 2026 et janv. 2027, ouvert à toute personne de 18 ans et plus ; confiance haute."
 feed = "https://sealug.org/feed/"
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
 languages = ["en"]
 countries = ["US"]
-summary_en = "Meetings and displays across Western Washington, listed in a public calendar and open to anyone aged 18 and over; display at Grit City Comic Show on 7 Nov 2026."
-summary_fr = "Réunions et expositions dans l'ouest de l'État de Washington, listées dans un calendrier public et ouvertes à toute personne de 18 ans et plus ; exposition au Grit City Comic Show le 7 nov. 2026."
+summary_en = "Meetings and displays across Western Washington, listed in a public calendar, for anyone aged 18 and over; also publishes a glossary of LEGO terms."
+summary_fr = "Réunions et expositions dans l'ouest de l'État de Washington, listées dans un calendrier public, pour toute personne de 18 ans et plus ; publie aussi un glossaire des termes LEGO."
 strengths_en = ["More than 500 members and monthly meetings for 25 years, according to a local newspaper of 2 Mar 2026", "Pages on drafting, conventions and local BrickLink stores"]
 strengths_fr = ["Plus de 500 membres et des réunions mensuelles depuis 25 ans, selon un journal local du 2 mars 2026", "Pages sur le drafting, les conventions et les boutiques BrickLink locales"]
 weaknesses_en = ["Regional scope", "Site footer still dated 2018-2025"]
 weaknesses_fr = ["Portée régionale", "Pied de page du site encore daté 2018-2025"]
 status = "active"
 last_activity = "2026-11-07"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Seattle"
 
 [[resource.sources]]
 url = "https://sealug.org/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://sealug.org/calendar/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1807,9 +1816,6 @@ id = "chilug"
 name = "ChiLUG - Chicagoland LEGO User Group"
 url = "https://www.chilug.com/"
 group = "regional-clubs"
-rank = {US = 5}
-rank_reason_en = "Recognised by the LEGO Group, founded in 2012, no membership dues, elected executive committee and a named ambassador to the LEGO Ambassador Network; home page last updated on 26 Aug 2026 with no event calendar, confidence high."
-rank_reason_fr = "Reconnu par le groupe LEGO, fondé en 2012, sans cotisation, comité exécutif élu et ambassadeur désigné auprès du LEGO Ambassador Network ; page d'accueil mise à jour le 26 août 2026, sans calendrier d'événements ; confiance haute."
 covers = ["clubs", "official", "events"]
 languages = ["en"]
 countries = ["US"]
@@ -1822,14 +1828,14 @@ weaknesses_en = ["Home page last updated on 26 Aug 2026 and shows no event calen
 weaknesses_fr = ["Page d'accueil mise à jour le 26 août 2026, sans calendrier d'événements", "Les nouveaux membres sont votés par un comité d'adhésion"]
 status = "active"
 last_activity = "2026-08-26"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Chicago"
 
 [[resource.sources]]
 url = "https://www.chilug.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1838,40 +1844,41 @@ name = "DFW LUG - Dallas/Fort Worth LEGO Users Group"
 url = "https://dfwlug.com/"
 group = "regional-clubs"
 rank = {US = 4}
-rank_reason_en = "Founded in 2014, meets about 30 times a year around Dallas and Fort Worth with a themed build contest each month and charity displays; events listed through Jan 2027, confidence high; size not stated."
-rank_reason_fr = "Fondé en 2014, une trentaine de réunions par an autour de Dallas et Fort Worth avec un concours de construction à thème chaque mois et des expositions caritatives ; événements listés jusqu'en janv. 2027, confiance haute ; taille non indiquée."
+rank_reason_en = "Founded in 2014, meets about 30 times a year around Dallas and Fort Worth with a themed build contest each month and charity displays; public calendar of events, confidence high; size not stated."
+rank_reason_fr = "Fondé en 2014, une trentaine de réunions par an autour de Dallas et Fort Worth avec un concours de construction à thème chaque mois et des expositions caritatives ; calendrier public d'événements, confiance haute ; taille non indiquée."
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
 languages = ["en"]
 countries = ["US"]
 access = "paid"
-summary_en = "Meets about 30 times a year around Dallas and Fort Worth, with a themed build contest each month (December: a toy from Santa's workshop at full scale) and charity displays."
-summary_fr = "Une trentaine de réunions par an autour de Dallas et Fort Worth, avec un concours de construction à thème chaque mois (décembre : un jouet de l'atelier du Père Noël) et des expositions caritatives."
-strengths_en = ["Events listed through Jan 2027, including a Saturday Social Hour at Stonebriar Centre in Frisco on 5 Dec 2026", "Membership open to adults aged 18 and over: five meetings and 24 US dollars a year"]
-strengths_fr = ["Événements listés jusqu'en janv. 2027, dont un Saturday Social Hour au Stonebriar Centre de Frisco le 5 déc. 2026", "Adhésion ouverte aux adultes de 18 ans et plus : cinq réunions et 24 dollars américains par an"]
+summary_en = "Meets about 30 times a year around Dallas and Fort Worth, with a themed build contest each month and charity displays."
+summary_fr = "Une trentaine de réunions par an autour de Dallas et Fort Worth, avec un concours de construction à thème chaque mois et des expositions caritatives."
+strengths_en = ["Public calendar of meetings and displays, with events in Dec 2026 and Jan 2027", "Membership open to adults aged 18 and over: five meetings and 24 US dollars a year"]
+strengths_fr = ["Calendrier public de réunions et d'expositions, avec des événements en déc. 2026 et janv. 2027", "Adhésion ouverte aux adultes de 18 ans et plus : cinq réunions et 24 dollars américains par an"]
 weaknesses_en = ["Most day-to-day discussion takes place on Discord", "Founded in 2014, regional scope"]
 weaknesses_fr = ["Les échanges quotidiens se tiennent surtout sur Discord", "Fondé en 2014, portée régionale"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Dallas"
 
 [[resource.sources]]
 url = "https://dfwlug.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://dfwlug.com/events/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
 id = "gertlug"
 name = "GertLUG"
 url = "https://gertlug.co.uk/"
+feed = "https://gertlug.co.uk/feed/"
 group = "regional-clubs"
 rank = {intl = 5, GB = 1}
 rank_reason_en = "More than 170 members from across the United Kingdom, monthly meet-ups, two shows of its own and more than 130000 pounds raised for charity since 2019; Bristol Brick Show 2026 announced on 17 Sep 2026, confidence high."
@@ -1888,14 +1895,14 @@ weaknesses_fr = ["Espace et groupe Facebook réservés aux membres", "Adhésion 
 size = [{n = 170, unit = "members", approx = "more-than"}]
 status = "active"
 last_activity = "2026-09-17"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Bristol"
 
 [[resource.sources]]
 url = "https://gertlug.co.uk/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1924,19 +1931,19 @@ strengths_fr = ["Aucune cotisation ni obligation de participer aux événements"
 weaknesses_en = ["Access limited until an account is created and a forum post asks for membership", "No upcoming events listed on the site"]
 weaknesses_fr = ["Accès limité tant qu'un compte n'est pas créé et qu'un message de forum ne demande pas l'adhésion", "Aucun événement à venir listé sur le site"]
 status = "active"
-last_activity = "2026-10-21"
-checked = "2026-11-25"
+last_activity = "2026-11-19"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.brick.ie/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.brick.ie/about-brickie"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1962,57 +1969,58 @@ weaknesses_fr = ["Échanges quotidiens surtout sur WhatsApp"]
 size = [{n = 250, unit = "members", approx = "more-than"}]
 status = "active"
 last_activity = "2026-09-20"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lug.ie/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.lug.ie/about/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "lug.ie.info@gmail.com"
-url = "https://www.lug.ie/"
-date = "2026-11-25"
+url = "https://www.lug.ie/concerns-and-reporting/"
+date = "2026-12-05"
 
 [[resource]]
 id = "kostky-org"
 name = "Kostky.org"
 url = "https://www.kostky.org/"
+feed = "https://www.kostky.org/forum/index.php?type=rss;action=.xml;limit=20"
 group = "national-clubs"
 rank = {CZ = 1, SK = 1}
-rank_reason_en = "Forum, price lists and catalogues of LEGO sets for fans in Czechia and Slovakia, forum posts dated 24 Nov 2026, members co-organising the Svět kostek exhibition in Olomouc; run by a private webmaster rather than an association; only fiche of its group for both countries."
-rank_reason_fr = "Forum, tarifs et catalogues de sets LEGO pour les fans de Tchéquie et de Slovaquie, messages de forum datés du 24 nov. 2026, membres coorganisant l'exposition Svět kostek à Olomouc ; géré par un webmestre à titre privé plutôt que par une association ; seule fiche de son groupe pour les deux pays."
+rank_reason_en = "Forum, price lists and catalogues of LEGO sets for fans in Czechia and Slovakia, forum posts dated 5 Dec 2026, members co-organising the Svět kostek exhibition in Olomouc; run by a private webmaster rather than an association; only entry of its group for both countries."
+rank_reason_fr = "Forum, tarifs et catalogues de sets LEGO pour les fans de Tchéquie et de Slovaquie, messages de forum datés du 5 déc. 2026, membres coorganisant l'exposition Svět kostek à Olomouc ; géré par un webmestre à titre privé plutôt que par une association ; seule fiche de son groupe pour les deux pays."
 covers = ["clubs", "official", "events", "second-hand"]
 languages = ["cs", "sk"]
 countries = ["CZ", "SK"]
 access = "free"
 summary_en = "Forum, price lists and catalogues of LEGO sets for fans in Czechia and Slovakia, with a buy and sell section; its members co-organise the Svět kostek exhibition in Olomouc."
 summary_fr = "Forum, tarifs et catalogues de sets LEGO pour les fans de Tchéquie et de Slovaquie, avec une section achat et vente ; ses membres coorganisent l'exposition Svět kostek à Olomouc."
-strengths_en = ["Forum with posts dated 24 Nov 2026", "Svět kostek 2026 on 31 Oct and 1 Nov 2026, described by its site as the largest LEGO event in the Czech Republic", "Forum also offered in Slovak and English"]
-strengths_fr = ["Forum avec des messages datés du 24 nov. 2026", "Svět kostek 2026 les 31 oct. et 1er nov. 2026, présenté par son site comme le plus grand événement LEGO de Tchéquie", "Forum proposé aussi en slovaque et en anglais"]
+strengths_en = ["Forum with posts dated 5 Dec 2026", "Svět kostek 2026 on 31 Oct and 1 Nov 2026, described by its site as the largest LEGO event in the Czech Republic", "Forum also offered in Slovak and English"]
+strengths_fr = ["Forum avec des messages datés du 5 déc. 2026", "Svět kostek 2026 les 31 oct. et 1er nov. 2026, présenté par son site comme le plus grand événement LEGO de Tchéquie", "Forum proposé aussi en slovaque et en anglais"]
 weaknesses_en = ["Run by a private webmaster rather than an association", "Static pages carry a 2004-2022 copyright line"]
 weaknesses_fr = ["Géré par un webmestre à titre privé plutôt que par une association", "Les pages statiques portent une mention de droits de 2004-2022"]
 status = "active"
-last_activity = "2026-11-24"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.kostky.org/forum/index.php"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.kostky.org/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2040,24 +2048,24 @@ weaknesses_en = ["Site in Polish only"]
 weaknesses_fr = ["Site uniquement en polonais"]
 status = "active"
 last_activity = "2026-11-14"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://zbudujmy.to/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://zbudujmy.to/o-stowarzyszeniu/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "zarzad@zbudujmy.to"
 url = "https://zbudujmy.to/kontakt/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "wawlug"
@@ -2065,22 +2073,22 @@ name = "WAWLUG - Warsaw LEGO User Group"
 url = "https://wawlug.pl/"
 group = "regional-clubs"
 rank = {PL = 1}
-rank_reason_en = "Founded in 2018 with more than 30 local exhibitions, reports published after each show (latest on 15 Jul 2026) and free building instructions; confidence high; only fiche of its group for Poland."
-rank_reason_fr = "Fondé en 2018 avec plus de 30 expositions locales, comptes rendus publiés après chaque exposition (le dernier le 15 juil. 2026) et instructions gratuites ; confiance haute ; seule fiche de son groupe pour la Pologne."
+rank_reason_en = "Founded in 2018 with more than 30 local exhibitions, reports published after each show and free building instructions; next exhibition announced for 12 and 13 Dec 2026 in Warsaw (post of 22 Nov 2026), confidence high; only entry of its group for Poland."
+rank_reason_fr = "Fondé en 2018 avec plus de 30 expositions locales, comptes rendus publiés après chaque exposition et instructions gratuites ; prochaine exposition annoncée les 12 et 13 déc. 2026 à Varsovie (billet du 22 nov. 2026), confiance haute ; seule fiche de son groupe pour la Pologne."
 feed = "https://wawlug.pl/feed/"
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
 languages = ["pl"]
 countries = ["PL"]
-summary_en = "Founded in 2018, more than 30 local exhibitions; 2026 shows at Bazyliszek (11 and 12 Jul), Pyrkon in Poznań (19 to 21 Jun) and BrickDay in Płock (13 Jun), plus free building instructions."
-summary_fr = "Fondé en 2018, plus de 30 expositions locales ; en 2026 Bazyliszek (11 et 12 juil.), Pyrkon à Poznań (19 au 21 juin) et BrickDay à Płock (13 juin), avec des instructions gratuites."
-strengths_en = ["Exhibition reports published after each show, the latest on 15 Jul 2026", "Gallery page for each member"]
-strengths_fr = ["Compte rendu publié après chaque exposition, le dernier le 15 juil. 2026", "Page de galerie pour chaque membre"]
-weaknesses_en = ["Latest post dates from 15 Jul 2026", "Site mainly in Polish"]
-weaknesses_fr = ["Dernier billet du 15 juil. 2026", "Site principalement en polonais"]
+summary_en = "Founded in 2018, more than 30 local exhibitions, among them Bazyliszek (11 and 12 Jul 2026) and a Warsaw show on 12 and 13 Dec 2026; free building instructions."
+summary_fr = "Fondé en 2018, plus de 30 expositions locales, dont Bazyliszek (11 et 12 juil. 2026) et une exposition à Varsovie les 12 et 13 déc. 2026 ; instructions de construction gratuites."
+strengths_en = ["Exhibition reports published after each show, the latest on 15 Jul 2026", "Gallery page for each member", "Exhibition at Galeria Bemowo announced for 12 and 13 Dec 2026"]
+strengths_fr = ["Comptes rendus publiés après chaque exposition, le dernier le 15 juil. 2026", "Page de galerie pour chaque membre", "Exposition à la Galeria Bemowo annoncée les 12 et 13 déc. 2026"]
+weaknesses_en = ["Site mainly in Polish"]
+weaknesses_fr = ["Site principalement en polonais"]
 status = "active"
-last_activity = "2026-07-15"
-checked = "2026-11-25"
+last_activity = "2026-11-22"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Warsaw"
@@ -2089,18 +2097,18 @@ city_local = "Warszawa"
 
 [[resource.sources]]
 url = "https://wawlug.pl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://wawlug.pl/o-nas/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "wawlug@gmail.com"
 url = "https://wawlug.pl/o-nas/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "valbrick"
@@ -2108,7 +2116,7 @@ name = "VALBRICK"
 url = "https://valbrick.com/"
 group = "regional-clubs"
 rank = {ES = 1}
-rank_reason_en = "Non-profit association founded on 17 Jul 2017 and recognised by the LEGO Group since 2018, organiser of Castell Brick at Alaquàs (5 Dec 2025 to 5 Jan 2026); latest post on 10 Mar 2026, confidence medium; only fiche of its group for Spain."
+rank_reason_en = "Non-profit association founded on 17 Jul 2017 and recognised by the LEGO Group since 2018, organiser of Castell Brick at Alaquàs (5 Dec 2025 to 5 Jan 2026); latest post on 10 Mar 2026, confidence medium; only entry of its group for Spain."
 rank_reason_fr = "Association à but non lucratif fondée le 17 juil. 2017 et reconnue par le groupe LEGO depuis 2018, organisatrice de Castell Brick à Alaquàs (du 5 déc. 2025 au 5 janv. 2026) ; dernier billet du 10 mars 2026, confiance moyenne ; seule fiche de son groupe pour l'Espagne."
 feed = "https://valbrick.com/feed/"
 covers = ["clubs", "official", "events"]
@@ -2122,7 +2130,7 @@ weaknesses_en = ["Latest post on the site dates from 10 Mar 2026; no 2026 editio
 weaknesses_fr = ["Dernier billet du site daté du 10 mars 2026 ; aucune édition 2026 de Castell Brick annoncée sur la page d'accueil", "Site uniquement en espagnol"]
 status = "active"
 last_activity = "2026-03-10"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 city = "Valencia"
@@ -2130,18 +2138,18 @@ city_local = "València"
 
 [[resource.sources]]
 url = "https://valbrick.com/quienes-somos/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://valbrick.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "colaboraciones@valbrick.com"
 url = "https://valbrick.com/quienes-somos/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "brianzalug"
@@ -2163,14 +2171,14 @@ strengths_fr = ["Déplacement au Skærbæk Fan Weekend les 26 et 27 sept. 2026 a
 weaknesses_en = ["Site in Italian only"]
 weaknesses_fr = ["Site uniquement en italien"]
 status = "active"
-last_activity = "2026-10-25"
-checked = "2026-11-25"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.brianzalug.it/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2195,37 +2203,38 @@ weaknesses_en = ["Site mainly in Dutch", "Events calendar lists only dates from 
 weaknesses_fr = ["Site surtout en néerlandais", "Le calendrier ne liste que des dates à partir de févr. 2027"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://brickantiers.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brickantiers.com/events/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brickantiers.com/lid-worden/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "bestuur@brickantiers.com"
 url = "https://brickantiers.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "swisslug"
 name = "SwissLUG"
 url = "https://www.swisslug.ch/"
+feed = "https://www.swisslug.ch/feed/"
 group = "national-clubs"
 rank = {CH = 1}
-rank_reason_en = "Founded on 24 Feb 2007, four monthly Stammtische in the German-speaking part of the country open to non-members, galleries of Ticino Bricks and of the InterLUG meeting, 20th anniversary exhibition announced for 27 to 29 Aug 2027; confidence high; only fiche of its group for Switzerland."
+rank_reason_en = "Founded on 24 Feb 2007, four monthly Stammtische in the German-speaking part of the country open to non-members, galleries of Ticino Bricks and of the InterLUG meeting, 20th anniversary exhibition announced for 27 to 29 Aug 2027; confidence high; only entry of its group for Switzerland."
 rank_reason_fr = "Fondée le 24 févr. 2007, quatre Stammtische mensuels dans la partie alémanique du pays ouverts aux non-membres, galeries de Ticino Bricks et de la rencontre InterLUG, exposition des 20 ans annoncée du 27 au 29 août 2027 ; confiance haute ; seule fiche de son groupe pour la Suisse."
 covers = ["clubs", "official", "events"]
 audience = ["children"]
@@ -2240,29 +2249,29 @@ weaknesses_en = ["Site in German only", "Individual membership at 45 Swiss franc
 weaknesses_fr = ["Site uniquement en allemand", "Adhésion individuelle à 45 francs suisses par an (25 pour les jeunes, 75 pour les familles)"]
 status = "active"
 last_activity = "2026-10-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.swisslug.ch/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.swisslug.ch/events/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.swisslug.ch/verein/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "info@swisslug.ch"
 url = "https://www.swisslug.ch/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "lelug"
@@ -2286,18 +2295,18 @@ weaknesses_en = ["Latest blog post dates from 10 Nov 2025", "Contact by form onl
 weaknesses_fr = ["Dernier billet de blog daté du 10 nov. 2025", "Contact par formulaire uniquement"]
 status = "active"
 last_activity = "2025-11-10"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.lelug.ch/evenements/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.lelug.ch/adhesion/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2326,14 +2335,14 @@ weaknesses_en = ["Home page still announces the Apr 2026 edition", "Exhibition o
 weaknesses_fr = ["La page d'accueil annonce encore l'édition d'avr. 2026", "Exposition uniquement : ni rencontres ni adhésion décrites"]
 status = "active"
 last_activity = "2026-04-12"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 city = "Fully"
 
 [[resource.sources]]
 url = "https://briquevalais.ch/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2362,20 +2371,20 @@ weaknesses_en = ["Dates of the next festival not yet announced"]
 weaknesses_fr = ["Dates du prochain festival pas encore annoncées"]
 status = "active"
 last_activity = "2026-11-01"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Cernier"
 
 [[resource.sources]]
 url = "https://ruzdebricks.ch/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "info@ruz-de-bricks.ch"
 url = "https://ruzdebricks.ch/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "perthlug"
@@ -2399,25 +2408,25 @@ weaknesses_en = ["Membership limited to residents of Western Australia aged 16 a
 weaknesses_fr = ["Adhésion réservée aux résidents d'Australie-Occidentale de 16 ans et plus", "Liens d'affiliation sur son site et son groupe Facebook"]
 size = [{n = 6100, unit = "members", approx = "more-than"}]
 status = "active"
-last_activity = "2026-10-27"
-checked = "2026-11-25"
+last_activity = "2026-12-01"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Perth"
 
 [[resource.sources]]
 url = "https://perthlug.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://perthlug.com/about-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://perthlug.com/membership/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2441,24 +2450,24 @@ weaknesses_en = ["Full membership at 60 Australian dollars (35 on joining, then 
 weaknesses_fr = ["Adhésion complète à 60 dollars australiens (35 à l'inscription, puis 25 par an)", "Les détails de la prochaine réunion sont donnés sur Facebook"]
 status = "active"
 last_activity = "2026-09-06"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Melbourne"
 
 [[resource.sources]]
 url = "https://mugsmelbourne.com.au/about/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://mugsmelbourne.com.au/melbourne-brick-show/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://mugsmelbourne.com.au/membership/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2481,19 +2490,19 @@ weaknesses_en = ["Home page shows no dated news; dates come from the Monthly Mee
 weaknesses_fr = ["La page d'accueil ne montre aucune actualité datée ; les dates viennent de la page des rencontres mensuelles"]
 status = "active"
 last_activity = "2026-11-19"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Adelaide"
 
 [[resource.sources]]
 url = "https://www.sblug.club/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.sblug.club/monthly-meets"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2516,15 +2525,15 @@ weaknesses_en = ["Latest post dates from 31 May 2026"]
 weaknesses_fr = ["Dernier billet du 31 mai 2026"]
 size = [{n = 50, unit = "members", approx = "more-than"}]
 status = "active"
-last_activity = "2026-05-31"
-checked = "2026-11-25"
+last_activity = "2026-06-01"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Vancouver"
 
 [[resource.sources]]
 url = "https://vlc.ca/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2533,39 +2542,40 @@ name = "NALUG - Northern Alberta LEGO Users Group"
 url = "https://www.nalug.ca/"
 group = "regional-clubs"
 rank = {CA = 2}
-rank_reason_en = "Founded in 1999, organiser of the Northern Bricks convention, twenty-fifth anniversary celebrated in 2024, displays at the Greater Edmonton Train Show; members' garage sale on 21 Nov 2026, confidence high."
-rank_reason_fr = "Fondé en 1999, organisateur de la convention Northern Bricks, vingt-cinquième anniversaire fêté en 2024, expositions au Greater Edmonton Train Show ; vente de garage des membres le 21 nov. 2026, confiance haute."
+rank_reason_en = "Founded in 1999, organiser of the Northern Bricks convention, twenty-fifth anniversary celebrated in 2024, displays at the Greater Edmonton Train Show and at comic book expos; confidence high."
+rank_reason_fr = "Fondé en 1999, organisateur de la convention Northern Bricks, vingt-cinquième anniversaire fêté en 2024, expositions au Greater Edmonton Train Show et dans des salons de bandes dessinées ; confiance haute."
 covers = ["clubs", "official", "events"]
 audience = ["adults"]
 languages = ["en"]
 countries = ["CA"]
-summary_en = "Founded in 1999, claims to be the northernmost LEGO user group in the world; organiser of the Northern Bricks convention, with a members' garage sale on 21 Nov 2026."
-summary_fr = "Fondé en 1999, se présente comme le groupe d'utilisateurs LEGO le plus septentrional du monde ; organisateur de la convention Northern Bricks, avec une vente de garage ouverte au public le 21 nov. 2026."
+summary_en = "Founded in 1999, claims to be the northernmost LEGO user group in the world; organiser of the Northern Bricks convention."
+summary_fr = "Fondé en 1999, se présente comme le groupe d'utilisateurs LEGO le plus septentrional du monde ; organisateur de la convention Northern Bricks."
 strengths_en = ["Twenty-fifth anniversary celebrated in 2024", "Displays at the Greater Edmonton Train Show and at comic book expos"]
 strengths_fr = ["Vingt-cinquième anniversaire fêté en 2024", "Expositions au Greater Edmonton Train Show et dans des salons de bandes dessinées"]
 weaknesses_en = ["Full members must be 18 or over, younger people join as associate members"]
 weaknesses_fr = ["Les membres de plein droit doivent avoir 18 ans ou plus, les plus jeunes sont membres associés"]
 status = "active"
 last_activity = "2026-11-21"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Edmonton"
 
 [[resource.sources]]
 url = "https://www.nalug.ca/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.nalug.ca/join"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
 id = "parlugment"
 name = "ParLUGment"
 url = "https://parlugment.ca/"
+feed = "https://parlugment.ca/feed/"
 group = "regional-clubs"
 rank = {CA = 1}
 rank_reason_en = "Recognised LEGO fan community of Ottawa and Gatineau created on 23 Mar 2001, monthly build challenge for custom builds and about a dozen public shows a year; last activity on 25 Nov 2026, confidence high; size not stated."
@@ -2575,32 +2585,32 @@ audience = ["adults"]
 languages = ["en"]
 countries = ["CA"]
 access = "paid"
-summary_en = "Monthly build challenge for custom builds only, with no official sets, shown at a private mini-exhibition at each meeting; potluck and garage sale on 2 Dec 2026, about a dozen public shows a year."
-summary_fr = "Défi mensuel réservé aux créations originales, sans sets de marque LEGO, montrées lors de chaque réunion ; repas partagé et vente de garage le 2 déc. 2026 ; une douzaine d'expositions publiques par an."
+summary_en = "Monthly build challenge for custom builds only, with no official sets, shown at a private mini-exhibition at each meeting; about a dozen public shows a year."
+summary_fr = "Défi mensuel réservé aux créations originales, sans sets de marque LEGO, montrées lors de chaque réunion ; une douzaine d'expositions publiques par an."
 strengths_en = ["Recognised LEGO fan community of Ottawa and Gatineau, created on 23 Mar 2001", "A guest may attend one monthly meeting before joining"]
 strengths_fr = ["Communauté de fans LEGO reconnue d'Ottawa et Gatineau, créée le 23 mars 2001", "Un invité peut assister à une réunion mensuelle avant d'adhérer"]
 weaknesses_en = ["Membership at 30 dollars a year, which covers the rent of the meeting space"]
 weaknesses_fr = ["Adhésion à 30 dollars par an, qui couvrent la location de la salle de réunion"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Ottawa"
 
 [[resource.sources]]
 url = "https://parlugment.ca/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://parlugment.ca/upcoming/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://parlugment.ca/join/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2609,33 +2619,33 @@ name = "LUG 4/2"
 url = "https://www.lug4x2.org/"
 group = "regional-clubs"
 rank = {NZ = 1}
-rank_reason_en = "First registered LEGO user group of New Zealand (2012), incorporated society and charity behind the Christchurch Brick Show and Imagination Station, with events for members every month; Top of the South Brick Show on 14 and 15 Nov 2026, confidence high."
-rank_reason_fr = "Premier groupe d'utilisateurs LEGO enregistré de Nouvelle-Zélande (2012), société constituée et association caritative derrière le Christchurch Brick Show et Imagination Station, avec des événements mensuels pour les membres ; Top of the South Brick Show les 14 et 15 nov. 2026, confiance haute."
+rank_reason_en = "First registered LEGO user group of New Zealand (2012), incorporated society and charity behind the Christchurch Brick Show and Imagination Station, with events for members every month; member events listed to Feb 2027, confidence high."
+rank_reason_fr = "Premier groupe d'utilisateurs LEGO enregistré de Nouvelle-Zélande (2012), société constituée et association caritative derrière le Christchurch Brick Show et Imagination Station, avec des événements mensuels pour les membres ; événements des membres listés jusqu'en févr. 2027, confiance haute."
 covers = ["clubs", "official", "events"]
 audience = ["children", "adults"]
 languages = ["en"]
 countries = ["NZ"]
-summary_en = "First registered LEGO user group of New Zealand (2012), an incorporated society and charity behind the Christchurch Brick Show and Imagination Station; Top of the South Brick Show on 14 and 15 Nov 2026."
-summary_fr = "Premier groupe d'utilisateurs LEGO enregistré de Nouvelle-Zélande (2012), société constituée et association caritative derrière le Christchurch Brick Show et Imagination Station ; Top of the South Brick Show les 14 et 15 nov. 2026."
-strengths_en = ["Events for members every month, plus community events", "Group build for members on 18 Oct 2026"]
-strengths_fr = ["Événements mensuels pour les membres, et événements communautaires", "Construction collective réservée aux membres le 18 oct. 2026"]
+summary_en = "First registered LEGO user group of New Zealand (2012), an incorporated society and charity behind the Christchurch Brick Show and Imagination Station."
+summary_fr = "Premier groupe d'utilisateurs LEGO enregistré de Nouvelle-Zélande (2012), société constituée et association caritative derrière le Christchurch Brick Show et Imagination Station."
+strengths_en = ["Events for members every month, plus community events", "Brickdraft, barbecue and annual family picnic listed through Feb 2027"]
+strengths_fr = ["Événements mensuels pour les membres, et événements communautaires", "Tirage de pièces, barbecue et pique-nique familial annuel listés jusqu'en févr. 2027"]
 weaknesses_en = ["Some events are for members only", "Home page shows no dated news; dates come from the events page"]
 weaknesses_fr = ["Certains événements sont réservés aux membres", "La page d'accueil ne montre aucune actualité datée ; les dates viennent de la page des événements"]
 status = "active"
 last_activity = "2026-11-15"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Christchurch"
 
 [[resource.sources]]
 url = "https://www.lug4x2.org/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.lug4x2.org/events"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2659,25 +2669,26 @@ weaknesses_fr = ["La plupart des annonces sont sur Facebook"]
 size = [{n = 80, unit = "members", approx = "about"}]
 status = "active"
 last_activity = "2026-10-30"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Hamilton"
 
 [[resource.sources]]
 url = "https://hamlug.co.nz/about/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://hamlug.co.nz/events/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
 id = "lug-south"
 name = "LUG South"
 url = "https://www.lug-south.org.nz/"
+feed = "https://www.lug-south.org.nz/feed/"
 group = "regional-clubs"
 rank = {NZ = 5}
 rank_reason_en = "Recognised by the LEGO Group since late 2015, registered charity, no-fee membership at three levels, Southland Brick Show on 5 and 6 Sep 2026 and Great Little Train Show on 24 and 25 Oct 2026; confidence high."
@@ -2695,19 +2706,19 @@ weaknesses_en = ["Updates mostly on Facebook"]
 weaknesses_fr = ["Actualités surtout sur Facebook"]
 status = "active"
 last_activity = "2026-10-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Invercargill"
 
 [[resource.sources]]
 url = "https://www.lug-south.org.nz/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.lug-south.org.nz/events/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2729,24 +2740,24 @@ weaknesses_en = ["New members are provisional until the fee is paid and the comm
 weaknesses_fr = ["Les nouveaux membres sont provisoires jusqu'au paiement et à la confirmation par le comité", "L'inscription passe par une plateforme d'adhésion tierce"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://clug.com.au/membership/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://clug.com.au/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 email = "info@clug.com.au"
 url = "https://clug.com.au/membership/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "libraries-ni-lego-club"
@@ -2766,11 +2777,276 @@ weaknesses_en = ["Times, ages and booking differ library by library", "Children 
 weaknesses_fr = ["Horaires, âges et réservation varient d'une bibliothèque à l'autre", "Les enfants de moins de 8 ans doivent être accompagnés dans plusieurs bibliothèques", "La page n'indique aucun tarif"]
 status = "active"
 last_activity = "2026-04-27"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.librariesni.org.uk/events/lego-club-events/"
-date = "2026-11-25"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "houston-brick-club"
+name = "Houston Brick Club"
+url = "https://houstonbrickclub.com/"
+group = "regional-clubs"
+covers = ["clubs", "official", "events"]
+audience = ["children", "adults"]
+languages = ["en"]
+countries = ["US"]
+summary_en = "Themed build challenges at monthly meetings in stores around the city, public displays at museums and hospitals, and a hand in organising the Brick Rodeo convention; formerly TexLUG-Houston."
+summary_fr = "Défis de construction à thème lors de réunions mensuelles dans des magasins de la ville, expositions publiques dans des musées et des hôpitaux, et participation à l'organisation de la convention Brick Rodeo ; anciennement TexLUG-Houston."
+strengths_en = ["Joining only requires coming to a meeting or event and introducing oneself", "Members help organise Brick Rodeo, a four-day fan convention in Texas"]
+strengths_fr = ["Il suffit de venir à une réunion ou à un événement et de se présenter pour adhérer", "Les membres aident à organiser Brick Rodeo, une convention de fans de quatre jours au Texas"]
+weaknesses_en = ["Latest post on the home page dates from Sep 2026", "Meeting places change from month to month"]
+weaknesses_fr = ["Dernier billet de la page d'accueil en sept. 2026", "Les lieux de réunion changent d'un mois à l'autre"]
+status = "active"
+last_activity = "2026-09-06"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Houston"
+
+[[resource.sources]]
+url = "https://houstonbrickclub.com/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://houstonbrickclub.com/about/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "lolug"
+name = "LOLUG - Lincoln and Omaha LEGO User Group"
+url = "https://www.lolugclub.org/"
+group = "regional-clubs"
+rank = {US = 5}
+rank_reason_en = "Hosts the Brick Days conventions in Lincoln and Omaha, open monthly meetings and free joining; own pages read on 5 Dec 2026, confidence high; ranked before ChiLUG, whose home page shows no event calendar."
+rank_reason_fr = "Organise les conventions Brick Days à Lincoln et à Omaha, réunions mensuelles ouvertes et adhésion gratuite ; pages lues à la source le 5 déc. 2026, confiance haute ; classé avant ChiLUG, dont la page d'accueil ne montre aucun calendrier d'événements."
+covers = ["clubs", "official", "events"]
+audience = ["adults"]
+languages = ["en"]
+countries = ["US"]
+access = "free"
+summary_en = "Hosts the Brick Days conventions; open monthly meetings alternate between its two cities, with friendly build competitions, set drafts and talks on techniques."
+summary_fr = "Organise les conventions Brick Days ; réunions mensuelles ouvertes au public, en alternance entre ses deux villes, avec concours de construction amicaux, tirages de sets et exposés sur les techniques."
+strengths_en = ["Free to join: coming to a meeting is enough", "Brick Days, described as the region's largest LEGO convention, held in Lincoln and in Omaha"]
+strengths_fr = ["Adhésion gratuite : il suffit de venir à une réunion", "Brick Days, présentée comme la plus grande convention LEGO de la région, tenue à Lincoln et à Omaha"]
+weaknesses_en = ["Members must be 19 or older; people aged 16 to 18 are asked to talk to the group first", "A paid subscriber level exists for added benefits"]
+weaknesses_fr = ["Les membres doivent avoir 19 ans ou plus ; les 16 à 18 ans sont invités à en parler au groupe", "Un niveau d'abonné payant donne des avantages supplémentaires"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://www.lolugclub.org/about-lolug/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.lolugclub.org/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.brickdays.com/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "denlug"
+name = "DENLUG - Denver LEGO Users Group"
+url = "https://denlug.net/"
+group = "regional-clubs"
+covers = ["clubs", "official", "events"]
+audience = ["adults"]
+languages = ["en"]
+countries = ["US"]
+access = "paid"
+summary_en = "Monthly general meetings and many public displays across the Front Range of Colorado, with member talks on techniques and web resources; adults only, joining by application."
+summary_fr = "Réunions générales mensuelles et nombreuses expositions publiques dans le Front Range du Colorado, avec des exposés de membres sur les techniques et les ressources en ligne ; réservé aux adultes, adhésion sur dossier."
+strengths_en = ["Recognised LEGO user group, as stated in its FAQ", "Display recaps and meeting notices posted through autumn 2026, such as Bricks On The Platte on 17 and 18 Oct 2026"]
+strengths_fr = ["Groupe d'utilisateurs LEGO reconnu, selon sa foire aux questions", "Comptes rendus d'expositions et annonces de réunions publiés jusqu'à l'automne 2026, comme Bricks On The Platte les 17 et 18 oct. 2026"]
+weaknesses_en = ["Members coordinate on the Band app rather than in a public forum", "Active members need paid dues, two meetings and two shows"]
+weaknesses_fr = ["Les membres se coordonnent sur l'application Band plutôt que sur un forum public", "Les membres actifs doivent avoir payé leur cotisation, assisté à deux réunions et participé à deux expositions"]
+status = "active"
+last_activity = "2026-10-19"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Denver"
+
+[[resource.sources]]
+url = "https://denlug.net/"
+date = "2026-10-19"
+kind = "official"
+
+[[resource.sources]]
+url = "https://denlug.net/frequently-asked-questions/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "charm-city-lug"
+name = "Charm City LUG"
+url = "https://www.charmcitylug.com/"
+group = "regional-clubs"
+covers = ["clubs", "official", "events"]
+audience = ["adults"]
+languages = ["en"]
+countries = ["US"]
+summary_en = "Monthly meetings at a public library, displays across the state and an annual holiday display with a shopping-centre train garden; documents a 20 Years of Modular Buildings project."
+summary_fr = "Réunions mensuelles dans une bibliothèque publique, expositions dans tout l'État et exposition de fin d'année avec le jardin de trains d'un centre commercial ; documente un projet 20 Years of Modular Buildings."
+strengths_en = ["Recognised LEGO user group, as stated on its home page", "Holiday display at Marley Station Mall from 21 Dec 2026 to 3 Jan 2027"]
+strengths_fr = ["Groupe d'utilisateurs LEGO reconnu, selon sa page d'accueil", "Exposition de fin d'année au centre commercial Marley Station du 21 déc. 2026 au 3 janv. 2027"]
+weaknesses_en = ["Membership limited to people aged 18 and over", "Meeting place may vary"]
+weaknesses_fr = ["Adhésion réservée aux personnes de 18 ans et plus", "Le lieu de réunion peut changer"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Baltimore"
+
+[[resource.sources]]
+url = "https://www.charmcitylug.com/"
+date = "2026-12-05"
+kind = "official"
+
+[resource.contact]
+email = "charmcitylug@gmail.com"
+url = "https://www.charmcitylug.com/"
+date = "2026-12-05"
+
+[[resource]]
+id = "steel-city-lug"
+name = "Steel City LUG"
+url = "https://steelcitylug.com/"
+group = "regional-clubs"
+covers = ["clubs", "official", "events"]
+audience = ["adults"]
+languages = ["en"]
+countries = ["US"]
+summary_en = "Monthly displays at museums and conventions, quarterly build challenges and collaborative city and train layouts across Western Pennsylvania; public calendar of meetings and seasonal displays."
+summary_fr = "Expositions mensuelles dans des musées et des conventions, défis de construction trimestriels et circuits collectifs de ville et de trains dans l'ouest de la Pennsylvanie ; calendrier public des réunions et des expositions saisonnières."
+strengths_en = ["Public calendar with a quarterly meeting and seasonal displays through Feb 2027", "Family-friendly public events across the region"]
+strengths_fr = ["Calendrier public avec une réunion trimestrielle et des expositions saisonnières jusqu'en févr. 2027", "Événements publics familiaux dans toute la région"]
+weaknesses_en = ["No membership terms on the home page"]
+weaknesses_fr = ["Aucune condition d'adhésion sur la page d'accueil"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Pittsburgh"
+
+[[resource.sources]]
+url = "https://steelcitylug.com/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "utah-lug"
+name = "ULUG - Utah Lego Users Group"
+url = "https://www.utahlug.org/"
+group = "regional-clubs"
+covers = ["clubs", "official", "events"]
+audience = ["children", "adults"]
+languages = ["en"]
+countries = ["US"]
+access = "paid"
+summary_en = "Founded in 2006 and self-described as the state's largest group of adult and teen fans; monthly public meetings with parts drafts, displays across the state and BrickSlopes 2026 awards."
+summary_fr = "Fondé en 2006 et se présentant comme le plus grand groupe de fans adultes et adolescents de l'État ; réunions mensuelles publiques avec tirages de pièces, expositions dans tout l'État et prix à BrickSlopes 2026."
+strengths_en = ["Monthly meetings open to the public", "Members-only Discord channels with local deals and trading", "Twentieth anniversary in 2026"]
+strengths_fr = ["Réunions mensuelles ouvertes au public", "Canaux Discord réservés aux membres avec bonnes affaires locales et échanges", "Vingtième anniversaire en 2026"]
+weaknesses_en = ["Annual membership fee of 40 US dollars", "Part of the activity takes place in members-only Discord channels"]
+weaknesses_fr = ["Cotisation annuelle de 40 dollars américains", "Une partie de l'activité se tient dans des canaux Discord réservés aux membres"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://www.utahlug.org/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.utahlug.org/about-ulug/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.utahlug.org/join/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "wislug"
+name = "WisLUG - Wisconsin LEGO User Group"
+url = "https://wislug.org/"
+group = "regional-clubs"
+covers = ["clubs", "official", "events"]
+audience = ["children", "adults"]
+languages = ["en"]
+countries = ["US"]
+access = "free"
+summary_en = "No dues; monthly meetings in two cities, public displays across the state and an annual bulk parts purchase for adult members; teen membership from age 13."
+summary_fr = "Sans cotisation ; réunions mensuelles dans deux villes, expositions publiques dans tout l'État et achat groupé annuel de pièces pour les membres adultes ; adhésion adolescente dès 13 ans."
+strengths_en = ["Membership not required to attend meetings", "Meeting dates listed into Jan 2027"]
+strengths_fr = ["L'adhésion n'est pas nécessaire pour assister aux réunions", "Dates de réunion listées jusqu'en janv. 2027"]
+weaknesses_en = ["Meetings focus on the adult side of the hobby, which younger children may find less hands-on"]
+weaknesses_fr = ["Les réunions portent surtout sur le versant adulte du loisir, moins pratique pour les jeunes enfants"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://wislug.org/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.wislug.org/index.php?p=aboutus"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "kc-brick-lab"
+name = "KC Brick Lab"
+url = "https://kcbricklab.org/"
+group = "regional-clubs"
+covers = ["clubs", "official", "events"]
+audience = ["adults"]
+languages = ["en"]
+countries = ["US"]
+summary_en = "Two permanent displays in the model railroad section of Union Station and a new winter creation each year for its Holiday Reflections display; free annual showcase open to the public."
+summary_fr = "Deux expositions permanentes dans l'espace de modélisme ferroviaire de la gare Union Station et une nouvelle création hivernale chaque année pour son exposition Holiday Reflections ; salon annuel gratuit ouvert au public."
+strengths_en = ["Free annual showcase with hands-on play activities", "Displays at model train shows, libraries and comic events"]
+strengths_fr = ["Salon annuel gratuit avec activités de construction pour le public", "Expositions dans des salons ferroviaires, des bibliothèques et des événements de bandes dessinées"]
+weaknesses_en = ["Meeting places change; dates are given only in the events section"]
+weaknesses_fr = ["Les lieux de réunion changent ; les dates figurent seulement dans la section des événements"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Kansas City"
+
+[[resource.sources]]
+url = "https://kcbricklab.org/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://fancolab.lego.com/communities/474-kc-brick-lab/"
+date = "2026-12-05"
 kind = "official"

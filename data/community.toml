@@ -45,8 +45,8 @@ name = "Hoth Bricks"
 url = "https://www.hothbricks.com/"
 group = "news-and-reviews"
 rank = {intl = 4, fr = 1}
-rank_reason_en = "Several articles per day, with sections on retiring sets, deals and best sellers and an RSS feed; latest post on 23 Nov 2026."
-rank_reason_fr = "Plusieurs articles par jour, avec des rubriques sur les sets bientôt retirés, les offres et les meilleures ventes et un flux RSS ; dernier article le 23 nov. 2026."
+rank_reason_en = "Several articles per day, with sections on retiring sets, deals and best sellers and an RSS feed; latest post on 4 Dec 2026."
+rank_reason_fr = "Plusieurs articles par jour, avec des rubriques sur les sets bientôt retirés, les offres et les meilleures ventes et un flux RSS ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["fr"]
 countries = ["FR"]
@@ -57,8 +57,8 @@ strengths_fr = ["Plusieurs articles par jour", "Rubriques sets bientôt retirés
 weaknesses_en = ["Official LEGO only; alternative brands not covered"]
 weaknesses_fr = ["Uniquement des produits de marque LEGO ; marques alternatives non couvertes"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "ads"]
@@ -66,12 +66,12 @@ feed = "https://www.hothbricks.com/feed/"
 
 [[resource.sources]]
 url = "https://www.hothbricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.hothbricks.com/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -80,8 +80,8 @@ name = "HelloBricks"
 url = "https://www.hellobricks.com/"
 group = "news-and-reviews"
 rank = {fr = 3}
-rank_reason_en = "Active blog with a glossary of fan vocabulary and monthly new-set lists; latest post on 20 Nov 2026."
-rank_reason_fr = "Blog actif avec un glossaire du vocabulaire des fans et des listes mensuelles des nouveaux sets ; dernier article le 20 nov. 2026."
+rank_reason_en = "Active blog with a glossary of fan vocabulary and monthly new-set lists; latest post on 4 Dec 2026."
+rank_reason_fr = "Blog actif avec un glossaire du vocabulaire des fans et des listes mensuelles des nouveaux sets ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["fr"]
 countries = ["FR"]
@@ -92,8 +92,8 @@ strengths_fr = ["Blog actif", "Listes mensuelles de nouveautés et suivi des pro
 weaknesses_en = ["Official LEGO only; alternative brands not covered"]
 weaknesses_fr = ["Uniquement des produits de marque LEGO ; marques alternatives non couvertes"]
 status = "active"
-last_activity = "2026-11-20"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -101,12 +101,12 @@ feed = "https://www.hellobricks.com/feed/"
 
 [[resource.sources]]
 url = "https://www.hellobricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.hellobricks.com/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -115,8 +115,8 @@ name = "Brickonaute"
 url = "https://brickonaute.fr/"
 group = "news-and-reviews"
 rank = {fr = 2}
-rank_reason_en = "2125 news items and 836 reviews, with reader reviews and a forum of 564 topics; latest post on 21 Nov 2026."
-rank_reason_fr = "2125 actualités et 836 tests, avec des tests de lecteurs et un forum de 564 sujets ; dernier article le 21 nov. 2026."
+rank_reason_en = "2125 news items and 836 reviews, with reader reviews and a forum of 564 topics; latest post on 4 Dec 2026."
+rank_reason_fr = "2125 actualités et 836 tests, avec des tests de lecteurs et un forum de 564 sujets ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["fr"]
 countries = ["FR"]
@@ -128,8 +128,8 @@ weaknesses_en = ["Forum modest: 564 topics and 6430 messages, little recent acti
 weaknesses_fr = ["Forum modeste : 564 sujets et 6430 messages, peu d'activité récente", "Marques alternatives absentes des pages lues"]
 size = [{n = 564, unit = "topics"}, {n = 6430, unit = "posts"}]
 status = "active"
-last_activity = "2026-11-21"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -137,7 +137,7 @@ feed = "https://brickonaute.fr/feed/"
 
 [[resource.sources]]
 url = "https://brickonaute.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -151,8 +151,8 @@ name = "The Brothers Brick"
 url = "https://www.brothers-brick.com/"
 group = "news-and-reviews"
 rank = {intl = 2, en = 2}
-rank_reason_en = "Describes itself as the world's number one source of LEGO news, reviews and fan creations, with a showcase of fan creations; latest post on 22 Nov 2026."
-rank_reason_fr = "Se décrit comme la première source mondiale d'actualité, de tests et de créations de fans LEGO, avec une vitrine de créations de fans ; dernier article le 22 nov. 2026."
+rank_reason_en = "Describes itself as the world's number one source of LEGO news, reviews and fan creations, with a showcase of fan creations; latest post on 4 Dec 2026."
+rank_reason_fr = "Se décrit comme la première source mondiale d'actualité, de tests et de créations de fans LEGO, avec une vitrine de créations de fans ; dernier article le 4 déc. 2026."
 covers = ["official", "news", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
@@ -163,8 +163,8 @@ strengths_fr = ["Site actif", "Mise en avant de créations de fans"]
 weaknesses_en = ["Review sets are supplied by the LEGO Group (disclosed)", "Alternative brands not covered"]
 weaknesses_fr = ["Sets de test fournis par le groupe LEGO (mention de transparence)", "Marques alternatives non couvertes"]
 status = "active"
-last_activity = "2026-11-22"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "ads"]
@@ -172,12 +172,12 @@ feed = "https://www.brothers-brick.com/feed/"
 
 [[resource.sources]]
 url = "https://www.brothers-brick.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.brothers-brick.com/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -186,8 +186,8 @@ name = "New Elementary"
 url = "https://www.newelementary.com/"
 group = "news-and-reviews"
 rank = {intl = 3, en = 3}
-rank_reason_en = "Tracks Pick a Brick prices and new parts in sets, with articles on parts, sets and building techniques; latest post on 23 Nov 2026."
-rank_reason_fr = "Suit les prix de Pick a Brick et les nouvelles pièces des sets, avec des articles sur les pièces, les sets et les techniques de construction ; dernier article le 23 nov. 2026."
+rank_reason_en = "Tracks Pick a Brick prices and new parts in sets, with articles on parts, sets and building techniques; latest post on 3 Dec 2026."
+rank_reason_fr = "Suit les prix de Pick a Brick et les nouvelles pièces des sets, avec des articles sur les pièces, les sets et les techniques de construction ; dernier article le 3 déc. 2026."
 covers = ["official", "parts", "news"]
 languages = ["en"]
 countries = ["international"]
@@ -198,15 +198,15 @@ strengths_fr = ["Articles sur les changements de prix Pick a Brick"]
 weaknesses_en = ["Centred on parts and techniques rather than choosing a set"]
 weaknesses_fr = ["Centré sur les pièces et les techniques plutôt que sur le choix d'un set"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "subscription"]
 
 [[resource.sources]]
 url = "https://www.newelementary.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -222,18 +222,23 @@ summary_en = "Monthly lists of retiring sets, with news, reviews and deals."
 summary_fr = "Listes mensuelles de sets retirés, avec actualités, tests et promotions LEGO."
 strengths_en = ["Several posts per day on the pages read", "Retiring-sets lists"]
 strengths_fr = ["Plusieurs articles par jour sur les pages lues", "Listes de sets retirés"]
-weaknesses_en = ["Alternative brands not covered", "Activity date taken from the page, no feed with dates"]
-weaknesses_fr = ["Marques alternatives non couvertes", "Date d'activité relevée sur la page, flux sans dates"]
+weaknesses_en = ["Alternative brands not covered"]
+weaknesses_fr = ["Marques alternatives non couvertes"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
-funding = ["unknown"]
+confidence = "high"
+funding = ["ads"]
 
 [[resource.sources]]
 url = "https://jaysbrickblog.com/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://jaysbrickblog.com/feed/"
+date = "2026-12-04"
 kind = "read"
 
 [[resource]]
@@ -248,11 +253,11 @@ summary_en = "Relays LEGO Insiders offers, with news, reviews and deals."
 summary_fr = "Relaie les offres LEGO Insiders, avec actualités, tests et bons plans."
 strengths_en = ["Several items per day"]
 strengths_fr = ["Plusieurs éléments par jour"]
-weaknesses_en = ["Many commercial banners", "Alternative brands mostly not covered (some Lumibricks and Mattel theme pages)", "Home page blocks automated readers with a challenge; read through another reader"]
-weaknesses_fr = ["Nombreux bandeaux commerciaux", "Marques alternatives peu couvertes (quelques pages Lumibricks et Mattel)", "La page d'accueil bloque les lecteurs automatisés par un défi ; lue par un autre lecteur"]
+weaknesses_en = ["Many commercial banners", "Alternative brands mostly not covered (some Lumibricks and Mattel theme pages)"]
+weaknesses_fr = ["Nombreux bandeaux commerciaux", "Marques alternatives peu couvertes (quelques pages Lumibricks et Mattel)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["lumibricks"]
@@ -261,7 +266,12 @@ feed = "https://www.brickfanatics.com/feed/"
 
 [[resource.sources]]
 url = "https://www.brickfanatics.com/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickfanatics.com/feed/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -270,8 +280,8 @@ name = "Promobricks"
 url = "https://www.promobricks.de/"
 group = "news-and-reviews"
 rank = {de = 2}
-rank_reason_en = "Independent online magazine since 2013 with several items per day, an event calendar and a podcast; latest post on 23 Nov 2026."
-rank_reason_fr = "Magazine en ligne indépendant depuis 2013, avec plusieurs articles par jour, un calendrier d'événements et un podcast ; dernier article le 23 nov. 2026."
+rank_reason_en = "Independent online magazine since 2013 with several items per day, an event calendar and a podcast; latest post on 3 Dec 2026."
+rank_reason_fr = "Magazine en ligne indépendant depuis 2013, avec plusieurs articles par jour, un calendrier d'événements et un podcast ; dernier article le 3 déc. 2026."
 covers = ["official", "alternative", "news"]
 languages = ["de"]
 countries = ["DE"]
@@ -282,8 +292,8 @@ strengths_fr = ["Plusieurs éléments par jour", "Calendrier d'événements, lis
 weaknesses_en = ["Offer-oriented content; transparency note on commercial links", "Coverage of other brands recent and limited to a few"]
 weaknesses_fr = ["Contenu orienté offres ; mention de transparence sur les liens commerciaux", "Couverture des autres marques récente et limitée à quelques-unes"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["mattel-brick-shop", "lumibricks", "revell-brick-system", "bryx", "bluebrixx"]
@@ -292,12 +302,12 @@ feed = "https://www.promobricks.de/feed/"
 
 [[resource.sources]]
 url = "https://www.promobricks.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.promobricks.de/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -305,8 +315,8 @@ id = "zusammengebaut"
 name = "Zusammengebaut"
 url = "https://zusammengebaut.com/"
 rank = {de = 4}
-rank_reason_en = "Several posts per week, run alongside a LEGO exhibition in Fritzlar; latest post on 22 Nov 2026."
-rank_reason_fr = "Plusieurs articles par semaine, en parallèle d'une exposition LEGO à Fritzlar ; dernier article le 22 nov. 2026."
+rank_reason_en = "Several posts per week, run alongside a LEGO exhibition in Fritzlar; latest post on 5 Dec 2026."
+rank_reason_fr = "Plusieurs articles par semaine, en parallèle d'une exposition LEGO à Fritzlar ; dernier article le 5 déc. 2026."
 feed = "https://www.zusammengebaut.com/feed/"
 group = "news-and-reviews"
 covers = ["official", "news"]
@@ -316,18 +326,18 @@ summary_en = "Organises a LEGO exhibition in Fritzlar, besides news, new release
 summary_fr = "Organise une exposition LEGO à Fritzlar, en plus d'actualités, de nouveautés et de tests."
 strengths_en = ["Several posts per week"]
 strengths_fr = ["Plusieurs articles par semaine"]
-weaknesses_en = ["Alternative brands not covered", "Home page shows a browser check to automated readers; read through another reader"]
-weaknesses_fr = ["Marques alternatives non couvertes", "La page d'accueil affiche un contrôle de navigateur aux lecteurs automatisés ; lue par un autre lecteur"]
+weaknesses_en = ["Alternative brands not covered"]
+weaknesses_fr = ["Marques alternatives non couvertes"]
 status = "active"
-last_activity = "2026-11-22"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
-funding = ["affiliation"]
+funding = ["affiliation", "ads"]
 
 [[resource.sources]]
 url = "https://www.zusammengebaut.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -336,21 +346,21 @@ name = "Merlins Bricks (Merlins Steine)"
 url = "https://www.merlinsbricks.com/"
 group = "news-and-reviews"
 rank = {intl = 1, fr = 4, en = 1, de = 1}
-rank_reason_en = "Covers all brands, with a database of more than 39000 sets, systematic reviews of alternative brands, a weekly podcast and an interface in German, English and French."
-rank_reason_fr = "Couvre toutes les marques, avec une base de plus de 39000 sets, des tests systématiques des marques alternatives, un podcast hebdomadaire et une interface en allemand, en anglais et en français."
+rank_reason_en = "Covers all brands, with a database of more than 40000 sets, systematic reviews of alternative brands, a weekly podcast and an interface in German, English and French."
+rank_reason_fr = "Couvre toutes les marques, avec une base de plus de 40000 sets, des tests systématiques des marques alternatives, un podcast hebdomadaire et une interface en allemand, en anglais et en français."
 covers = ["official", "alternative", "data", "news"]
 languages = ["en", "de", "fr"]
 countries = ["international"]
-summary_en = "Independent platform covering all brands (German version merlinssteine.de): SetDB, a database of more than 39000 sets, a reviews archive and a weekly podcast."
-summary_fr = "Plateforme indépendante couvrant toutes les marques (version allemande merlinssteine.de) : SetDB, base de plus de 39000 sets, archive de tests et podcast hebdomadaire."
+summary_en = "Independent platform covering all brands (German version merlinssteine.de): SetDB, a database of more than 40000 sets, a reviews archive and a weekly podcast."
+summary_fr = "Plateforme indépendante couvrant toutes les marques (version allemande merlinssteine.de) : SetDB, base de plus de 40000 sets, archive de tests et podcast hebdomadaire."
 strengths_en = ["Systematic reviews of alternative brands, with an archive by brand", "SetDB lists sets by official licence, all brands together (licences page)", "Transparency report page", "Interface in German, English and French"]
 strengths_fr = ["Tests systématiques des marques alternatives, avec une archive par marque", "SetDB classe les sets par licence officielle, toutes marques confondues (page des licences)", "Page de rapport de transparence", "Interface en allemand, anglais et français"]
 weaknesses_en = ["Affiliation links declared (BlueBrixx, Amazon and others)", "Content mostly German and English"]
 weaknesses_fr = ["Liens d'affiliation déclarés (BlueBrixx, Amazon et autres)", "Contenu surtout en allemand et en anglais"]
-size = [{n = 39000, unit = "sets", approx = "more-than"}]
+size = [{n = 40000, unit = "sets", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-21"
-checked = "2026-11-24"
+last_activity = "2026-11-28"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["bluebrixx", "brixies", "bryx", "cada", "cobi", "jiestar", "jmbricklayer", "keeppley", "loz", "lumibricks", "mattel-brick-shop", "mork", "mould-king", "nanoblock", "nifeliz", "panlos", "pantasy", "rastar", "reobrix", "revell-brick-system", "sembo-block", "sluban", "wange", "xingbao"]
@@ -359,12 +369,12 @@ feed = "https://www.merlinsbricks.com/index.xml"
 
 [[resource.sources]]
 url = "https://www.merlinsbricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.merlinssteine.de/communityreviews/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -378,8 +388,8 @@ name = "Klemmbausteinlyrik"
 url = "https://klemmbausteinlyrik.de/"
 group = "news-and-reviews"
 rank = {de = 3}
-rank_reason_en = "Weekly podcast and blog running since 2011, from an adult fan's point of view; latest post on 16 Nov 2026."
-rank_reason_fr = "Podcast et blog hebdomadaires depuis 2011, du point de vue d'un fan adulte ; dernier article le 16 nov. 2026."
+rank_reason_en = "Weekly podcast and blog running since 2011, from an adult fan's point of view; latest post on 30 Nov 2026."
+rank_reason_fr = "Podcast et blog hebdomadaires depuis 2011, du point de vue d'un fan adulte ; dernier article le 30 nov. 2026."
 covers = ["official", "news"]
 audience = ["adults"]
 languages = ["de"]
@@ -391,8 +401,8 @@ strengths_fr = ["En activité depuis 2011"]
 weaknesses_en = ["Partly audio format", "Alternative brands not covered in the pages read"]
 weaknesses_fr = ["Format en partie audio", "Marques alternatives absentes des pages lues"]
 status = "active"
-last_activity = "2026-11-16"
-checked = "2026-11-23"
+last_activity = "2026-11-30"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "subscription"]
@@ -400,12 +410,12 @@ feed = "https://klemmbausteinlyrik.de/feed/"
 
 [[resource.sources]]
 url = "https://klemmbausteinlyrik.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://klemmbausteinlyrik.de/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -423,8 +433,8 @@ strengths_fr = ["Plusieurs éléments par jour", "Base de sets de marques tierce
 weaknesses_en = ["Little known; quality of reviews not assessed"]
 weaknesses_fr = ["Peu connu ; qualité des tests non évaluée"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["lumibricks", "mattel-brick-shop", "pantasy", "cobi", "cada"]
@@ -433,12 +443,12 @@ feed = "https://brick.news/feed/"
 
 [[resource.sources]]
 url = "https://brick.news/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brick.news/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -456,8 +466,8 @@ strengths_fr = ["Flux RSS"]
 weaknesses_en = ["Deal-oriented"]
 weaknesses_fr = ["Orienté offres"]
 status = "active"
-last_activity = "2026-11-21"
-checked = "2026-11-23"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation", "donations"]
@@ -465,12 +475,12 @@ feed = "https://thebrickblogger.com/feed/"
 
 [[resource.sources]]
 url = "https://thebrickblogger.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://thebrickblogger.com/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -479,8 +489,8 @@ name = "The Brick Fan"
 url = "https://www.thebrickfan.com/"
 group = "news-and-reviews"
 rank = {intl = 5, en = 4}
-rank_reason_en = "Weekly tracking of LEGO Ideas projects with a large archive and several items per day; latest post on 23 Nov 2026; United States orientation."
-rank_reason_fr = "Suivi hebdomadaire des projets LEGO Ideas avec une grande archive et plusieurs articles par jour ; dernier article le 23 nov. 2026 ; orientation vers les États-Unis."
+rank_reason_en = "Weekly tracking of LEGO Ideas projects with a large archive and several items per day; latest post on 4 Dec 2026; United States orientation."
+rank_reason_fr = "Suivi hebdomadaire des projets LEGO Ideas avec une grande archive et plusieurs articles par jour ; dernier article le 4 déc. 2026 ; orientation vers les États-Unis."
 covers = ["official", "news"]
 languages = ["en"]
 countries = ["US"]
@@ -491,8 +501,8 @@ strengths_fr = ["Plusieurs éléments par jour", "Large archive LEGO Ideas"]
 weaknesses_en = ["United States orientation: dollar prices, Amazon United States links"]
 weaknesses_fr = ["Orientation États-Unis : prix en dollars, liens Amazon États-Unis"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "ads"]
@@ -500,12 +510,12 @@ feed = "https://www.thebrickfan.com/feed/"
 
 [[resource.sources]]
 url = "https://www.thebrickfan.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.thebrickfan.com/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -523,8 +533,8 @@ strengths_fr = ["Guide mis à jour après publication"]
 weaknesses_en = ["Affiliate links disclosed (Amazon Associate)", "Author signs with initials only"]
 weaknesses_fr = ["Liens d'affiliation déclarés (Amazon Associate)", "Auteur identifié par ses seules initiales"]
 status = "active"
-last_activity = "2026-11-04"
-checked = "2026-11-23"
+last_activity = "2026-11-28"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["lumibricks", "pantasy", "mattel-brick-shop", "cobi", "cada", "mould-king", "bluebrixx"]
@@ -532,7 +542,7 @@ funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://www.brickreport.io/blog/lego-competitors"
-date = "2026-11-23"
+date = "2026-11-28"
 kind = "read"
 
 [[resource]]
@@ -541,8 +551,8 @@ name = "Klemmbaustein.com"
 url = "https://klemmbaustein.com/"
 group = "news-and-reviews"
 rank = {de = 5}
-rank_reason_en = "Brand-by-brand experience reports on BlueBrixx, CaDA, COBI, Mould King and Pantasy, on pages largely made of commercial product listings with affiliate links; latest post on 23 Nov 2026."
-rank_reason_fr = "Retours d'expérience marque par marque sur BlueBrixx, CaDA, COBI, Mould King et Pantasy, sur des pages largement composées de fiches produits commerciales avec des liens d'affiliation ; dernier article le 23 nov. 2026."
+rank_reason_en = "Brand-by-brand experience reports on BlueBrixx, CaDA, COBI, Mould King and Pantasy, on pages largely made of commercial product listings with affiliate links; latest post on 1 Dec 2026."
+rank_reason_fr = "Retours d'expérience marque par marque sur BlueBrixx, CaDA, COBI, Mould King et Pantasy, sur des pages largement composées de fiches produits commerciales avec des liens d'affiliation ; dernier article le 1 déc. 2026."
 covers = ["alternative", "official", "news"]
 languages = ["de"]
 countries = ["DE"]
@@ -553,8 +563,8 @@ strengths_fr = ["Retours par marque, par exemple COBI après quatre ans (13 nov.
 weaknesses_en = ["Pages are largely commercial product listings with affiliate links", "Operator not identified in the pages read"]
 weaknesses_fr = ["Pages en grande partie constituées de fiches produits avec liens d'affiliation", "Exploitant non identifié dans les pages lues"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-01"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["bluebrixx", "cada", "cobi", "lumibricks", "mould-king", "pantasy", "reobrix", "sluban", "wange", "xingbao", "jiestar"]
@@ -563,7 +573,12 @@ feed = "https://klemmbaustein.com/feed/"
 
 [[resource.sources]]
 url = "https://klemmbaustein.com/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://klemmbaustein.com/feed/"
+date = "2026-12-01"
 kind = "read"
 
 [[resource.sources]]
@@ -577,8 +592,8 @@ name = "Eurobricks Forums"
 url = "https://www.eurobricks.com/forum/"
 group = "forums"
 rank = {intl = 1, en = 1}
-rank_reason_en = "Large archive of discussions and builds, with sections on custom builds, reviews and marketplace and one on alternative brands; registration required to post."
-rank_reason_fr = "Grande archive de discussions et de constructions, avec des sections sur les créations originales, les tests et le marché et une section sur les marques alternatives ; inscription requise pour publier."
+rank_reason_en = "Largest general LEGO forum of the group: theme sections of 93000 to 434000 posts each, with sections on custom builds, reviews and marketplace and an Alternative Brick Brands section; posts within the hour on 5 Dec 2026; registration required to post."
+rank_reason_fr = "Plus grand forum LEGO généraliste du groupe : rubriques de thèmes de 93000 à 434000 messages chacune, avec des rubriques de créations originales, de tests et de marché et une rubrique des marques alternatives ; messages dans l'heure le 5 déc. 2026 ; inscription requise pour publier."
 covers = ["official", "alternative", "custom-builds", "news"]
 audience = ["adults"]
 languages = ["en"]
@@ -586,20 +601,30 @@ countries = ["international"]
 access = "free-account"
 summary_en = "Sections on custom builds, reviews and marketplace for adult fans of LEGO, plus one on alternative brands."
 summary_fr = "Rubriques sur les créations originales, les tests et les échanges pour les fans adultes de LEGO, plus une sur les marques alternatives."
-strengths_en = ["Large archive of discussions and builds", "Dedicated section for alternative brands (reported)"]
-strengths_fr = ["Large archive de discussions et de réalisations", "Rubrique dédiée aux marques alternatives (signalée)"]
-weaknesses_en = ["Alternative-brand section is small compared with the rest of the forum (earlier count: about 1200 messages)", "Automated readers meet an anti-robot challenge on the home page", "Registration required to post"]
-weaknesses_fr = ["Rubrique des marques alternatives réduite par rapport au reste du forum (relevé antérieur : environ 1200 messages)", "Les lecteurs automatisés rencontrent un défi anti-robot sur la page d'accueil", "Inscription requise pour écrire"]
+strengths_en = ["Large archive of discussions and builds", "Dedicated forums for alternative brands, with one for CaDA"]
+strengths_fr = ["Large archive de discussions et de réalisations", "Forums dédiés aux marques alternatives, dont un pour CaDA"]
+weaknesses_en = ["Alternative-brand sections are small compared with the rest of the forum (about 1200 messages in the general forum and 2300 in the CaDA forum)", "Registration required to post"]
+weaknesses_fr = ["Rubriques des marques alternatives réduites par rapport au reste du forum (environ 1200 messages dans le forum général et 2300 dans celui de CaDA)", "Inscription requise pour écrire"]
 status = "active"
-last_activity = "2026-11-22"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
-brands = ["cada", "mould-king"]
+brands = ["cada", "gobricks", "mattel-brick-shop", "mould-king", "playtive-clippys"]
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.eurobricks.com/forum/forums/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.eurobricks.com/forum/forums/forum/214-the-alternative-brick-forum/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -620,26 +645,26 @@ strengths_en = ["Long-running site with an RSS feed"]
 strengths_fr = ["Site ancien avec flux RSS"]
 weaknesses_en = ["Blog posts are rare", "Forum size not published"]
 weaknesses_fr = ["Articles de blog rares", "Taille du forum non publiée"]
-status = "slow"
+status = "active"
 last_activity = "2026-11-09"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 feed = "https://www.brickpirate.net/feed/"
 
 [[resource.sources]]
 url = "https://www.brickpirate.net/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 id = "1000steine-forum"
 name = "1000steine.de forum"
 url = "https://www.1000steine.de/de/gemeinschaft/forum/"
-rank = {intl = 2, de = 1}
-rank_reason_en = "About 228856 entries in 36325 topics in the general section, plus a section on other manufacturers and clones; latest activity on 22 Nov 2026."
-rank_reason_fr = "Environ 228856 messages dans 36325 sujets dans la section générale, plus une section sur les autres fabricants et les clones ; dernière activité le 22 nov. 2026."
-size = [{n = 228856, unit = "entries"}, {n = 36325, unit = "topics"}]
+rank = {intl = 3, de = 1}
+rank_reason_en = "About 228919 entries in 36347 topics in the general section and a section on other manufacturers and clones, mostly about official LEGO; latest activity on 5 Dec 2026."
+rank_reason_fr = "Environ 228919 messages dans 36347 sujets dans la section générale et une section sur les autres fabricants et les clones, surtout consacré aux produits de marque LEGO ; dernière activité le 5 déc. 2026."
+size = [{n = 228919, unit = "entries"}, {n = 36347, unit = "topics"}]
 feed = "https://www.1000steine.de/de/gemeinschaft/forum/rss.xml"
 group = "forums"
 covers = ["official", "alternative", "second-hand", "custom-builds", "parts"]
@@ -648,20 +673,20 @@ countries = ["DE"]
 access = "free-account"
 summary_en = "Independent fan platform with forum, chat, classifieds and galleries."
 summary_fr = "Plateforme indépendante de fans de LEGO avec forum, chat, petites annonces et galeries."
-strengths_en = ["Large forum: about 228856 entries in 36325 topics in the general section", "Section for other manufacturers and clones (Cobi, Sluban, Enlighten, Xingbao): 1094 entries in 107 topics"]
-strengths_fr = ["Grand forum : environ 228856 messages dans 36325 sujets dans la section générale", "Rubrique des autres fabricants et des clones (Cobi, Sluban, Enlighten, Xingbao) : 1094 messages dans 107 sujets"]
+strengths_en = ["Large forum: about 228919 entries in 36347 topics in the general section", "Section for other manufacturers and clones (Cobi, Sluban, Enlighten, Xingbao): 1094 entries in 107 topics"]
+strengths_fr = ["Grand forum : environ 228919 messages dans 36347 sujets dans la section générale", "Rubrique des autres fabricants et des clones (Cobi, Sluban, Enlighten, Xingbao) : 1094 messages dans 107 sujets"]
 weaknesses_en = ["Forum is centred on official LEGO; the alternative-brand section is small and little active", "Some sections need a paid or free account to read", "Paid supporter tier"]
 weaknesses_fr = ["Forum centré sur les produits de marque LEGO ; la rubrique des marques alternatives est petite et peu active", "Certaines rubriques exigent un compte, gratuit ou payant", "Formule payante de soutien"]
 status = "active"
-last_activity = "2026-11-22"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi", "sluban", "xingbao", "bluebrixx", "cada"]
 
 [[resource.sources]]
 url = "https://www.1000steine.de/de/gemeinschaft/forum/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -670,20 +695,20 @@ name = "HardWare.fr: compatible bricks topic"
 url = "https://forum.hardware.fr/hfr/Discussions/Loisirs/briques-construction-compatibles-sujet_119659_1.htm"
 group = "forums"
 rank = {fr = 2}
-rank_reason_en = "Topic on LEGO-compatible brick brands started on 16 Dec 2021, 32 pages long, with an introduction kept up to date; latest activity on 6 Nov 2026."
-rank_reason_fr = "Sujet sur les marques de briques compatibles LEGO ouvert le 16 déc. 2021, long de 32 pages, avec une introduction tenue à jour ; dernière activité le 6 nov. 2026."
+rank_reason_en = "Topic on LEGO-compatible brick brands started on 16 Dec 2021, 34 pages long, with an introduction kept up to date; latest activity on 4 Dec 2026."
+rank_reason_fr = "Sujet sur les marques de briques compatibles LEGO ouvert le 16 déc. 2021, long de 34 pages, avec une introduction tenue à jour ; dernière activité le 4 déc. 2026."
 covers = ["alternative"]
 languages = ["fr"]
 countries = ["FR"]
 summary_en = "Long-running topic on LEGO-compatible brick brands (started 16 Dec 2021), with an introduction kept up to date on brands, compatibility and after-sales service."
 summary_fr = "Long sujet sur les marques de briques compatibles LEGO (ouvert le 16 déc. 2021), avec une introduction tenue à jour sur les marques, la compatibilité et le service après-vente."
-strengths_en = ["32 pages of discussion", "Experience reports on Mould King, CaDA, BlueBrixx and others in French"]
-strengths_fr = ["32 pages de discussion", "Retours d'expérience sur Mould King, CaDA, BlueBrixx et d'autres, en français"]
+strengths_en = ["34 pages of discussion", "Experience reports on Mould King, CaDA, BlueBrixx and others in French"]
+strengths_fr = ["34 pages de discussion", "Retours d'expérience sur Mould King, CaDA, BlueBrixx et d'autres, en français"]
 weaknesses_en = ["Single topic inside a general hardware forum, not a dedicated site", "Reading is linear; no index by brand"]
 weaknesses_fr = ["Sujet unique dans un forum généraliste de matériel informatique, pas un site dédié", "Lecture linéaire ; pas d'index par marque"]
 status = "active"
-last_activity = "2026-11-06"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cobi", "bluebrixx", "cada", "wange", "sembo-block", "xingbao", "sluban", "reobrix"]
@@ -694,8 +719,8 @@ date = "2026-11-23"
 kind = "read"
 
 [[resource.sources]]
-url = "https://forum.hardware.fr/hfr/Discussions/Loisirs/briques-construction-compatibles-sujet_119659_32.htm"
-date = "2026-11-23"
+url = "https://forum.hardware.fr/hfr/Discussions/Loisirs/briques-construction-compatibles-sujet_119659_34.htm"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -704,19 +729,20 @@ name = "r/lego"
 url = "https://www.reddit.com/r/lego/"
 group = "reddit"
 rank = {intl = 1, en = 1}
-rank_reason_en = "Largest LEGO subreddit, 2828580 members in the Arctic Shift archive on 23 Nov 2026, far ahead of the others."
-rank_reason_fr = "Plus grand sous-reddit LEGO, 2828580 membres dans l'archive Arctic Shift le 23 nov. 2026, loin devant les autres."
+rank_reason_en = "Largest LEGO subreddit, 2828580 members and more than 1500 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive (Reddit not read directly), far ahead of the others."
+rank_reason_fr = "Plus grand sous-reddit LEGO, 2828580 membres et plus de 1500 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift (Reddit non lu directement), loin devant les autres."
 covers = ["official", "news"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "News, photos and discussion on LEGO; sales and trades are sent to other subreddits."
 summary_fr = "Actualités, photos et discussions sur LEGO ; ventes et échanges renvoyés vers d'autres sous-reddits."
-strengths_en = ["Largest LEGO audience on Reddit: 2828580 members and 858320 posts in the Arctic Shift archive on 23 Nov 2026"]
-strengths_fr = ["Plus grande audience LEGO sur Reddit : 2828580 membres et 858320 messages dans l'archive Arctic Shift le 23 nov. 2026"]
-weaknesses_en = ["Alternative brands off topic", "Reddit not read directly: figures from the Arctic Shift archive"]
-weaknesses_fr = ["Marques alternatives hors sujet", "Reddit non lu directement : chiffres de l'archive Arctic Shift"]
+strengths_en = ["Largest LEGO audience on Reddit: 2828580 members, 858320 posts since 2008 and more than 1500 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive"]
+strengths_fr = ["Plus grande audience LEGO sur Reddit : 2828580 membres, 858320 messages depuis 2008 et plus de 1500 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift"]
+weaknesses_en = ["Alternative brands off topic"]
+weaknesses_fr = ["Marques alternatives hors sujet"]
 status = "active"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "lego"
@@ -729,7 +755,12 @@ kind = "indexed"
 
 [[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=lego"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=lego&limit=1&sort=desc"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -737,51 +768,80 @@ id = "reddit-legodeal"
 name = "r/legodeal"
 url = "https://www.reddit.com/r/legodeal/"
 group = "reddit"
+rank = {intl = 4, en = 4}
+rank_reason_en = "137321 members and 256 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive (Reddit not read directly): the largest subreddit of LEGO deals, with a weekly thread."
+rank_reason_fr = "137321 membres et 256 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift (Reddit non lu directement) : le plus grand sous-reddit de promotions LEGO, avec un fil hebdomadaire."
 covers = ["official"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "Submission of LEGO deals, with a weekly discussion thread."
 summary_fr = "Soumission de promotions LEGO, avec un fil de discussion hebdomadaire."
-strengths_en = ["Weekly thread"]
-strengths_fr = ["Fil hebdomadaire"]
-weaknesses_en = ["United States oriented (Walmart, Target, Amazon United States): little use for France", "Not read directly"]
-weaknesses_fr = ["Orienté États-Unis (Walmart, Target, Amazon États-Unis) : peu utile pour la France", "Non lu directement"]
+strengths_en = ["Active: 256 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 256 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+weaknesses_en = ["Mostly United States deals (Walmart, Target, Amazon United States): little use for France"]
+weaknesses_fr = ["Surtout des offres américaines (Walmart, Target, Amazon États-Unis) : peu utile pour la France"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 subreddit = "legodeal"
+size = [{n = 137321, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/legodeal/"
 date = "2026-11-23"
 kind = "indexed"
 
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=legodeal"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=legodeal&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
+
 [[resource]]
 id = "reddit-legoleak"
 name = "r/Legoleak"
 url = "https://www.reddit.com/r/Legoleak/"
 group = "reddit"
+rank = {intl = 5, en = 5}
+rank_reason_en = "128413 members and 134 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive (Reddit not read directly): the main subreddit of leaks and reveals of upcoming sets."
+rank_reason_fr = "128413 membres et 134 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift (Reddit non lu directement) : le principal sous-reddit de fuites et de révélations des prochains sets."
 covers = ["official", "news"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "Leaked images and information on upcoming LEGO sets."
 summary_fr = "Fuites d'images et d'informations sur les prochains sets LEGO."
-strengths_en = ["Early information on upcoming sets"]
-strengths_fr = ["Informations précoces sur les prochains sets"]
-weaknesses_en = ["Reliability of leaks varies", "Not read directly; size and activity unverified"]
-weaknesses_fr = ["Fiabilité variable des fuites", "Non lu directement ; taille et activité non vérifiées"]
+strengths_en = ["Early information on upcoming sets", "Active: 134 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Informations précoces sur les prochains sets", "Actif : 134 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+weaknesses_en = ["Reliability of leaks varies"]
+weaknesses_fr = ["Fiabilité variable des fuites"]
 status = "active"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 subreddit = "Legoleak"
+size = [{n = 128413, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/Legoleak/"
 date = "2026-11-23"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Legoleak"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Legoleak&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "reddit-lepin"
@@ -789,34 +849,34 @@ name = "r/lepin"
 url = "https://www.reddit.com/r/lepin/"
 group = "reddit"
 rank = {intl = 2, en = 2}
-rank_reason_en = "About 128000 members according to third-party trackers, the main alternative-brick community indexed; latest activity on 31 Oct 2026."
-rank_reason_fr = "Environ 128000 membres selon des relevés tiers, principale communauté de briques alternatives indexée ; dernière activité le 31 oct. 2026."
+rank_reason_en = "128463 members and 426 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive (Reddit not read directly): the main alternative-brick community."
+rank_reason_fr = "128463 membres et 426 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift (Reddit non lu directement) : la principale communauté de briques alternatives."
 covers = ["alternative", "minifigures"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "Unofficial community on alternative building bricks and minifigures, with guides and a shop-rating thread in the sidebar."
 summary_fr = "Communauté non officielle sur les briques de construction et minifigurines alternatives, avec des guides et un fil de notation des boutiques dans la barre latérale."
-strengths_en = ["Main alternative-brick community indexed, created 11 Sep 2016"]
-strengths_fr = ["Principale communauté de briques alternatives indexée, créée le 11 sept. 2016"]
-weaknesses_en = ["Opinions mixed", "Figures from third-party trackers, not read from Reddit"]
-weaknesses_fr = ["Avis hétérogènes", "Chiffres de sites de suivi tiers, non relevés sur Reddit"]
-size = [{n = 128000, unit = "members", approx = "about"}]
+strengths_en = ["Main alternative-brick community, created 11 Sep 2016; 426 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Principale communauté de briques alternatives, créée le 11 sept. 2016 ; 426 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+weaknesses_en = ["Opinions mixed"]
+weaknesses_fr = ["Avis hétérogènes"]
+size = [{n = 128463, unit = "members"}]
 status = "active"
-last_activity = "2026-10-31"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cobi", "bluebrixx", "cada", "mould-king", "reobrix", "pantasy", "lumibricks", "jmbricklayer", "xingbao", "jiestar", "sembo-block", "keeppley", "wange", "mork", "rastar", "nifeliz", "sluban", "wiseblock", "mattel-brick-shop", "revell-brick-system", "gobricks", "loz", "nanoblock"]
 subreddit = "lepin"
 
 [[resource.sources]]
-url = "https://kissmypost.com/subreddit/lepin"
-date = "2026-11-23"
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=lepin"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource.sources]]
-url = "https://redditli.st/subreddit/lepin"
-date = "2026-11-23"
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=lepin&limit=1&sort=desc"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -831,20 +891,31 @@ summary_en = "For Mould King fans, open to CaDA, Happy Build and other brands."
 summary_fr = "Pour les fans de Mould King, ouvert à CaDA, Happy Build et d'autres marques."
 strengths_en = ["Dedicated to one of the largest alternative brands"]
 strengths_fr = ["Dédié à l'une des principales marques alternatives"]
-weaknesses_en = ["Size not published; threads seen date from 2023; activity unverified"]
-weaknesses_fr = ["Taille non publiée ; fils vus datant de 2023 ; activité non vérifiée"]
+weaknesses_en = ["Small: 2273 members, with no post since Dec 2024 in the Arctic Shift archive"]
+weaknesses_fr = ["Petit : 2273 membres, sans message depuis déc. 2024 dans l'archive Arctic Shift"]
 status = "inactive"
 last_activity = "2024-12-24"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 brands = ["mould-king", "cada", "pantasy", "sluban", "sembo-block", "keeppley", "cobi"]
 subreddit = "MouldKing"
+size = [{n = 2273, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/MouldKing/"
 date = "2026-11-23"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=MouldKing"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=MouldKing&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "reddit-altbricks"
@@ -858,49 +929,70 @@ summary_en = "Buying, collecting and building alternative bricks (Mould King, Sl
 summary_fr = "Achat, collection et construction de briques alternatives (Mould King, Sluban, Reobrix, CaDA, Pantasy) ; modéré par un créateur de vidéos."
 strengths_en = ["Only alternative brands"]
 strengths_fr = ["Uniquement des marques alternatives"]
-weaknesses_en = ["Moderated by a video reviewer with a commercial interest in the topic", "Size and activity not verified"]
-weaknesses_fr = ["Modéré par un créateur de vidéos ayant un intérêt dans le sujet", "Taille et activité non vérifiées"]
-status = "slow"
+weaknesses_en = ["Moderated by a video reviewer with a commercial interest in the topic", "Very small: 32 members and 16 posts in all in the Arctic Shift archive"]
+weaknesses_fr = ["Modéré par un créateur de vidéos ayant un intérêt dans le sujet", "Très petit : 32 membres et 16 messages en tout dans l'archive Arctic Shift"]
+status = "active"
 last_activity = "2026-07-13"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 brands = ["cada", "sembo-block", "pantasy", "sluban"]
 subreddit = "ALTbricks"
+size = [{n = 32, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/ALTbricks/"
 date = "2026-11-23"
 kind = "indexed"
 
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ALTbricks"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ALTbricks&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
+
 [[resource]]
 id = "reddit-klemmbausteine"
 name = "r/klemmbausteine"
 url = "https://www.reddit.com/r/klemmbausteine/"
 group = "reddit"
-rank = {de = 2}
-rank_reason_en = "Construction bricks of all brands, with comparison threads on manufacturers; small community (an old count showed 982 members), current size and activity unverified."
-rank_reason_fr = "Briques de construction de toutes marques, avec des fils de comparaison de fabricants ; petite communauté (un ancien relevé indiquait 982 membres), taille et activité actuelles non vérifiées."
+rank = {de = 1}
+rank_reason_en = "Construction bricks of all brands, with comparison threads on manufacturers: 11615 members and 65 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive (Reddit not read directly)."
+rank_reason_fr = "Briques de construction de toutes marques, avec des fils de comparaison de fabricants : 11615 membres et 65 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift (Reddit non lu directement)."
 covers = ["official", "alternative"]
 languages = ["de"]
 countries = ["international"]
 summary_en = "Construction bricks of all brands; Lepin-type counterfeits banned."
 summary_fr = "Briques de construction de toutes marques ; contrefaçons de type Lepin interdites."
-strengths_en = ["Comparison threads on manufacturers (Cobi, CaDA, Mould King, BlueBrixx)"]
-strengths_fr = ["Fils comparatifs sur les fabricants (Cobi, CaDA, Mould King, BlueBrixx)"]
-weaknesses_en = ["Small community; an old count showed 982 members; current size unknown"]
-weaknesses_fr = ["Petite communauté ; un ancien relevé indiquait 982 membres ; taille actuelle inconnue"]
+strengths_en = ["Active: 65 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 65 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
 status = "active"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 brands = ["cada", "mould-king", "cobi", "pantasy", "lumibricks", "reobrix", "sluban", "brixies", "mattel-brick-shop", "bluebrixx"]
 subreddit = "klemmbausteine"
+size = [{n = 11615, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/klemmbausteine/"
 date = "2026-11-23"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=klemmbausteine"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=klemmbausteine&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "reddit-legofrance"
@@ -914,19 +1006,30 @@ summary_en = "LEGO community in French."
 summary_fr = "Communauté LEGO francophone."
 strengths_en = ["Only French-language LEGO subreddit found"]
 strengths_fr = ["Seul sous-reddit LEGO francophone repéré"]
-weaknesses_en = ["Size and activity not established"]
-weaknesses_fr = ["Taille et activité non établies"]
+weaknesses_en = ["Very small: 49 members, with no post since Dec 2024 in the Arctic Shift archive"]
+weaknesses_fr = ["Très petit : 49 membres, sans message depuis déc. 2024 dans l'archive Arctic Shift"]
 status = "inactive"
 last_activity = "2024-12-16"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 subreddit = "LegoFrance"
+size = [{n = 49, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/LegoFrance/"
 date = "2026-11-23"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=LegoFrance"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LegoFrance&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "reddit-buildingblocks"
@@ -938,20 +1041,25 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Building blocks of all brands, LEGO and alternatives."
 summary_fr = "Briques de construction de toutes marques, LEGO et alternatives."
-weaknesses_en = ["Figures from a third-party tracker, not read from Reddit"]
-weaknesses_fr = ["Chiffres d'un site de suivi tiers, non relevés sur Reddit"]
-size = [{n = 21000, unit = "members", approx = "about"}]
+size = [{n = 20782, unit = "members"}]
 status = "active"
-last_activity = "2026-10-31"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 brands = ["mattel-brick-shop", "cobi", "lumibricks", "pantasy", "cada", "mould-king", "bluebrixx", "loz", "nanoblock"]
 subreddit = "buildingblocks"
+strengths_en = ["Active: 330 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 330 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
 
 [[resource.sources]]
-url = "https://kissmypost.com/subreddit/buildingblocks"
-date = "2026-11-23"
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=buildingblocks"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=buildingblocks&limit=1&sort=desc"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -995,8 +1103,8 @@ name = "Dealabs: LEGO group"
 url = "https://www.dealabs.com/groupe/lego"
 group = "deals"
 rank = {intl = 1, FR = 1}
-rank_reason_en = "LEGO offers voted and discussed by members, from LEGO.com and French retailers, with an RSS feed per group; latest activity on 23 Nov 2026."
-rank_reason_fr = "Offres LEGO votées et commentées par les membres, issues de LEGO.com et de distributeurs français, avec un flux RSS par groupe ; dernière activité le 23 nov. 2026."
+rank_reason_en = "LEGO offers voted and discussed by members, from LEGO.com and French retailers, with an RSS feed per group; latest activity on 5 Dec 2026."
+rank_reason_fr = "Offres LEGO votées et commentées par les membres, issues de LEGO.com et de distributeurs français, avec un flux RSS par groupe ; dernière activité le 5 déc. 2026."
 covers = ["official"]
 languages = ["fr"]
 countries = ["FR"]
@@ -1007,8 +1115,8 @@ strengths_fr = ["Offres votées et discutées par les membres", "Flux RSS par gr
 weaknesses_en = ["Individual offers only, no systematic comparison", "Monetised links (disclosed by the site)", "Few alternative-brand deals"]
 weaknesses_fr = ["Offres ponctuelles, pas de comparaison systématique", "Liens monétisés (signalés par le site)", "Peu d'offres de marques alternatives"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "ads"]
@@ -1016,12 +1124,12 @@ feed = "https://www.dealabs.com/rss/groupe/lego"
 
 [[resource.sources]]
 url = "https://www.dealabs.com/groupe/lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.dealabs.com/rss/groupe/lego-commentes"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1030,8 +1138,8 @@ name = "mydealz: LEGO group"
 url = "https://www.mydealz.de/gruppe/lego"
 group = "deals"
 rank = {intl = 2, DE = 1}
-rank_reason_en = "LEGO offers posted and commented by members (Amazon, Smyths Toys, Alternate and others), with an RSS feed; latest activity on 23 Nov 2026."
-rank_reason_fr = "Offres LEGO publiées et commentées par les membres (Amazon, Smyths Toys, Alternate et autres), avec un flux RSS ; dernière activité le 23 nov. 2026."
+rank_reason_en = "LEGO offers posted and commented by members (Amazon, Smyths Toys, Alternate and others), with an RSS feed; latest activity on 5 Dec 2026."
+rank_reason_fr = "Offres LEGO publiées et commentées par les membres (Amazon, Smyths Toys, Alternate et autres), avec un flux RSS ; dernière activité le 5 déc. 2026."
 covers = ["official", "alternative"]
 languages = ["de"]
 countries = ["DE"]
@@ -1042,8 +1150,8 @@ strengths_fr = ["Offres regroupées dans un flux de groupe", "Flux RSS"]
 weaknesses_en = ["Individual offers only; no price history across retailers", "Commission links (disclosed by the site)"]
 weaknesses_fr = ["Offres ponctuelles ; pas d'historique de prix entre enseignes", "Liens à commission (signalés par le site)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1052,12 +1160,12 @@ feed = "https://www.mydealz.de/rss/gruppe/lego"
 
 [[resource.sources]]
 url = "https://www.mydealz.de/gruppe/lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.mydealz.de/rss/gruppe/lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1078,13 +1186,13 @@ weaknesses_en = ["Not indexable and unreadable without an account; no archive", 
 weaknesses_fr = ["Non indexable et illisible sans compte ; pas d'archive", "Taille et activité non publiées", "Aucune couverture des marques alternatives annoncée"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 
 [[resource.sources]]
 url = "https://brickset.com/forum"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1107,7 +1215,7 @@ weaknesses_en = ["Discord: not indexable, account required; size not published",
 weaknesses_fr = ["Discord : non indexable, compte requis ; taille non publiée", "Liens d'affiliation sur le site"]
 status = "active"
 last_activity = "2026-10-16"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["bluebrixx", "cobi", "cada", "wange", "xingbao"]
@@ -1115,7 +1223,7 @@ feed = "https://www.merlinssteine.de/communityreviews/index.xml"
 
 [[resource.sources]]
 url = "https://www.merlinssteine.de/communityreviews/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1128,22 +1236,30 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Sorting and storage setups, container links and reviews."
 summary_fr = "Systèmes de tri et de rangement, liens de contenants et avis."
-strengths_en = ["Dedicated to sorting and storage, with photos of setups"]
-strengths_fr = ["Dédié au tri et au rangement, avec photos d'installations"]
-weaknesses_en = ["Page blocked to automated reading; figures from search snippets only"]
-weaknesses_fr = ["Page bloquée à la lecture automatisée ; chiffres issus d'extraits de recherche uniquement"]
-size = [{n = 54000, unit = "subscribers"}]
+strengths_en = ["Dedicated to sorting and storage, with photos of setups", "Active: 51 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Dédié au tri et au rangement, avec photos d'installations", "Actif : 51 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 54748, unit = "members"}]
 status = "active"
-last_activity = "2025-04-10"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 subreddit = "LegoStorage"
 
 [[resource.sources]]
-url = "https://www.reddit.com/r/LegoStorage/comments/1jvpy9j/found_this_lego_sorting_guide_and_i_love_it_so/"
-date = "2025-04-10"
+url = "https://www.reddit.com/r/LegoStorage/"
+date = "2026-11-23"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=LegoStorage"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LegoStorage&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "eurobricks-minifig-customisation-workshop"
@@ -1153,21 +1269,28 @@ group = "forums"
 covers = ["custom-builds", "minifigures"]
 languages = ["en"]
 countries = ["international"]
+size = [{n = 4134, unit = "topics"}, {n = 47700, unit = "posts", approx = "about"}]
 access = "free-account"
 summary_en = "Customising of minifigures and parts: techniques, work in progress, products, and tutorials on decals and printing."
 summary_fr = "Personnalisation de minifigurines et de pièces : techniques, travaux en cours, produits et tutoriels sur les décalcomanies et l'impression."
 strengths_en = ["Tutorials on making and applying decals", "Index and guidelines topic for customisers"]
 strengths_fr = ["Tutoriels de fabrication et d'application de décalcomanies", "Sujet d'index et de règles pour les personnalisateurs"]
-weaknesses_en = ["Automated readers meet an anti-robot challenge: content read only from search results", "Latest topics seen in the index date from 2025", "Registration required to post"]
-weaknesses_fr = ["Les lecteurs automatisés rencontrent un défi anti-robot : contenu lu seulement dans les résultats de recherche", "Derniers sujets vus dans l'index datant de 2025", "Inscription requise pour écrire"]
-status = "slow"
-checked = "2026-11-23"
+weaknesses_en = ["Registration required to post"]
+weaknesses_fr = ["Inscription requise pour écrire"]
+status = "active"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+last_activity = "2026-11-29"
+confidence = "medium"
+
+[[resource.sources]]
+url = "https://www.eurobricks.com/forum/forums/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/forums/forum/90-minifig-customisation-workshop/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
 
 [[resource.sources]]
@@ -1187,18 +1310,30 @@ summary_en = "Custom LEGO minifigures and custom builds, including sourcing of c
 summary_fr = "Minifigurines LEGO sur mesure et créations originales, y compris la recherche de pièces et d'accessoires personnalisés."
 strengths_en = ["Customiser-focused, unlike general LEGO subreddits"]
 strengths_fr = ["Centré sur la personnalisation, contrairement aux sous-reddits LEGO généraux"]
-weaknesses_en = ["Size and activity not verified"]
-weaknesses_fr = ["Taille et activité non vérifiées"]
-status = "active"
-checked = "2026-11-23"
+weaknesses_en = ["Small: 832 members, with no post since May 2023 in the Arctic Shift archive"]
+weaknesses_fr = ["Petit : 832 membres, sans message depuis mai 2023 dans l'archive Arctic Shift"]
+status = "inactive"
+last_activity = "2023-05-29"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 subreddit = "LEGOcustoms"
+size = [{n = 832, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/LEGOcustoms/"
 date = "2026-11-23"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=LEGOcustoms"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LEGOcustoms&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "reddit-customfigs"
@@ -1212,18 +1347,30 @@ summary_en = "Custom LEGO minifigures, with requests for designers and help find
 summary_fr = "Minifigurines LEGO sur mesure, avec demandes de concepteurs et aide à la recherche de pièces."
 strengths_en = ["Customiser-focused, unlike general LEGO subreddits"]
 strengths_fr = ["Centré sur la personnalisation, contrairement aux sous-reddits LEGO généraux"]
-weaknesses_en = ["Size and activity not verified"]
-weaknesses_fr = ["Taille et activité non vérifiées"]
+weaknesses_en = ["Small: 475 members, latest post on 21 Sep 2026 in the Arctic Shift archive"]
+weaknesses_fr = ["Petit : 475 membres, dernier message le 21 sept. 2026 dans l'archive Arctic Shift"]
 status = "active"
-checked = "2026-11-23"
+last_activity = "2026-09-21"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 subreddit = "customfigs"
+size = [{n = 475, unit = "members"}]
 
 [[resource.sources]]
 url = "https://www.reddit.com/r/customfigs/"
 date = "2026-11-23"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=customfigs"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=customfigs&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "orangeteam-lug"
@@ -1231,8 +1378,8 @@ name = "OrangeTeam LUG"
 url = "https://www.orangeteamlug.it/"
 group = "news-and-reviews"
 rank = {it = 2}
-rank_reason_en = "Volunteer-written site of a user group of adult fans with reviews, tutorials, a forum and an event calendar, without a fixed publication rhythm; latest post on 3 Nov 2026."
-rank_reason_fr = "Site rédigé par des bénévoles d'un groupe d'utilisateurs de fans adultes, avec des tests, des tutoriels, un forum et un calendrier d'événements, sans rythme de publication fixe ; dernier article le 3 nov. 2026."
+rank_reason_en = "Volunteer-written site of a user group of adult fans with reviews, tutorials, a forum and an event calendar, without a fixed publication rhythm; latest item on 11 Nov 2026."
+rank_reason_fr = "Site rédigé par des bénévoles d'un groupe d'utilisateurs de fans adultes, avec des tests, des tutoriels, un forum et un calendrier d'événements, sans rythme de publication fixe ; dernier élément le 11 nov. 2026."
 covers = ["news", "clubs", "events"]
 audience = ["children", "adults"]
 languages = ["it"]
@@ -1241,24 +1388,24 @@ summary_en = "Volunteer-written site of a LEGO user group of adult fans: news, s
 summary_fr = "Groupe d'utilisateurs LEGO d'adultes fans, dont le site est rédigé par des bénévoles : actualités, tests de sets, créations originales, tutoriels, forum et calendrier d'événements."
 strengths_en = ["Reviews and tutorials written by builders", "Event announcements, including exhibitions in 2026 and 2027"]
 strengths_fr = ["Tests et tutoriels rédigés par des constructeurs", "Annonces d'événements, dont des expositions en 2026 et 2027"]
-weaknesses_en = ["Amateur site without a fixed publication rhythm (stated by the site)", "Home page blocks automated readers with a challenge; read through another reader"]
-weaknesses_fr = ["Site amateur sans rythme de publication fixe (indiqué par le site)", "La page d'accueil bloque les lecteurs automatisés par un défi ; lue par un autre lecteur"]
+weaknesses_en = ["Amateur site without a fixed publication rhythm (stated by the site)"]
+weaknesses_fr = ["Site amateur sans rythme de publication fixe (indiqué par le site)"]
 status = "active"
-last_activity = "2026-11-03"
-checked = "2026-11-23"
+last_activity = "2026-11-11"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 funding = ["none"]
 
 [[resource.sources]]
 url = "https://www.orangeteamlug.it/news"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.orangeteamlug.it/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "il-mastro-costruttore"
@@ -1266,8 +1413,8 @@ name = "Il Mastro Costruttore"
 url = "https://www.ilmastrocostruttore.it/"
 group = "deals"
 rank = {intl = 3, IT = 1}
-rank_reason_en = "Daily posts on promotions and an updated list of retiring sets for 2026 and 2027; latest post on 23 Nov 2026."
-rank_reason_fr = "Articles quotidiens sur les promotions et liste à jour des sets bientôt retirés pour 2026 et 2027 ; dernier article le 23 nov. 2026."
+rank_reason_en = "Daily posts on promotions and an updated list of retiring sets for 2026 and 2027; latest post on 4 Dec 2026."
+rank_reason_fr = "Articles quotidiens sur les promotions et liste à jour des sets bientôt retirés pour 2026 et 2027 ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["it"]
 countries = ["IT"]
@@ -1278,8 +1425,8 @@ strengths_fr = ["Liste à jour des sets retirés en 2026 et 2027", "Publications
 weaknesses_en = ["Content centred on promotions rather than reviews"]
 weaknesses_fr = ["Contenu centré sur les promotions plutôt que sur les tests"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -1287,12 +1434,12 @@ feed = "https://www.ilmastrocostruttore.it/feed/"
 
 [[resource.sources]]
 url = "https://www.ilmastrocostruttore.it/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.ilmastrocostruttore.it/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1301,8 +1448,8 @@ name = "elCatalejo"
 url = "https://elcatalejo.es/"
 group = "news-and-reviews"
 rank = {es = 1}
-rank_reason_en = "Several posts per week, with dedicated pages for retiring sets, modular buildings and trains and a guide for new readers; latest post on 23 Nov 2026."
-rank_reason_fr = "Plusieurs articles par semaine, avec des pages dédiées aux sets bientôt retirés, aux bâtiments modulaires et aux trains et un guide pour les nouveaux lecteurs ; dernier article le 23 nov. 2026."
+rank_reason_en = "Several posts per week, with dedicated pages for retiring sets, modular buildings and trains and a guide for new readers; latest post on 4 Dec 2026."
+rank_reason_fr = "Plusieurs articles par semaine, avec des pages dédiées aux sets bientôt retirés, aux bâtiments modulaires et aux trains et un guide pour les nouveaux lecteurs ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["es"]
 countries = ["ES"]
@@ -1313,8 +1460,8 @@ strengths_fr = ["Pages dédiées aux sets retirés, aux bâtiments modulaires et
 weaknesses_en = ["Mixes editorial content and offers"]
 weaknesses_fr = ["Mélange contenu éditorial et offres"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -1322,12 +1469,12 @@ feed = "https://elcatalejo.es/feed/"
 
 [[resource.sources]]
 url = "https://elcatalejo.es/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://elcatalejo.es/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1335,8 +1482,8 @@ id = "todobrick"
 name = "TodoBrick"
 url = "https://todobrick.com/"
 rank = {es = 2}
-rank_reason_en = "Run by two fans, with lists of exclusive sets by Spanish shop and of all modular buildings; publication dates not visible in the page read."
-rank_reason_fr = "Tenu par deux fans, avec des listes de sets exclusifs par boutique espagnole et de tous les bâtiments modulaires ; dates de publication non visibles dans la page lue."
+rank_reason_en = "Run by two fans, with lists of exclusive sets by Spanish shop and of all modular buildings; latest post on 6 Nov 2026."
+rank_reason_fr = "Tenu par deux fans, avec des listes de sets exclusifs par boutique espagnole et de tous les bâtiments modulaires ; dernier article le 6 nov. 2026."
 feed = "https://todobrick.com/feed/"
 group = "news-and-reviews"
 covers = ["official", "news"]
@@ -1346,18 +1493,21 @@ summary_en = "Run by two fans: lists of where to buy exclusive LEGO sets in Span
 summary_fr = "Tenu par deux fans : listes des boutiques espagnoles où acheter les sets LEGO exclusifs, avec actualités, rumeurs et tests de sets."
 strengths_en = ["List of exclusive sets by Spanish shop", "Lists of retiring sets and of all modular buildings"]
 strengths_fr = ["Liste des sets exclusifs par boutique espagnole", "Listes des sets retirés et de tous les bâtiments modulaires"]
-weaknesses_en = ["Publication dates not visible in the page read", "Home page blocks automated readers with a challenge; read through another reader"]
-weaknesses_fr = ["Dates de publication non visibles dans la page lue", "La page d'accueil bloque les lecteurs automatisés par un défi ; lue par un autre lecteur"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-11-06"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://todobrick.com/blog/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://todobrick.com/feed/"
+date = "2026-11-06"
 kind = "read"
 
 [[resource]]
@@ -1366,8 +1516,8 @@ name = "Fani Klocków"
 url = "https://faniklockow.pl/"
 group = "news-and-reviews"
 rank = {pl = 1}
-rank_reason_en = "Several posts per day and a price comparison and collection tracking application, with an investment angle on part of the content; latest post on 23 Nov 2026."
-rank_reason_fr = "Plusieurs articles par jour et une application de comparaison de prix et de suivi de collection, avec un angle d'investissement sur une partie du contenu ; dernier article le 23 nov. 2026."
+rank_reason_en = "Several posts per day and a price comparison and collection tracking application, with an investment angle on part of the content; latest post on 4 Dec 2026."
+rank_reason_fr = "Plusieurs articles par jour et une application de comparaison de prix et de suivi de collection, avec un angle d'investissement sur une partie du contenu ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["pl"]
 countries = ["PL"]
@@ -1378,8 +1528,8 @@ strengths_fr = ["Plusieurs articles par jour", "Application de comparaison de pr
 weaknesses_en = ["Investment angle on part of the content"]
 weaknesses_fr = ["Angle investissement sur une partie du contenu"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "ads"]
@@ -1387,7 +1537,7 @@ feed = "https://faniklockow.pl/feed/"
 
 [[resource.sources]]
 url = "https://faniklockow.pl/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1400,7 +1550,7 @@ id = "bouwsteentjes"
 name = "Bouwsteentjes.info"
 url = "https://bouwsteentjes.info/"
 group = "news-and-reviews"
-rank = {nl = 1}
+rank = {nl = 2}
 rank_reason_en = "Recognised by the LEGO Group as fan media, with news, reviews and pages for deals and gifts with purchase for the Benelux; latest post read dated 10 Oct 2026."
 rank_reason_fr = "Reconnu par le groupe LEGO comme média de fans, avec des actualités, des tests et des pages sur les offres et les cadeaux à l'achat pour le Benelux ; dernier article lu daté du 10 oct. 2026."
 covers = ["official", "news"]
@@ -1414,7 +1564,7 @@ weaknesses_en = ["Last post read dated 10 Oct 2026"]
 weaknesses_fr = ["Dernier article lu daté du 10 oct. 2026"]
 status = "active"
 last_activity = "2026-10-10"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -1422,12 +1572,12 @@ feed = "https://bouwsteentjes.info/feed/"
 
 [[resource.sources]]
 url = "https://bouwsteentjes.info/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://bouwsteentjes.info/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1436,8 +1586,8 @@ name = "Kostkoviny"
 url = "https://kostkoviny.cz/"
 group = "news-and-reviews"
 rank = {cs = 1}
-rank_reason_en = "Dedicated reviews section, prices in Czech koruna and coverage of the 2027 City and Speed Champions ranges; latest post on 19 Nov 2026."
-rank_reason_fr = "Rubrique de tests dédiée, prix en couronnes tchèques et couverture des gammes City et Speed Champions de 2027 ; dernier article le 19 nov. 2026."
+rank_reason_en = "Dedicated reviews section, prices in Czech koruna and coverage of the 2027 City and Speed Champions ranges; latest post on 4 Dec 2026."
+rank_reason_fr = "Rubrique de tests dédiée, prix en couronnes tchèques et couverture des gammes City et Speed Champions de 2027 ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["cs"]
 countries = ["CZ"]
@@ -1448,15 +1598,15 @@ strengths_fr = ["Prix en couronnes tchèques", "Rubrique de tests dédiée"]
 weaknesses_en = ["No RSS feed found (address /feed/ returns an error)"]
 weaknesses_fr = ["Aucun flux RSS trouvé (l'adresse /feed/ renvoie une erreur)"]
 status = "active"
-last_activity = "2026-11-19"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://kostkoviny.cz/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1465,8 +1615,8 @@ name = "Eurobricks: LEGO Train Tech"
 url = "https://www.eurobricks.com/forum/forums/forum/122-lego-train-tech/"
 group = "forums"
 rank = {en = 4}
-rank_reason_en = "7201 topics and about 117700 posts on LEGO trains, track geometry and electronics; topic of 21 Nov 2026."
-rank_reason_fr = "7201 sujets et environ 117700 messages sur les trains LEGO, la géométrie des voies et l'électronique ; sujet du 21 nov. 2026."
+rank_reason_en = "7207 topics and about 117900 posts on LEGO trains, track geometry and electronics; posts within the hour on 5 Dec 2026."
+rank_reason_fr = "7207 sujets et environ 117900 messages sur les trains LEGO, la géométrie des voies et l'électronique ; messages dans l'heure le 5 déc. 2026."
 covers = ["official", "custom-builds", "news"]
 languages = ["en"]
 countries = ["international"]
@@ -1475,19 +1625,24 @@ summary_en = "Official sets, custom locomotives and rolling stock, track geometr
 summary_fr = "Sets de marque LEGO, locomotives et wagons originaux, géométrie des voies, électronique 9V, Power Functions et Powered Up, contrôleurs et voies de fabricants tiers."
 strengths_en = ["Index topic \"Central Station\" and a registry of members", "Threads on Fx Track, SBrick, Powered Up and 9V maintenance", "Topic of 21 Nov 2026 presenting an open-source controller application"]
 strengths_fr = ["Sujet d'index « Central Station » et registre des membres", "Fils sur Fx Track, SBrick, Powered Up et l'entretien du 9V", "Sujet du 21 nov. 2026 présentant une application de pilotage libre"]
-weaknesses_en = ["Content read through a search index only, direct reading blocked", "English only", "Registration required to post"]
-weaknesses_fr = ["Contenu lu uniquement par un index de recherche, lecture directe bloquée", "Anglais uniquement", "Inscription requise pour écrire"]
-size = [{n = 7201, unit = "topics"}, {n = 117700, unit = "posts", approx = "about"}]
+weaknesses_en = ["English only", "Registration required to post"]
+weaknesses_fr = ["Anglais uniquement", "Inscription requise pour écrire"]
+size = [{n = 7207, unit = "topics"}, {n = 117900, unit = "posts", approx = "about"}]
 status = "active"
-last_activity = "2026-11-21"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/forums/forum/122-lego-train-tech/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://www.eurobricks.com/forum/forums/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/forums/topic/214506-app-noppenexpress-%E2%80%93-open-source-android-controller-for-powered-up-sbrick-buwizz-circuit-cubes-mould-king-more/"
@@ -1500,8 +1655,8 @@ name = "Eurobricks: LEGO Technic, Mindstorms, Model Team and Scale Modeling"
 url = "https://www.eurobricks.com/forum/forums/forum/115-lego-technic-mindstorms-model-team-and-scale-modeling/"
 group = "forums"
 rank = {intl = 4, en = 2}
-rank_reason_en = "About 432900 posts in 18097 topics on Technic, Mindstorms, Model Team and scale modeling; latest activity on 14 Nov 2026."
-rank_reason_fr = "Environ 432900 messages dans 18097 sujets sur Technic, Mindstorms, Model Team et la modélisation à l'échelle ; dernière activité le 14 nov. 2026."
+rank_reason_en = "About 433500 posts in 18105 topics on Technic, Mindstorms, Model Team and scale modeling; latest activity on 5 Dec 2026."
+rank_reason_fr = "Environ 433500 messages dans 18105 sujets sur Technic, Mindstorms, Model Team et la modélisation à l'échelle ; dernière activité le 5 déc. 2026."
 covers = ["official", "custom-builds", "news"]
 languages = ["en"]
 countries = ["international"]
@@ -1510,19 +1665,24 @@ summary_en = "Advanced construction: Technic custom builds with motorisation and
 summary_fr = "Construction avancée : créations originales Technic avec motorisation et boîtes de vitesses, Mindstorms et LEGO programmable, maquettes à l'échelle, discussions annuelles sur les sets et un fil sur BuWizz."
 strengths_en = ["Index topic with FAQ, reviews, contest index and a section on third-party parts", "Technic discussions of 2027 sets, including the fiftieth anniversary of Technic"]
 strengths_fr = ["Sujet d'index avec foire aux questions, tests, index des concours et rubrique sur les pièces tierces", "Discussions sur les sets Technic 2027, dont le cinquantième anniversaire de Technic"]
-weaknesses_en = ["Content read through a search index only, direct reading blocked", "English only", "Registration required to post"]
-weaknesses_fr = ["Contenu lu uniquement par un index de recherche, lecture directe bloquée", "Anglais uniquement", "Inscription requise pour écrire"]
-size = [{n = 18097, unit = "topics"}, {n = 432900, unit = "posts", approx = "about"}]
+weaknesses_en = ["English only", "Registration required to post"]
+weaknesses_fr = ["Anglais uniquement", "Inscription requise pour écrire"]
+size = [{n = 18105, unit = "topics"}, {n = 433500, unit = "posts", approx = "about"}]
 status = "active"
-last_activity = "2026-11-14"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/forums/forum/115-lego-technic-mindstorms-model-team-and-scale-modeling/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
+
+[[resource.sources]]
+url = "https://www.eurobricks.com/forum/forums/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/forums/topic/81075-lego-technic-mindstorms-model-team-and-scale-modeling-index/"
@@ -1535,27 +1695,27 @@ name = "TechLug.fr forum"
 url = "https://www.techlug.fr/Forum/"
 group = "forums"
 rank = {fr = 1}
-rank_reason_en = "Technic custom builds section with 2363 topics and 47293 messages and a section on modifications of official sets with 610 topics; news message dated 10 Nov 2026."
-rank_reason_fr = "Section de créations originales Technic avec 2363 sujets et 47293 messages et section de modifications de sets de marque LEGO avec 610 sujets ; message d'actualité daté du 10 nov. 2026."
+rank_reason_en = "Technic custom builds section with 2363 topics and 47293 messages and a section on modifications of official sets with 610 topics; news section with a message dated 5 Dec 2026."
+rank_reason_fr = "Section de créations originales Technic avec 2363 sujets et 47293 messages et section de modifications de sets de marque LEGO avec 610 sujets ; rubrique d'actualités avec un message du 5 déc. 2026."
 covers = ["official", "custom-builds", "news"]
 languages = ["fr", "en"]
 countries = ["FR"]
 summary_en = "LEGO Technic and Mindstorms: news, set discussions, modifications of official sets, custom builds and a section on theory of mechanisms and gearing."
 summary_fr = "LEGO Technic et Mindstorms : actualités, discussions sur les sets, modifications de sets officiels, créations originales et rubrique de théorie sur les mécanismes et les engrenages."
-strengths_en = ["Section for Technic custom builds with 2363 topics and 47293 messages", "Section on modifications of official sets (610 topics), including motorisation", "News section with a message dated 10 Nov 2026"]
-strengths_fr = ["Rubrique de créations originales Technic de 2363 sujets et 47293 messages", "Rubrique de modifications de sets officiels (610 sujets), dont la motorisation", "Rubrique d'actualités avec un message du 10 nov. 2026"]
-weaknesses_en = ["English section reduced (21 topics, last message in 2019)", "Technic competitions section last message in 2015", "The site also covers LEGO Star Wars", "Topic count covers the members section only; the Technic sections are counted separately"]
-weaknesses_fr = ["Rubrique anglaise réduite (21 sujets, dernier message en 2019)", "Rubrique des concours Technic dont le dernier message date de 2015", "Le site couvre aussi LEGO Star Wars", "Nombre de sujets limité à la rubrique des membres ; les rubriques Technic sont comptées à part"]
-size = [{n = 2336, unit = "topics"}]
+strengths_en = ["Section for Technic custom builds with 2363 topics and 47293 messages", "Section on modifications of official sets (610 topics), including motorisation", "Technic news section (77 topics) with a message dated 5 Dec 2026"]
+strengths_fr = ["Rubrique de créations originales Technic de 2363 sujets et 47293 messages", "Rubrique de modifications de sets officiels (610 sujets), dont la motorisation", "Rubrique d'actualités Technic (77 sujets) avec un message du 5 déc. 2026"]
+weaknesses_en = ["English section reduced (21 topics, last message in 2019)", "Technic competitions section last message in 2015", "The site also covers LEGO Star Wars", "Counters cover the whole forum, Star Wars and general sections included"]
+weaknesses_fr = ["Rubrique anglaise réduite (21 sujets, dernier message en 2019)", "Rubrique des concours Technic dont le dernier message date de 2015", "Le site couvre aussi LEGO Star Wars", "Compteurs valables pour tout le forum, rubriques Star Wars et générales comprises"]
+size = [{n = 10824, unit = "topics"}, {n = 201280, unit = "posts"}, {n = 3067, unit = "members"}]
 status = "active"
-last_activity = "2026-11-10"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.techlug.fr/Forum/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1564,31 +1724,32 @@ name = "L-Gauge"
 url = "https://l-gauge.org/wiki/index.php?title=Main_Page"
 group = "wikis"
 rank = {intl = 2, en = 2}
-rank_reason_en = "246 pages and 221 images on the LEGO System train gauge, with 2 registered users and a last edit on 17 Feb 2026."
-rank_reason_fr = "246 pages et 221 images sur l'écartement des trains du système LEGO, avec 2 utilisateurs inscrits et une dernière modification le 17 févr. 2026."
+rank_reason_en = "7 content pages and 221 uploaded files on the LEGO System train gauge, with 2 registered users and a last edit on 17 Feb 2026."
+rank_reason_fr = "7 pages de contenu et 221 fichiers téléversés sur l'écartement des trains du système LEGO, avec 2 utilisateurs inscrits et une dernière modification le 17 févr. 2026."
 covers = ["official", "learning"]
 languages = ["en"]
 countries = ["international"]
+size = [{n = 7, unit = "articles"}]
 summary_en = "LEGO System train hobby with a track gauge of 5 studs: track elements and geometry, reference track configurations, loading gauge, wheels, wheelbase, couplers, modular standards, motors, powertrain and lighting."
 summary_fr = "Loisir des trains LEGO System à écartement de 5 tenons : éléments et géométrie des voies, configurations de référence, gabarit, roues, empattement, attelages, standards modulaires, moteurs, transmission et éclairage."
-strengths_en = ["Descriptive reference built from the practice of LEGO train clubs", "Reference track configurations grouped by type (junctions, S-bends, return curves)", "246 pages and 221 images"]
-strengths_fr = ["Référence descriptive issue de la pratique des clubs de trains LEGO", "Configurations de voies de référence classées par type (embranchements, courbes en S, boucles de retour)", "246 pages et 221 images"]
-weaknesses_en = ["Not an official or binding standard, as stated by the wiki", "Small wiki: 2 registered users and last edit on 17 Feb 2026"]
-weaknesses_fr = ["Pas un standard officiel ni contraignant, selon le wiki lui-même", "Petit wiki : 2 comptes enregistrés et dernière modification le 17 févr. 2026"]
+strengths_en = ["Descriptive reference built from the practice of LEGO train clubs", "Reference track configurations grouped by type (junctions, S-bends, return curves)", "7 content pages and 221 uploaded files"]
+strengths_fr = ["Référence descriptive issue de la pratique des clubs de trains LEGO", "Configurations de voies de référence classées par type (embranchements, courbes en S, boucles de retour)", "7 pages de contenu et 221 fichiers téléversés"]
+weaknesses_en = ["Not an official or binding standard, as stated by the wiki", "Small wiki: 2 registered users, none active in the last 30 days, and last edit on 17 Feb 2026"]
+weaknesses_fr = ["Pas un standard officiel ni contraignant, selon le wiki lui-même", "Petit wiki : 2 comptes enregistrés, aucun actif ces 30 derniers jours, et dernière modification le 17 févr. 2026"]
 status = "slow"
 last_activity = "2026-02-17"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://l-gauge.org/wiki/index.php?title=Main_Page"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://l-gauge.org/wiki/api.php?action=query&list=recentchanges&rclimit=3&rcprop=title%7Ctimestamp&format=json"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1607,7 +1768,7 @@ weaknesses_en = ["Post of 26 Oct 2026 by the founder reports shipping delays and
 weaknesses_fr = ["Message du 26 oct. 2026 du fondateur signalant des retards d'expédition et un avenir incertain pour le blog et la boutique", "Avant ce message, les derniers articles vus datent de 2023"]
 status = "slow"
 last_activity = "2026-10-26"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["shop"]
@@ -1619,7 +1780,7 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://brickmodelrailroader.com/index.php/download-railbricks/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
 
 [[resource]]
@@ -1632,13 +1793,13 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "LEGO cars: Technic and System vehicles by community builders, many motorised with Power Functions, Powered Up or BuWizz, plus set news and reviews."
 summary_fr = "Voitures LEGO : véhicules Technic et System de constructeurs de la communauté, souvent motorisés avec Power Functions, Powered Up ou BuWizz, avec actualités et tests de sets."
-strengths_en = ["Several posts per week, latest on 21 Nov 2026", "Review of BuWizz 3.0 Pro and BuWizz Motor", "Interview series \"Master MOCers\" with builders"]
-strengths_fr = ["Plusieurs articles par semaine, dernier le 21 nov. 2026", "Test de BuWizz 3.0 Pro et du moteur BuWizz", "Série d'entretiens « Master MOCers » avec des constructeurs"]
+strengths_en = ["Several posts per week", "Review of BuWizz 3.0 Pro and BuWizz Motor", "Interview series \"Master MOCers\" with builders"]
+strengths_fr = ["Plusieurs articles par semaine", "Test de BuWizz 3.0 Pro et du moteur BuWizz", "Série d'entretiens « Master MOCers » avec des constructeurs"]
 weaknesses_en = ["Vehicles only"]
 weaknesses_fr = ["Véhicules uniquement"]
 status = "active"
-last_activity = "2026-11-21"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["ads"]
@@ -1646,7 +1807,7 @@ feed = "https://thelegocarblog.com/feed/"
 
 [[resource.sources]]
 url = "https://thelegocarblog.com/feed/"
-date = "2026-11-21"
+date = "2026-12-04"
 kind = "read"
 
 [[resource.sources]]
@@ -1659,29 +1820,29 @@ id = "reddit-legotechnic"
 name = "r/LEGOtechnic"
 url = "https://www.reddit.com/r/legotechnic/"
 group = "reddit"
-rank = {intl = 3, en = 3}
-rank_reason_en = "At least 40141 members (Feb 2025 snapshot) and 242 posts in 30 days, read on 23 Nov 2026."
-rank_reason_fr = "Au moins 40141 membres (relevé de févr. 2025) et 242 messages en 30 jours, lus le 23 nov. 2026."
 covers = ["official", "parts"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "LEGO Technic builds, motorisation, set discussion and custom builds."
 summary_fr = "Constructions LEGO Technic, motorisation, discussion des sets et créations originales."
-strengths_en = ["Active: 242 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 242 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 40141, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 256 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 256 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 55862, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "legotechnic"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=legotechnic"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=legotechnic&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1689,29 +1850,29 @@ id = "reddit-legotrains"
 name = "r/LEGOtrains"
 url = "https://www.reddit.com/r/LEGOtrains/"
 group = "reddit"
-rank = {intl = 5, en = 5}
 covers = ["official", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "LEGO trains, track layouts and Power Functions or Powered Up motorisation."
 summary_fr = "Trains LEGO, circuits et motorisation Power Functions ou Powered Up."
-strengths_en = ["Active: 193 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 193 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 23760, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 206 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 206 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 35420, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "LEGOtrains"
-rank_reason_en = "At least 23760 members in the Feb 2025 snapshot, a subreddit dedicated to LEGO trains."
-rank_reason_fr = "Au moins 23760 membres au relevé de févr. 2025, un sous-reddit consacré aux trains LEGO."
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=LEGOtrains"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LEGOtrains&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1719,30 +1880,30 @@ id = "reddit-afol"
 name = "r/AFOL"
 url = "https://www.reddit.com/r/AFOL/"
 group = "reddit"
-rank = {intl = 4, en = 4}
-rank_reason_en = "At least 32404 members (Feb 2025 snapshot) and 247 posts in 30 days, read on 23 Nov 2026."
-rank_reason_fr = "Au moins 32404 membres (relevé de févr. 2025) et 247 messages en 30 jours, lus le 23 nov. 2026."
 covers = ["official", "custom-builds"]
 audience = ["adults"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "Collections, builds and hobby discussion among adult fans of LEGO."
 summary_fr = "Collections, constructions et discussions sur le loisir entre fans adultes de LEGO."
-strengths_en = ["Active: 247 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 247 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 32404, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 228 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 228 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 41408, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "AFOL"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=AFOL"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=AFOL&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1755,21 +1916,24 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "LEGO sets as an investment: retirement dates, discounts and resale prices; mostly United States deals."
 summary_fr = "Sets LEGO comme placement : fins de commercialisation, remises et prix de revente ; surtout des offres américaines."
-strengths_en = ["Active: 189 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 189 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 5025, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 229 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 229 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 11302, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "legoinvesting"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=legoinvesting"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=legoinvesting&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1782,21 +1946,24 @@ languages = ["en"]
 countries = ["GB"]
 summary_en = "Deals, sets and discussion on LEGO in pounds sterling."
 summary_fr = "Promotions, sets et discussions sur LEGO en livres sterling."
-strengths_en = ["Active: 158 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 158 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 6489, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 150 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 150 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 9960, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "LegoUK"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=LegoUK"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LegoUK&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1809,21 +1976,24 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "BrickLink marketplace: orders, sellers, parts and Studio."
 summary_fr = "Place de marché BrickLink : commandes, vendeurs, pièces et Studio."
-strengths_en = ["Active: 237 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 237 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 11204, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 276 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 276 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 21920, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "Bricklink"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Bricklink"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Bricklink&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1836,22 +2006,25 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Military and vehicle sets, haul and build photos of Cobi, the Polish brick brand."
 summary_fr = "Sets militaires et véhicules, photos d'achats et de constructions de Cobi, marque polonaise de briques."
-strengths_en = ["Active: 165 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 165 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 6719, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 166 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 166 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 11041, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cobi"]
 subreddit = "cobiblocks"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=cobiblocks"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cobiblocks&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1859,30 +2032,33 @@ id = "reddit-bluebrixx"
 name = "r/BlueBrixx"
 url = "https://www.reddit.com/r/bluebrixx/"
 group = "reddit"
-rank = {de = 1}
-rank_reason_en = "At least 1408 members (Feb 2025 snapshot) and 117 posts in 30 days, read on 23 Nov 2026."
-rank_reason_fr = "Au moins 1408 membres (relevé de févr. 2025) et 117 messages en 30 jours, lus le 23 nov. 2026."
+rank = {de = 2}
+rank_reason_en = "7101 members and 119 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive (Reddit not read directly), on a single brand."
+rank_reason_fr = "7101 membres et 119 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift (Reddit non lu directement), sur une seule marque."
 covers = ["alternative"]
 languages = ["de"]
 countries = ["DE"]
 summary_en = "BlueBrixx sets, sale weeks and build instructions."
 summary_fr = "Sets BlueBrixx, semaines de promotion et notices."
-strengths_en = ["Active: 117 posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 117 messages en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 1408, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 119 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 119 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 7101, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["bluebrixx"]
 subreddit = "bluebrixx"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=bluebrixx"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=bluebrixx&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1895,21 +2071,24 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "LEGO minifigures: collectible series, custom figures and identification."
 summary_fr = "Minifigurines LEGO : séries à collectionner, figurines personnalisées et identification."
-strengths_en = ["Active: 300 or more posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 300 messages ou plus en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 8677, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 459 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 459 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 27999, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "LegoMinifigure"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=LegoMinifigure"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LegoMinifigure&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1922,21 +2101,24 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "LEGO Ideas fan projects, reviews and set announcements."
 summary_fr = "Projets de fans LEGO Ideas, votes et annonces de sets."
-strengths_en = ["Active: 300 or more posts in 30 days (read 23 Nov 2026)"]
-strengths_fr = ["Actif : 300 messages ou plus en 30 jours (relevé du 23 nov. 2026)"]
-weaknesses_en = ["Member count is a Feb 2025 snapshot; Reddit not read directly"]
-weaknesses_fr = ["Nombre de membres issu d'un instantané de févr. 2025 ; Reddit non lu directement"]
-size = [{n = 15021, unit = "members", approx = "at-least"}]
+strengths_en = ["Active: 338 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 338 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 29692, unit = "members"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 subreddit = "legoideas"
 
 [[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=legoideas"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
 url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=legoideas&limit=1&sort=desc"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -1944,8 +2126,8 @@ id = "bricknerd"
 name = "BrickNerd"
 url = "https://bricknerd.com/"
 rank = {en = 5}
-rank_reason_en = "Deep dives, builder interviews, building techniques and event reports written by fan builders, not by a retailer; latest post on 13 Nov 2026."
-rank_reason_fr = "Analyses approfondies, entretiens avec des constructeurs, techniques de construction et comptes rendus d'événements écrits par des fans constructeurs, non par un revendeur ; dernier article le 13 nov. 2026."
+rank_reason_en = "Deep dives, builder interviews, building techniques and event reports written by fan builders, not by a retailer; latest post on 4 Dec 2026."
+rank_reason_fr = "Analyses approfondies, entretiens avec des constructeurs, techniques de construction et comptes rendus d'événements écrits par des fans constructeurs, non par un revendeur ; dernier article le 4 déc. 2026."
 feed = "https://bricknerd.com/home?format=rss"
 group = "news-and-reviews"
 covers = ["news"]
@@ -1958,15 +2140,15 @@ strengths_fr = ["Rédigé par des constructeurs fans, pas par un distributeur", 
 weaknesses_en = ["Few posts per week; no set-release news focus"]
 weaknesses_fr = ["Quelques articles par semaine ; peu centré sur l'actualité des sorties"]
 status = "active"
-last_activity = "2026-11-13"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["ads", "affiliation", "subscription", "donations"]
 
 [[resource.sources]]
 url = "https://bricknerd.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1986,20 +2168,20 @@ strengths_fr = ["Couverture des événements et promotions australiens", "Flux R
 weaknesses_en = ["Not affiliated with the LEGO Group (stated)", "Draws and paid membership are part of the model"]
 weaknesses_fr = ["Sans affiliation avec le groupe LEGO (indiqué)", "Tirages et abonnement payant font partie du modèle"]
 status = "active"
-last_activity = "2026-11-17"
-checked = "2026-11-23"
+last_activity = "2026-12-02"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["subscription"]
 
 [[resource.sources]]
 url = "https://www.bricknews.com.au/about-us"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.bricknews.com.au/blog-feed.xml"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2008,8 +2190,8 @@ name = "Toys N Bricks"
 url = "https://www.toysnbricks.com/"
 group = "deals"
 rank = {intl = 4, CA = 1}
-rank_reason_en = "Daily lists of LEGO sales at Amazon Canada, Walmart Canada and LEGO.com, with alerts, read through a search index; latest post on 23 Nov 2026."
-rank_reason_fr = "Listes quotidiennes des promotions LEGO chez Amazon Canada, Walmart Canada et LEGO.com, avec des alertes, lues par un index de recherche ; dernier article le 23 nov. 2026."
+rank_reason_en = "Daily lists of LEGO sales at Amazon Canada, Walmart Canada and LEGO.com, with alerts, read through a search index; latest post on 4 Dec 2026."
+rank_reason_fr = "Listes quotidiennes des promotions LEGO chez Amazon Canada, Walmart Canada et LEGO.com, avec des alertes, lues par un index de recherche ; dernier article le 4 déc. 2026."
 covers = ["news", "official"]
 languages = ["en"]
 countries = ["CA"]
@@ -2017,23 +2199,23 @@ summary_en = "Daily lists of LEGO sales at Amazon Canada, Walmart Canada and LEG
 summary_fr = "Listes quotidiennes de promotions LEGO chez Amazon Canada, Walmart Canada et LEGO.com, promotions du week-end Insiders et du Black Friday, avec alertes par flux RSS, courriel, WhatsApp et Discord."
 strengths_en = ["Daily posts", "Dedicated Canada section"]
 strengths_fr = ["Publications quotidiennes", "Rubrique dédiée au Canada"]
-weaknesses_en = ["Direct reading blocked by a challenge page, not bypassed; read through a search index", "Content centred on promotions"]
-weaknesses_fr = ["Lecture directe bloquée par une page de défi, non contournée ; lu via un index de recherche", "Contenu centré sur les promotions"]
+weaknesses_en = ["Content centred on promotions"]
+weaknesses_fr = ["Contenu centré sur les promotions"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://www.toysnbricks.com/category/lego-sales-canada/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
 
 [[resource.sources]]
 url = "https://www.toysnbricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
 
 [[resource]]
@@ -2052,8 +2234,8 @@ summary_en = "Monthly build contests and scam reports, with sections on set revi
 summary_fr = "Concours de construction mensuels et signalements d'arnaques, avec des rubriques sur les tests de sets, l'actualité des boutiques, l'usage de BrickLink, l'identification de pièces, les créations originales et les groupes italiens d'adultes fans de LEGO."
 strengths_en = ["Long-running archive, widely used by Italian builders", "Italian guide to BrickLink and a scam-reporting section"]
 strengths_fr = ["Archive ancienne, très utilisée par les constructeurs italiens", "Guide BrickLink en italien et rubrique de signalement d'arnaques"]
-weaknesses_en = ["Some sections reserved to approved members", "Direct reading returned an error (503); read through a search index"]
-weaknesses_fr = ["Certaines rubriques réservées aux membres validés", "La lecture directe a renvoyé une erreur (503) ; lu via un index de recherche"]
+weaknesses_en = ["Some sections reserved to approved members"]
+weaknesses_fr = ["Certaines rubriques réservées aux membres validés"]
 status = "active"
 last_activity = "2026-08-08"
 checked = "2026-11-23"
@@ -2070,35 +2252,35 @@ id = "brick-it-magazine"
 name = "Brick.it Magazine"
 url = "https://www.brickitmagazine.com/"
 rank = {it = 1}
-rank_reason_en = "Daily posts, weekly LEGO Ideas review updates and a printed and digital magazine whose issue 28 came out in Aug 2026."
-rank_reason_fr = "Articles quotidiens, mises à jour hebdomadaires des tests LEGO Ideas et magazine papier et numérique dont le numéro 28 est paru en août 2026."
+rank_reason_en = "Daily posts, weekly LEGO Ideas review updates and a printed and digital magazine with an issue every few months (latest on 24 Nov 2026)."
+rank_reason_fr = "Articles quotidiens, mises à jour hebdomadaires des tests LEGO Ideas et magazine papier et numérique avec un numéro tous les quelques mois (dernier le 24 nov. 2026)."
 feed = "https://www.brickitmagazine.com/feed/"
 group = "news-and-reviews"
 covers = ["news"]
 languages = ["it"]
 countries = ["IT"]
 access = "freemium"
-summary_en = "Magazine whose issue 28 came out in Aug 2026, with daily news, weekly LEGO Ideas review updates and event reports."
-summary_fr = "Magazine dont le numéro 28 est paru en août 2026, avec actualités quotidiennes, suivi hebdomadaire des projets LEGO Ideas et comptes rendus d'événements."
+summary_en = "Printed and digital magazine with daily news, weekly LEGO Ideas review updates and event reports."
+summary_fr = "Magazine papier et numérique avec actualités quotidiennes, suivi hebdomadaire des projets LEGO Ideas et comptes rendus d'événements."
 strengths_en = ["Daily posts", "Printed and digital magazine"]
 strengths_fr = ["Publications quotidiennes", "Magazine imprimé et numérique"]
 weaknesses_en = ["Subscription needed for the magazine"]
 weaknesses_fr = ["Abonnement nécessaire pour le magazine"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://www.brickitmagazine.com/feed/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.brickitmagazine.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2106,21 +2288,21 @@ id = "bricktastic-nl"
 name = "BrickTastic"
 url = "https://www.bricktastic.nl/"
 group = "news-and-reviews"
-rank = {nl = 2}
-rank_reason_en = "Several posts a day, a public RSS feed and pages for deals and for the sets of the year, with deals making up much of the home page; latest post on 25 Nov 2026."
-rank_reason_fr = "Plusieurs articles par jour, un flux RSS public et des pages sur les offres et les sets de l'année, les offres occupant une grande part de la page d'accueil ; dernier article le 25 nov. 2026."
+rank = {nl = 1}
+rank_reason_en = "Several posts a day, a public RSS feed and pages for deals and for the sets of the year, with deals making up much of the home page; latest post on 4 Dec 2026."
+rank_reason_fr = "Plusieurs articles par jour, un flux RSS public et des pages sur les offres et les sets de l'année, les offres occupant une grande part de la page d'accueil ; dernier article le 4 déc. 2026."
 covers = ["official", "news"]
 languages = ["nl"]
 countries = ["NL", "BE"]
 summary_en = "Several posts a day on set announcements, rumours and shop deals, signed by the same editor on the home page; deals pages and Black Friday coverage sit beside the news."
 summary_fr = "Plusieurs articles par jour sur les annonces de sets, les rumeurs et les offres des boutiques, signés du même rédacteur ; des pages d'offres et la couverture du Black Friday côtoient l'actualité."
-strengths_en = ["Posts every day: latest on 25 Nov 2026", "Public RSS feed", "Pages for deals and for the sets of the year"]
-strengths_fr = ["Articles tous les jours : dernier le 25 nov. 2026", "Flux RSS public", "Pages d'offres et de sets de l'année"]
+strengths_en = ["Posts every day", "Public RSS feed", "Pages for deals and for the sets of the year"]
+strengths_fr = ["Articles tous les jours", "Flux RSS public", "Pages d'offres et de sets de l'année"]
 weaknesses_en = ["Deals-heavy: flash deals and Black Friday posts make up much of the home page", "Amazon affiliate programme stated in the footer"]
 weaknesses_fr = ["Beaucoup d'offres : les offres éclair et le Black Friday occupent une grande part de la page d'accueil", "Programme d'affiliation Amazon indiqué en pied de page"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 funding = ["affiliation"]
@@ -2128,12 +2310,12 @@ feed = "https://www.bricktastic.nl/feed/"
 
 [[resource.sources]]
 url = "https://www.bricktastic.nl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.bricktastic.nl/feed/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2142,8 +2324,8 @@ name = "Matyho kostky"
 url = "https://matyhokostky.cz/"
 group = "news-and-reviews"
 rank = {cs = 2}
-rank_reason_en = "Archive of catalogues of sets of the LEGO brand sold in Czechia from 1987 to today, with reviews and a public RSS feed, written by one author; latest post on 24 Nov 2026."
-rank_reason_fr = "Archive des catalogues des sets de marque LEGO vendus en Tchéquie de 1987 à aujourd'hui, avec des tests et un flux RSS public, rédigée par un seul auteur ; dernier article le 24 nov. 2026."
+rank_reason_en = "Archive of catalogues of sets of the LEGO brand sold in Czechia from 1987 to today, with reviews and a public RSS feed, written by one author; latest post on 3 Dec 2026."
+rank_reason_fr = "Archive des catalogues des sets de marque LEGO vendus en Tchéquie de 1987 à aujourd'hui, avec des tests et un flux RSS public, rédigée par un seul auteur ; dernier article le 3 déc. 2026."
 covers = ["official", "news"]
 languages = ["cs"]
 countries = ["CZ", "SK"]
@@ -2154,8 +2336,8 @@ strengths_fr = ["Archive de catalogues de 1987 à aujourd'hui", "Indiqué comme 
 weaknesses_en = ["Purchases through the discount selection and donations fund the site (stated)", "Written by one author"]
 weaknesses_fr = ["Les achats par la sélection de réductions et les dons financent le site (indiqué)", "Rédigé par un seul auteur"]
 status = "active"
-last_activity = "2026-11-24"
-checked = "2026-11-25"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 funding = ["affiliation", "donations"]
@@ -2163,12 +2345,12 @@ feed = "https://matyhokostky.cz/feed/"
 
 [[resource.sources]]
 url = "https://matyhokostky.cz/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://matyhokostky.cz/feed/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2177,28 +2359,28 @@ name = "Studs (スタッズ)"
 url = "https://stds.jp/"
 group = "news-and-reviews"
 rank = {ja = 1}
-rank_reason_en = "Founded in 2010; posts every day, with more than 30 exclusive purchase-gift campaigns run with the LEGO Shop since 2022 (stated); latest post on 25 Nov 2026."
-rank_reason_fr = "Fondé en 2010 ; articles tous les jours, avec plus de 30 campagnes de cadeaux à l'achat exclusifs menées avec le LEGO Shop depuis 2022 (déclaré) ; dernier article le 25 nov. 2026."
+rank_reason_en = "Founded in 2010; posts every day, with more than 30 exclusive purchase-gift campaigns run with the LEGO Shop since 2022 (stated); latest post on 5 Dec 2026."
+rank_reason_fr = "Fondé en 2010 ; articles tous les jours, avec plus de 30 campagnes de cadeaux à l'achat exclusifs menées avec le LEGO Shop depuis 2022 (déclaré) ; dernier article le 5 déc. 2026."
 covers = ["official", "news"]
 languages = ["ja"]
 countries = ["JP"]
 summary_en = "Founded in 2010 by a single editor: sale and gift-with-purchase pages updated continuously, new-set lists, reviews, and exclusive purchase gifts run with the LEGO Shop since 2022."
 summary_fr = "Fondé en 2010 par un seul rédacteur : promotions et cadeaux à l'achat mis à jour en continu, listes de nouveautés, tests, et cadeaux exclusifs à l'achat avec le LEGO Shop depuis 2022."
-strengths_en = ["Posts every day: latest on 25 Nov 2026", "More than 30 exclusive purchase-gift campaigns with the LEGO Shop since 2022 (stated)", "Public RSS feed"]
-strengths_fr = ["Articles tous les jours : dernier le 25 nov. 2026", "Plus de 30 campagnes de cadeaux exclusifs à l'achat avec le LEGO Shop depuis 2022 (indiqué)", "Flux RSS public"]
+strengths_en = ["Posts every day", "More than 30 exclusive purchase-gift campaigns with the LEGO Shop since 2022 (stated)", "Public RSS feed"]
+strengths_fr = ["Articles tous les jours", "Plus de 30 campagnes de cadeaux exclusifs à l'achat avec le LEGO Shop depuis 2022 (indiqué)", "Flux RSS public"]
 weaknesses_en = ["Affiliate advertising stated on every page", "Review items sometimes supplied by the LEGO Group (stated)"]
 weaknesses_fr = ["Publicité d'affiliation indiquée sur chaque page", "Articles de test parfois fournis par le groupe LEGO (indiqué)"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
-funding = ["affiliation", "sponsorship"]
+funding = ["affiliation", "ads", "sponsorship"]
 feed = "https://stds.jp/feed/"
 
 [[resource.sources]]
 url = "https://stds.jp/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2208,7 +2390,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://stds.jp/feed/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2217,20 +2399,20 @@ name = "Brimaga"
 url = "https://brimaga.com/"
 group = "news-and-reviews"
 rank = {ja = 2}
-rank_reason_en = "Price tracking with history compared with the lowest price and the 90-day and one-year median, beside daily news; latest post on 25 Nov 2026."
-rank_reason_fr = "Suivi des prix avec un historique comparé au prix le plus bas et à la médiane sur 90 jours et sur un an, en plus d'une actualité quotidienne ; dernier article le 25 nov. 2026."
+rank_reason_en = "Price tracking with history compared with the lowest price and the 90-day and one-year median, beside daily news; latest post on 5 Dec 2026."
+rank_reason_fr = "Suivi des prix avec un historique comparé au prix le plus bas et à la médiane sur 90 jours et sur un an, en plus d'une actualité quotidienne ; dernier article le 5 déc. 2026."
 covers = ["official", "news", "data"]
 languages = ["ja"]
 countries = ["JP"]
 summary_en = "Tracks prices across several shops with lowest-price and median comparisons and a market score, beside daily news on new sets, sales and retirements."
 summary_fr = "Suit les prix dans plusieurs boutiques (prix le plus bas, médiane, score de marché) et publie chaque jour des actualités sur les nouveautés, les promotions et les retraits."
-strengths_en = ["Posts every day: latest on 25 Nov 2026", "Price history compared with the lowest price and the 90-day and one-year median (stated)", "Operating company and representative named on the about page", "Public RSS feed"]
-strengths_fr = ["Articles tous les jours : dernier le 25 nov. 2026", "Historique des prix comparé au prix le plus bas et à la médiane sur 90 jours et sur un an (indiqué)", "Société exploitante et représentant nommés sur la page de présentation", "Flux RSS public"]
+strengths_en = ["Posts every day", "Price history compared with the lowest price and the 90-day and one-year median (stated)", "Operating company and representative named on the about page", "Public RSS feed"]
+strengths_fr = ["Articles tous les jours", "Historique des prix comparé au prix le plus bas et à la médiane sur 90 jours et sur un an (indiqué)", "Société exploitante et représentant nommés sur la page de présentation", "Flux RSS public"]
 weaknesses_en = ["Affiliate programmes stated (Rakuten, Yahoo Shopping, Amazon)", "Prices and scores given as a reference without guarantee (stated)"]
 weaknesses_fr = ["Programmes d'affiliation indiqués (Rakuten, Yahoo Shopping, Amazon)", "Prix et scores donnés à titre indicatif, sans garantie (indiqué)"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 funding = ["affiliation"]
@@ -2238,7 +2420,7 @@ feed = "https://brimaga.com/feed.xml"
 
 [[resource.sources]]
 url = "https://brimaga.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2248,7 +2430,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://brimaga.com/feed.xml"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2269,8 +2451,8 @@ strengths_fr = ["Base de sets avec alertes de liste de souhaits et suivi des dat
 weaknesses_en = ["Written by one person, in Traditional Chinese", "Revenue-share purchase links fund the site (stated)"]
 weaknesses_fr = ["Rédigé par une seule personne, en chinois traditionnel", "Des liens d'achat à commission financent le site (indiqué)"]
 status = "active"
-last_activity = "2026-11-20"
-checked = "2026-11-25"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 funding = ["affiliation"]
@@ -2279,17 +2461,17 @@ size = [{n = 2000, unit = "sets", approx = "more-than"}, {n = 5000, unit = "mini
 
 [[resource.sources]]
 url = "https://cfelixplayground.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://cfelixplayground.com/lego-catalog/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://cfelixplayground.com/about-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2298,27 +2480,27 @@ name = "BZPower"
 url = "https://www.bzpower.com/"
 group = "forums"
 rank = {intl = 5, en = 3}
-rank_reason_en = "Centred on BIONICLE, with 83294 posts in its discussion section and a newest thread posted within the hour of reading on 25 Nov 2026."
-rank_reason_fr = "Centré sur BIONICLE, avec 83294 messages dans sa section de discussion et un fil le plus récent publié dans l'heure de la lecture, le 25 nov. 2026."
+rank_reason_en = "Centred on BIONICLE, with 83301 posts in its discussion section and a newest thread posted within the hour of reading on 5 Dec 2026."
+rank_reason_fr = "Centré sur BIONICLE, avec 83301 messages dans sa section de discussion et un fil le plus récent publié dans l'heure de la lecture, le 5 déc. 2026."
 covers = ["official", "custom-builds", "news"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "Centred on BIONICLE, with sections for story theories, fan fiction, artwork, role-playing games and recurring creation contests; other themes share one general section."
 summary_fr = "Centré sur BIONICLE, avec des rubriques pour les théories sur l'histoire, les fictions de fans, les illustrations, les jeux de rôle et des concours de créations récurrents ; les autres thèmes partagent une rubrique générale."
-strengths_en = ["Bionicle Discussion section: 83294 posts", "Newest thread posted within the hour of reading (25 Nov 2026)", "Buy, sell and trade section (15246 posts)"]
-strengths_fr = ["Rubrique Bionicle Discussion : 83294 messages", "Dernier fil publié moins d'une heure avant la lecture (25 nov. 2026)", "Rubrique d'achat, de vente et d'échange (15246 messages)"]
+strengths_en = ["Bionicle Discussion section: 83301 posts", "Newest thread posted within the hour of reading (5 Dec 2026)", "Buy, sell and trade section (15246 posts)"]
+strengths_fr = ["Rubrique Bionicle Discussion : 83301 messages", "Dernier fil publié moins d'une heure avant la lecture (5 déc. 2026)", "Rubrique d'achat, de vente et d'échange (15246 messages)"]
 weaknesses_en = ["Premier Membership ended in 2024; the site asks for donations (stated)", "The event planning section requires a login"]
 weaknesses_fr = ["L'abonnement Premier Membership a pris fin en 2024 ; le site demande des dons (indiqué)", "La rubrique d'organisation d'événements exige une connexion"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 funding = ["donations"]
 
 [[resource.sources]]
 url = "https://www.bzpower.com/forums/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2331,29 +2513,29 @@ id = "das-klemmbrett"
 name = "Das Klemmbrett"
 url = "https://klemmbrett.info/"
 group = "forums"
-rank = {intl = 3, de = 2}
-rank_reason_en = "124392 posts in 6646 topics and 624 members, given over to alternative brick brands; latest post on 24 Nov 2026."
-rank_reason_fr = "124392 messages dans 6646 sujets et 624 membres, consacré aux marques de briques alternatives ; dernier message le 24 nov. 2026."
+rank = {intl = 2, de = 2}
+rank_reason_en = "The largest forum given over to alternative brick brands: 125039 posts in 6687 topics and 631 members, with a manufacturers section and separate sections for sets, reviews and custom builds; posts every day, latest on 5 Dec 2026."
+rank_reason_fr = "Le plus grand forum consacré aux marques de briques alternatives : 125039 messages dans 6687 sujets et 631 membres, avec une rubrique des fabricants et des rubriques séparées pour les sets, les tests et les créations originales ; messages tous les jours, dernier le 5 déc. 2026."
 covers = ["alternative", "custom-builds"]
 languages = ["de"]
 countries = ["DE", "AT", "CH"]
 summary_en = "Run by a registered association and given over to alternative brick brands, with separate sections for sets, reviews, manufacturers, custom builds and other brick formats."
 summary_fr = "Tenu par une association enregistrée et consacré aux marques de briques alternatives, avec des rubriques séparées pour les sets, les tests, les fabricants, les créations originales et les autres formats de briques."
-strengths_en = ["124392 posts in 6646 topics, 624 members", "Latest post on 24 Nov 2026", "Manufacturers section with a topic per brand (455 replies on the BlueBrixx topic)", "Peak of 3051 simultaneous visitors on 14 Aug 2026"]
-strengths_fr = ["124392 messages dans 6646 sujets, 624 membres", "Dernier message le 24 nov. 2026", "Rubrique des fabricants avec un sujet par marque (455 réponses sur le sujet BlueBrixx)", "Pic de 3051 visiteurs simultanés le 14 août 2026"]
+strengths_en = ["125039 posts in 6687 topics, 631 members", "New posts every day", "Manufacturers section with a topic per brand (455 replies on the BlueBrixx topic)", "Peak of 3051 simultaneous visitors on 14 Aug 2026"]
+strengths_fr = ["125039 messages dans 6687 sujets, 631 membres", "Nouveaux messages tous les jours", "Rubrique des fabricants avec un sujet par marque (455 réponses sur le sujet BlueBrixx)", "Pic de 3051 visiteurs simultanés le 14 août 2026"]
 weaknesses_en = ["No RSS feed found (the standard phpBB feed address returns an error)", "German only"]
 weaknesses_fr = ["Aucun flux RSS trouvé (l'adresse standard de flux phpBB renvoie une erreur)", "En allemand uniquement"]
 status = "active"
-last_activity = "2026-11-24"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
-size = [{n = 124392, unit = "posts"}, {n = 6646, unit = "topics"}, {n = 624, unit = "members"}]
+size = [{n = 125039, unit = "posts"}, {n = 6687, unit = "topics"}, {n = 631, unit = "members"}]
 brands = ["bluebrixx", "cobi", "cada", "pantasy", "lumibricks", "gobricks", "sembo-block", "mattel-brick-shop", "brixies", "stone-heap", "sluban"]
 
 [[resource.sources]]
 url = "https://klemmbrett.info/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2363,7 +2545,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://klemmbrett.info/viewforum.php?f=12"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2381,8 +2563,8 @@ summary_en = "Threads mostly present custom builds, with building contests of it
 summary_fr = "Les fils présentent surtout des créations originales, avec ses propres concours de construction et des rubriques pour les tests, les sets de marque LEGO, les événements et un salon de discussion."
 strengths_en = ["Contests announced and judged on the forum (2025 contest results published)", "Newest thread 3 days old at reading (relative times only)"]
 strengths_fr = ["Concours annoncés et jugés sur le forum (résultats du concours 2025 publiés)", "Fil le plus récent daté de 3 jours à la lecture (durées relatives seulement)"]
-weaknesses_en = ["Pages show relative times, so the date of last activity is derived", "Most threads have no or few replies", "Direct requests from the work environment returned error 522; the page was read through a fetch service"]
-weaknesses_fr = ["Les pages affichent des durées relatives : la date de dernière activité est déduite", "La plupart des fils n'ont aucune réponse ou très peu", "Les requêtes directes depuis l'environnement de travail renvoient l'erreur 522 ; page lue par un service de lecture"]
+weaknesses_en = ["Pages show relative times, so the date of last activity is derived", "Most threads have no or few replies"]
+weaknesses_fr = ["Les pages affichent des durées relatives : la date de dernière activité est déduite", "La plupart des fils n'ont aucune réponse ou très peu"]
 status = "active"
 last_activity = "2026-11-22"
 checked = "2026-11-25"
@@ -2400,27 +2582,27 @@ name = "CMNXT Chinese LEGO forum (中文乐高)"
 url = "https://bbs.cmnxt.com/"
 group = "forums"
 rank = {zh = 2}
-rank_reason_en = "722231 posts and 78161 members on robotics and programming with LEGO sets, with threads dated up to 11 Nov 2026."
-rank_reason_fr = "722231 messages et 78161 membres sur la robotique et la programmation avec des sets LEGO, avec des fils datés jusqu'au 11 nov. 2026."
+rank_reason_en = "722250 posts and 78161 members on robotics and programming with LEGO sets, with threads dated up to 3 Dec 2026."
+rank_reason_fr = "722250 messages et 78161 membres sur la robotique et la programmation avec des sets LEGO, avec des fils datés jusqu'au 3 déc. 2026."
 covers = ["learning", "custom-builds"]
 languages = ["zh"]
 countries = ["CN"]
 summary_en = "Robotics and programming with LEGO sets (EV3, SPIKE, FLL and WRO competitions), with shared programs and building instructions and a long archive of EV3 software threads."
 summary_fr = "Robotique et programmation avec des sets de marque LEGO (EV3, SPIKE, compétitions FLL et WRO), avec des programmes et des notices partagés et une longue archive de fils sur les logiciels EV3."
-strengths_en = ["722231 posts and 78161 members (counters read 25 Nov 2026)", "Threads dated up to 11 Nov 2026"]
-strengths_fr = ["722231 messages et 78161 membres (compteurs lus le 25 nov. 2026)", "Fils datés jusqu'au 11 nov. 2026"]
+strengths_en = ["722250 posts and 78161 members (counters read 5 Dec 2026)", "Threads dated up to 3 Dec 2026 (relative date read on 5 Dec 2026)"]
+strengths_fr = ["722250 messages et 78161 membres (compteurs lus le 5 déc. 2026)", "Fils datés jusqu'au 3 déc. 2026 (date relative lue le 5 déc. 2026)"]
 weaknesses_en = ["Education and competition focus rather than adult collecting", "Counters show 0 posts today and yesterday at reading"]
 weaknesses_fr = ["Orienté éducation et compétitions plutôt que collection adulte", "Les compteurs indiquent 0 message aujourd'hui et hier à la lecture"]
 status = "active"
-last_activity = "2026-11-11"
-checked = "2026-11-25"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
-size = [{n = 722231, unit = "posts"}, {n = 78161, unit = "members"}]
+size = [{n = 722250, unit = "posts"}, {n = 78161, unit = "members"}]
 
 [[resource.sources]]
 url = "https://bbs.cmnxt.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2442,7 +2624,7 @@ weaknesses_en = ["Pictures only: no news, reviews or buying information", "Group
 weaknesses_fr = ["Images uniquement : ni actualité, ni tests, ni informations d'achat", "La page du groupe n'affiche pas les dates des photos ; activité lue dans le flux public"]
 status = "active"
 last_activity = "2026-11-24"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 size = [{n = 21668, unit = "members"}]
@@ -2450,7 +2632,7 @@ feed = "https://api.flickr.com/services/feeds/groups_pool.gne?id=44124304756@N01
 
 [[resource.sources]]
 url = "https://www.flickr.com/groups/lego/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2461,7 +2643,7 @@ kind = "read"
 [[resource]]
 id = "brickfact-age-guide"
 name = "Brickfact: LEGO age guide"
-url = "https://brickfact.com/en-gb/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co"
+url = "https://brickfact.com/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co"
 group = "news-and-reviews"
 covers = ["official", "learning"]
 languages = ["en", "fr", "de"]
@@ -2476,17 +2658,148 @@ weaknesses_fr = ["La moitié du guide porte sur les sets DUPLO pour les tout-pet
 last_activity = "2026-09-27"
 status = "active"
 regime = "work"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 funding = ["affiliation"]
 
 [[resource.sources]]
-url = "https://brickfact.com/en-gb/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co"
+url = "https://brickfact.com/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co"
 date = "2026-09-27"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brickfact.com/fr-fr/blog/pratique/lego-de-quel-age-guide-pour-duplo-et-co"
 date = "2026-09-27"
+kind = "read"
+
+[[resource]]
+id = "reddit-legostarwars"
+name = "r/legostarwars"
+url = "https://www.reddit.com/r/legostarwars/"
+group = "reddit"
+rank = {intl = 3, en = 3}
+rank_reason_en = "505874 members and 901 posts from 5 Nov to 5 Dec 2026 in the Arctic Shift archive (Reddit not read directly): the largest theme subreddit, far ahead of the other themed ones."
+rank_reason_fr = "505874 membres et 901 messages du 5 nov. au 5 déc. 2026 dans l'archive Arctic Shift (Reddit non lu directement) : le plus grand sous-reddit consacré à un thème, loin devant les autres."
+covers = ["official", "news"]
+languages = ["en"]
+countries = ["international"]
+summary_en = "Dedicated to one theme: Star Wars sets, builds and collections, with spoiler tags and a ban on leaks, knockoffs and sales."
+summary_fr = "Consacré à un seul thème : sets, constructions et collections Star Wars, avec balises de spoilers et interdiction des fuites, des contrefaçons et des ventes."
+strengths_en = ["Active: 901 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)", "505874 members, the second largest LEGO subreddit of the directory"]
+strengths_fr = ["Actif : 901 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)", "505874 membres, le deuxième plus grand sous-reddit LEGO de l'annuaire"]
+weaknesses_en = ["One theme only"]
+weaknesses_fr = ["Un seul thème"]
+size = [{n = 505874, unit = "members"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "medium"
+brands = []
+subreddit = "legostarwars"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=legostarwars"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=legostarwars&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource]]
+id = "reddit-legomoc"
+name = "r/legomoc"
+url = "https://www.reddit.com/r/legomoc/"
+group = "reddit"
+covers = ["custom-builds"]
+languages = ["en"]
+countries = ["international"]
+summary_en = "Dedicated to showing custom builds that members designed themselves."
+summary_fr = "Consacré à la présentation de créations originales conçues par les membres."
+strengths_en = ["Active: 396 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 396 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+size = [{n = 20586, unit = "members"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "medium"
+subreddit = "legomoc"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=legomoc"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=legomoc&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource]]
+id = "reddit-mattelbrickshop"
+name = "r/MattelBrickShop"
+url = "https://www.reddit.com/r/MattelBrickShop/"
+group = "reddit"
+covers = ["alternative"]
+languages = ["en"]
+countries = ["international"]
+summary_en = "Unofficial community dedicated to a single brand, Mattel Brick Shop, started in Jan 2025."
+summary_fr = "Communauté non officielle consacrée à une seule marque, Mattel Brick Shop, ouverte en janv. 2025."
+strengths_en = ["Active: 120 posts from 5 Nov to 5 Dec 2026 (Arctic Shift archive)"]
+strengths_fr = ["Actif : 120 messages du 5 nov. au 5 déc. 2026 (archive Arctic Shift)"]
+weaknesses_en = ["Small: 3850 members"]
+weaknesses_fr = ["Petit : 3850 membres"]
+size = [{n = 3850, unit = "members"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "medium"
+brands = ["mattel-brick-shop"]
+subreddit = "MattelBrickShop"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=MattelBrickShop"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=MattelBrickShop&limit=1&sort=desc"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource]]
+id = "bricklink-forum"
+name = "BrickLink Discussion Forum"
+url = "https://www.bricklink.com/messageTopics.asp"
+group = "forums"
+operator = "lego-group"
+covers = ["second-hand", "parts", "minifigures", "data"]
+languages = ["en", "de", "es", "fr", "it", "nl"]
+countries = ["international"]
+summary_en = "Requests for catalogue, colour and inventory changes beside buying, selling and price guide discussion on the BrickLink marketplace, with topics in five other languages."
+summary_fr = "Demandes de modification du catalogue, des couleurs et des inventaires, avec des discussions sur l'achat, la vente et le guide des prix de la place de marché BrickLink, et des rubriques en cinq autres langues."
+strengths_en = ["195203 posts kept, from 17543 members, and 1547002 posts since it opened", "Catalogue, colour and inventory requests handled with a status (open, completed, discarded)"]
+strengths_fr = ["195203 messages conservés, de 17543 membres, et 1547002 messages depuis l'ouverture", "Demandes sur le catalogue, les couleurs et les inventaires traitées avec un statut (ouverte, terminée, rejetée)"]
+weaknesses_en = ["Posts and replies are purged after 36 months, except open suggestions and requests", "About using the marketplace rather than building"]
+weaknesses_fr = ["Les messages et leurs réponses sont purgés après 36 mois, sauf les suggestions et demandes ouvertes", "Porte sur l'usage de la place de marché plutôt que sur la construction"]
+size = [{n = 195203, unit = "posts"}, {n = 17543, unit = "members"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "medium"
+
+[[resource.sources]]
+url = "https://www.bricklink.com/messageTopics.asp"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.bricklink.com/messageStats.asp"
+date = "2026-12-05"
 kind = "read"

@@ -59,22 +59,22 @@ summary_en = "REST interface to the official LEGO catalog (sets, parts, minifigu
 summary_fr = "Interface REST du catalogue de marque LEGO (sets, pièces, figurines, thèmes, couleurs) et des collections des comptes Rebrickable."
 strengths_en = ["Free key generated from the profile", "Commercial use allowed with credit to the source", "Read and write access to user collections"]
 strengths_fr = ["Clé gratuite générée depuis le profil", "Usage commercial autorisé avec mention de la source", "Lecture et écriture des collections des utilisateurs"]
-weaknesses_en = ["About one request per second per account; HTTP 429 beyond, temporary address ban on insistence", "No prices: left to BrickLink and Brick Owl", "The documentation recommends the CSV files for volume"]
-weaknesses_fr = ["Environ une requête par seconde et par compte ; erreur 429 au-delà, bannissement temporaire d'adresse en cas d'insistance", "Pas de prix : renvoyés à BrickLink et Brick Owl", "La documentation recommande les fichiers CSV pour les gros volumes"]
+weaknesses_en = ["About one request per second per account; HTTP 429 beyond, temporary address ban on insistence", "No prices: left to BrickLink and Brick Owl", "The documentation recommends the CSV files for volume and warns that the API is overloaded, with new apps possibly refused"]
+weaknesses_fr = ["Environ une requête par seconde et par compte ; erreur 429 au-delà, bannissement temporaire d'adresse en cas d'insistance", "Pas de prix : renvoyés à BrickLink et Brick Owl", "La documentation recommande les fichiers CSV pour les gros volumes et signale une surcharge de l'API, les nouvelles applications pouvant être refusées"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://rebrickable.com/api/v3/docs/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://rebrickable.com/api/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -83,27 +83,27 @@ name = "Rebrickable catalog CSV downloads"
 url = "https://rebrickable.com/downloads/"
 group = "apis-and-data"
 rank = {intl = 4}
-rank_reason_en = "Daily CSV archive, free, without key or rate limit, with identifier mappings between Brickset, BrickLink, Brick Owl, LEGO and LDraw; no prices; active on 22 Nov 2026."
-rank_reason_fr = "Archive quotidienne de fichiers CSV, gratuite, sans clé ni limite de débit, avec correspondances d'identifiants entre Brickset, BrickLink, Brick Owl, LEGO et LDraw ; pas de prix ; actif le 22 nov. 2026."
+rank_reason_en = "Daily CSV archive, free, without key, one automated download a day at most, with identifier mappings between Brickset, BrickLink, Brick Owl, LEGO and LDraw; no prices; updated on 5 Dec 2026."
+rank_reason_fr = "Archive quotidienne de fichiers CSV, gratuite, sans clé, un téléchargement automatisé par jour au plus, avec correspondances d'identifiants entre Brickset, BrickLink, Brick Owl, LEGO et LDraw ; pas de prix ; mise à jour le 5 déc. 2026."
 covers = ["official", "parts", "minifigures", "data"]
 languages = ["en"]
 countries = ["international"]
 access = "free"
 summary_en = "Daily archive of CSV files: themes, colours, parts, elements, sets, minifigures, inventories, and identifier mappings to Brickset, BrickLink, Brick Owl, LEGO and LDraw."
 summary_fr = "Archive quotidienne de fichiers CSV : thèmes, couleurs, pièces, éléments, sets, figurines, inventaires, correspondances d'identifiants avec Brickset, BrickLink, Brick Owl, LEGO et LDraw."
-strengths_en = ["Free, no key, no rate limit; daily update", "Identifier mappings between catalogs"]
-strengths_fr = ["Gratuit, sans clé ni limite de débit ; mise à jour quotidienne", "Correspondances d'identifiants entre catalogues"]
-weaknesses_en = ["Official LEGO sets, parts and minifigures only; no prices", "Scraping of site pages is forbidden by the terms"]
-weaknesses_fr = ["Sets, pièces et figurines de marque LEGO uniquement ; pas de prix", "L'extraction des pages du site est interdite par les conditions"]
+strengths_en = ["Free, no key; daily update; commercial use allowed with credit to Rebrickable", "Identifier mappings between catalogs"]
+strengths_fr = ["Gratuit, sans clé ; mise à jour quotidienne ; usage commercial autorisé avec mention de Rebrickable", "Correspondances d'identifiants entre catalogues"]
+weaknesses_en = ["Official LEGO sets, parts and minifigures only; no prices", "Automated download once a day at most; scraping of site pages is forbidden by the terms"]
+weaknesses_fr = ["Sets, pièces et figurines de marque LEGO uniquement ; pas de prix", "Téléchargement automatisé une fois par jour au plus ; l'extraction des pages du site est interdite par les conditions"]
 status = "active"
-last_activity = "2026-11-22"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://rebrickable.com/downloads/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -131,18 +131,18 @@ weaknesses_en = ["Initial limit of 100 calls per day per key; increase on reques
 weaknesses_fr = ["Plafond initial de 100 appels par jour et par clé ; augmentation sur demande", "Documentation contradictoire : l'introduction ne compte que getSets, le journal indique que la limite journalière s'applique à tous les appels", "Pas de prix de revente"]
 status = "active"
 last_activity = "2026-11-19"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://brickset.com/article/52666/brickset-web-services"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brickset.com/article/52664/api-v3-documentation"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -166,19 +166,19 @@ weaknesses_en = ["OAuth 1.0 signature; tokens bound to declared fixed IP address
 weaknesses_fr = ["Signature OAuth 1.0 ; jetons liés à des adresses IP fixes déclarées", "Pas de relèvement prévu du plafond journalier (message d'un administrateur, 9 juin 2023)"]
 status = "active"
 last_activity = "2026-11-18"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://static.bricklink.com/alpha/default/api_wiki.html"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.bricklink.com/help.asp?helpID=2436"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://www.bricklink.com/message.asp?ID=1414804"
@@ -202,14 +202,14 @@ weaknesses_en = ["Availability, prices and inventories need a catalog permission
 weaknesses_fr = ["Disponibilités, prix et inventaires exigent l'autorisation « catalogue » accordée sur demande", "Quotas journaliers par méthode ; attribution avec lien obligatoire"]
 status = "active"
 last_activity = "2026-09-17"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://www.brickowl.com/api_docs"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -234,18 +234,18 @@ weaknesses_en = ["Premium members only", "100 requests per day, per-minute caps"
 weaknesses_fr = ["Réservé aux membres Premium", "100 requêtes par jour, plafonds par minute", "Extraction interdite par les conditions, avec bannissement"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.brickeconomy.com/api-reference"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.brickeconomy.com/premium"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -265,9 +265,9 @@ weaknesses_en = ["Per-client rate limit (HTTP 429), no promise of lasting free a
 weaknesses_fr = ["Limitation de débit par client (erreur 429), sans promesse de gratuité durable", "Stock toujours non vérifié ; historique des prix seulement depuis le 12 oct. 2026"]
 status = "active"
 last_activity = "2026-11-09"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 github = "brickfact-com/agent-skills"
 
 [[resource.sources]]
@@ -297,14 +297,19 @@ strengths_fr = ["Connexion OAuth depuis plusieurs assistants d'intelligence arti
 weaknesses_en = ["Users' service keys are entrusted to the site", "Operator, licence and code not verified; the Rebrickable terms forbid artificial intelligence model training"]
 weaknesses_fr = ["Les clés de service des utilisateurs sont confiées au site", "Exploitant, licence et code non vérifiés ; les conditions de Rebrickable interdisent l'entraînement de modèles d'intelligence artificielle"]
 status = "slow"
-last_activity = "2025-12-14"
-checked = "2026-11-23"
+last_activity = "2025-12-15"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 
 [[resource.sources]]
 url = "https://brick.directory/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brick.directory/feed.xml"
+date = "2026-11-17"
 kind = "read"
 
 [[resource.sources]]
@@ -323,25 +328,30 @@ countries = ["international"]
 access = "free"
 summary_en = "Image search for LEGO parts, minifigures, sets and sticker sheets from a photo; free API without key used by several open-source collection tools."
 summary_fr = "Recherche par image de pièces, figurines, sets et planches d'autocollants LEGO à partir d'une photo ; API gratuite sans clé utilisée par plusieurs outils libres de collection."
-strengths_en = ["Catalog of 125 thousand items, accuracy of 98.5 percent as stated by the site", "Identifiers matched to Brick Owl and Rebrickable"]
-strengths_fr = ["Catalogue de 125 mille éléments, précision de 98.5 pour cent selon le site", "Identifiants mis en correspondance avec Brick Owl et Rebrickable"]
+strengths_en = ["Catalog of 125 thousand items, accuracy of 98.5 percent as stated by the site", "Identifiers matched to Brick Owl and Rebrickable", "Interactive API documentation published at api.brickognize.com"]
+strengths_fr = ["Catalogue de 125 mille éléments, précision de 98.5 pour cent selon le site", "Identifiants mis en correspondance avec Brick Owl et Rebrickable", "Documentation interactive de l'API publiée sur api.brickognize.com"]
 weaknesses_en = ["Accuracy figures are the site's own claim, not verified", "Terms of the free API not read"]
 weaknesses_fr = ["Chiffres de précision déclarés par le site, non vérifiés", "Conditions de l'API gratuite non lues"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://brickognize.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brickognize.com/about"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://api.brickognize.com/docs"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "ldraw"
@@ -349,8 +359,8 @@ name = "LDraw open standard and parts library"
 url = "https://www.ldraw.org/"
 group = "apis-and-data"
 rank = {intl = 3}
-rank_reason_en = "Open standard format and parts library of 17230 parts underlying LeoCAD, LDView, LPub3D and Studio export; geometry only, no catalog or price API; active on 23 Nov 2026."
-rank_reason_fr = "Format ouvert et bibliothèque de 17230 pièces sur lesquels reposent LeoCAD, LDView, LPub3D et l'export de Studio ; géométrie seulement, sans catalogue ni API de prix ; actif le 23 nov. 2026."
+rank_reason_en = "Open standard format and parts library of 17395 parts underlying LeoCAD, LDView, LPub3D and Studio export; geometry only, no catalog or price API; library update of Nov 2026."
+rank_reason_fr = "Format ouvert et bibliothèque de 17395 pièces sur lesquels reposent LeoCAD, LDView, LPub3D et l'export de Studio ; géométrie seulement, sans catalogue ni API de prix ; mise à jour de la bibliothèque de nov. 2026."
 covers = ["official", "parts", "data"]
 languages = ["en"]
 countries = ["international"]
@@ -361,21 +371,26 @@ strengths_en = ["Free and redistributable; the library counts unique shapes or p
 strengths_fr = ["Gratuit et redistribuable ; la bibliothèque compte des formes ou pièces décorées uniques", "Correspondance avec Rebrickable"]
 weaknesses_en = ["Geometry only: no catalog or price API", "Mixed licences depending on the part author"]
 weaknesses_fr = ["Géométrie uniquement : ni catalogue ni prix", "Licences mixtes selon l'auteur de la pièce"]
-size = [{n = 17230, unit = "parts"}]
+size = [{n = 17395, unit = "parts"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.ldraw.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.ldraw.org/legal-info"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://library.ldraw.org/updates"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -384,8 +399,8 @@ name = "BrickLink Studio"
 url = "https://www.bricklink.com/v3/studio/download.page"
 group = "design-software"
 rank = {intl = 1}
-rank_reason_en = "Free editor combining a parts list, an instruction editor and photorealistic rendering, with BrickLink catalog integration and LDraw export; updated on 27 Oct 2026."
-rank_reason_fr = "Éditeur gratuit réunissant liste de pièces, éditeur d'instructions et rendu photoréaliste, avec intégration du catalogue BrickLink et export LDraw ; mis à jour le 27 oct. 2026."
+rank_reason_en = "Free editor of the BrickLink marketplace with parts list, instruction editor, photorealistic rendering and LDraw export, described by Wikipedia as the official LEGO design software; reach far larger than LeoCAD; monthly releases, version 2.26.11_1 on 1 Dec 2026."
+rank_reason_fr = "Éditeur gratuit de la place de marché BrickLink avec liste de pièces, éditeur d'instructions, rendu photoréaliste et export LDraw, décrit par Wikipédia comme le logiciel de conception officiel de LEGO ; audience bien supérieure à celle de LeoCAD ; versions mensuelles, version 2.26.11_1 le 1er déc. 2026."
 operator = "lego-group"
 covers = ["official", "alternative", "parts", "custom-builds", "instructions"]
 languages = ["en"]
@@ -393,25 +408,30 @@ countries = ["international"]
 access = "free"
 summary_en = "3D editor for LEGO models with BrickLink parts list, instruction editor and photorealistic rendering."
 summary_fr = "Éditeur 3D de modèles LEGO avec liste de pièces BrickLink, éditeur d'instructions et rendu photoréaliste."
-strengths_en = ["Free, Windows and macOS, no mandatory account", "BrickLink catalog integration: costs, wanted lists, LDraw export"]
-strengths_fr = ["Gratuit, Windows et macOS, sans compte obligatoire", "Intégration du catalogue BrickLink : coûts, listes de souhaits, export LDraw"]
-weaknesses_en = ["Proprietary, English only, no Linux version"]
-weaknesses_fr = ["Propriétaire, anglais seulement, pas de version Linux"]
+strengths_en = ["Free, Windows and macOS, no mandatory account; an account allows building with friends in real time", "BrickLink catalog integration: costs, wanted lists, LDraw export", "Monthly releases"]
+strengths_fr = ["Gratuit, Windows et macOS, sans compte obligatoire ; un compte permet de construire à plusieurs en temps réel", "Intégration du catalogue BrickLink : coûts, listes de souhaits, export LDraw", "Versions mensuelles"]
+weaknesses_en = ["Proprietary, English only, no Linux version", "The official download page needs scripts: versions and dates read through third-party sources"]
+weaknesses_fr = ["Propriétaire, anglais seulement, pas de version Linux", "La page de téléchargement officielle exige des scripts : versions et dates lues par des sources tierces"]
 status = "active"
-last_activity = "2026-10-27"
-checked = "2026-11-23"
+last_activity = "2026-12-01"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.bricklink.com/help.asp?helpID=2449"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://en.wikipedia.org/wiki/BrickLink_Studio"
-date = "2026-10-29"
-kind = "indexed"
+date = "2026-11-29"
+kind = "third-party"
+
+[[resource.sources]]
+url = "https://opennavo.com/apps/bricklink-studio/versions"
+date = "2026-12-04"
+kind = "third-party"
 
 [[resource]]
 id = "leocad"
@@ -419,8 +439,8 @@ name = "LeoCAD"
 url = "https://www.leocad.org/"
 group = "design-software"
 rank = {intl = 2}
-rank_reason_en = "Free open-source editor on the LDraw library for Windows, macOS and Linux that handles large models and multi-step instructions; active on 21 Nov 2026."
-rank_reason_fr = "Éditeur libre et gratuit sur la bibliothèque LDraw pour Windows, macOS et Linux, qui gère les grands modèles et les instructions en plusieurs étapes ; actif le 21 nov. 2026."
+rank_reason_en = "Free open-source editor on the LDraw library for Windows, macOS and Linux that handles large models and multi-step instructions; version 26.09 on 20 Sep 2026, commits on 23 Nov 2026."
+rank_reason_fr = "Éditeur libre et gratuit sur la bibliothèque LDraw pour Windows, macOS et Linux, qui gère les grands modèles et les instructions en plusieurs étapes ; version 26.09 le 20 sept. 2026, contributions le 23 nov. 2026."
 covers = ["official", "parts", "custom-builds", "instructions"]
 languages = ["en"]
 countries = ["international"]
@@ -433,19 +453,24 @@ weaknesses_en = ["Licence stated as GPL version 2 in the README only; none in re
 weaknesses_fr = ["Licence GPL version 2 indiquée dans le README seulement, absente des métadonnées du dépôt"]
 status = "active"
 last_activity = "2026-11-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 github = "leozide/leocad"
 
 [[resource.sources]]
 url = "https://www.leocad.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://github.com/leozide/leocad"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/leozide/leocad/releases.atom"
+date = "2026-09-20"
 kind = "read"
 
 [[resource]]
@@ -453,25 +478,33 @@ id = "ldcad"
 name = "LDCad"
 url = "https://www.melkert.net/LDCad"
 group = "design-software"
+rank = {intl = 4}
+rank_reason_en = "Free LDraw editor with real-time editing for Windows and Linux; version 1.7 Beta 2b released on 15 Mar 2026; free for personal and educational use only, no macOS version."
+rank_reason_fr = "Éditeur LDraw gratuit à édition en temps réel pour Windows et Linux ; version 1.7 Beta 2b publiée le 15 mars 2026 ; gratuit pour un usage personnel et éducatif seulement, sans version macOS."
 covers = ["official", "parts", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
 access = "free"
 summary_en = "Multiplatform LDraw editor for editing virtual LEGO model documents in real time."
 summary_fr = "Éditeur LDraw multiplateforme pour modifier des documents de modèles LEGO virtuels en temps réel."
-strengths_en = ["Free; cited by the community awesome list", "Real-time editing"]
-strengths_fr = ["Gratuit ; cité par la liste communautaire awesome", "Édition en temps réel"]
-weaknesses_en = ["Date of the last release not found on the home page", "Source code not located"]
-weaknesses_fr = ["Date de la dernière version absente de la page d'accueil", "Code source non localisé"]
+strengths_en = ["Free for personal (non-commercial) and educational use", "Real-time editing, as the site states"]
+strengths_fr = ["Gratuit pour un usage personnel (non commercial) et éducatif", "Édition en temps réel, selon le site"]
+weaknesses_en = ["Windows and Linux downloads only, no macOS", "Latest version still labelled beta (1.7 Beta 2b); free for non-commercial use only"]
+weaknesses_fr = ["Téléchargements pour Windows et Linux seulement, pas de macOS", "La dernière version porte encore la mention bêta (1.7 Beta 2b) ; gratuit pour un usage non commercial seulement"]
 status = "slow"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-03-15"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://www.melkert.net/LDCad/download"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://www.melkert.net/LDCad"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -479,28 +512,35 @@ id = "lpub3d"
 name = "LPub3D"
 url = "https://trevorsandy.github.io/lpub3d/"
 group = "design-software"
-rank = {intl = 4}
-rank_reason_en = "Open-source editor dedicated to building instructions from LDraw files, with PDF, POV-Ray, STL and BrickLink exports; last activity on 30 Jun 2026."
-rank_reason_fr = "Éditeur libre dédié aux instructions de montage à partir de fichiers LDraw, avec exports PDF, POV-Ray, STL et BrickLink ; dernière activité le 30 juin 2026."
 covers = ["official", "instructions", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
 access = "free"
 summary_en = "Open-source what-you-see-is-what-you-get editor for LEGO-style digital building instructions from LDraw files, with PDF, image, POV-Ray, STL and parts list export."
 summary_fr = "Éditeur libre d'aperçu fidèle de notices de montage numériques de style LEGO à partir de fichiers LDraw, avec export PDF, images, POV-Ray, STL et liste de pièces."
-strengths_en = ["Free; many export formats including BrickLink XML and CSV", "Rendering through POV-Ray and Blender"]
-strengths_fr = ["Gratuit ; nombreux formats d'export dont BrickLink XML et CSV", "Rendu par POV-Ray et Blender"]
-weaknesses_en = ["Activity not re-read at the source", "Repository not opened"]
-weaknesses_fr = ["Activité non relue à la source", "Dépôt non ouvert"]
-status = "active"
-last_activity = "2026-06-30"
-checked = "2026-11-23"
+strengths_en = ["Free, GNU General Public License version 3; many export formats including BrickLink XML and CSV", "Rendering through POV-Ray and Blender"]
+strengths_fr = ["Gratuit, licence GNU General Public License version 3 ; nombreux formats d'export dont BrickLink XML et CSV", "Rendu par POV-Ray et Blender"]
+weaknesses_en = ["No commit on the default branch since 10 Sep 2025; last release 2.4.9 on 9 Jan 2025", "Latest continuous build dated 19 Mar 2025"]
+weaknesses_fr = ["Aucune contribution sur la branche principale depuis le 10 sept. 2025 ; dernière version 2.4.9 le 9 janv. 2025", "Dernière version continue datée du 19 mars 2025"]
+status = "inactive"
+last_activity = "2025-09-10"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://trevorsandy.github.io/lpub3d/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/trevorsandy/lpub3d/commits/master"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/trevorsandy/lpub3d/releases"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -517,20 +557,25 @@ countries = ["international"]
 access = "free"
 summary_en = "Real-time 3D viewer for LDraw models (Windows, macOS, Linux)."
 summary_fr = "Visionneuse 3D temps réel de modèles LDraw (Windows, macOS, Linux)."
-strengths_en = ["Free", "Dual licence choice stated (GPL version 2 or MIT)"]
-strengths_fr = ["Gratuit", "Choix de licence annoncé (GPL version 2 ou MIT)"]
-weaknesses_en = ["Viewer only, no editing", "Last commit date not readable"]
-weaknesses_fr = ["Visionneuse seulement, sans édition", "Date du dernier commit illisible"]
+strengths_en = ["Free", "Dual licence choice stated (GPL version 2 or MIT)", "Version 4.7 released on 13 Oct 2026, builds for Windows, macOS and Linux"]
+strengths_fr = ["Gratuit", "Choix de licence annoncé (GPL version 2 ou MIT)", "Version 4.7 publiée le 13 oct. 2026, versions pour Windows, macOS et Linux"]
+weaknesses_en = ["Viewer only, no editing"]
+weaknesses_fr = ["Visionneuse seulement, sans édition"]
 status = "active"
 last_activity = "2026-11-15"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 github = "tcobbs/ldview"
 
 [[resource.sources]]
 url = "https://github.com/tcobbs/ldview"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/tcobbs/ldview/releases.atom"
+date = "2026-10-13"
 kind = "read"
 
 [[resource]]
@@ -539,29 +584,34 @@ name = "Mecabricks"
 url = "https://www.mecabricks.com/"
 group = "design-software"
 rank = {intl = 3}
-rank_reason_en = "In-browser editor without installation, with a Blender add-on and a BrickLink parts list export; active on 23 Nov 2026, pricing tiers not verified."
-rank_reason_fr = "Éditeur dans le navigateur sans installation, avec module Blender et export de liste de pièces BrickLink ; actif le 23 nov. 2026, niveaux de prix non vérifiés."
+rank_reason_en = "In-browser editor without installation, with Blender add-ons (free Lite, paid Advanced) and a BrickLink parts list export; gallery active on 5 Dec 2026, pricing tiers of the editor not verified."
+rank_reason_fr = "Éditeur dans le navigateur sans installation, avec modules Blender (Lite gratuit, Advanced payant) et export de liste de pièces BrickLink ; galerie active le 5 déc. 2026, niveaux de prix de l'éditeur non vérifiés."
 covers = ["official", "alternative", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
 access = "freemium"
 summary_en = "In-browser 3D LEGO model editor with Blender add-on for photorealistic renders and a BrickLink parts list export."
 summary_fr = "Éditeur 3D de modèles LEGO dans le navigateur, avec extension Blender pour des rendus photoréalistes et export de liste de pièces BrickLink."
-strengths_en = ["No installation; community gallery with recent models on the home page", "Blender add-on"]
-strengths_fr = ["Sans installation ; galerie communautaire avec modèles récents sur la page d'accueil", "Extension Blender"]
-weaknesses_en = ["Pricing tiers not verified", "Operator not identified in the pages read"]
-weaknesses_fr = ["Offres tarifaires non vérifiées", "Exploitant non identifié dans les pages lues"]
+strengths_en = ["No installation; community gallery with recent models on the home page", "Blender add-ons: Lite is free, Advanced is sold in the shop"]
+strengths_fr = ["Sans installation ; galerie communautaire avec modèles récents sur la page d'accueil", "Modules Blender : Lite gratuit, Advanced vendu dans la boutique"]
+weaknesses_en = ["Pricing tiers of the online editor not verified", "Operator not identified in the pages read"]
+weaknesses_fr = ["Offres tarifaires de l'éditeur en ligne non vérifiées", "Exploitant non identifié dans les pages lues"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
 
 [[resource.sources]]
 url = "https://www.mecabricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://mecabricks.com/en/shop/product/4"
+date = "2026-12-05"
+kind = "indexed"
 
 [[resource]]
 id = "lego-builder-app"
@@ -584,13 +634,13 @@ weaknesses_en = ["Official LEGO sets only"]
 weaknesses_fr = ["Sets de marque LEGO uniquement"]
 status = "active"
 last_activity = "2026-11-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/builder-app"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -598,30 +648,35 @@ id = "brick-search-app"
 name = "Brick Search"
 url = "https://bricksearch.app/"
 rank = {intl = 3}
-rank_reason_en = "Scans collectible minifigure QR codes with collection tracking, an archive of more than 10000 sets and Brickset synchronisation; last activity on 29 May 2026, premium features paid."
-rank_reason_fr = "Lit les codes QR des figurines à collectionner, avec suivi de collection, archive de plus de 10000 sets et synchronisation avec Brickset ; dernière activité le 29 mai 2026, fonctions premium payantes."
+rank_reason_en = "Scans collectible minifigure QR codes with collection tracking, an archive of more than 10000 sets and a listing among the apps using the Brickset API; site current on 5 Dec 2026, Plus features paid."
+rank_reason_fr = "Lit les codes QR des figurines à collectionner, avec suivi de collection, archive de plus de 10000 sets et mention parmi les applications utilisant l'API de Brickset ; site à jour le 5 déc. 2026, fonctions Plus payantes."
 feed = "https://bricksearch.app/feed/"
 group = "apps"
 covers = ["official", "minifigures"]
 languages = ["en"]
 countries = ["international"]
 access = "freemium"
-summary_en = "Scans QR codes of collectible minifigures on iOS and Android, with collection tracking, wish list, set archive and price comparison by country."
-summary_fr = "Lecture des codes QR de figurines à collectionner sur iOS et Android, avec suivi de collection, liste de souhaits, archive de sets et comparaison de prix par pays."
-strengths_en = ["Offline scanning of several boxes; archive of more than 10000 sets", "Syncs with Brickset"]
-strengths_fr = ["Lecture hors ligne de plusieurs boîtes ; archive de plus de 10000 sets", "Synchronisation avec Brickset"]
-weaknesses_en = ["12 free scans, premium features paid", "Store stock estimates rely on member scan data"]
-weaknesses_fr = ["12 lectures gratuites, fonctions premium payantes", "Estimations de stock en magasin fondées sur les lectures des membres"]
+summary_en = "Scans QR codes of collectible minifigure boxes and F1 Collectible Race Cars, with collection tracking, wish list and set archive; the Plus tier adds offline scanning."
+summary_fr = "Lecture des codes QR de boîtes de figurines à collectionner et de F1 Collectible Race Cars, avec suivi de collection, liste de souhaits et archive de sets ; l'offre Plus ajoute la lecture hors ligne."
+strengths_en = ["Scans several boxes in one trip; archive of more than 10000 sets", "Listed by Brickset among the apps using its API"]
+strengths_fr = ["Lit plusieurs boîtes en une seule fois ; archive de plus de 10000 sets", "Citée par Brickset parmi les applications qui utilisent son API"]
+weaknesses_en = ["12 free scans; offline scanning, store stock checker, full archive and unlimited wish list need Plus", "Store stock estimates rely on scans by Plus members"]
+weaknesses_fr = ["12 lectures gratuites ; lecture hors ligne, contrôle du stock en magasin, archive complète et liste de souhaits illimitée exigent Plus", "Estimations de stock en magasin fondées sur les lectures des membres Plus"]
 status = "active"
-last_activity = "2026-05-29"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://bricksearch.app/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brickset.com/article/131478/app-directory"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "mybricks-app"
@@ -636,22 +691,22 @@ summary_en = "Browses the Brickset catalog on iOS: search by number, name, theme
 summary_fr = "Consultation du catalogue Brickset sur iOS : recherche par numéro, nom, thème ou code-barres, suivi des sets possédés et souhaités avec un compte Brickset."
 strengths_en = ["Barcode lookup", "Linked to Brickset collections"]
 strengths_fr = ["Recherche par code-barres", "Liée aux collections Brickset"]
-weaknesses_en = ["iOS only on the home page; Brickset lists a separate Android app named My Bricks", "No date on the page"]
-weaknesses_fr = ["iOS seulement sur la page d'accueil ; Brickset cite une application Android distincte nommée My Bricks", "Page non datée"]
+weaknesses_en = ["iOS only on the home page; Brickset lists a separate Android app named My Bricks", "No date on the page; a section title still carries placeholder wording"]
+weaknesses_fr = ["iOS seulement sur la page d'accueil ; Brickset cite une application Android distincte nommée My Bricks", "Page non datée ; un titre de section porte encore un texte provisoire"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 
 [[resource.sources]]
 url = "https://mybricks.app/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brickset.com/article/131478/app-directory"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -663,22 +718,22 @@ covers = ["official", "data"]
 languages = ["en", "de", "fr"]
 countries = ["international"]
 access = "free-account"
-summary_en = "Collection tracking, value, offers, price alerts and price history, with an account shared with the Brickfact website."
-summary_fr = "Suivi de collection, valeur, offres, alertes de prix et historique, avec un compte commun au site de Brickfact."
-strengths_en = ["Price alerts and history", "Common account with the website"]
-strengths_fr = ["Alertes de prix et historique", "Compte commun avec le site"]
-weaknesses_en = ["Only a blog page read; store listing not checked"]
-weaknesses_fr = ["Seule une page de blog lue ; fiche de magasin d'applications non vérifiée"]
+summary_en = "Collection tracking, value, offers, price alerts and price history, without subscription or in-app purchases, with an account shared with the Brickfact website."
+summary_fr = "Suivi de collection, valeur, offres, alertes de prix et historique, sans abonnement ni achat intégré, avec un compte commun au site de Brickfact."
+strengths_en = ["Price alerts and history", "Common account with the website", "Free of subscription and in-app purchases, as its guide states"]
+strengths_fr = ["Alertes de prix et historique", "Compte commun avec le site", "Sans abonnement ni achat intégré, selon son guide"]
+weaknesses_en = ["Only the guide on the Brickfact blog read; store listing not checked"]
+weaknesses_fr = ["Seul le guide du blog de Brickfact lu ; fiche de magasin d'applications non vérifiée"]
 status = "active"
 last_activity = "2026-11-02"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://brickfact.com/blog/guides/brickfact-app-the-best-tool-for-every-lego-fan"
 date = "2026-11-02"
-kind = "third-party"
+kind = "official"
 
 [[resource]]
 id = "instabrick"
@@ -694,17 +749,17 @@ summary_en = "Artificial intelligence identification of LEGO bricks and minifigu
 summary_fr = "Identification de pièces et figurines LEGO par intelligence artificielle avec inventaire en ligne, synchronisation BrickLink, place de marché sans frais et scanner de tri."
 strengths_en = ["BrickLink store synchronisation", "Price history graphs"]
 strengths_fr = ["Synchronisation de boutique BrickLink", "Graphiques d'historique de prix"]
-weaknesses_en = ["Pricing and activity date not found", "Claims on the home page (users, images) not verified"]
-weaknesses_fr = ["Tarifs et date d'activité non trouvés", "Chiffres de la page d'accueil (utilisateurs, images) non vérifiés"]
+weaknesses_en = ["Subscription prices not read; activity date not found", "Claims on the home page (users, images) not verified"]
+weaknesses_fr = ["Prix des abonnements non lus ; date d'activité non trouvée", "Chiffres de la page d'accueil (utilisateurs, images) non vérifiés"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.instabrick.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -712,9 +767,9 @@ id = "brick-work"
 name = "Brick Work"
 url = "https://github.com/Ulef1005/brick-work"
 group = "open-source"
-rank = {intl = 4}
-rank_reason_en = "Self-hosted collection app with a missing-parts workbench, BrickLink orders, REST API and MCP server under MIT licence; young project created on 15 Oct 2026, active on 9 Nov 2026."
-rank_reason_fr = "Application de collection auto-hébergée avec poste de travail des pièces manquantes, commandes BrickLink, API REST et serveur MCP sous licence MIT ; projet jeune créé le 15 oct. 2026, actif le 9 nov. 2026."
+rank = {intl = 5}
+rank_reason_en = "Self-hosted collection app with a missing-parts workbench, BrickLink orders, REST API and MCP server under MIT licence; young project created on 15 Oct 2026, release 1.2.2 on 4 Dec 2026."
+rank_reason_fr = "Application de collection auto-hébergée avec poste de travail des pièces manquantes, commandes BrickLink, API REST et serveur MCP sous licence MIT ; projet jeune créé le 15 oct. 2026, version 1.2.2 le 4 déc. 2026."
 covers = ["official", "parts"]
 languages = ["en"]
 countries = ["international"]
@@ -726,16 +781,21 @@ strengths_fr = ["Licence MIT ; catalogue construit depuis le téléchargement pu
 weaknesses_en = ["Young project", "Single user; not designed for the open Internet; large share of automated commits"]
 weaknesses_fr = ["Projet jeune", "Utilisateur unique ; non prévu pour Internet ouvert ; forte part de commits automatisés"]
 status = "active"
-last_activity = "2026-11-09"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 github = "Ulef1005/brick-work"
 
 [[resource.sources]]
 url = "https://github.com/Ulef1005/brick-work"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brick-work.app/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "bricktracker"
@@ -750,18 +810,18 @@ summary_en = "Web app tracking sets, parts, minifigures and missing pieces throu
 summary_fr = "Application web de suivi de sets, pièces, figurines et pièces manquantes via l'API Rebrickable ; miroir d'un dépôt Gitea de FrederikBaerentsen."
 strengths_en = ["MIT licence, Docker, wish list", "Cited in the community awesome list"]
 strengths_fr = ["Licence MIT, Docker, liste de souhaits", "Citée dans la liste communautaire awesome"]
-weaknesses_en = ["Mirror only; the original Gitea repository is the source", "Rebrickable key required"]
-weaknesses_fr = ["Miroir seulement ; le dépôt Gitea d'origine est la source", "Clé Rebrickable nécessaire"]
-status = "slow"
+weaknesses_en = ["Mirror only; the original Gitea repository is the source", "Rebrickable key required", "No commit since 29 Dec 2024"]
+weaknesses_fr = ["Miroir seulement ; le dépôt Gitea d'origine est la source", "Clé Rebrickable nécessaire", "Aucune contribution depuis le 29 déc. 2024"]
+status = "inactive"
 last_activity = "2024-12-29"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 github = "ssmiller25/bricktracker"
 
 [[resource.sources]]
 url = "https://github.com/ssmiller25/bricktracker"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -780,16 +840,21 @@ strengths_fr = ["Licence MIT", "Créé le 11 août 2026"]
 weaknesses_en = ["Single maintainer", "Rebrickable password entry to obtain a token (deleted immediately according to the text)"]
 weaknesses_fr = ["Un seul mainteneur", "Saisie du mot de passe Rebrickable pour obtenir un jeton (supprimé aussitôt selon le texte)"]
 status = "active"
-last_activity = "2026-08-11"
-checked = "2026-11-23"
+last_activity = "2026-08-15"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 github = "ZehJulianLp/brickhoard"
 
 [[resource.sources]]
 url = "https://github.com/ZehJulianLp/brickhoard"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brickhoard.julianverse.de/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "nupplo-se"
@@ -807,15 +872,15 @@ strengths_fr = ["Docker, sauvegardes quotidiennes", "Reconnaissance par photo"]
 weaknesses_en = ["Personal BrickLink and Rebrickable keys required", "Licence displayed as Other by GitHub; README states MIT"]
 weaknesses_fr = ["Clés BrickLink et Rebrickable personnelles requises", "Licence affichée « Other » par GitHub ; le README indique MIT"]
 status = "active"
-last_activity = "2026-07-08"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 github = "Melle79/nupplo"
 
 [[resource.sources]]
 url = "https://github.com/Melle79/nupplo"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -838,7 +903,7 @@ weaknesses_en = ["Aimed at BrickLink sellers rather than set choice"]
 weaknesses_fr = ["Orienté vendeurs BrickLink plus que choix d'un set"]
 status = "active"
 last_activity = "2026-09-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -846,12 +911,12 @@ github = "rgriebl/brickstore"
 
 [[resource.sources]]
 url = "https://github.com/rgriebl/brickstore"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.brickstore.dev/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -867,18 +932,18 @@ summary_en = "MCP server in Go for the Rebrickable API: set overview, parts, use
 summary_fr = "Serveur MCP en Go pour l'API Rebrickable : vue d'un set, pièces, sets et listes d'un utilisateur."
 strengths_en = ["Eclipse Public License 2.0"]
 strengths_fr = ["Licence Eclipse Public 2.0"]
-weaknesses_en = ["Created 24 Oct 2025; Rebrickable key required"]
-weaknesses_fr = ["Créé le 24 oct. 2025 ; clé Rebrickable requise"]
-status = "slow"
-last_activity = "2025-10-24"
-checked = "2026-11-23"
+weaknesses_en = ["Created 24 Oct 2025; last commit on 11 Nov 2025", "Rebrickable key required"]
+weaknesses_fr = ["Créé le 24 oct. 2025 ; dernière contribution le 11 nov. 2025", "Clé Rebrickable requise"]
+status = "inactive"
+last_activity = "2025-11-11"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 github = "wendehals/bricks-mcp"
 
 [[resource.sources]]
 url = "https://github.com/wendehals/bricks-mcp"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -898,18 +963,18 @@ weaknesses_en = ["Store reviews report recognition errors and a limited free tie
 weaknesses_fr = ["Des avis des boutiques d'applications signalent des erreurs de reconnaissance et une offre gratuite limitée", "Produit non officiel", "Options payantes par abonnement intégré"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://pileometer.app/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://apps.apple.com/us/app/pileometer-by-brickit/id6590601507"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
 
 [[resource]]
@@ -929,13 +994,13 @@ weaknesses_en = ["Recent project by one developer (blog post of 13 Jun 2026)"]
 weaknesses_fr = ["Projet récent d'un seul développeur (article du 13 juin 2026)"]
 status = "active"
 last_activity = "2026-06-13"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://bricklog.co/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -960,50 +1025,52 @@ weaknesses_en = ["Components communicate without authentication: private network
 weaknesses_fr = ["Les composants communiquent sans authentification : réseau privé uniquement (indiqué par le projet)", "Projet de bricoleur, pas un produit"]
 status = "inactive"
 last_activity = "2025-09-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 github = "BrickSortingMachine/BrickSortingMachine"
 
 [[resource.sources]]
-url = "https://github.com/BrickSortingMachine/BrickSortingMachine/commits/main"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://github.com/BrickSortingMachine/BrickSortingMachine/commits/main.atom"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://bricksortingmachine.com"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "basicallysource-sorter"
 name = "basicallysource sorter"
 url = "https://github.com/basicallysource/sorter"
 group = "open-source"
-rank = {intl = 5}
-rank_reason_en = "Open repository of a machine-learning sorting machine built by a group of makers, with commits in Nov 2025; work in progress, documentation not assessed."
-rank_reason_fr = "Dépôt ouvert d'une machine de tri par apprentissage automatique conçue par un groupe de bricoleurs, avec contributions en nov. 2025 ; travail en cours, documentation non évaluée."
 covers = ["parts"]
 languages = ["en"]
 countries = ["international"]
 access = "free"
 summary_en = "Machine-learning LEGO sorting machine developed by a group of makers, with an open repository."
 summary_fr = "Machine de tri LEGO fondée sur l'apprentissage automatique, développée par un groupe de bricoleurs, avec un dépôt ouvert."
-strengths_en = ["Active commits in Nov 2025", "Project page at basically.website"]
-strengths_fr = ["Commits actifs en nov. 2025", "Page du projet sur basically.website"]
-weaknesses_en = ["Work in progress; documentation not assessed"]
-weaknesses_fr = ["Travail en cours ; documentation non évaluée"]
-status = "slow"
+strengths_en = ["146 stars on the repository", "Project page at basically.website"]
+strengths_fr = ["146 étoiles sur le dépôt", "Page du projet sur basically.website"]
+weaknesses_en = ["No commit since 23 Nov 2025", "Work in progress; documentation not assessed"]
+weaknesses_fr = ["Aucune contribution depuis le 23 nov. 2025", "Travail en cours ; documentation non évaluée"]
+status = "inactive"
 last_activity = "2025-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 github = "basicallysource/sorter"
 
 [[resource.sources]]
-url = "https://github.com/basicallysource/sorter/commits/main"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://github.com/basicallysource/sorter"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://github.com/basicallysource/sorter/commits/main.atom"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "omgbricks"
@@ -1024,13 +1091,13 @@ strengths_fr = ["Première sur iPhone et à égalité sur Android dans un test i
 weaknesses_en = ["Reads sealed boxes only, not loose figures", "Series coverage depends on codes collected after each release"]
 weaknesses_fr = ["Lit seulement les boîtes fermées, pas les figurines libres", "Couverture des séries dépendante des codes collectés après chaque sortie"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://omgbricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1054,13 +1121,13 @@ strengths_fr = ["Premier ex aequo sur Android et deuxième sur iPhone dans le te
 weaknesses_en = ["Reads sealed boxes only", "Paid options sold as in-app purchases"]
 weaknesses_fr = ["Lit seulement les boîtes fermées", "Options payantes vendues en achats intégrés"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://pacolabs.com/MinifigScan/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1088,13 +1155,13 @@ weaknesses_en = ["Accuracy and user figures are the site's own claims", "Aimed a
 weaknesses_fr = ["Précision et nombre d'utilisateurs fournis par le site, non vérifiés", "Destinée aux revendeurs ; figurines sur mesure non identifiées"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://brickscan.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1114,13 +1181,13 @@ weaknesses_en = ["Photos are sent to the operator's servers for identification",
 weaknesses_fr = ["Les photos sont envoyées aux serveurs de l'exploitant pour identification", "Précision non publiée sur la page lue"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://brick.deals/tools/identify-minifigure"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1129,38 +1196,38 @@ name = "Pybricks"
 url = "https://pybricks.com/"
 group = "programming-and-control"
 rank = {intl = 1}
-rank_reason_en = "Python coding for LEGO smart hubs across Technic, City, BOOST, MINDSTORMS and SPIKE with programs stored on the hub, open-source firmware with commits on 14 Nov 2026."
-rank_reason_fr = "Programmation en Python des hubs LEGO (Technic, City, BOOST, MINDSTORMS, SPIKE) avec programmes stockés sur le hub, micrologiciel libre avec contributions le 14 nov. 2026."
+rank_reason_en = "Python coding for LEGO smart hubs across Technic, City, BOOST, MINDSTORMS and SPIKE with programs stored on the hub, open-source firmware with commits on 26 Nov 2026."
+rank_reason_fr = "Programmation en Python des hubs LEGO (Technic, City, BOOST, MINDSTORMS, SPIKE) avec programmes stockés sur le hub, micrologiciel libre avec contributions le 26 nov. 2026."
 covers = ["official", "learning"]
 languages = ["en"]
 countries = ["international"]
 access = "freemium"
 summary_en = "Python and block coding for LEGO smart hubs (Technic, City, BOOST, MINDSTORMS, SPIKE); programs are stored on the hub and run without a phone, with a web editor and a reference manual."
 summary_fr = "Programmes en Python ou par blocs pour les hubs LEGO (Technic, City, BOOST, MINDSTORMS, SPIKE) : enregistrés sur le hub, ils s'exécutent sans téléphone, avec un éditeur web et un manuel de référence."
-strengths_en = ["Python coding free and open source", "Same code across hubs of different themes", "Open-source firmware with commits on 14 Nov 2026", "Guide for train builders and projects by official set"]
-strengths_fr = ["Programmation en Python gratuite et libre", "Même code pour les hubs de thèmes différents", "Micrologiciel libre avec des contributions le 14 nov. 2026", "Guide pour les constructeurs de trains et projets par set de marque LEGO"]
+strengths_en = ["Python coding free and open source", "Same code across hubs of different themes", "Open-source firmware with commits on 26 Nov 2026", "Guide for train builders and projects by official set"]
+strengths_fr = ["Programmation en Python gratuite et libre", "Même code pour les hubs de thèmes différents", "Micrologiciel libre avec des contributions le 26 nov. 2026", "Guide pour les constructeurs de trains et projets par set de marque LEGO"]
 weaknesses_en = ["Replaces the official hub firmware (a restore procedure exists)", "Block coding reserved to supporters", "iPhone and iPad not supported, Firefox without Bluetooth"]
 weaknesses_fr = ["Remplace le micrologiciel officiel du hub (une procédure de restauration existe)", "Programmation par blocs réservée aux soutiens", "iPhone et iPad non pris en charge, Firefox sans Bluetooth"]
 status = "active"
-last_activity = "2026-11-14"
-checked = "2026-11-23"
+last_activity = "2026-11-26"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 github = "pybricks/pybricks-micropython"
 
 [[resource.sources]]
 url = "https://pybricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://pybricks.com/learn/getting-started/what-do-you-need/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://github.com/pybricks/pybricks-micropython/commits/master.atom"
-date = "2026-11-14"
+date = "2026-11-26"
 kind = "read"
 
 [[resource]]
@@ -1169,28 +1236,28 @@ name = "Brickrail"
 url = "https://github.com/Novakasa/brickrail"
 group = "programming-and-control"
 rank = {intl = 5}
-rank_reason_en = "Desktop software automating Powered Up train layouts with Pybricks hubs, MIT licence, 109 stars; last activity on 6 May 2026."
-rank_reason_fr = "Logiciel de bureau d'automatisation de circuits de trains Powered Up avec hubs Pybricks, licence MIT, 109 étoiles ; dernière activité le 6 mai 2026."
+rank_reason_en = "Desktop software automating Powered Up train layouts with Pybricks hubs, MIT licence, 115 stars; last activity on 6 May 2026."
+rank_reason_fr = "Logiciel de bureau d'automatisation de circuits de trains Powered Up avec hubs Pybricks, licence MIT, 115 étoiles ; dernière activité le 6 mai 2026."
 covers = ["official"]
 languages = ["en"]
 countries = ["international"]
 access = "free"
 summary_en = "Desktop software automating LEGO Powered Up train layouts: virtual layout, routing and block detection with colour sensors, hubs running Pybricks."
 summary_fr = "Logiciel de bureau pour automatiser des réseaux de trains LEGO Powered Up : réseau virtuel, itinéraires et détection de cantons par capteurs de couleur, hubs sous Pybricks."
-strengths_en = ["Open source, MIT licence", "Only LEGO hubs, motors and sensors required besides a computer with Bluetooth", "Layout can be tested virtually before running physical trains", "Wiki with a get-started guide", "Discord server mentioned in the repository", "109 stars on the repository"]
-strengths_fr = ["Libre, licence MIT", "Seuls des hubs, moteurs et capteurs LEGO sont nécessaires en plus d'un ordinateur avec Bluetooth", "Réseau testable virtuellement avant de faire rouler les trains", "Wiki avec un guide de démarrage", "Serveur Discord mentionné dans le dépôt", "109 étoiles sur le dépôt"]
+strengths_en = ["Open source, MIT licence", "Only LEGO hubs, motors and sensors required besides a computer with Bluetooth", "Layout can be tested virtually before running physical trains", "Wiki with a get-started guide", "Discord server mentioned in the repository", "115 stars on the repository"]
+strengths_fr = ["Libre, licence MIT", "Seuls des hubs, moteurs et capteurs LEGO sont nécessaires en plus d'un ordinateur avec Bluetooth", "Réseau testable virtuellement avant de faire rouler les trains", "Wiki avec un guide de démarrage", "Serveur Discord mentionné dans le dépôt", "115 étoiles sur le dépôt"]
 weaknesses_en = ["Windows and Linux only", "About 7 to 8 simultaneous Bluetooth connections on a Windows computer", "BOOST Move Hub incompatible; MINDSTORMS hub less tested"]
 weaknesses_fr = ["Windows et Linux uniquement", "Environ 7 à 8 connexions Bluetooth simultanées sur un ordinateur Windows", "Hub BOOST Move incompatible ; hub MINDSTORMS moins testé"]
 status = "slow"
 last_activity = "2026-05-06"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 github = "Novakasa/brickrail"
 
 [[resource.sources]]
 url = "https://github.com/Novakasa/brickrail"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1215,7 +1282,7 @@ weaknesses_en = ["Last commit on the default branch on 11 Jun 2024", "67 open is
 weaknesses_fr = ["Dernière contribution sur la branche principale le 11 juin 2024", "67 signalements ouverts", "Récepteurs Mould King absents de la liste du README"]
 status = "inactive"
 last_activity = "2024-06-11"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
@@ -1223,7 +1290,7 @@ github = "imurvai/brickcontroller2"
 
 [[resource.sources]]
 url = "https://github.com/imurvai/brickcontroller2"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1251,14 +1318,14 @@ weaknesses_en = ["Control from a connected computer, programs do not run on the 
 weaknesses_fr = ["Pilotage depuis un ordinateur connecté, les programmes ne s'exécutent pas sur le hub (voir Pybricks)", "Dernière contribution le 29 mars 2026"]
 status = "slow"
 last_activity = "2026-03-29"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 github = "nathankellenicki/node-poweredup"
 
 [[resource.sources]]
 url = "https://github.com/nathankellenicki/node-poweredup"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1283,14 +1350,14 @@ weaknesses_en = ["Last commit on the stretch branch on 14 Dec 2024", "The buster
 weaknesses_fr = ["Dernière contribution sur la branche stretch le 14 déc. 2024", "La version buster est décrite comme alpha dans la documentation", "Pybricks version 2 pour EV3 est inclus dans l'image stable"]
 status = "inactive"
 last_activity = "2024-12-14"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 github = "ev3dev/ev3dev"
 
 [[resource.sources]]
 url = "https://www.ev3dev.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1317,14 +1384,14 @@ weaknesses_en = ["Last commit on 8 Feb 2019: later hubs and firmware not verifie
 weaknesses_fr = ["Dernière contribution le 8 févr. 2019 : hubs et micrologiciels plus récents non vérifiés par rapport à ce document"]
 status = "active"
 last_activity = "2019-02-08"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 github = "LEGO/lego-ble-wireless-protocol-docs"
 
 [[resource.sources]]
 url = "https://lego.github.io/lego-ble-wireless-protocol-docs/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1353,13 +1420,13 @@ weaknesses_en = ["Advanced features need the Brickit Pro subscription", "Aimed a
 weaknesses_fr = ["Les fonctions avancées demandent l'abonnement Brickit Pro", "Destinée aux familles et aux classes autant qu'aux constructeurs adultes", "Créée par des fans, ce n'est pas une application du groupe LEGO, comme le précise sa page App Store"]
 last_activity = "2026-11-16"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://brickit.app/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1388,13 +1455,13 @@ weaknesses_en = ["Simple block language, App Store age rating 4+", "Needs iOS 15
 weaknesses_fr = ["Langage de blocs simple, âge minimal de 4 ans sur l'App Store", "Demande iOS 15 ou plus, Android 5.3 ou plus, ou Fire OS 5.3 ou plus", "Note de 3.6 sur 5 d'après 556 évaluations sur l'App Store"]
 last_activity = "2026-08-09"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/themes/powered-up/about"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1428,13 +1495,13 @@ weaknesses_en = ["Needs Blender 4.0 or later; version 1.2.3 serves Blender 2.81 
 weaknesses_fr = ["Demande Blender 4.0 ou plus ; la version 1.2.3 sert Blender 2.81 à 3.6", "Import et rendu seulement, pas un éditeur de modèles"]
 last_activity = "2026-10-06"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://github.com/TobyLobster/ImportLDraw"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1447,9 +1514,9 @@ id = "lego-scad"
 name = "LEGO.scad"
 url = "https://github.com/cfinke/LEGO.scad"
 group = "open-source"
-rank = {intl = 3}
-rank_reason_en = "Parametric OpenSCAD generator of compatible bricks, tiles, slopes and Technic-style holes for 3D printing, 397 stars, MIT licence, commits on 17 and 18 Jul 2026."
-rank_reason_fr = "Générateur paramétrique OpenSCAD de briques compatibles, tuiles, pentes et trous de style Technic pour l'impression 3D, 397 étoiles, licence MIT, contributions des 17 et 18 juil. 2026."
+rank = {intl = 4}
+rank_reason_en = "Parametric OpenSCAD generator of compatible bricks, tiles, slopes and Technic-style holes for 3D printing, 397 stars, MIT licence, last commit on 4 Dec 2026."
+rank_reason_fr = "Générateur paramétrique OpenSCAD de briques compatibles, tuiles, pentes et trous de style Technic pour l'impression 3D, 397 étoiles, licence MIT, dernière contribution le 4 déc. 2026."
 covers = ["parts", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
@@ -1457,24 +1524,24 @@ access = "free"
 github = "cfinke/LEGO.scad"
 summary_en = "Parametric OpenSCAD generator of LEGO-compatible bricks, tiles, slopes, wings, round pieces and Technic-style holes for 3D printing, with Customizer support and DUPLO-style variants."
 summary_fr = "Générateur paramétrique OpenSCAD de briques compatibles LEGO, tuiles, pentes, ailes, pièces rondes et trous de type Technic pour l'impression 3D, avec Customizer et variantes de type DUPLO."
-strengths_en = ["MIT licence; 397 stars on the repository", "Parameters for stud type, wall splines, brick bottom and axle holes", "Commits on 17 and 18 Jul 2026"]
-strengths_fr = ["Licence MIT ; 397 étoiles sur le dépôt", "Paramètres pour le type de tenon, les nervures de paroi, le dessous de la brique et les trous d'axe", "Contributions les 17 et 18 juil. 2026"]
+strengths_en = ["MIT licence; 397 stars on the repository", "Parameters for stud type, wall splines, brick bottom and axle holes"]
+strengths_fr = ["Licence MIT ; 397 étoiles sur le dépôt", "Paramètres pour le type de tenon, les nervures de paroi, le dessous de la brique et les trous d'axe"]
 weaknesses_en = ["Printed bricks may not fit exactly with LEGO bricks, depending on printer resolution, as the README says", "Needs OpenSCAD"]
 weaknesses_fr = ["Les briques imprimées peuvent ne pas s'emboîter exactement avec celles de marque LEGO, selon la résolution de l'imprimante, comme le dit le fichier README", "Demande OpenSCAD"]
-last_activity = "2026-07-18"
+last_activity = "2026-12-04"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://github.com/cfinke/LEGO.scad"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://github.com/cfinke/LEGO.scad/commits/master.atom"
-date = "2026-07-18"
+date = "2026-12-04"
 kind = "read"
 
 [[resource]]
@@ -1483,8 +1550,8 @@ name = "pylgbst"
 url = "https://github.com/undera/pylgbst"
 group = "programming-and-control"
 rank = {intl = 3}
-rank_reason_en = "Python library for Move Hub and Powered Up hubs, 587 stars, MIT licence, commits on 22 Nov 2026; programs run from the computer, not on the hub."
-rank_reason_fr = "Bibliothèque Python pour les hubs Move Hub et Powered Up, 587 étoiles, licence MIT, contributions le 22 nov. 2026 ; les programmes tournent depuis l'ordinateur, pas sur le hub."
+rank_reason_en = "Python library for Move Hub and Powered Up hubs, 587 stars, MIT licence, version 2.1.0 on 26 Nov 2026; programs run from the computer, not on the hub."
+rank_reason_fr = "Bibliothèque Python pour les hubs Move Hub et Powered Up, 587 étoiles, licence MIT, version 2.1.0 le 26 nov. 2026 ; les programmes tournent depuis l'ordinateur, pas sur le hub."
 covers = ["official"]
 languages = ["en"]
 countries = ["international"]
@@ -1492,24 +1559,24 @@ access = "free"
 github = "undera/pylgbst"
 summary_en = "Python library that drives Move Hub and Powered Up hubs from a computer through Bluetooth commands: motors, tilt and vision sensors, LED, headlight, button and battery readings."
 summary_fr = "Bibliothèque Python qui pilote les hubs Move Hub et Powered Up depuis un ordinateur par commandes Bluetooth : moteurs, capteurs d'inclinaison et de vision, LED, phare, bouton et mesures de batterie."
-strengths_en = ["MIT licence; 587 stars on the repository", "Commits on 22 Nov 2026", "Examples for the BOOST robot Vernie in the repository"]
-strengths_fr = ["Licence MIT ; 587 étoiles sur le dépôt", "Contributions le 22 nov. 2026", "Exemples pour le robot Vernie de BOOST dans le dépôt"]
+strengths_en = ["MIT licence; 587 stars on the repository", "Version 2.1.0 released on 26 Nov 2026", "Examples for the BOOST robot Vernie in the repository"]
+strengths_fr = ["Licence MIT ; 587 étoiles sur le dépôt", "Version 2.1.0 publiée le 26 nov. 2026", "Exemples pour le robot Vernie de BOOST dans le dépôt"]
 weaknesses_en = ["Needs a Bluetooth backend library, bleak recommended", "Programs run from the computer, not on the hub (see Pybricks)"]
 weaknesses_fr = ["Demande une bibliothèque Bluetooth, bleak recommandée", "Les programmes s'exécutent depuis l'ordinateur, pas sur le hub (voir Pybricks)"]
-last_activity = "2026-11-22"
+last_activity = "2026-11-26"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://github.com/undera/pylgbst"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://github.com/undera/pylgbst/commits/master.atom"
-date = "2026-11-22"
+date = "2026-11-26"
 kind = "read"
 
 [[resource]]
@@ -1531,13 +1598,13 @@ weaknesses_en = ["Verified parental consent is needed for the full creative buil
 weaknesses_fr = ["Le consentement parental vérifié est nécessaire pour l'expérience de construction complète", "Outil de construction virtuel : ne propose pas de montages à partir des briques physiques possédées", "A remplacé l'application LEGO Life, retirée le 1er août 2024"]
 last_activity = "2026-11-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://kids.lego.com/en-us/play-app"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1602,17 +1669,57 @@ weaknesses_en = ["Sold to schools, with prices in United States dollars; the pro
 weaknesses_fr = ["Vendu aux écoles, avec des prix en dollars américains ; la page du produit est en anglais", "L'usage de l'application sans kit n'a pas été vérifié"]
 last_activity = "2026-11-25"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://education.lego.com/en-us/lego-education-computer-science-and-ai/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://education.lego.com/en-us/products/lego-education-computer-science-and-ai/45520/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
+[[resource]]
+id = "brickgpt-cmu"
+name = "BrickGPT (Carnegie Mellon University)"
+url = "https://github.com/AvaLovelace1/BrickGPT"
+group = "open-source"
+rank = {intl = 3}
+rank_reason_en = "Research code that generates physically stable, buildable brick models from a text prompt, MIT licence, 1738 stars, ICCV 2025 best paper; commits to Oct 2026; limited to a 20x20x20 grid of 1-unit-tall bricks."
+rank_reason_fr = "Code de recherche qui génère des modèles de briques stables et constructibles à partir d'un texte, licence MIT, 1738 étoiles, meilleur article d'ICCV 2025 ; contributions jusqu'en oct. 2026 ; limité à une grille de 20x20x20 briques d'une unité de haut."
+covers = ["custom-builds"]
+languages = ["en"]
+countries = ["international"]
+access = "free"
+summary_en = "Generates stable, buildable brick models from a text prompt; code, model weights and dataset of the Carnegie Mellon University research project, not the paid brickgpt.online service."
+summary_fr = "Génère des modèles de briques stables et constructibles à partir d'un texte ; code, poids du modèle et données du projet de recherche de l'université Carnegie Mellon, et non le service brickgpt.online."
+strengths_en = ["MIT licence; code, model weights and the StableText2Brick dataset (more than 47000 brick structures) published", "Physics-aware check removes unstable bricks during generation", "ICCV 2025 best paper (Marr Prize), as the project states"]
+strengths_fr = ["Licence MIT ; code, poids du modèle et jeu de données StableText2Brick (plus de 47000 structures de briques) publiés", "Un contrôle physique retire les briques instables pendant la génération", "Meilleur article d'ICCV 2025 (prix Marr), selon le projet"]
+weaknesses_en = ["Limited to 1-unit-tall cuboid bricks on a 20x20x20 grid, as the model card says", "Research code: needs access to a gated Llama model, and a Gurobi licence for the physics-based check (a simpler method exists without it)", "Shares its name with brickgpt.online, an independent service and a separate product"]
+weaknesses_fr = ["Limité aux briques parallélépipédiques d'une unité de haut sur une grille de 20x20x20, selon la fiche du modèle", "Code de recherche : demande l'accès à un modèle Llama restreint, et une licence Gurobi pour le contrôle physique (une méthode plus simple existe sans elle)", "Porte le même nom que brickgpt.online, un service indépendant et un produit distinct"]
+status = "active"
+last_activity = "2026-10-23"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+brands = []
+github = "AvaLovelace1/BrickGPT"
+
+[[resource.sources]]
+url = "https://github.com/AvaLovelace1/BrickGPT"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://avalovelace1.github.io/BrickGPT/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://arxiv.org/abs/2505.05469"
+date = "2025-11-13"
+kind = "read"

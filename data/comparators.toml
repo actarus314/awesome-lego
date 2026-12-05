@@ -38,7 +38,7 @@ rank = {intl = 2, FR = 1}
 rank_reason_en = "Official LEGO and about 95 alternative brands in one search, 42003 sets, price history over 90 days and email alerts without an account; offers deliverable to France."
 rank_reason_fr = "Sets de marque LEGO et environ 95 marques alternatives dans une même recherche, 42003 sets, historique de prix sur 90 jours et alertes par courriel sans compte ; offres livrables en France."
 covers = ["official", "alternative"]
-languages = ["fr"]
+languages = ["fr", "en", "de", "es", "it", "nl", "pt", "pl", "da", "ja", "zh"]
 countries = ["FR"]
 access = "free"
 summary_en = "Official LEGO and about 95 alternative brands in one search, with offers deliverable to France; published by Doux Labs SASU, based in Allonzier-la-Caille."
@@ -49,8 +49,8 @@ weaknesses_en = ["Shipping shown as free for Brickmo (incorrect for France), and
 weaknesses_fr = ["Port affiché comme offert pour Brickmo (faux pour la France), KBS Shop et Bausteinreich (non confirmé)", "Aucun filtre par taille ni par type de briques ; dimensions seulement sur la fiche du set", "Offres périmées chez certains marchands (Barweer)", "Articles de comparaison de marques sans sources citées", "Aucun prix Amazon relevé ; un lien ouvre la page Amazon"]
 size = [{n = 42003, unit = "sets"}, {n = 95, unit = "brands"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi", "bluebrixx", "brixies", "bryx", "cada", "mould-king", "reobrix", "pantasy", "lumibricks", "jmbricklayer", "xingbao", "jiestar", "sembo-block", "keeppley", "wange", "mork", "rastar", "nifeliz", "sluban", "mattel-brick-shop", "revell-brick-system", "panlos", "blokees", "loz", "nanoblock"]
@@ -58,12 +58,17 @@ funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://brick-broker.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brick-broker.com/a-propos"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brick-broker.com/partenaires"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -72,22 +77,22 @@ name = "Brickfact"
 url = "https://brickfact.com/"
 group = "price-comparators"
 rank = {intl = 4}
-rank_reason_en = "Secondary-market value of sealed sets and part-out value, collection tracker and public MCP server without key, with regional sites in USD, GBP, CHF and EUR; 3406 sets compared at 6 shops."
-rank_reason_fr = "Valeur sur le marché secondaire des sets scellés et valeur en pièces détachées, suivi de collection et serveur MCP public sans clé, avec des sites régionaux en USD, GBP, CHF et EUR ; 3406 sets comparés dans 6 boutiques."
+rank_reason_en = "Secondary-market value of sealed sets and part-out value, collection tracker and public MCP server without key, with regional sites in USD, GBP, CHF and EUR; 3255 sets compared at 9 shops."
+rank_reason_fr = "Valeur sur le marché secondaire des sets scellés et valeur en pièces détachées, suivi de collection et serveur MCP public sans clé, avec des sites régionaux en USD, GBP, CHF et EUR ; 3255 sets comparés dans 9 boutiques."
 covers = ["official"]
 languages = ["en", "de", "fr", "nl"]
 countries = ["international"]
 access = "free"
 summary_en = "Secondary-market value of sealed sets, collection tracker shared with its application and regional sites (USD, GBP, CHF, EUR)."
 summary_fr = "Valeur marchande des sets scellés sur le marché secondaire, suivi de collection partagé avec son application et variantes régionales (USD, GBP, CHF, EUR)."
-strengths_en = ["Shipping shown per offer: amount, free, or marked as excluding shipping", "Price history and lowest price over 30 days", "Public MCP server, no key required", "Price notification through the application", "Sealed market value measured daily and part-out value", "llms.txt file published"]
-strengths_fr = ["Port par offre : montant, gratuit ou signalé « hors livraison »", "Historique de prix et prix le plus bas sur 30 jours", "Serveur MCP public, sans clé", "Notification de prix par l'application", "Valeur marchande des sets scellés mesurée chaque jour et valeur de démontage", "Fichier llms.txt publié"]
-weaknesses_en = ["Official LEGO only; alternative brands appear only in articles", "Database page lists 3406 sets compared at 6 shops (United States site read, prices in USD)", "Market value missing for some sets"]
-weaknesses_fr = ["Sets de marque LEGO seulement ; les marques alternatives n'apparaissent que dans des articles", "La page de la base de données indique 3406 sets comparés chez 6 boutiques (site américain lu, prix en USD)", "Valeur marchande absente pour certains sets"]
-size = [{n = 3406, unit = "sets"}, {n = 6, unit = "shops"}]
+strengths_en = ["Prices shown with shipping included, as the database page states", "Price history and lowest price over 30 days", "Public MCP server, no key required", "Price notification through the application", "Sealed market value measured daily and part-out value", "llms.txt file published"]
+strengths_fr = ["Prix affichés port compris, selon la page de la base de données", "Historique de prix et prix le plus bas sur 30 jours", "Serveur MCP public, sans clé", "Notification de prix par l'application", "Valeur marchande des sets scellés mesurée chaque jour et valeur de démontage", "Fichier llms.txt publié"]
+weaknesses_en = ["Official LEGO only; alternative brands appear only in articles", "Database page lists 3255 sets compared at 9 shops (United States site read, prices in USD)", "Market value missing for some sets"]
+weaknesses_fr = ["Sets de marque LEGO seulement ; les marques alternatives n'apparaissent que dans des articles", "La page de la base de données indique 3255 sets comparés chez 9 boutiques (site américain lu, prix en USD)", "Valeur marchande absente pour certains sets"]
+size = [{n = 3255, unit = "sets"}, {n = 9, unit = "shops"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -99,7 +104,7 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://brickfact.com/database"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -123,55 +128,60 @@ weaknesses_fr = ["Mould King annoncé dans la foire aux questions mais sans fich
 size = [{n = 2890, unit = "products"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["brixies", "cada", "cobi", "jmbricklayer", "lumibricks", "nifeliz", "pantasy"]
 funding = ["affiliation", "donations"]
 
 [[resource.sources]]
-url = "https://planet-brick.com/marques/"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://planet-brick.com/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://planet-brick.com/a-propos/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 id = "la-brique-libre"
 name = "La Brique Libre"
 url = "https://labriquelibre.fr/"
-size = [{n = 381, unit = "sets"}]
+size = [{n = 754, unit = "sets"}, {n = 10, unit = "shops"}]
 feed = "https://labriquelibre.fr/rss.xml"
 group = "price-comparators"
 covers = ["official", "alternative", "news"]
 languages = ["fr"]
 countries = ["FR"]
 access = "free"
-summary_en = "Brick brands (LEGO, Pantasy, Lumibricks, CaDA, BlueBrixx) with prices from verified shops and an editorial guide."
-summary_fr = "Marques de briques (LEGO, Pantasy, Lumibricks, CaDA, BlueBrixx) avec les prix de boutiques vérifiées et un guide éditorial."
+summary_en = "Brick brands (LEGO, Pantasy, Lumibricks, CaDA, IAMBRICK, BlueBrixx) with prices from 10 verified shops and an editorial guide."
+summary_fr = "Marques de briques (LEGO, Pantasy, Lumibricks, CaDA, IAMBRICK, BlueBrixx) avec les prix de 10 boutiques vérifiées et un guide éditorial."
 strengths_en = ["Price per piece shown and ranking of best price per piece", "Editorial guide \"La Briquologie\" (AliExpress purchases, taxes and customs duties)", "France delivery cost given per brand (BlueBrixx 9.95 euros, free from 99 euros)"]
 strengths_fr = ["Prix par pièce affiché et classement des meilleurs prix par pièce", "Guide éditorial « La Briquologie » (achats sur AliExpress, taxes et droits de douane)", "Livraison France indiquée par marque (BlueBrixx 9.95 euros, offerte dès 99 euros)"]
-weaknesses_en = ["Small catalogue: 381 sets", "COBI and Mould King: brand page only, not tracked", "Official LEGO: 20 tracked sets only"]
-weaknesses_fr = ["Petit catalogue : 381 sets", "COBI et Mould King : fiche marque seulement, non suivis", "Sets de marque LEGO : 20 suivis seulement"]
+weaknesses_en = ["Small catalogue: 754 sets, of which 330 official LEGO", "COBI and Mould King not covered; brand pages for 6 brands only"]
+weaknesses_fr = ["Petit catalogue : 754 sets, dont 330 de marque LEGO", "COBI et Mould King non couverts ; fiches de marque pour 6 marques seulement"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
-brands = ["pantasy", "lumibricks", "cada", "bluebrixx"]
+confidence = "high"
+brands = ["pantasy", "lumibricks", "cada", "bluebrixx", "iambrick"]
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://labriquelibre.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://labriquelibre.fr/marques/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://labriquelibre.fr/transparence/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -180,9 +190,9 @@ name = "Brickmitri"
 url = "https://brickmitri.com/comparateur-lego/"
 group = "price-comparators"
 rank = {FR = 2}
-rank_reason_en = "Built from the affiliate feeds of French retailers (1384 sets, 14 shops), Amazon re-read hourly, price history per retailer and price alert by email without an account."
-rank_reason_fr = "Construit sur les flux d'affiliation de distributeurs français (1384 sets, 14 boutiques), Amazon relu toutes les heures, historique de prix par distributeur et alerte de prix par courriel sans compte."
-covers = ["official"]
+rank_reason_en = "Built from the affiliate feeds of French retailers (1489 sets, 15 shops), Amazon re-read hourly, price history per retailer and price alert by email without an account."
+rank_reason_fr = "Construit sur les flux d'affiliation de distributeurs français (1489 sets, 15 boutiques), Amazon relu toutes les heures, historique de prix par distributeur et alerte de prix par courriel sans compte."
+covers = ["official", "alternative"]
 languages = ["fr"]
 countries = ["FR"]
 access = "free"
@@ -190,19 +200,25 @@ summary_en = "Built from the affiliate feeds of French retailers; no account req
 summary_fr = "Alimenté par les flux d'affiliation des enseignes françaises ; aucun compte requis."
 strengths_en = ["Product price or delivered price, shipping included, at the user's choice", "Price history per retailer; price alert by email without an account", "Amazon re-read hourly; collection time shown on each offer", "Safeguards: an offer more than 50 percent above the official LEGO price is folded; unknown shipping never ranks first"]
 strengths_fr = ["Prix produit ou prix livré, port compris, au choix", "Historique de prix par enseigne ; alerte par courriel sans compte", "Amazon relu toutes les heures ; heure du relevé affichée par offre", "Garde-fous : offre à plus de 50 % au-dessus du tarif de marque LEGO repliée ; port inconnu jamais classé premier"]
-weaknesses_en = ["Official LEGO only", "Smyths Toys and King Jouet: search link without price", "Prices come from affiliate networks: retailers absent from them are not covered"]
-weaknesses_fr = ["Sets de marque LEGO seulement", "Smyths Toys et King Jouet : lien de recherche sans prix", "Prix issus des régies d'affiliation : les enseignes qui en sont absentes ne sont pas couvertes"]
-size = [{n = 1384, unit = "sets"}, {n = 14, unit = "shops"}]
+weaknesses_en = ["Alternative brands limited to COBI (812 sets) and Mattel Brick Shop", "Smyths Toys and King Jouet: search link without price", "Prices come from affiliate networks: retailers absent from them are not covered"]
+weaknesses_fr = ["Marques alternatives limitées à COBI (812 sets) et Mattel Brick Shop", "Smyths Toys et King Jouet : lien de recherche sans prix", "Prix issus des régies d'affiliation : les enseignes qui en sont absentes ne sont pas couvertes"]
+size = [{n = 1489, unit = "sets"}, {n = 15, unit = "shops"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "donations"]
+brands = ["cobi", "mattel-brick-shop"]
 
 [[resource.sources]]
 url = "https://brickmitri.com/comparateur-lego/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brickmitri.com/comparateur-cobi/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -211,26 +227,38 @@ name = "Avenue de la Brique"
 url = "https://www.avenuedelabrique.com/"
 feed = "https://www.avenuedelabrique.com/rss/actualites.rss"
 group = "price-comparators"
-covers = ["official"]
+covers = ["official", "alternative"]
 languages = ["fr"]
 countries = ["FR"]
 access = "free"
-summary_en = "Specialised in official LEGO, gathering French online shops."
-summary_fr = "Spécialisé dans les sets de marque LEGO, regroupant les boutiques en ligne françaises."
-strengths_en = ["Prices updated several times a day according to the home page", "Pages by release year"]
-strengths_fr = ["Prix actualisés plusieurs fois par jour selon la page d'accueil", "Pages par année de sortie"]
-weaknesses_en = ["Number of sets, history, alerts and shipping not established (home page and one yearly page only)", "Update frequency is a claim of the site, no date shown on offers"]
-weaknesses_fr = ["Nombre de sets, historique, alertes et port non établis (page d'accueil et une page annuelle seulement)", "Fréquence de mise à jour déclarée par le site, aucune date affichée sur les offres"]
+summary_en = "Specialised in official LEGO, gathering French online shops, with separate catalogues for seven alternative brands."
+summary_fr = "Spécialisé dans les sets de marque LEGO, regroupant les boutiques en ligne françaises, avec des catalogues distincts pour sept marques alternatives."
+strengths_en = ["Prices updated several times a day according to the home page", "Pages by release year", "52 partner merchants and 12792 official LEGO products according to the footer"]
+strengths_fr = ["Prix actualisés plusieurs fois par jour selon la page d'accueil", "Pages par année de sortie", "52 marchands partenaires et 12792 produits de marque LEGO selon le pied de page"]
+weaknesses_en = ["History, alerts and shipping not established", "Update frequency is a claim of the site, no date shown on offers"]
+weaknesses_fr = ["Historique, alertes et port non établis", "Fréquence de mise à jour déclarée par le site, aucune date affichée sur les offres"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 funding = ["affiliation"]
+brands = ["pantasy", "lumibricks", "cada", "mattel-brick-shop", "cobi", "brixies", "iambrick"]
+size = [{n = 52, unit = "shops"}, {n = 12792, unit = "products"}]
 
 [[resource.sources]]
 url = "https://www.avenuedelabrique.com/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.avenuedelabrique.com/autres-marques-de-briques"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.avenuedelabrique.com/pages/avenue-de-la-brique-comparateur-de-prix-lego/2"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -253,15 +281,15 @@ weaknesses_en = ["Official LEGO only", "Price history, alerts, API and shipping 
 weaknesses_fr = ["Sets de marque LEGO seulement", "Historique de prix, alertes, API et port non établis"]
 size = [{n = 13, unit = "countries"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://bricksvalue.com/fr"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -280,24 +308,34 @@ rank_reason_fr = "89 boutiques comparées aux Pays-Bas, en Belgique, en Allemagn
 covers = ["official"]
 languages = ["fr", "nl", "de", "en"]
 countries = ["NL", "BE", "DE", "FR"]
-access = "free-account"
+access = "freemium"
 summary_en = "Full history and alerts (price drop, back in stock, target price) on a free account."
 summary_fr = "Historique complet et alertes (baisse, retour en stock, prix cible) sur compte gratuit."
 strengths_en = ["89 shops compared in the Netherlands, Belgium, Germany and France", "Alerts for price drop, back in stock and target price"]
 strengths_fr = ["89 boutiques comparées aux Pays-Bas, en Belgique, en Allemagne et en France", "Alertes de baisse, de retour en stock et de prix cible"]
-weaknesses_en = ["Account required for alerts", "Official LEGO only", "Shipping included in price not established"]
-weaknesses_fr = ["Compte requis pour les alertes", "Sets de marque LEGO seulement", "Port compris dans le prix non établi"]
-size = [{n = 89, unit = "shops"}]
+weaknesses_en = ["Free account follows 5 sets; unlimited watchlist and collection value are in the paid Pro plan", "Official LEGO only", "Shipping included in price not established"]
+weaknesses_fr = ["Un compte gratuit suit 5 sets ; liste de suivi illimitée et valeur de la collection dans la formule Pro payante", "Sets de marque LEGO seulement", "Port compris dans le prix non établi"]
+size = [{n = 6194, unit = "sets"}, {n = 89, unit = "shops"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
-funding = ["affiliation"]
+confidence = "high"
+funding = ["affiliation", "subscription"]
 
 [[resource.sources]]
 url = "https://bricktracker.eu/fr"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://bricktracker.eu/fr/pro"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://bricktracker.eu/fr/about"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -305,9 +343,9 @@ id = "lakea"
 name = "Lakea"
 url = "https://lakea.net/?lang=fr"
 rank = {intl = 1}
-rank_reason_en = "Independent service on its own price collection covering 21675 sets, 138 shops, 7509 parts and 7243 minifigures, with a commission declared to play no part in ranking; tracked since Apr 2026 only."
-rank_reason_fr = "Service indépendant fondé sur son propre relevé de prix couvrant 21675 sets, 138 boutiques, 7509 pièces et 7243 minifigurines, avec une commission déclarée sans effet sur le classement ; suivi depuis avr. 2026 seulement."
-size = [{n = 21675, unit = "sets"}, {n = 138, unit = "shops"}, {n = 7509, unit = "parts"}, {n = 7243, unit = "minifigures"}]
+rank_reason_en = "Independent service on its own price collection covering 21823 sets, 140 shops and 7355 minifigures, with a commission declared to play no part in ranking; tracked since Apr 2026 only."
+rank_reason_fr = "Service indépendant fondé sur son propre relevé de prix couvrant 21823 sets, 140 boutiques et 7355 minifigurines, avec une commission déclarée sans effet sur le classement ; suivi depuis avr. 2026 seulement."
+size = [{n = 21823, unit = "sets"}, {n = 140, unit = "shops"}, {n = 7355, unit = "minifigures"}]
 feed = "https://lakea.net/rss.xml"
 group = "price-comparators"
 covers = ["official", "parts", "minifigures"]
@@ -316,20 +354,25 @@ countries = ["international"]
 access = "free"
 summary_en = "Independent service built on its own price collection for official LEGO, also covering parts, minifigures and display cases."
 summary_fr = "Service indépendant fondé sur ses propres relevés de prix de sets de marque LEGO, couvrant aussi pièces, minifigurines et vitrines."
-strengths_en = ["Price measurements kept over time (tracked since Apr 2026)", "Commission declared to play no part in ranking; limits of the measurement documented", "Single bricks and minifigures priced, which most comparators do not do", "Display cases covered: 1434"]
-strengths_fr = ["Relevés de prix conservés (suivi depuis avr. 2026)", "Commission déclarée sans effet sur le classement ; limites de mesure documentées", "Pièces et minifigurines à l'unité comparées, ce que la plupart des comparateurs ne font pas", "Vitrines couvertes : 1434"]
+strengths_en = ["Price measurements kept over time (tracked since Apr 2026)", "Commission declared to play no part in ranking; limits of the measurement documented", "Single bricks and minifigures priced, which most comparators do not do", "Display cases covered: 1454"]
+strengths_fr = ["Relevés de prix conservés (suivi depuis avr. 2026)", "Commission déclarée sans effet sur le classement ; limites de mesure documentées", "Pièces et minifigurines à l'unité comparées, ce que la plupart des comparateurs ne font pas", "Vitrines couvertes : 1454"]
 weaknesses_en = ["Tracking only since Apr 2026", "Alternative brands not covered", "Shipping, alerts and API not established"]
 weaknesses_fr = ["Suivi depuis avr. 2026 seulement", "Marques alternatives non couvertes", "Port, alertes et API non établis"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://lakea.net/?lang=fr"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://lakea.net/info/affiliate?lang=fr"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -338,26 +381,36 @@ name = "AltBrickScan"
 url = "https://altbrickscan.com/fr-FR/"
 group = "price-comparators"
 covers = ["official", "alternative"]
-languages = ["fr", "en"]
-countries = ["international"]
+languages = ["fr", "en", "nl", "de"]
+countries = ["NL", "BE", "DE", "FR", "GB"]
 access = "free"
-summary_en = "Described as a prototype: multi-brand, announced as showing prices with delivery to the chosen country, plus price history and an email alert."
-summary_fr = "Décrit comme un prototype : multimarque, annoncé avec prix livraison comprise vers le pays choisi, historique de prix et alerte par courriel."
-strengths_en = ["Delivery to France included in the price, as announced", "History and alert below a threshold, as announced"]
-strengths_fr = ["Livraison vers la France comprise dans le prix, selon l'annonce", "Historique et alerte sous seuil, selon l'annonce"]
-weaknesses_en = ["An earlier reading reported sample data flagged as provisional for the prototype; not reproduced in the latest reading", "No coverage figure published"]
-weaknesses_fr = ["Une lecture antérieure a relevé des données d'exemple signalées comme provisoires pour le prototype ; non reproduit à la dernière lecture", "Aucun chiffre de couverture publié"]
+summary_en = "Multi-brand comparison of compatible brick brands, scanned four times a day, with delivery to the chosen country included, price history and an email alert."
+summary_fr = "Comparaison multimarque des marques de briques compatibles, relevée quatre fois par jour, avec livraison vers le pays choisi comprise, historique de prix et alerte par courriel."
+strengths_en = ["Delivery to the chosen country included in the price when known (Netherlands, Belgium, Germany, France, United Kingdom), as stated", "Price history and email alert below a target price, as stated"]
+strengths_fr = ["Livraison vers le pays choisi comprise dans le prix quand elle est connue (Pays-Bas, Belgique, Allemagne, France, Royaume-Uni), selon le site", "Historique et alerte par courriel sous un prix cible, selon le site"]
+weaknesses_en = ["Operator not named: a placeholder stands in the about page", "No coverage figure published; prices marked ~ when shipping is unknown or the price is converted"]
+weaknesses_fr = ["Exploitant non nommé : un texte provisoire tient lieu dans la page à propos", "Aucun chiffre de couverture publié ; prix marqués ~ quand le port est inconnu ou le prix converti"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 brands = ["lumibricks", "pantasy", "mould-king", "cada", "cobi", "bluebrixx"]
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://altbrickscan.com/fr-FR/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://altbrickscan.com/fr-FR/about.html"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://altbrickscan.com/fr-FR/faq.html"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -366,22 +419,22 @@ name = "Brickwatch"
 url = "https://www.brickwatch.net/fr-FR/"
 group = "price-comparators"
 rank = {intl = 5, FR = 4, NL = 1, GB = 1}
-rank_reason_en = "Price history and discount against the official price at several retailers, published by Kiobi BV (Netherlands) with France and United Kingdom variants; the France variant lists 7033 sets."
-rank_reason_fr = "Historique de prix et remise par rapport au prix officiel chez plusieurs distributeurs, édité par Kiobi BV (Pays-Bas) avec des variantes France et Royaume-Uni ; la variante France liste 7033 sets."
+rank_reason_en = "Price history and discount against the official price at several retailers, published by Kiobi BV (Netherlands) with France and United Kingdom variants; the France variant lists 7156 sets."
+rank_reason_fr = "Historique de prix et remise par rapport au prix officiel chez plusieurs distributeurs, édité par Kiobi BV (Pays-Bas) avec des variantes France et Royaume-Uni ; la variante France liste 7156 sets."
 covers = ["official"]
 languages = ["fr", "en", "nl"]
 countries = ["NL", "FR", "GB"]
 access = "free-account"
 summary_en = "Watch on official LEGO prices at several retailers, published by Kiobi BV (Netherlands), with France and United Kingdom variants."
 summary_fr = "Veille des tarifs de marque LEGO chez plusieurs détaillants, édité par Kiobi BV (Pays-Bas), avec variantes France et Royaume-Uni."
-strengths_en = ["Price history and discount against the official price", "Email notification at each price change of a watched set", "France variant lists 7033 sets"]
-strengths_fr = ["Historique des prix et remise par rapport au prix public", "Notification par courriel à chaque changement de prix d'un set surveillé", "La variante France liste 7033 sets"]
+strengths_en = ["Price history and discount against the official price", "Email notification at each price change of a watched set", "France variant lists 7156 sets"]
+strengths_fr = ["Historique des prix et remise par rapport au prix public", "Notification par courriel à chaque changement de prix d'un set surveillé", "La variante France liste 7156 sets"]
 weaknesses_en = ["Terms of use forbid robots, scripts and scraping: no automated collection", "Registration required for some functions", "No public API"]
 weaknesses_fr = ["Conditions d'utilisation interdisant robots, scripts et aspiration : aucune collecte automatisée", "Inscription requise pour certaines fonctions", "Pas d'API publique"]
-size = [{n = 7033, unit = "sets"}]
+size = [{n = 7156, unit = "sets"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -393,7 +446,7 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://www.brickwatch.net/fr-FR/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -402,8 +455,8 @@ name = "Brickyes"
 url = "https://www.brickyes.com/nl-nl/lego"
 group = "price-comparators"
 rank = {NL = 4}
-rank_reason_en = "2995 in-stock official sets with shipping included in prices, a watchlist with email alerts and a flag for sets about to be retired; Dutch interface."
-rank_reason_fr = "2995 sets de marque LEGO en stock avec port compris dans les prix, une liste de suivi avec alertes par courriel et un repère pour les sets bientôt retirés ; interface en néerlandais."
+rank_reason_en = "3058 in-stock official sets with shipping included in prices, a watchlist with email alerts and a flag for sets about to be retired; Dutch interface."
+rank_reason_fr = "3058 sets de marque LEGO en stock avec port compris dans les prix, une liste de suivi avec alertes par courriel et un repère pour les sets bientôt retirés ; interface en néerlandais."
 covers = ["official"]
 languages = ["nl"]
 countries = ["NL"]
@@ -414,17 +467,17 @@ strengths_en = ["Shipping included in prices", "Watchlist with price alerts by e
 strengths_fr = ["Port compris dans les prix", "Liste de surveillance avec alertes de prix par courriel", "Signalement des sets bientôt retirés"]
 weaknesses_en = ["Dutch interface; Dutch offers, delivery to France not established", "Official LEGO only"]
 weaknesses_fr = ["Interface néerlandaise ; offres néerlandaises, livraison en France non établie", "Sets de marque LEGO seulement"]
-size = [{n = 2995, unit = "sets"}]
+size = [{n = 3058, unit = "sets"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation", "ads"]
 
 [[resource.sources]]
 url = "https://www.brickyes.com/nl-nl/lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -433,29 +486,29 @@ name = "BricksDeal"
 url = "https://bricksdeal.com/de-en"
 group = "price-comparators"
 rank = {DE = 4, NL = 3, BE = 2}
-rank_reason_en = "17519 sets compared by set number at shops in the Netherlands, Belgium and Germany, with the lowest price of the previous 90 days and an email price alert (earlier reading); France not covered."
-rank_reason_fr = "17519 sets comparés par numéro de set dans des boutiques des Pays-Bas, de Belgique et d'Allemagne, avec le prix le plus bas des 90 jours précédents et une alerte de prix par courriel (lecture antérieure) ; France non couverte."
+rank_reason_en = "17649 sets compared by set number at 23 shops in the Netherlands, Belgium and Germany, with the lowest price of the previous 90 days and an email price alert; France not covered."
+rank_reason_fr = "17649 sets comparés par numéro de set dans 23 boutiques des Pays-Bas, de Belgique et d'Allemagne, avec le prix le plus bas des 90 jours précédents et une alerte de prix par courriel ; France non couverte."
 covers = ["official"]
 languages = ["en", "de", "nl"]
 countries = ["NL", "BE", "DE"]
 access = "free"
 summary_en = "Official LEGO compared by set number, with shops in the Netherlands, Belgium and Germany."
 summary_fr = "Sets de marque LEGO comparés par numéro de set, avec des boutiques aux Pays-Bas, en Belgique et en Allemagne."
-strengths_en = ["Comparison by set number", "Comparison with the official price and the lowest price of the previous 90 days, per the earlier reading", "Price alert by email, per the earlier reading"]
-strengths_fr = ["Comparaison par numéro de set", "Comparaison au prix public et au plus bas des 90 jours précédents, selon la lecture antérieure", "Alerte de prix par courriel, selon la lecture antérieure"]
+strengths_en = ["Comparison by set number", "Comparison with the official price and the lowest price of the previous 90 days", "Price alert by email: one message as soon as a shop drops below the chosen price"]
+strengths_fr = ["Comparaison par numéro de set", "Comparaison au prix public et au plus bas des 90 jours précédents", "Alerte de prix par courriel : un message dès qu'une boutique passe sous le prix choisi"]
 weaknesses_en = ["Shops in the Netherlands, Belgium and Germany only: France not covered", "Official LEGO only"]
 weaknesses_fr = ["Boutiques aux Pays-Bas, en Belgique et en Allemagne seulement : France non couverte", "Sets de marque LEGO seulement"]
-size = [{n = 17519, unit = "sets"}]
+size = [{n = 17649, unit = "sets"}, {n = 23, unit = "shops"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://bricksdeal.com/de-en"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -467,26 +520,28 @@ rank_reason_en = "Five-level assessment of each offer against the previous 365 d
 rank_reason_fr = "Évaluation à cinq niveaux de chaque offre par rapport aux 365 jours précédents et à la médiane des offres pour les sets retirés, relevé quotidien conservé et méthode publiée."
 feed = "https://klockometr.pl/feed/"
 group = "price-comparators"
-covers = ["official"]
+covers = ["official", "alternative"]
 languages = ["pl"]
 countries = ["PL"]
 access = "free"
-summary_en = "Five-level assessment of each offer against the previous 365 days and the median of offers for retired sets, on top of a price history for official LEGO. Useful as a method reference."
-summary_fr = "Évaluation de l'offre sur cinq niveaux comparée aux 365 derniers jours et médiane des offres des sets retirés, en plus d'un historique de prix des sets de marque LEGO. Utile comme référence de méthode."
+summary_en = "Five-level assessment of each offer against the previous 365 days and the median of offers for retired sets, with price history for official LEGO and 15 other brands. Useful as a method reference."
+summary_fr = "Évaluation de l'offre sur cinq niveaux comparée aux 365 derniers jours et médiane des offres des sets retirés, avec historique de prix des sets de marque LEGO et de 15 autres marques. Référence de méthode."
 strengths_en = ["Daily collection kept permanently", "Published method: median rather than average, number of cheaper days shown", "Planned retirement dates taken from the Brickset catalogue"]
 strengths_fr = ["Relevé quotidien conservé définitivement", "Méthode publiée : médiane plutôt que moyenne, nombre de jours moins chers affiché", "Dates de retrait prévues issues du catalogue Brickset"]
-weaknesses_en = ["Polish market (zloty): outside the France scope", "Official LEGO only"]
-weaknesses_fr = ["Marché polonais (zloty) : hors périmètre France", "Sets de marque LEGO seulement"]
+weaknesses_en = ["Polish market (zloty): outside the France scope", "Other brands (Playmobil included) are 4980 of the 12193 priced sets; price history stated to cover 62 days so far"]
+weaknesses_fr = ["Marché polonais (zloty) : hors périmètre France", "Les autres marques (Playmobil compris) font 4980 des 12193 sets avec prix ; historique de prix déclaré sur 62 jours à ce jour"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation"]
+brands = ["cobi", "sluban", "mould-king", "cada", "reobrix", "pantasy", "bluebrixx", "nanoblock", "mattel-brick-shop"]
+size = [{n = 12193, unit = "sets"}, {n = 16, unit = "brands"}]
 
 [[resource.sources]]
 url = "https://klockometr.pl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -494,9 +549,9 @@ id = "brickmerge"
 name = "Brickmerge"
 url = "https://www.brickmerge.de/"
 rank = {DE = 2}
-rank_reason_en = "Running since 2014, with free price and discount alerts, price history and a daily comparison of dozens of German online merchants for more than 7000 sets."
-rank_reason_fr = "En service depuis 2014, avec des alertes de prix et de remise gratuites, un historique de prix et une comparaison quotidienne de dizaines de marchands en ligne allemands pour plus de 7000 sets."
-size = [{n = 7000, unit = "sets", approx = "more-than"}]
+rank_reason_en = "Running since 2014, with free price and discount alerts, price history and a comparison of more than 50 German online merchants for more than 7000 sets."
+rank_reason_fr = "En service depuis 2014, avec des alertes de prix et de remise gratuites, un historique de prix et une comparaison de plus de 50 marchands en ligne allemands pour plus de 7000 sets."
+size = [{n = 7000, unit = "sets", approx = "more-than"}, {n = 50, unit = "shops", approx = "more-than"}]
 feed = "https://www.brickmerge.de/rss_aktuell.xml"
 group = "price-comparators"
 covers = ["official"]
@@ -505,20 +560,20 @@ countries = ["DE"]
 access = "free"
 summary_en = "Running since 2014 for official LEGO, with price alert, discount alert and price history."
 summary_fr = "En service depuis 2014 pour les sets de marque LEGO, avec alerte de prix, alerte de remise et historique."
-strengths_en = ["Free price alert and discount alert", "Daily comparison of dozens of German online merchants", "Retirement tracking and discount against the official price"]
-strengths_fr = ["Alerte de prix et alerte de remise gratuites", "Comparaison quotidienne de dizaines de marchands en ligne allemands", "Suivi des fins de vie et remise par rapport au prix public"]
+strengths_en = ["Free price alert and discount alert", "Comparison of more than 50 German online merchants, prices compared several times an hour as stated", "Retirement tracking and discount against the official price"]
+strengths_fr = ["Alerte de prix et alerte de remise gratuites", "Comparaison de plus de 50 marchands en ligne allemands, prix comparés plusieurs fois par heure selon le site", "Suivi des fins de vie et remise par rapport au prix public"]
 weaknesses_en = ["German merchants: delivery to France not established", "Official LEGO only"]
 weaknesses_fr = ["Marchands allemands : livraison en France non établie", "Sets de marque LEGO seulement"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://www.brickmerge.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -527,34 +582,34 @@ name = "Brick-Tracker.de"
 url = "https://www.brick-tracker.de/index.php"
 group = "price-comparators"
 rank = {DE = 3}
-rank_reason_en = "6760 sets at more than 50 shops and 415419 published prices, with a market analysis of retiring sets filterable by retirement year, theme, price and piece count."
-rank_reason_fr = "6760 sets dans plus de 50 boutiques et 415419 prix publiés, avec une analyse du marché des sets en fin de vie filtrable par année de retrait, thème, prix et nombre de pièces."
+rank_reason_en = "6859 sets at more than 50 shops and 419662 published prices, with a market analysis of retiring sets filterable by retirement year, theme, price and piece count."
+rank_reason_fr = "6859 sets dans plus de 50 boutiques et 419662 prix publiés, avec une analyse du marché des sets en fin de vie filtrable par année de retrait, thème, prix et nombre de pièces."
 covers = ["official"]
 languages = ["de"]
 countries = ["DE"]
 access = "free"
 summary_en = "Market analysis of retiring sets, with price alert, wish list and collection tool, for official LEGO."
 summary_fr = "Analyse de marché des sets en fin de vie, avec alerte de prix, liste de souhaits et outil de collection, pour les sets de marque LEGO."
-strengths_en = ["Market analysis filterable by retirement year, theme, price and piece count", "Price chart per set and price alert", "Number of prices published: 415419"]
-strengths_fr = ["Analyse de marché filtrable par année de fin de vie, thème, prix et nombre de pièces", "Graphique de prix par set et alerte de prix", "Nombre de prix publiés : 415419"]
+strengths_en = ["Market analysis filterable by retirement year, theme, price and piece count", "Price chart per set and price alert", "Number of prices published: 419662"]
+strengths_fr = ["Analyse de marché filtrable par année de fin de vie, thème, prix et nombre de pièces", "Graphique de prix par set et alerte de prix", "Nombre de prix publiés : 419662"]
 weaknesses_en = ["German merchants only: delivery to France not established", "Official LEGO only"]
 weaknesses_fr = ["Marchands allemands seulement : livraison en France non établie", "Sets de marque LEGO seulement"]
-size = [{n = 6760, unit = "sets"}, {n = 50, unit = "shops", approx = "more-than"}]
+size = [{n = 6859, unit = "sets"}, {n = 50, unit = "shops", approx = "more-than"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation", "subscription"]
 
 [[resource.sources]]
 url = "https://www.brick-tracker.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.brick-tracker.de/lego-marktanalyse.php"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -570,19 +625,19 @@ summary_en = "Set base and collection manager for official LEGO, with prices fro
 summary_fr = "Base de sets et gestion de collection de marque LEGO, avec prix issus des flux marchands et historique."
 strengths_en = ["Price shown both excluding and including shipping", "Price history"]
 strengths_fr = ["Prix affiché hors port et port compris", "Historique de prix"]
-weaknesses_en = ["Offers for 3891 sets only, from 16 merchants", "German merchants: delivery to France not established"]
-weaknesses_fr = ["Offres pour 3891 sets seulement, de 16 marchands", "Marchands allemands : livraison en France non établie"]
-size = [{n = 3891, unit = "sets"}, {n = 16, unit = "shops"}]
+weaknesses_en = ["Offers for 3847 sets only, from 16 merchants", "German merchants: delivery to France not established"]
+weaknesses_fr = ["Offres pour 3847 sets seulement, de 16 marchands", "Marchands allemands : livraison en France non établie"]
+size = [{n = 3847, unit = "sets"}, {n = 16, unit = "shops"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://brickguide.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -603,14 +658,14 @@ weaknesses_fr = ["Prix affichés hors port", "Marques alternatives non couvertes
 size = [{n = 17000, unit = "sets", approx = "more-than"}, {n = 19000, unit = "minifigures"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://www.templeofbricks.com/fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -620,30 +675,35 @@ url = "https://toysetfox.com/fr-fr/guides/alternatives-a-lego"
 group = "price-comparators"
 covers = ["official", "alternative"]
 languages = ["fr", "de", "nl", "en"]
-countries = ["FR", "DE", "NL"]
+countries = ["international"]
 access = "free"
 summary_en = "Toy sets compared by manufacturer set number (Playmobil, Schleich, COBI and others), with guides on alternative brick brands; official LEGO sets are listed too (LEGO brand page)."
 summary_fr = "Jeux et sets comparés par numéro du fabricant (Playmobil, Schleich, COBI et autres), guides sur les marques de briques alternatives ; sets de marque LEGO aussi listés (page de la marque LEGO)."
-strengths_en = ["Comparison by set number, manufacturer price shown when published", "Guide on alternatives to LEGO", "Declares that it neither sells nor tests products"]
-strengths_fr = ["Comparaison par numéro de set, prix du fabricant affiché quand il est publié", "Guide sur les alternatives à LEGO", "Déclare ne rien vendre ni tester"]
-weaknesses_en = ["Brick-brand coverage is a small part of a general toy catalogue; size not established", "Offers seen in the French guide come from a single shop (KidInn)"]
-weaknesses_fr = ["Couverture des marques de briques limitée dans un catalogue généraliste de jouets ; taille non établie", "Offres vues dans le guide français issues d'une seule boutique (KidInn)"]
+strengths_en = ["Comparison by set number, manufacturer price shown when published", "Guide on alternatives to LEGO", "Declares that it neither sells nor tests products; published by Made by Spin (Netherlands)"]
+strengths_fr = ["Comparaison par numéro de set, prix du fabricant affiché quand il est publié", "Guide sur les alternatives à LEGO", "Déclare ne rien vendre ni tester ; édité par Made by Spin (Pays-Bas)"]
+weaknesses_en = ["Brick-brand coverage is a small part of a general toy catalogue (LEGO: 5941 sets)", "Offers seen in the French guide come from a single shop (KidInn)"]
+weaknesses_fr = ["Couverture des marques de briques limitée dans un catalogue généraliste de jouets (LEGO : 5941 sets)", "Offres vues dans le guide français issues d'une seule boutique (KidInn)"]
 status = "active"
 last_activity = "2026-09-30"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
-brands = ["cobi", "cada", "mould-king", "bluebrixx", "brixies", "reobrix", "pantasy", "lumibricks", "keeppley", "loz", "nanoblock", "sluban", "mattel-brick-shop", "wange"]
+confidence = "medium"
+brands = ["cobi", "mould-king", "cada", "sluban", "reobrix", "mattel-brick-shop"]
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://toysetfox.com/fr-fr/guides/alternatives-a-lego"
 date = "2026-09-30"
-kind = "indexed"
+kind = "read"
 
 [[resource.sources]]
-url = "https://toysetfox.com/"
-date = "2026-11-23"
+url = "https://toysetfox.com/fr-fr/a-propos"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://toysetfox.com/fr-fr/marques"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -659,9 +719,9 @@ summary_en = "Set lists by alternative brand (Mould King page read) with price c
 summary_fr = "Listes de sets par marque alternative (page Mould King lue) avec comparaison de prix et filtre de disponibilité."
 strengths_en = ["Filter on sets still available", "Lists by brand theme"]
 strengths_fr = ["Filtre sur les sets encore disponibles", "Listes par thème de marque"]
-weaknesses_en = ["Only one brand page read", "Countries of the offers and update dates not established"]
-weaknesses_fr = ["Une seule page de marque lue", "Pays des offres et dates de mise à jour non établis"]
-status = "active"
+weaknesses_en = ["Only one brand page read", "Countries of the offers and update dates not established", "Unreachable on 5 Dec 2026: error 525 on every address of the domain, as in the weekly link probes"]
+weaknesses_fr = ["Une seule page de marque lue", "Pays des offres et dates de mise à jour non établis", "Inaccessible le 5 déc. 2026 : erreur 525 sur toutes les adresses du domaine, comme aux contrôles hebdomadaires des liens"]
+status = "dead"
 checked = "2026-11-23"
 added = "2026-11-23"
 last_activity = "2026-11-23"
@@ -689,17 +749,17 @@ strengths_en = ["Many offers per set", "Filters by age, piece count and adult se
 strengths_fr = ["Nombreuses offres par set", "Filtres par âge, nombre de pièces et sets adultes", "Graphique d'évolution du prix"]
 weaknesses_en = ["Alternative brands not seen in the LEGO category", "General catalogue: not specialised in sets, includes toys of all ages", "Product count limited to the LEGO box set category of idealo.fr"]
 weaknesses_fr = ["Marques alternatives non vues dans la catégorie LEGO", "Catalogue généraliste : non spécialisé en sets, inclut des jouets de tous âges", "Nombre de produits limité à la catégorie coffret LEGO d'idealo.fr"]
-size = [{n = 5893, unit = "products"}]
+size = [{n = 5652, unit = "products"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://www.idealo.fr/cat/9552/lego.html"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -713,20 +773,26 @@ countries = ["FR"]
 access = "free"
 summary_en = "General catalogue with a LEGO category listing sets with best price."
 summary_fr = "Catalogue généraliste avec une catégorie LEGO listant les sets avec leur meilleur prix."
-strengths_en = ["Best price and discount shown per set", "Adult age range shown for adult sets"]
-strengths_fr = ["Meilleur prix et remise affichés par set", "Tranche d'âge adulte indiquée pour les sets adultes"]
-weaknesses_en = ["Few sets with reviews; no alternative brands seen", "History, alerts and shipping not established"]
-weaknesses_fr = ["Peu de fiches avec avis ; pas de marques alternatives vues", "Historique, alertes et port non établis"]
+strengths_en = ["Best price and discount shown per set", "Adult age range shown for adult sets", "Shipping costs and stock shown, price history per product (about page)"]
+strengths_fr = ["Meilleur prix et remise affichés par set", "Tranche d'âge adulte indiquée pour les sets adultes", "Frais de port et stock affichés, historique de prix par produit (page à propos)"]
+weaknesses_en = ["Few sets with reviews; no alternative brands seen", "Price alerts not established"]
+weaknesses_fr = ["Peu de fiches avec avis ; pas de marques alternatives vues", "Alertes de prix non établies"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 funding = ["affiliation"]
+size = [{n = 5237, unit = "products"}, {n = 37, unit = "shops"}]
 
 [[resource.sources]]
 url = "https://ledenicheur.fr/c/lego"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://ledenicheur.fr/information/a-propos-nous"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -735,22 +801,22 @@ name = "Geizhals"
 url = "https://geizhals.at/"
 group = "price-comparators"
 rank = {DE = 5, AT = 1}
-rank_reason_en = "General catalogue with a separate category for alternative brick brands: 5006 LEGO products and 1946 products of other brands on geizhals.at; read through indexed pages only."
-rank_reason_fr = "Catalogue généraliste avec une catégorie distincte pour les marques de briques alternatives : 5006 produits de marque LEGO et 1946 produits d'autres marques sur geizhals.at ; lu par des pages indexées seulement."
+rank_reason_en = "General catalogue with a separate category for alternative brick brands: 4999 LEGO products and 1952 products of other brands on geizhals.at; read through indexed pages only."
+rank_reason_fr = "Catalogue généraliste avec une catégorie distincte pour les marques de briques alternatives : 4999 produits de marque LEGO et 1952 produits d'autres marques sur geizhals.at ; lu par des pages indexées seulement."
 covers = ["official", "alternative"]
 languages = ["de"]
 countries = ["AT", "DE"]
 access = "free"
 summary_en = "General catalogue with a LEGO category and a separate category for alternative brick brands (CaDA, Cobi and others)."
 summary_fr = "Catalogue généraliste avec une catégorie LEGO et une catégorie distincte pour les marques de briques alternatives (CaDA, Cobi et autres)."
-strengths_en = ["Separate category for alternative brands", "Variants per set and price change indicator", "Option to include shipping, with the Austrian parcel tax when passed on by the merchant", "Counts on geizhals.at: 5006 LEGO products and 1946 brick products of other brands"]
-strengths_fr = ["Catégorie distincte pour les marques alternatives", "Variantes par set et indicateur de variation de prix", "Option port compris, avec la taxe de colis autrichienne quand le marchand la répercute", "Comptes sur geizhals.at : 5006 produits LEGO et 1946 produits de briques d'autres marques"]
-weaknesses_en = ["Austrian and German merchants: delivery to France not established", "Direct reading is blocked by a Cloudflare challenge according to an earlier test; only indexed pages were used"]
-weaknesses_fr = ["Marchands autrichiens et allemands : livraison en France non établie", "Lecture directe bloquée par un défi Cloudflare selon un test antérieur ; seules des pages indexées ont servi"]
-size = [{n = 5006, unit = "products"}, {n = 1946, unit = "products"}]
+strengths_en = ["Separate category for alternative brands", "Variants per set and price change indicator", "Option to include shipping, with the Austrian parcel tax when passed on by the merchant", "Counts on geizhals.at: 4999 LEGO products and 1952 brick products of other brands"]
+strengths_fr = ["Catégorie distincte pour les marques alternatives", "Variantes par set et indicateur de variation de prix", "Option port compris, avec la taxe de colis autrichienne quand le marchand la répercute", "Comptes sur geizhals.at : 4999 produits LEGO et 1952 produits de briques d'autres marques"]
+weaknesses_en = ["Austrian and German merchants: delivery to France not established"]
+weaknesses_fr = ["Marchands autrichiens et allemands : livraison en France non établie"]
+size = [{n = 4999, unit = "products"}, {n = 1952, unit = "products"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cada", "cobi", "lumibricks", "mould-king", "pantasy", "mattel-brick-shop"]
@@ -758,12 +824,12 @@ funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://geizhals.at/?cat=spzglego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
 
 [[resource.sources]]
 url = "https://geizhals.at/?cat=spzgbuk"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "indexed"
 
 [[resource]]
@@ -772,8 +838,8 @@ name = "VERObricks"
 url = "https://verobricks.com/"
 group = "price-comparators"
 rank = {DE = 1}
-rank_reason_en = "Official LEGO and alternative brands in the same search: more than 17000 sets, 60 brands and more than 190 shops, final prices including shipping to Germany, price alert and history; figures published by the site itself."
-rank_reason_fr = "Sets de marque LEGO et marques alternatives dans une même recherche : plus de 17000 sets, 60 marques et plus de 190 boutiques, prix finaux port vers l'Allemagne compris, alerte de prix et historique ; chiffres publiés par le site lui-même."
+rank_reason_en = "Official LEGO and alternative brands in the same search: more than 18000 sets, 65 brands and 269 shops, final prices including shipping to Germany, price alert and history; figures published by the site itself."
+rank_reason_fr = "Sets de marque LEGO et marques alternatives dans une même recherche : plus de 18000 sets, 65 marques et 269 boutiques, prix finaux port vers l'Allemagne compris, alerte de prix et historique ; chiffres publiés par le site lui-même."
 covers = ["official", "alternative"]
 languages = ["de"]
 countries = ["DE"]
@@ -784,10 +850,10 @@ strengths_en = ["Final prices including shipping to Germany, no registration", "
 strengths_fr = ["Prix finaux port compris vers l'Allemagne, sans inscription", "Alerte de prix par set, graphiques d'historique et signalement du plus bas sur 90 jours", "Plusieurs marques alternatives comparées dans la même recherche"]
 weaknesses_en = ["Shipping computed for Germany: France delivery not established", "Figures published by the site itself, not checked independently"]
 weaknesses_fr = ["Port calculé pour l'Allemagne : livraison en France non établie", "Chiffres publiés par le site lui-même, non vérifiés de façon indépendante"]
-size = [{n = 17000, unit = "sets", approx = "more-than"}, {n = 60, unit = "brands"}, {n = 190, unit = "shops", approx = "more-than"}]
+size = [{n = 18000, unit = "sets", approx = "more-than"}, {n = 65, unit = "brands"}, {n = 269, unit = "shops"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cobi", "bluebrixx", "brixies", "bryx", "cada", "mould-king", "reobrix", "pantasy", "lumibricks", "jmbricklayer", "xingbao", "jiestar", "sembo-block", "keeppley", "wange", "mork", "rastar", "nifeliz", "sluban", "mattel-brick-shop", "revell-brick-system", "panlos", "loz"]
@@ -795,7 +861,7 @@ funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://verobricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -813,29 +879,29 @@ strengths_en = ["Sets identified by number and barcode to avoid confusion betwee
 strengths_fr = ["Sets identifiés par numéro et code-barres pour éviter les confusions entre versions", "Filtres par thème, nombre de pièces, âge, exclusivité et année de sortie", "Couvre calendriers de l'Avent, exclusivités d'enseigne et sachets promotionnels"]
 weaknesses_en = ["Official LEGO only", "Shipping treatment contradictory: the about page says prices exclude shipping, the home page says shipping is included"]
 weaknesses_fr = ["Sets de marque LEGO seulement", "Traitement du port contradictoire : la page à propos indique des prix hors port, la page d'accueil du port compris"]
-size = [{n = 10615, unit = "sets"}]
+size = [{n = 10634, unit = "sets"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://www.comparobrick.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.comparobrick.fr/pages/a-propos"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 id = "chez-emil"
 name = "Chez Emil"
 url = "https://chezemil.fr/"
-size = [{n = 1570, unit = "sets"}]
+size = [{n = 1707, unit = "sets"}]
 feed = "https://chezemil.fr/feed/"
 group = "price-comparators"
 covers = ["official"]
@@ -846,18 +912,23 @@ summary_en = "Multi-category (official LEGO, consumer electronics, video games),
 summary_fr = "Multicatégorie (sets de marque LEGO, high-tech, jeux vidéo), avec offres marchands regroupées par produit et historique des prix."
 strengths_en = ["Offers from several merchants grouped on one page", "Record low and median shown to judge a promotion"]
 strengths_fr = ["Offres de plusieurs marchands regroupées sur une même fiche", "Record et médiane affichés pour juger une promotion"]
-weaknesses_en = ["General site: LEGO is one of three catalogues", "Publisher, shipping, alerts and merchant list not established"]
-weaknesses_fr = ["Site généraliste : LEGO est l'un des trois catalogues", "Éditeur, port, alertes et liste des marchands non établis"]
+weaknesses_en = ["General site: LEGO is one of three catalogues", "Run by a sole trader; shipping, alerts and merchant list not established"]
+weaknesses_fr = ["Site généraliste : LEGO est l'un des trois catalogues", "Édité par une personne physique ; port, alertes et liste des marchands non établis"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
-funding = ["affiliation", "ads"]
+confidence = "medium"
+funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://chezemil.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://chezemil.fr/mentions-legales"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -865,9 +936,9 @@ id = "brickset"
 name = "Brickset"
 url = "https://brickset.com/"
 rank = {intl = 1}
-rank_reason_en = "Reference for official LEGO sets since 1997 with minifigures, parts, colours and inventories, 23674 entries, API v3 and CSV export of the collection; no alternative brands."
-rank_reason_fr = "Référence des sets de marque LEGO depuis 1997 avec minifigurines, pièces, couleurs et inventaires, 23674 entrées, API v3 et export CSV de la collection ; pas de marques alternatives."
-size = [{n = 23674, unit = "entries"}]
+rank_reason_en = "Reference for official LEGO sets since 1997 with minifigures, parts, colours and inventories, 23718 entries, API v3 and CSV export of the collection; no alternative brands."
+rank_reason_fr = "Référence des sets de marque LEGO depuis 1997 avec minifigurines, pièces, couleurs et inventaires, 23718 entrées, API v3 et export CSV de la collection ; pas de marques alternatives."
+size = [{n = 23718, unit = "entries"}]
 feed = "https://brickset.com/feed/"
 group = "set-databases"
 covers = ["official", "minifigures", "parts", "news"]
@@ -876,25 +947,25 @@ countries = ["international"]
 access = "free-account"
 summary_en = "Reference for official LEGO sets since 1997 (minifigures, parts, colours, inventories), with collection tracking, reviews, news and lists of discounts at retailers."
 summary_fr = "Référence depuis 1997 pour les sets de marque LEGO (minifigurines, pièces, couleurs, inventaires), avec suivi de collection, avis, actualités et listes de remises chez les détaillants."
-strengths_en = ["23674 sets and other items in the database", "API v3 returning JSON; CSV export of the collection", "Lists of discounts and new products at online retailers"]
-strengths_fr = ["23674 sets et autres articles en base", "API v3 en JSON ; export CSV de la collection", "Listes de remises et de nouveautés chez les détaillants en ligne"]
+strengths_en = ["23718 sets and other items in the database", "API v3 returning JSON; CSV export of the collection", "Lists of discounts and new products at online retailers"]
+strengths_fr = ["23718 sets et autres articles en base", "API v3 en JSON ; export CSV de la collection", "Listes de remises et de nouveautés chez les détaillants en ligne"]
 weaknesses_en = ["API key required for every method; only getSets calls count against the quota", "No secondary-market prices (third-party comparison)", "No alternative brands"]
 weaknesses_fr = ["Clé d'API requise pour chaque méthode ; seuls les appels getSets comptent dans le quota", "Pas de prix du marché secondaire (comparatif tiers)", "Pas de marques alternatives"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "ads", "sponsorship"]
 
 [[resource.sources]]
 url = "https://brickset.com/sets"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brickset.com/article/52664/api-v3-documentation"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -918,20 +989,20 @@ strengths_fr = ["Catalogue des sets, pièces et minifigurines officiels en fichi
 weaknesses_en = ["Scraping of web pages is forbidden by the terms; use the CSV files or the API", "No alternative-brand catalogue (official LEGO only in the downloads)"]
 weaknesses_fr = ["Aspiration des pages interdite par les conditions ; utiliser les fichiers CSV ou l'API", "Pas de catalogue de marques alternatives (sets de marque LEGO seulement dans les téléchargements)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://rebrickable.com/downloads/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://rebrickable.com/api/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -951,15 +1022,20 @@ weaknesses_en = ["Account required for collection and alerts", "Database size no
 weaknesses_fr = ["Compte requis pour la collection et les alertes", "Taille de la base non publiée ; éditeur non identifié"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["lumibricks", "mattel-brick-shop", "pantasy", "cobi", "cada"]
-funding = ["ads", "affiliation"]
+funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://brick.news/sets"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brick.news/affiliate-disclosure"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -968,22 +1044,22 @@ name = "SetDB (Merlins Steine)"
 url = "https://www.merlinsbricks.com/setdb/"
 group = "set-databases"
 rank = {intl = 3}
-rank_reason_en = "39690 sets from 92 brands including alternative brands, 17561 minifigures and 42256 bricks and parts, next to reviews and a weekly podcast of the same magazine; no price comparison seen."
-rank_reason_fr = "39690 sets de 92 marques dont des marques alternatives, 17561 minifigurines et 42256 briques et pièces, à côté de tests et d'un podcast hebdomadaire du même magazine ; aucune comparaison de prix vue."
+rank_reason_en = "40048 sets from 93 brands including alternative brands, 17571 minifigures and 42336 bricks and parts, next to reviews and a weekly podcast of the same magazine; no price comparison seen."
+rank_reason_fr = "40048 sets de 93 marques dont des marques alternatives, 17571 minifigurines et 42336 briques et pièces, à côté de tests et d'un podcast hebdomadaire du même magazine ; aucune comparaison de prix vue."
 covers = ["official", "alternative", "minifigures", "parts", "news"]
 languages = ["de", "en"]
 countries = ["international"]
 access = "free"
 summary_en = "Independent German brick magazine Merlins Steine (merlinssteine.de, English edition Merlins Bricks): sets of many brands, minifigures and parts, next to reviews, news and a weekly podcast."
 summary_fr = "Magazine de briques indépendant Merlins Steine, allemand (merlinssteine.de, édition anglaise Merlins Bricks) : sets de nombreuses marques, minifigurines et pièces, à côté de tests, d'actualités et d'un podcast hebdomadaire."
-strengths_en = ["39690 sets from 92 brands, including LEGO, Cobi, BlueBrixx, Lumibricks, Pantasy and CaDA", "17561 minifigures and 42256 bricks and parts", "Reviews and a weekly news podcast on the same site", "The magazine declares no brand ambassador programme and no banner advertising"]
-strengths_fr = ["39690 sets de 92 marques, dont LEGO, Cobi, BlueBrixx, Lumibricks, Pantasy et CaDA", "17561 minifigurines et 42256 briques et pièces", "Tests et podcast d'actualités hebdomadaire sur le même site", "Le magazine déclare ne participer à aucun programme d'ambassadeurs de marque et n'afficher aucune bannière publicitaire"]
+strengths_en = ["40048 sets from 93 brands, including LEGO, Cobi, BlueBrixx, Lumibricks, Pantasy and CaDA", "17571 minifigures and 42336 bricks and parts", "Reviews and a weekly news podcast on the same site", "The magazine declares no brand ambassador programme and no banner advertising"]
+strengths_fr = ["40048 sets de 93 marques, dont LEGO, Cobi, BlueBrixx, Lumibricks, Pantasy et CaDA", "17571 minifigurines et 42336 briques et pièces", "Tests et podcast d'actualités hebdomadaire sur le même site", "Le magazine déclare ne participer à aucun programme d'ambassadeurs de marque et n'afficher aucune bannière publicitaire"]
 weaknesses_en = ["Magazine content mainly in German; the database also exists in English", "No price comparison seen on the pages read (an earlier description as a comparator was not confirmed)"]
 weaknesses_fr = ["Contenu du magazine principalement en allemand ; la base existe aussi en anglais", "Aucune comparaison de prix vue sur les pages lues (une description antérieure comme comparateur n'a pas été confirmée)"]
-size = [{n = 39690, unit = "sets"}, {n = 92, unit = "brands"}]
+size = [{n = 40048, unit = "sets"}, {n = 93, unit = "brands"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["cobi", "bluebrixx", "brixies", "bryx", "cada", "mould-king", "reobrix", "pantasy", "lumibricks", "jmbricklayer", "xingbao", "jiestar", "sembo-block", "keeppley", "wange", "mork", "rastar", "nifeliz", "sluban", "mattel-brick-shop", "revell-brick-system", "panlos", "loz", "nanoblock"]
@@ -996,7 +1072,7 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://www.merlinsbricks.com/setdb/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1005,30 +1081,30 @@ name = "other-bricks.com"
 url = "https://other-bricks.com/de/"
 group = "set-databases"
 rank = {intl = 4}
-rank_reason_en = "2446 sets from 32 brands other than official LEGO, including brands absent from French comparators (Reobrix, Xingbao, Keeppley, Sluban, Jaki); prices in dollars and euros mixed."
-rank_reason_fr = "2446 sets de 32 marques autres que de marque LEGO, dont des marques absentes des comparateurs français (Reobrix, Xingbao, Keeppley, Sluban, Jaki) ; prix en dollars et en euros mélangés."
+rank_reason_en = "2571 sets from 32 brands other than official LEGO, including brands absent from French comparators (Reobrix, Xingbao, Keeppley, Sluban, Jaki); prices in dollars and euros mixed."
+rank_reason_fr = "2571 sets de 32 marques autres que de marque LEGO, dont des marques absentes des comparateurs français (Reobrix, Xingbao, Keeppley, Sluban, Jaki) ; prix en dollars et en euros mélangés."
 covers = ["alternative"]
 languages = ["de", "en"]
 countries = ["international"]
 access = "free"
 summary_en = "Reference platform for sets of brands other than official LEGO, with comparison, prices and ranking guides in English."
 summary_fr = "Plateforme de référence des sets hors marque LEGO, avec comparaison, prix et classements en anglais."
-strengths_en = ["2446 sets from 32 brands, including brands absent from French comparators (Reobrix, Xingbao, Keeppley, Sluban, Jaki)", "Ranking guides (largest sets per brand)"]
-strengths_fr = ["2446 sets de 32 marques, dont des marques absentes des comparateurs français (Reobrix, Xingbao, Keeppley, Sluban, Jaki)", "Classements (plus grands sets par marque)"]
+strengths_en = ["2571 sets from 32 brands, including brands absent from French comparators (Reobrix, Xingbao, Keeppley, Sluban, Jaki)", "Ranking guides (largest sets per brand)"]
+strengths_fr = ["2571 sets de 32 marques, dont des marques absentes des comparateurs français (Reobrix, Xingbao, Keeppley, Sluban, Jaki)", "Classements (plus grands sets par marque)"]
 weaknesses_en = ["Prices in dollars and euros mixed in the extracts read", "Countries of offers not established"]
 weaknesses_fr = ["Prix en dollars et en euros mélangés dans les extraits lus", "Pays des offres non établis"]
-size = [{n = 2446, unit = "sets"}, {n = 32, unit = "brands"}]
+size = [{n = 2571, unit = "sets"}, {n = 32, unit = "brands"}]
 status = "active"
-last_activity = "2026-11-07"
-checked = "2026-11-23"
+last_activity = "2026-11-26"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
-brands = ["mould-king", "jiestar", "reobrix", "lumibricks", "cada", "mork", "panlos", "jmbricklayer", "sembo-block", "xingbao", "keeppley", "sluban", "pantasy", "rastar"]
+brands = ["mould-king", "jiestar", "reobrix", "lumibricks", "cada", "mork", "panlos", "jmbricklayer", "sembo-block", "xingbao", "keeppley", "sluban", "pantasy", "rastar", "12go", "iambrick", "jaki", "eikee"]
 funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://other-bricks.com/de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1048,21 +1124,22 @@ weaknesses_en = ["Interface in Chinese only", "No merchant prices seen", "Includ
 weaknesses_fr = ["Interface uniquement en chinois", "Aucun prix marchand vu", "Inclut des copies de sets de marque LEGO, hors d'un périmètre de marques de qualité"]
 status = "active"
 last_activity = "2026-11-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["sembo-block", "mould-king", "cada", "sluban", "keeppley", "wange", "panlos", "pantasy", "jiestar"]
 funding = ["donations"]
+size = [{n = 56386, unit = "sets"}, {n = 85, unit = "brands", approx = "more-than"}]
 
 [[resource.sources]]
 url = "https://brick4.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://brick4.com/brand/1"
-date = "2026-11-21"
-kind = "indexed"
+url = "https://brick4.com/about"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "brickdb"
@@ -1070,8 +1147,8 @@ name = "BrickDb"
 url = "https://www.brickdb.de/"
 group = "set-databases"
 rank = {intl = 5}
-rank_reason_en = "20411 sets, 17363 minifigures and 64955 parts with barcode scanning and a market value shown only from five sales; project started in Sep 2026."
-rank_reason_fr = "20411 sets, 17363 minifigurines et 64955 pièces avec lecture de codes-barres et une valeur de marché affichée seulement à partir de cinq ventes ; projet lancé en sept. 2026."
+rank_reason_en = "20623 sets, 17405 minifigures and 65056 parts with barcode scanning and a market value shown only from five sales; project started in Sep 2026."
+rank_reason_fr = "20623 sets, 17405 minifigurines et 65056 pièces avec lecture de codes-barres et une valeur de marché affichée seulement à partir de cinq ventes ; projet lancé en sept. 2026."
 covers = ["official", "minifigures", "parts"]
 languages = ["de", "en", "fr"]
 countries = ["international"]
@@ -1082,10 +1159,10 @@ strengths_en = ["Browsing without an account", "Market value with the number of 
 strengths_fr = ["Consultation sans compte", "Valeur de marché avec le nombre de ventes sous-jacent ; aucun chiffre sous cinq ventes", "Catalogue actualisé chaque nuit depuis les données de Rebrickable"]
 weaknesses_en = ["Project started in Sep 2026 in Germany", "Country coverage of offers not established"]
 weaknesses_fr = ["Projet lancé en sept. 2026 en Allemagne", "Couverture par pays des offres non établie"]
-size = [{n = 20411, unit = "sets"}, {n = 17363, unit = "minifigures"}, {n = 64955, unit = "parts"}]
+size = [{n = 20623, unit = "sets"}, {n = 17405, unit = "minifigures"}, {n = 65056, unit = "parts"}]
 status = "active"
 last_activity = "2026-11-07"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["affiliation", "donations"]
@@ -1097,7 +1174,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://www.brickdb.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1120,19 +1197,19 @@ weaknesses_en = ["Values are model estimates (machine learning), not a feed of p
 weaknesses_fr = ["Valeurs estimées par modèle (apprentissage automatique), non un flux de prix payés ; la liste de sources de prix du site est déclarée non à jour", "Conditions d'utilisation interdisant robots, scripts et aspiration, y compris sur les pages publiques ; l'API est la seule voie permise", "Interface en anglais seulement"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["subscription"]
 
 [[resource.sources]]
 url = "https://www.brickeconomy.com/faqs"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.brickeconomy.com/about"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1160,19 +1237,19 @@ weaknesses_en = ["Reference price guide based on the United States market; other
 weaknesses_fr = ["Guide de prix de référence fondé sur le marché américain ; les autres pays n'ont que les offres natives d'Amazon et de LEGO.com (Canada, Royaume-Uni, Australie, Allemagne, France, Italie)", "Interface en anglais seulement ; historique complet et outils avancés réservés à Premium"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["subscription"]
 
 [[resource.sources]]
 url = "https://brickpicker.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brickpicker.com/features/market-data"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1191,18 +1268,18 @@ summary_en = "Catalogue for LEGO sets with pages for the lowest prices in the of
 summary_fr = "Catalogue de sets de marque LEGO avec des pages sur les prix les plus bas de la boutique du groupe LEGO, les retraits, un calendrier des promotions et les catalogues polonais."
 strengths_en = ["Price per piece shown for each set", "Pre-order sets for 2027 already listed"]
 strengths_fr = ["Prix par pièce indiqué pour chaque set", "Sets 2027 en précommande déjà listés"]
-weaknesses_en = ["Price history not verified", "Direct reading blocked by a Cloudflare challenge; read through another reader"]
-weaknesses_fr = ["Historique des prix non vérifié", "Lecture directe bloquée par un défi Cloudflare ; lu par un autre lecteur"]
+weaknesses_en = ["Price history not verified"]
+weaknesses_fr = ["Historique des prix non vérifié"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://promoklocki.pl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1211,8 +1288,8 @@ name = "Ceneo"
 url = "https://www.ceneo.pl/"
 group = "price-comparators"
 rank = {PL = 4}
-rank_reason_en = "General Polish comparator covering many shops, usable for sets but not specific to LEGO; LEGO category pages not read."
-rank_reason_fr = "Comparateur polonais généraliste couvrant de nombreuses boutiques, utilisable pour les sets mais non spécifique à LEGO ; pages de la catégorie LEGO non lues."
+rank_reason_en = "General Polish comparator covering many shops, usable for sets but not specific to LEGO; LEGO category page read without offer counts."
+rank_reason_fr = "Comparateur polonais généraliste couvrant de nombreuses boutiques, utilisable pour les sets mais non spécifique à LEGO ; page de la catégorie LEGO lue sans nombre d'offres."
 covers = ["official"]
 languages = ["pl"]
 countries = ["PL"]
@@ -1221,18 +1298,23 @@ summary_en = "General service for comparing prices, usable for LEGO sets across 
 summary_fr = "Service généraliste de comparaison de prix, utilisable pour des sets de marque LEGO dans les boutiques en ligne polonaises."
 strengths_en = ["General Polish comparator covering many shops"]
 strengths_fr = ["Comparateur généraliste polonais couvrant de nombreuses boutiques"]
-weaknesses_en = ["Not specific to LEGO", "LEGO category pages not read"]
-weaknesses_fr = ["Pas spécifique à LEGO", "Pages de la catégorie LEGO non lues"]
+weaknesses_en = ["Not specific to LEGO", "Number of LEGO offers not established"]
+weaknesses_fr = ["Pas spécifique à LEGO", "Nombre d'offres LEGO non établi"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://www.ceneo.pl/"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.ceneo.pl/Klocki_LEGO"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1241,29 +1323,29 @@ name = "brickzone"
 url = "https://brickzone.dk/"
 group = "price-comparators"
 rank = {DK = 1}
-rank_reason_en = "5713 sets at 89 shops with a price history for each set, a price barometer and 35413 published prices; Danish retailers only."
-rank_reason_fr = "5713 sets dans 89 boutiques avec un historique de prix pour chaque set, un baromètre des prix et 35413 prix publiés ; distributeurs danois seulement."
+rank_reason_en = "5846 sets at 88 shops with a price history for each set, a price barometer and 34815 published prices; Danish retailers only."
+rank_reason_fr = "5846 sets dans 88 boutiques avec un historique de prix pour chaque set, un baromètre des prix et 34815 prix publiés ; distributeurs danois seulement."
 covers = ["official", "data"]
 languages = ["da"]
 countries = ["DK"]
 access = "free"
 summary_en = "LEGO sets with a history of prices, a price barometer and a list of Black Friday offers priced below the year's lowest price."
 summary_fr = "Sets de marque LEGO avec historique des prix, baromètre de prix et liste d'offres Black Friday inférieures au prix le plus bas de l'année."
-strengths_en = ["Price history for each set", "Black Friday list limited to offers below the lowest price of the year", "Number of prices published: 35413"]
-strengths_fr = ["Historique des prix pour chaque set", "Liste Black Friday limitée aux offres inférieures au prix le plus bas de l'année", "Nombre de prix publiés : 35413"]
+strengths_en = ["Price history for each set", "Black Friday list limited to offers below the lowest price of the year", "Number of prices published: 34815"]
+strengths_fr = ["Historique des prix pour chaque set", "Liste Black Friday limitée aux offres inférieures au prix le plus bas de l'année", "Nombre de prix publiés : 34815"]
 weaknesses_en = ["Danish retailers only", "Other Danish comparators (Klodstjek, Klodserne.dk) not compared"]
 weaknesses_fr = ["Distributeurs danois uniquement", "Autres comparateurs danois (Klodstjek, Klodserne.dk) non comparés"]
-size = [{n = 5713, unit = "sets"}, {n = 89, unit = "shops"}]
+size = [{n = 5846, unit = "sets"}, {n = 88, unit = "shops"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation", "ads"]
 
 [[resource.sources]]
 url = "https://brickzone.dk/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1272,38 +1354,38 @@ name = "Prisjakt"
 url = "https://www.prisjakt.nu/c/lego"
 group = "price-comparators"
 rank = {DK = 2, SE = 1, NO = 1, FI = 1}
-rank_reason_en = "General comparator with a LEGO category in 4 countries (3831 products in Sweden, 4778 in Norway, 5129 in Denmark, 2788 in Finland) showing age range, piece count and lowest price; not specific to LEGO."
-rank_reason_fr = "Comparateur généraliste avec une catégorie LEGO dans 4 pays (3831 produits en Suède, 4778 en Norvège, 5129 au Danemark, 2788 en Finlande) indiquant la tranche d'âge, le nombre de pièces et le prix le plus bas ; non spécifique à LEGO."
+rank_reason_en = "General comparator with a LEGO category in 4 countries (3949 products in Sweden, 5238 in Norway, 5273 in Denmark, 2827 in Finland) showing age range, piece count and lowest price; not specific to LEGO."
+rank_reason_fr = "Comparateur généraliste avec une catégorie LEGO dans 4 pays (3949 produits en Suède, 5238 en Norvège, 5273 au Danemark, 2827 en Finlande) indiquant la tranche d'âge, le nombre de pièces et le prix le plus bas ; non spécifique à LEGO."
 covers = ["official"]
 languages = ["sv", "no", "da", "fi"]
 countries = ["SE", "NO", "DK", "FI"]
 access = "free"
 summary_en = "LEGO category listing sets with age range, piece count and lowest price, and editorial buying guides."
 summary_fr = "Catégorie LEGO listant les sets avec âge, nombre de pièces et prix le plus bas, et des guides d'achat éditoriaux."
-strengths_en = ["Piece count and age range shown per set", "Same service for Norway (prisjakt.no, 4778 products in the LEGO category), Denmark (prisjagt.dk, 5129) and Finland (hintaopas.fi, 2788); 3831 products in the Swedish category"]
-strengths_fr = ["Nombre de pièces et âge indiqués par set", "Même service pour la Norvège (prisjakt.no, 4778 produits dans la catégorie LEGO), le Danemark (prisjagt.dk, 5129) et la Finlande (hintaopas.fi, 2788) ; 3831 produits dans la catégorie suédoise"]
+strengths_en = ["Piece count and age range shown per set", "Same service for Norway (prisjakt.no, 5238 products in the LEGO category), Denmark (prisjagt.dk, 5273) and Finland (hintaopas.fi, 2827); 3949 products in the Swedish category"]
+strengths_fr = ["Nombre de pièces et âge indiqués par set", "Même service pour la Norvège (prisjakt.no, 5238 produits dans la catégorie LEGO), le Danemark (prisjagt.dk, 5273) et la Finlande (hintaopas.fi, 2827) ; 3949 produits dans la catégorie suédoise"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["ads", "affiliation"]
 
 [[resource.sources]]
 url = "https://www.prisjakt.nu/c/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.prisjakt.no/c/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://hintaopas.fi/c/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1312,8 +1394,8 @@ name = "BrickTurtle"
 url = "https://brickturtle.com.au/"
 group = "price-comparators"
 rank = {AU = 1}
-rank_reason_en = "Prices of 1537 sets from more than 20 Australian retailers side by side, with price history, a retiring-soon list and email price-drop alerts on a free account; about page published in Jul 2026."
-rank_reason_fr = "Prix de 1537 sets de plus de 20 distributeurs australiens côte à côte, avec historique de prix, liste des retraits proches et alertes de baisse par courriel sur un compte gratuit ; page de présentation publiée en juil. 2026."
+rank_reason_en = "Prices of 1428 sets from more than 20 Australian retailers side by side, with price history, a retiring-soon list and email price-drop alerts on a free account; about page published in Jul 2026."
+rank_reason_fr = "Prix de 1428 sets de plus de 20 distributeurs australiens côte à côte, avec historique de prix, liste des retraits proches et alertes de baisse par courriel sur un compte gratuit ; page de présentation publiée en juil. 2026."
 covers = ["official", "data"]
 languages = ["en"]
 countries = ["AU"]
@@ -1324,10 +1406,10 @@ strengths_en = ["Price history and drop alerts", "Ranking not influenced by comm
 strengths_fr = ["Historique des prix et alertes de baisse", "Classement non influencé par les commissions (indiqué)"]
 weaknesses_en = ["Young site: about page published in Jul 2026", "Account needed for alerts"]
 weaknesses_fr = ["Site récent : page À propos publiée en juil. 2026", "Compte nécessaire pour les alertes"]
-size = [{n = 1537, unit = "sets"}, {n = 20, unit = "shops", approx = "more-than"}]
+size = [{n = 1428, unit = "sets"}, {n = 20, unit = "shops", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 funding = ["affiliation"]
@@ -1339,7 +1421,7 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://brickturtle.com.au/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1356,20 +1438,20 @@ countries = ["NZ", "AU", "CA", "US"]
 access = "free-account"
 summary_en = "Comparison and history of prices for LEGO sets, with retailer pages, retiring-soon list, watchlist and collection tracking."
 summary_fr = "Comparaison et historique de prix des sets de marque LEGO, avec pages par distributeur, liste des sets bientôt retirés, liste de suivi et suivi de collection."
-strengths_en = ["Only comparator found that covers New Zealand retailers such as Kmart, The Warehouse and Mighty Ape", "Deals ranked against each set's own price history"]
-strengths_fr = ["Seul comparateur trouvé couvrant des distributeurs néo-zélandais comme Kmart, The Warehouse et Mighty Ape", "Promotions classées par rapport à l'historique de prix de chaque set"]
+strengths_en = ["Only comparator found that covers New Zealand retailers such as Kmart, The Warehouse and Mighty Ape", "Deals ranked against each set's own price history", "United States view compares 18 retailers (5022 sets priced at the reading)"]
+strengths_fr = ["Seul comparateur trouvé couvrant des distributeurs néo-zélandais comme Kmart, The Warehouse et Mighty Ape", "Promotions classées par rapport à l'historique de prix de chaque set", "Vue États-Unis : 18 distributeurs comparés (5022 sets avec prix à la lecture)"]
 weaknesses_en = ["Operator not identified on the pages read", "Account needed for watchlist and collection"]
 weaknesses_fr = ["Exploitant non identifié sur les pages lues", "Compte nécessaire pour la liste de suivi et la collection"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 funding = ["unknown"]
 
 [[resource.sources]]
 url = "https://legopricetracker.co.nz/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1382,7 +1464,7 @@ rank = {GB = 3}
 rank_reason_en = "Compares 5 retailers on 1742 sets with a page of drops and a blog of buying guides (latest 2 Jun 2026); Amazon and LEGO.com absent, prices undated."
 rank_reason_fr = "Compare 5 distributeurs sur 1742 sets avec une page de baisses et un blog de guides d'achat (dernier du 2 juin 2026) ; Amazon et LEGO.com absents, prix non datés."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "brick-compare"
 name = "Brick Compare"
@@ -1405,7 +1487,7 @@ confidence = "medium"
 
 [[resource.sources]]
 url = "https://brick.compare/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1415,10 +1497,10 @@ kind = "read"
 
 [[resource]]
 rank = {US = 1}
-rank_reason_en = "More than two dozen retail shops of the United States, daily and weekly drop lists, 52-week-low markers and a discount per offer; active since 2022."
-rank_reason_fr = "Plus de deux douzaines de boutiques des États-Unis, listes de baisses quotidiennes et hebdomadaires, repères du plus bas sur 52 semaines et remise par offre ; actif depuis 2022."
+rank_reason_en = "Fifteen retail shops of the United States listed on its stores page, daily and weekly drop lists, 52-week-low markers and a discount per offer; active since 2022."
+rank_reason_fr = "Quinze boutiques des États-Unis listées sur sa page des boutiques, listes de baisses quotidiennes et hebdomadaires, repères du plus bas sur 52 semaines et remise par offre ; actif depuis 2022."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "brickfall"
 name = "Brickfall"
@@ -1429,60 +1511,72 @@ languages = ["en"]
 countries = ["US"]
 access = "free"
 funding = ["affiliation"]
-summary_en = "Daily and weekly drop lists, 52-week-low markers and a discount shown per offer, across more than two dozen retail shops."
-summary_fr = "Listes quotidiennes et hebdomadaires de baisses, repères de plus bas sur 52 semaines et remise affichée par offre, sur plus de deux douzaines de boutiques."
+summary_en = "Daily and weekly drop lists, 52-week-low markers and a discount shown per offer, across 15 listed retail shops."
+summary_fr = "Listes quotidiennes et hebdomadaires de baisses, repères de plus bas sur 52 semaines et remise affichée par offre, sur 15 boutiques listées."
 strengths_en = ["Pages for new releases, coming soon sets, themes and tags", "Active since 2022 (copyright 2022 to 2026)"]
 strengths_fr = ["Pages des nouveautés, des sets à venir, des thèmes et des étiquettes", "Actif depuis 2022 (droits d'auteur 2022 à 2026)"]
-weaknesses_en = ["Amazon Associates participant: affiliate links", "Shops limited to the United States"]
-weaknesses_fr = ["Participant au programme Amazon Associates : liens d'affiliation", "Boutiques limitées aux États-Unis"]
-size = [{n = 24, unit = "shops", approx = "more-than"}]
+weaknesses_en = ["Amazon Associates participant and affiliate programs of 8 merchants: affiliate links", "Shops limited to the United States; the home page claims over two dozen shops, the stores page lists 15"]
+weaknesses_fr = ["Participant au programme Amazon Associates et aux programmes d'affiliation de 8 marchands : liens d'affiliation", "Boutiques limitées aux États-Unis ; la page d'accueil annonce plus de deux douzaines de boutiques, la page des boutiques en liste 15"]
+size = [{n = 15, unit = "shops"}]
 last_activity = "2026-11-25"
 confidence = "medium"
+brands = []
 
 [[resource.sources]]
 url = "https://www.brickfall.com/"
-date = "2026-11-25"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickfall.com/store"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickfall.com/disclosure"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
 rank = {ES = 1, PT = 1}
-rank_reason_en = "1156 sets at 8 stores with prices checked 3 times a day, history over 90 days, email alerts without an account and a published methodology; only comparator of the group serving Portugal."
-rank_reason_fr = "1156 sets dans 8 boutiques avec des prix vérifiés 3 fois par jour, historique sur 90 jours, alertes par courriel sans compte et méthodologie publiée ; seul comparateur du groupe qui dessert le Portugal."
+rank_reason_en = "1139 sets at 59 shops with prices checked 3 times a day, history over 90 days, email alerts without an account and a published methodology; only comparator of the group serving Portugal."
+rank_reason_fr = "1139 sets dans 59 boutiques avec des prix vérifiés 3 fois par jour, historique sur 90 jours, alertes par courriel sans compte et méthodologie publiée ; seul comparateur du groupe qui dessert le Portugal."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "brickprism"
 name = "BrickPrism"
 url = "https://brickprism.com/es"
+feed = "https://brickprism.com/es/feeds/new-arrivals.xml"
 group = "price-comparators"
 covers = ["official"]
 languages = ["es", "pt", "en", "de", "it", "nl"]
 countries = ["ES", "PT"]
 access = "free"
 funding = ["affiliation"]
-summary_en = "History over 90 days, alerts before retirement and deals posted on Telegram and Bluesky; 1156 sets with prices checked three times a day."
-summary_fr = "Historique sur 90 jours, alertes avant retrait et bonnes affaires publiées sur Telegram et Bluesky ; 1156 sets dont les prix sont relevés trois fois par jour."
-strengths_en = ["8 stores indexed, among them Worten, Auchan, PCDiga, Continente and El Corte Inglés", "Price alerts by email without an account", "Dedicated page of sets for adults; methodology and change log published"]
-strengths_fr = ["8 boutiques indexées, dont Worten, Auchan, PCDiga, Continente et El Corte Inglés", "Alertes de prix par courriel sans compte", "Page dédiée aux sets pour adultes ; méthodologie et journal des changements publiés"]
-weaknesses_en = ["Run by one enthusiast from Portugal", "Amazon ES and FNAC list no sets on the stores page at the reading"]
-weaknesses_fr = ["Tenu par un passionné installé au Portugal", "Amazon ES et FNAC ne listent aucun set sur la page des boutiques à la lecture"]
-size = [{n = 1156, unit = "sets"}, {n = 8, unit = "shops"}]
-last_activity = "2026-11-24"
+summary_en = "History over 90 days, alerts before retirement and deals posted on Telegram and Bluesky; 1139 sets with prices checked three times a day."
+summary_fr = "Historique sur 90 jours, alertes avant retrait et bonnes affaires publiées sur Telegram et Bluesky ; 1139 sets dont les prix sont relevés trois fois par jour."
+strengths_en = ["59 shops indexed, among them Worten, Auchan, PCDiga, Continente and El Corte Inglés", "Price alerts by email without an account", "Dedicated page of sets for adults; methodology and change log published"]
+strengths_fr = ["59 boutiques indexées, dont Worten, Auchan, PCDiga, Continente et El Corte Inglés", "Alertes de prix par courriel sans compte", "Page dédiée aux sets pour adultes ; méthodologie et journal des changements publiés"]
+weaknesses_en = ["Run by one enthusiast from Portugal", "Variants for other countries (United States, United Kingdom, Canada, Germany, France, Italy, Benelux) list only 1 to 12 shops"]
+weaknesses_fr = ["Tenu par un passionné installé au Portugal", "Variantes pour d'autres pays (États-Unis, Royaume-Uni, Canada, Allemagne, France, Italie, Benelux) avec 1 à 12 boutiques seulement"]
+size = [{n = 1139, unit = "sets"}, {n = 59, unit = "shops"}]
+last_activity = "2026-12-05"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://brickprism.com/es"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brickprism.com/es/about"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brickprism.com/es/retailers"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1490,7 +1584,7 @@ rank = {ES = 2}
 rank_reason_en = "About 1000 sets checked every day at Amazon, El Corte Inglés, LEGO.com, Fnac, Miravia, ToysRus, Carrefour and Abacus, with a price history per set; Amazon prices excluded from history and alerts."
 rank_reason_fr = "Environ 1000 sets relevés chaque jour chez Amazon, El Corte Inglés, LEGO.com, Fnac, Miravia, ToysRus, Carrefour et Abacus, avec un historique de prix par set ; prix Amazon exclus de l'historique et des alertes."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "fandery"
 name = "Fandery"
@@ -1513,7 +1607,7 @@ confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.fandery.com/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1523,7 +1617,7 @@ kind = "official"
 
 [[resource]]
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "brick-budget"
 name = "Brick Budget"
@@ -1541,11 +1635,12 @@ strengths_fr = ["Fichier de liste de souhaits généré pour les boutiques Brick
 weaknesses_en = ["Currencies not converted; shipping and checkout fees not included", "Run by one enthusiast based in Portugal"]
 weaknesses_fr = ["Devises non converties ; frais de port et de paiement non inclus", "Tenu par un passionné installé au Portugal"]
 last_activity = "2026-09-12"
-confidence = "medium"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://www.brickbudget.com/about"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1555,7 +1650,7 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://www.brickbudget.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1563,7 +1658,7 @@ rank = {intl = 3}
 rank_reason_en = "Over 7 million recorded sales feed resale indices, a retirement tracker and minifigure collections (24265 sets and 18080 minifigures); news section shows items of 2025."
 rank_reason_fr = "Plus de 7 millions de ventes relevées alimentent des indices de revente, un suivi des retraits et des collections de minifigurines (24265 sets et 18080 minifigurines) ; la section d'actualités montre des articles de 2025."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "brick-ranker"
 name = "Brick Ranker"
@@ -1576,8 +1671,8 @@ access = "free"
 funding = ["affiliation"]
 summary_en = "Over 7 million recorded sales of sets and minifigures feed resale indices, a retirement tracker and minifigure collections; part prices also tracked."
 summary_fr = "Plus de 7 millions de ventes enregistrées de sets et de minifigurines alimentent des indices de revente, un suivi des retraits et des collections de minifigurines ; prix des pièces aussi suivis."
-strengths_en = ["24265 sets and 18080 minifigures in the database", "13878 users have started a collection (168838 sets and 633450 minifigures catalogued)", "Retirement tracker and eBay buying guide"]
-strengths_fr = ["24265 sets et 18080 minifigurines dans la base", "13878 utilisateurs ont commencé une collection (168838 sets et 633450 minifigurines cataloguées)", "Suivi des retraits et guide d'achat eBay"]
+strengths_en = ["24265 sets and 18080 minifigures in the database", "14039 users have started a collection (169561 sets and 637336 minifigures catalogued)", "Retirement tracker and eBay buying guide"]
+strengths_fr = ["24265 sets et 18080 minifigurines dans la base", "14039 utilisateurs ont commencé une collection (169561 sets et 637336 minifigurines cataloguées)", "Suivi des retraits et guide d'achat eBay"]
 weaknesses_en = ["News section shows items of 2025 at the reading", "Affiliate links through Rakuten Advertising"]
 weaknesses_fr = ["La section des actualités montre des articles de 2025 à la lecture", "Liens d'affiliation via Rakuten Advertising"]
 size = [{n = 24265, unit = "sets"}, {n = 18080, unit = "minifigures"}]
@@ -1586,7 +1681,7 @@ confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.brickranker.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1599,7 +1694,7 @@ rank = {CZ = 1}
 rank_reason_en = "Offers from more than 30 shops and 4 second-hand sites, set database, collection, wish list, personal price watchers and its own marketplace; Czech interface only, run by one enthusiast."
 rank_reason_fr = "Offres de plus de 30 boutiques et de 4 sites d'occasion, base de sets, collection, liste de souhaits, veilles de prix personnelles et place de marché propre ; interface en tchèque seulement, tenu par un passionné."
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 id = "briky"
 name = "Briky"
@@ -1612,26 +1707,138 @@ access = "freemium"
 funding = ["subscription", "ads"]
 summary_en = "Offers from more than 30 shops and 4 second-hand sites, set database, collection and wish list, personal price watchers and its own marketplace; run by one enthusiast."
 summary_fr = "Offres de plus de 30 boutiques et de 4 sites d'occasion, base de sets, collection et liste de souhaits, veilles de prix personnelles et marché propre ; tenu par un passionné."
-strengths_en = ["News with an RSS feed, latest items dated 20 Nov 2026", "Offers from Facebook Marketplace shown on set pages (Premium)", "Discord community"]
-strengths_fr = ["Actualités avec flux RSS, derniers articles datés du 20 nov. 2026", "Offres de Facebook Marketplace affichées sur les fiches de sets (Premium)", "Communauté sur Discord"]
-weaknesses_en = ["Interface in Czech only", "Premium plans from 124 Kč per month (STANDARD) and 249 Kč per month (PRO) for more price watchers"]
-weaknesses_fr = ["Interface en tchèque seulement", "Formules Premium à partir de 124 Kč par mois (STANDARD) et 249 Kč par mois (PRO) pour davantage de veilles de prix"]
+strengths_en = ["News with an RSS feed, latest items dated 4 Dec 2026", "Offers from Facebook Marketplace shown on set pages (Premium)", "Discord community"]
+strengths_fr = ["Actualités avec flux RSS, derniers articles datés du 4 déc. 2026", "Offres de Facebook Marketplace affichées sur les fiches de sets (Premium)", "Communauté sur Discord"]
+weaknesses_en = ["Interface in Czech only", "Premium plans (BASIC, STANDARD, PRO) for ad-free browsing and more price watchers"]
+weaknesses_fr = ["Interface en tchèque seulement", "Formules Premium (BASIC, STANDARD, PRO) pour naviguer sans publicité et suivre davantage de prix"]
 size = [{n = 30, unit = "shops", approx = "more-than"}]
 feed = "https://www.briky.cz/rss/novinky/google"
-last_activity = "2026-11-20"
+last_activity = "2026-12-04"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.briky.cz/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.briky.cz/o-projektu"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.briky.cz/premium"
-date = "2026-11-25"
+date = "2026-12-05"
+kind = "read"
+
+
+[[resource]]
+rank = {US = 4}
+rank_reason_en = "Prices of more than 23000 sets from 42 retailers, with price history, wishlist and price alerts free of charge, and collection and portfolio tracking; one developer, figures published by the site itself."
+rank_reason_fr = "Prix de plus de 23000 sets chez 42 distributeurs, avec historique, liste de souhaits et alertes de prix gratuits, et suivi de collection et de portefeuille ; un seul développeur, chiffres publiés par le site lui-même."
+status = "active"
+checked = "2026-12-05"
+added = "2026-12-05"
+id = "comparethebricks"
+name = "CompareTheBricks"
+url = "https://comparethebricks.com/en-us/"
+group = "price-comparators"
+covers = ["official"]
+languages = ["en"]
+countries = ["US"]
+access = "freemium"
+funding = ["subscription", "donations"]
+brands = []
+summary_en = "Collection and investment portfolio tracker next to the comparison of 42 retailers, with price history and alerts; every feature free, optional paid plans."
+summary_fr = "Suivi de collection et de portefeuille d'investissement à côté de la comparaison de 42 distributeurs, avec historique et alertes ; toutes les fonctions gratuites, formules payantes facultatives."
+strengths_en = ["Price history, wishlist and price alerts", "Collection value, set appreciation and investment portfolio tracking", "Pages for sets about to retire and for new releases"]
+strengths_fr = ["Historique de prix, liste de souhaits et alertes de prix", "Valeur de la collection, appréciation des sets et suivi de portefeuille d'investissement", "Pages des sets bientôt retirés et des nouveautés"]
+weaknesses_en = ["Run by a single developer; figures published by the site itself, not checked independently", "United States retailers only"]
+weaknesses_fr = ["Tenu par un seul développeur ; chiffres publiés par le site lui-même, non vérifiés de façon indépendante", "Distributeurs des États-Unis seulement"]
+size = [{n = 23184, unit = "sets"}, {n = 42, unit = "shops"}]
+last_activity = "2026-12-02"
+confidence = "medium"
+
+[[resource.sources]]
+url = "https://comparethebricks.com/en-us/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://comparethebricks.com/en-us/about"
+date = "2026-12-05"
+kind = "read"
+
+[[resource]]
+rank = {US = 5}
+rank_reason_en = "Price watch on official sets with history and alerts, 21 retailers tracked in the United States according to its founder (5 Mar 2026), and a parts-list optimiser across Brick Owl stores and LEGO Pick a Brick; operator and company number published."
+rank_reason_fr = "Veille des prix des sets de marque LEGO avec historique et alertes, 21 distributeurs suivis aux États-Unis selon son fondateur (5 mars 2026), et un optimiseur de listes de pièces entre boutiques Brick Owl et Pick a Brick ; exploitant et numéro d'entreprise publiés."
+status = "active"
+checked = "2026-12-05"
+added = "2026-12-05"
+id = "brickonomics"
+name = "Brickonomics"
+url = "https://brickonomics.net/"
+group = "price-comparators"
+covers = ["official", "parts"]
+languages = ["en"]
+countries = ["international"]
+access = "free"
+funding = ["affiliation"]
+brands = []
+summary_en = "Tool that finds the cheapest combination of Brick Owl stores and LEGO Pick a Brick for a parts list, next to a price watch on official sets."
+summary_fr = "Outil qui trouve la combinaison la moins chère de boutiques Brick Owl et de Pick a Brick pour une liste de pièces, à côté d'une veille des prix des sets de marque LEGO."
+strengths_en = ["Parts-list optimiser across 3280 Brick Owl stores and LEGO Pick a Brick, shipping included", "Alerts at a target price or on any drop, by email or in the application", "Collection value tracking and photo recognition of sets, minifigures and parts"]
+strengths_fr = ["Optimiseur de listes de pièces entre 3280 boutiques Brick Owl et Pick a Brick, port compris", "Alertes à un prix cible ou à toute baisse, par courriel ou dans l'application", "Suivi de la valeur de la collection et reconnaissance de sets, minifigurines et pièces par photo"]
+weaknesses_en = ["Retailer coverage outside the United States is smaller, according to its founder", "Run by one person"]
+weaknesses_fr = ["Couverture des distributeurs plus réduite hors des États-Unis, selon son fondateur", "Tenu par une seule personne"]
+last_activity = "2026-11-26"
+confidence = "medium"
+
+[[resource.sources]]
+url = "https://brickonomics.net/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brickonomics.net/about"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brickonomics.net/privacy"
+date = "2026-11-26"
+kind = "read"
+
+[[resource]]
+status = "active"
+checked = "2026-12-05"
+added = "2026-12-05"
+id = "brick-discounts"
+name = "Brick Discounts"
+url = "https://brickdiscounts.com/"
+group = "price-comparators"
+covers = ["official"]
+languages = ["en"]
+countries = ["US"]
+access = "free"
+funding = ["affiliation"]
+brands = []
+summary_en = "Lists only sets at least 10 percent below the list price at Amazon, LEGO.com and eBay, with a price chart per set and email alerts."
+summary_fr = "Ne liste que les sets à 10 % au moins sous le prix catalogue chez Amazon, LEGO.com et eBay, avec un graphique de prix par set et des alertes par courriel."
+strengths_en = ["Every price compared with the United States list price, not with a store's former price", "Price chart and price-drop alert on each set page", "eBay offers limited to new buy-it-now listings from sellers with 98 percent positive feedback"]
+strengths_fr = ["Chaque prix comparé au prix catalogue américain, non à l'ancien prix d'une boutique", "Graphique de prix et alerte de baisse sur chaque fiche de set", "Offres eBay limitées aux annonces neuves en achat immédiat de vendeurs à 98 % d'avis positifs"]
+weaknesses_en = ["Shows only sets at least 10 percent below the list price", "Amazon, LEGO.com and eBay only: no other retailer"]
+weaknesses_fr = ["Ne montre que les sets à 10 % au moins sous le prix catalogue", "Amazon, LEGO.com et eBay seulement : aucun autre distributeur"]
+last_activity = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://brickdiscounts.com/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://brickdiscounts.com/about"
+date = "2026-12-05"
 kind = "read"
