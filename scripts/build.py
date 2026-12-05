@@ -365,7 +365,8 @@ BESTPRACTICES = 17176  # project of the OpenSSF Best Practices badge (bestpracti
 BADGES = "".join(  # health of the repository, floated at the right of the title (placed before its text, so that they share its line; short labels from shields.io, so that the title, the Awesome badge and these fit one line of the README on GitHub); awesome-lint forbids a CI badge
     f'<a href="{link}"><img align="right" src="{img}" alt="{alt}" height="20" hspace="2"></a>' for alt, img, link in (
         ("OpenSSF Scorecard", f"https://img.shields.io/ossf-scorecard/github.com/{REPO}?label=scorecard", f"https://scorecard.dev/viewer/?uri=github.com/{REPO}"),
-        ("OpenSSF Best Practices", f"https://img.shields.io/cii/level/{BESTPRACTICES}?label=best%20practices", f"https://www.bestpractices.dev/projects/{BESTPRACTICES}")))
+        ("OpenSSF Best Practices", f"https://img.shields.io/cii/level/{BESTPRACTICES}?label=best%20practices", f"https://www.bestpractices.dev/projects/{BESTPRACTICES}"),
+        ("REUSE", f"https://img.shields.io/reuse/compliance/github.com/{REPO}", f"https://api.reuse.software/info/github.com/{REPO}")))
 MORE = {"readme": {"en": "Only the best of each group is listed here. The [full list](full-list.md) has every resource, including inactive and dead ones."},
         "full": {"en": "Every resource, including inactive and dead ones, generated from [`data/`](data/). The selection of the best is in the [README](README.md)."}}
 
