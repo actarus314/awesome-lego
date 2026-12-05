@@ -4,6 +4,9 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.14 — 2026-12-05
+Data: the December review read the entries again at their source, corrected 435 and added 34 resources, most of them in the United States (clubs, conventions, museums, price comparators, LEGO.com US), with two European brands, Open Bricks and Q-BRICKS, and BrickGPT of Carnegie Mellon University. In the README, FireStar Toys replaces Hall of Bricks as the first pick for custom minifigures and accessories, and Toy-Links is marked dead.
+
 ## v4.13.5 — 2026-12-05
 The README shows the REUSE badge next to the OpenSSF ones, now that the licensing of every file is checked compliant. The tools of the checks take cross-spawn 7.1.2, which fixes two advisories that Scorecard reported.
 

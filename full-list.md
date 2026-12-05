@@ -90,15 +90,17 @@ Official LEGO, European and Chinese alternative brands, toy-industry entrants, b
 ### European and American alternatives
 
 - [Airfix Quickbuild (Hornby)](https://uk.airfix.com/quickbuild) - Small push-together scale models of aircraft, cars, tanks and buses (30 to 49 bricks, stickers, stand), stated compatible with other plastic brick brands. Covers alternative brands. For children.
-- [Blox (Simba Toys)](https://www.simbatoys.com/simba_de/marken/blox/) - Open-play bulk bricks in boxes and buckets (40 to 1000 pieces, 8-stud and 4-stud bricks), stated made in Italy and compatible with usual brick systems. Covers alternative brands.
+- [Blox (Simba Toys)](https://www.simbatoys.com/simba_de/marken/blox/) - Open-play bulk bricks in boxes and buckets (40 to 1000 pieces, 8-stud and 4-stud bricks), stated made in Italy and compatible with usual brick systems. Covers alternative brands. For children.
 - [BlueBrixx](https://www.bluebrixx.com/fr/) - Architecture, trains, medieval, vehicles and licences (BlueBrixx Pro for adults), by BB Services GmbH. Bricks come from several Chinese manufacturers; design and distribution in Germany. Covers alternative brands. For children and adults.
 - [Brixies](https://brixies.de/) - 4 mm micro-bricks (monuments, postcards) and a Plus range compatible with LEGO (licensed Fendt, Claas and Deutz-Fahr tractors, themed worlds). Covers alternative brands.
 - [BRYX](https://bryxtoys.com/) - Compatible sets with official licences from football clubs (21 stadium sets, 298 to 6162 bricks), landmarks and about 400 single parts sold individually. Designed in Berlin; logos printed, not stuck. Covers alternative brands. For adults.
 - [Buildarmy](https://buildarmy.com/) - Accurate World War II and modern military kits at 1:33 minifigure scale, with full interiors, working suspension and infantry squads; designed by Ruibin Zhang and shipped from the United Kingdom. Covers alternative brands.
 - [COBI](https://cobi.com/fr-fr) - Compatible bricks, own factory in Mielec, Poland; specialised in historical and military models (tanks, aircraft, ships) and licensed vehicles. Covers alternative brands.
 - [Kiddicraft](https://www.kiddicraft-bricks.de/) - Revival since 2022 of the name of Hilary Page's 1947 bricks, with city, farm, knights and Bible sets and its own Kiddiz figures. Covers alternative brands.
-- [Mattel Brick Shop (MEGA)](https://shopping.mattel.com/de-de/collections/bausteine-sets) - Adult line launched in 2025: licensed Hot Wheels cars (Lamborghini, Audi, Honda, Aston Martin), Masters of the Universe, Halo, Xbox. MEGA Bloks remains the children's range. Mattel, United States. Covers alternative brands.
-- [Playtive Clippys (Lidl)](https://www.lidl.de/q/brand/playtive-clippys/b16770) - Emergency, construction and vehicle sets for ages 5 and over, stated compatible with usual interlocking bricks, plus a junior box from 1.5 years. Covers alternative brands.
+- [Mattel Brick Shop (MEGA)](https://shopping.mattel.com/de-de/collections/bausteine-sets) - Adult line launched in 2025: licensed Hot Wheels cars (Lamborghini, Audi, Honda, Aston Martin), Masters of the Universe, Halo, Xbox. MEGA Bloks remains the children's range. Mattel, United States. Covers alternative brands. For children and adults.
+- [Open Bricks](https://openbricksource.com/) - Printed baseplates, LED kits and its own Brick Buddies figures, plus licensed sets of the film series Die Schule der magischen Tiere; also builds custom sets for companies. Covers alternative brands.
+- [Playtive Clippys (Lidl)](https://www.lidl.de/q/brand/playtive-clippys/b16770) - Small themed sets (robot, fire engine, forklift, police car and boat) for ages 5 and over, stated compatible with usual interlocking bricks, plus a junior box from 1.5 years. Covers alternative brands. For children.
+- [Q-BRICKS](https://www.q-bricks.com/en/) - Bricks made and packed in Slovenia: bulk kits, house sets and mosaics, plus 22 shapes in 34 colours sold by the piece, and personalised brick puzzles. Covers alternative brands. For children.
 - [Revell Brick System](https://revell.com/collections/brick-system) - Brick line of the plastic model-kit maker, aimed at adults and launched in 2025 with the submarine from Das Boot (6483 pieces, 1:56). Based in Germany. Covers alternative brands. For children and adults.
 - [Stone Heap](https://stone-heap.com/) - Trains, trams, buses, port and military vehicles in 6-wide and 8-wide scale, with Deutsche Bahn and Swiss Federal Railways licences, printed boxes and its own 3D-printed railway wheels. Covers alternative brands. For children.
 
@@ -107,26 +109,26 @@ Official LEGO, European and Chinese alternative brands, toy-industry entrants, b
 - [12GO](https://12gobuilds.com/) - Manual display models for collectors aged 14 and over: tanks mostly at 1:28, a 7261-piece 1:16 Tiger II, warships, a U-96 submarine, cars and engines; no motors or remote control. Covers alternative brands.
 - [Bole Brick](https://www.bolebricks.com/) - Licensed 1:8 and 1:10 racing cars (Audi Quattro S1, Audi R8 LM-P, Toyota Supra A80) for ages 14 and over, plus PRO Drive remote-control and drift conversion parts. Covers alternative brands.
 - [CaDA (Double Eagle)](https://cadatoys.com/) - Technic-style cars, often motorised or remote-controlled and licensed (Master series at 1:8), plus space and military models. Double Eagle group, Shantou (China), also makes the bricks. Covers alternative brands.
-- [Eikee](https://eikeebricks.com/) - Supercar, endurance racer, truck and engine models for collectors aged 14 and over, from the 3771-piece 1:8 Le Mans prototype Toro SC63 to small display kits. Covers alternative brands.
+- [Eikee](https://eikeebricks.com/) - Supercar, endurance racer, truck and engine models for collectors aged 14 and over, from the 3771-piece 1:8 Le Mans prototype Toro SC63 to small display kits. Covers alternative brands. For adults.
 - [IAMBRICK](https://iambrickimb.com/) - Original fantasy, wasteland and steampunk worlds for adult collectors, linked by one story on the continent of Gridera; most sets use printed pieces instead of stickers. Covers alternative brands. For adults.
-- [iM.Master](https://www.immasterstore.com/) - Remote-controlled and app-controlled cars and engineering models at 1:10 with colour-changing paint (9826-2: 2036 pieces, 300 dollars). From China; the store states it is the official iM.Master shop. Covers alternative brands.
+- [iM.Master](https://www.immasterstore.com/) - Remote-controlled and app-programmable vehicles, hydraulic and mechanical engineering sets, robots and small pull-back models. From China; the store states it is the official iM.Master shop. Covers alternative brands.
 - [INSOON](https://insoontoys.com/) - Lit house, book nook, flower and Christmas sets (34 in the house series) with LED panels, aimed at teens and adults; some sets use 3.6 mm mini blocks. Covers alternative brands. For children and adults.
 - [JAKI](https://www.jakibricks.com/) - Collectible display sets (modular shops, Mount Fuji and pagoda, Christmas chalets, licensed Saw props) from an official store that ships to 13 European countries. Covers alternative brands.
 - [JIE STAR (with GULY)](https://www.jiestartoys.com/) - Streets, buildings, vehicles, aircraft, mechas and flowers; sub-brands include GULY (1:8 supercars, motorcycles), iBlock, Xbert, TKTWO, ZOIN and JIQI. Guangdong JieXing Toys Industrial (China), founded in 1998, with its own injection moulding. Covers alternative brands.
 - [JMBricklayer](https://www.jmbricklayer.com/) - Fantasy creatures, dragons, ships, art in bricks and hand-crank kinetic mechanisms for adult collectors; ship models include Black Pearl, Queen Anne's Revenge and Bismarck. From China. Covers alternative brands. For adults.
 - [Keeppley (Qman)](https://c-en.qmjm.com/) - Licensed line launched in 2019 (Sanrio, Hello Kitty, Doraemon, Naruto, Detective Conan, Pokemon); Qman also sells under its own name. Guangdong Qman Industry Toys, China, has produced original blocks since 1994. Covers alternative brands.
 - [Lumibricks (formerly Funwhole)](https://www.lumibricks.com/) - Complete sets of buildings and scenes with integrated light, in 13 collections including Cyberpunk Neoncity and the Blade Runner 2049 licence; Guangzhou, China. Funwhole was renamed Lumibricks in 2025. Covers alternative brands.
-- [MAX Build More (ZURU)](https://zurutoys.com/en-GB/brands/max) - Bulk bricks (759 pieces, from 3 years) and collectible premium sets (flowers, garden, retro, food, from 6 years) stated compatible with leading brick brands. Covers alternative brands.
-- [Mork (XMork)](http://www.morktoys.com/) - Original and licensed sets of the custom-build type, with a white-label service. Shantou Chenghai XMORK Blocks Toy Factory, China, since 2020, successor of UrGe. Covers alternative brands.
+- [MAX Build More (ZURU)](https://zurutoys.com/en-GB/brands/max) - Bulk bricks (759 pieces, from 3 years) and collectible premium sets (flowers, garden, retro, food, from 6 years) stated compatible with leading brick brands. Covers alternative brands. For children.
+- [Mork (XMork)](http://www.morktoys.com/) - Original shop, café and restaurant sets (dessert shop, pier café, American restaurant) and creative ornaments of the custom-build type. Chenghai district, Shantou; successor of UrGe according to the German Wikipedia list. Covers alternative brands.
 - [Mould King](https://mouldkingcorp.com/) - Very large motorised Technic models, cranes, vehicles and trains from Shantou, China, at a very low price per piece. Bricks come mostly from GoBricks. Covers alternative brands.
 - [Nifeliz](https://www.nifeliz.com/) - Technic, adult decoration, flowers and machines. The brand site describes its own factory in Shantou, China, with three workshops (Aug 2024). Covers alternative brands. For adults.
 - [Pantasy](https://pantasy.com/) - Modular buildings, retro objects, flowers and licences with printed parts, aimed at adult collectors. Guangdong Pinqi Culture and Technology, China; bricks from GoBricks. Covers alternative brands.
 - [Rastar](https://www.rastar.com/) - Licensed car models: Pagani Huayra BC at 1:8 (3068 pieces, remote control), Maserati MC20, Audi R8, Hummer EV. Rastar Group, China, a listed toy and games company; bricks reportedly from GoBricks. Covers alternative brands.
 - [Reobrix](https://reobrix.fr/fr_FR/index) - Large mechanical and display models: ships, construction machines, motorbikes, trains, buildings; ship models up to 108 cm long on the home page. From China; the French shop is the official European Union store. Covers alternative brands.
-- [Sembo Block](https://www.semboblock.com/) - Architecture, street scenes, military and cars; bricks partly its own, partly GoBricks. Sembo Toys, China. Covers alternative brands.
+- [Sembo Block](https://www.semboblock.com/) - Architecture, street scenes, military and cars. The official site states research, manufacturing and marketing under one roof, with its own injection moulding. Guangdong Sembo Cultural Industrial, Shantou, China. Covers alternative brands.
 - [Sluban](https://www.sluban.com.cn/en/) - Military, city, aircraft and mecha sets at low prices, mostly for play rather than adult display. From China, with European distribution in the Netherlands (Sluban Europe). Covers alternative brands.
 - [Wange](http://www.wangetoys.com/) - Landmark architecture (Sydney Opera House, Space Needle, Capitol), cars and police sets at low prices. Manufacturer and brand Shantou Wange Educational Material Sci-Tech, China. The official site is served over http only. Covers alternative brands.
-- [WISEBLOCK](https://www.wiseblock-alpha.com/) - Assassin's Creed sets (Jackdaw, Havana Harbour, Ezio) and other themes; Jackdaw Voyage edition: 1269 pieces, 89.90 dollars. Ships from the United States; brand of Alpha Group, a toy and animation company of Shantou, China. Covers alternative brands.
+- [WISEBLOCK](https://www.wiseblock-alpha.com/) - Assassin's Creed sets (Jackdaw, Havana Harbour, Ezio) and other themes, among them a 2000-piece French Bulldog. Ships from the United States; brand of Alpha Group, a toy and animation company of Shantou, China. Covers alternative brands.
 - [Xingbao](https://xingbaostore.com/) - Large architecture, vehicles, military, Chinese-style scenes and designs of community builders; supplies BlueBrixx Pro and other brands. Operated by Guangdong Xingbao Electronics Technology (Shantou, China), founded in Dec 2016. Covers alternative brands. For adults.
 
 ### Brick manufacturers and suppliers
@@ -137,9 +139,9 @@ Official LEGO, European and Chinese alternative brands, toy-industry entrants, b
 ### Other formats
 
 - [Blokees](https://blokees.com/) - Articulated assemble-and-pose figures and vehicles under licence (Transformers, Ultraman, Naruto, DC, Jurassic Park), outside the 8 mm stud system. From China. Covers alternative brands.
-- [JEKCA](https://www.jekca.com/) - Animals, monsters and characters built with an own locking system, without glue, presented as building blocks for kidults; regional stores in euros for France and the European Union. Covers alternative brands. For adults.
+- [JEKCA](https://www.jekca.com/) - Animals, monsters and characters built with an own locking system, without glue, presented as building blocks for kidults; regional stores in euros for France and the European Union. Covers alternative brands. For children and adults.
 - [LOZ](https://loz-mini.com/en) - Micro-blocks and Diamond Blocks of 4 to 6 mm (food shops, street scenes, characters), not compatible with the 8 mm pitch. From China; the official site is operated from Hong Kong (I-Had Creation). Covers alternative brands. For children and adults.
-- [nanoblock (Kawada)](https://www.kawada-toys.com/en/brand/nanoblock/) - Micro-blocks whose smallest piece measures 4 mm by 4 mm by 5 mm, on sale since Oct 2008: animals, landmarks, ships and castles, with an Advanced Hobby series for adults. Kawada (Japan). Covers alternative brands.
+- [nanoblock (Kawada)](https://www.kawada-toys.com/en/brand/nanoblock/) - Micro-blocks whose smallest piece measures 4 mm by 4 mm by 5 mm, on sale since Oct 2008: animals, landmarks, ships and castles, with an Advanced Hobby series for adults. Kawada (Japan). Covers alternative brands. For adults.
 
 <br>
 
@@ -153,13 +155,14 @@ Online and physical shops selling official LEGO, alternative brick brands and ge
 
 - [Baustein Store](https://bausteinstore.de) - Delivery by DHL across the European Union and Monaco. Covers official LEGO.
 - [Brickitalia](https://www.brickitalia.com/) - Aimed at collectors and builders; sets, loose parts and minifigures. Covers official LEGO.
-- [idee+spiel (duo idee+spiel)](https://www.ideeundspiel.com) - Online shop of a toy retail cooperative formed by the merger of duo and idee+spiel on 1 Jan 2026; delivery to France not established. Covers official LEGO.
-- [Klockowo.pl](https://klockowo.pl/) - Store in Kraków with free pick-up; products browsable by release year (1419 listed, 321 of 2026 and 320 of 2025), plus 299 Playmobil items. Covers official LEGO.
+- [idee+spiel (duo idee+spiel)](https://www.ideeundspiel.com) - Marketplace platform of a toy retail cooperative formed by the merger of duo and idee+spiel on 1 Jan 2026; each affiliated retailer sets its own delivery, shown in the basket. Covers official LEGO.
+- [Klockowo.pl](https://klockowo.pl/) - Store in Kraków with free pick-up; products browsable by release year, plus Playmobil items. Covers official LEGO.
 - [LEGO Certified Store South Africa](https://lego-gybc.co.za/) - Run by the Great Yellow Brick Company, licensed operator since 2017, with free delivery on every online order and Click and Collect; stores in Johannesburg, Pretoria, Cape Town and Durban. Covers official LEGO.
 - [LEGO.com (France)](https://www.lego.com/fr-fr) - Full catalogue, exclusives, gift cards and Pick a Brick from the manufacturer; delivers only to addresses in France. Covers official LEGO.
-- [LToys](https://www.ltoys.lu/fr) - Store in Niederanven of LTOYS S.A R.L. (founded 2017); official LEGO range plus COBI, CaDA, Pantasy, Lumibricks, Blokees and die-cast cars. Covers official LEGO and alternative brands.
+- [LEGO.com (United States)](https://www.lego.com/en-us) - Full catalogue, exclusives, gift cards and Pick a Brick from the manufacturer, delivered to addresses in the United States. Covers official LEGO.
+- [LToys](https://www.ltoys.lu/fr) - Company founded in 2017 with a store in Niederanven; official LEGO range plus COBI, CaDA, Pantasy, Lumibricks, Blokees and die-cast cars. Covers official LEGO and alternative brands.
 - [Planeta Klocków](https://planetaklockow.pl/) - Own store with same-day delivery in Łódź for orders paid between 9:00 and 14:00; orders placed before 14:00 ship the same day elsewhere in the country. Covers official LEGO.
-- [Playzeug](https://www.playzeug.de/) - PlayPoints loyalty scheme, Click and Collect and personal delivery in Berlin and its surroundings; 961 products listed; founded in Nov 2022 by one person. Covers official LEGO.
+- [Playzeug](https://www.playzeug.de/) - PlayPoints loyalty scheme, Click and Collect and personal delivery in Berlin and its surroundings; founded in Nov 2022 by one person. Covers official LEGO.
 - [Retiredsets.co.uk](https://retiredsets.co.uk/) - Brand new sealed retired sets (over 4500 online), trade-in of boxed sets for credit, Click and Collect and a collectors' club; stores in Aylesbury and Glasgow. Covers official LEGO.
 - [Steinehelden](https://steinehelden.de/) - Run as a non-profit inclusion enterprise employing people with and without disabilities; Click and Collect and store delivery; also sells Pokémon cards and books. Covers official LEGO.
 - [Unieke Bricks](https://uniekebricks.nl/) - Hard-to-find sets, a category of sets with box damage, loose parts and minifigures; free gift wrapping, showroom by appointment only, same-day dispatch when ordered before 14:00 on working days. Covers official LEGO.
@@ -167,6 +170,7 @@ Online and physical shops selling official LEGO, alternative brick brands and ge
 ### Alternative brands
 
 - [AFOBrick](https://afobrick.com) - Ships from China by air; sets come in bags, without original box. Covers alternative brands.
+- [Alt Brickz](https://www.altbrickz.com/) - Sets in sealed original boxes with paper manuals, shipped from a warehouse in Pennsylvania without dropshipping; Mould King, CaDA, Reobrix, Wange, Jie Star and others. Covers alternative brands.
 - [Barweer](https://www.barweer.com) - Own range of modular and film-themed sets and collections of other alternative brands (Mould King, Pantasy, Sembo, Reobrix and others); Chinese shop with warehouses in China, the United States and Europe. Covers alternative brands.
 - [Bausteinreich](https://www.bausteinreich.de) - Mould King, Cobi, Wange, Sembo, Balody and others from Lonestar-Bricks GmbH, with its own warehouse in Berlin. Covers alternative brands.
 - [Blouge Brick Store](https://blouge-brickstore.fr) - Compatible bricks (Pantasy, CaDA, LOZ, FunWhole) from a Lille store; products stated to meet CE and EN71 standards, sets delivered in sealed original boxes. Covers alternative brands.
@@ -176,11 +180,11 @@ Online and physical shops selling official LEGO, alternative brick brands and ge
 - [Brickmo](https://www.brickmo.com/fr/) - Store of Scalemo GmbH with official LEGO and alternative brands (Cobi, CaDA, Sluban, Wange, Xingbao, Jekca). Covers official LEGO and alternative brands.
 - [Bricknique](https://bricknique.com/) - Price promise, free standard shipping from £30 and a sales line staffed 12:00 to 17:00 on weekdays; sets from Lumibricks, CaDA, Pantasy and Sluban. Covers alternative brands.
 - [Brickparts.nl](https://brickparts.nl) - Sets, and parts sold separately in a section of loose parts; shop based in Kuinre. Covers alternative brands.
-- [BrickSewer](https://bricksewer.com/) - 493 sets from 24 brands, many tied to licensed characters (Yu-Gi-Oh!, SpongeBob SquarePants, Sanrio); ships from a warehouse in the United States, a European one announced. Covers alternative brands.
+- [BrickSewer](https://bricksewer.com/) - 493 sets from 24 brands, many tied to licensed characters (Yu-Gi-Oh!, SpongeBob SquarePants, Sanrio); ships from a warehouse in Indiana, with a German warehouse presented on the home page. Covers alternative brands.
 - [Building Block World](https://bbworld.co.uk/) - Retail outlet in Driffield open Thursday to Monday, stock held in the country with next-day delivery, and a spare and missing parts service; 13339 models and accessories sold since Mar 2022. Covers alternative brands.
 - [ChowBrick](https://www.chowbrick.com) - Bricks shipped from China to the rest of the world. Covers alternative brands.
 - [COBI Europe (official store)](https://cobi.com/fr-fr) - Historical military models, licensed cars, ships and aircraft from the manufacturer COBI S.A. (Warsaw), shipping across the European Union. Covers alternative brands.
-- [DutchFunBricks](https://www.dutchfunbricks.nl/) - Lit building sets from Lumibricks and FunWhole, with Pantasy and CaDA besides; Black Friday warehouse clearance running at the reading; ships by DHL from the Netherlands. Covers official LEGO and alternative brands.
+- [DutchFunBricks](https://www.dutchfunbricks.nl/) - Lit building sets from Lumibricks and FunWhole, with Pantasy and CaDA besides; ships by DHL from the Netherlands. Covers official LEGO and alternative brands.
 - [JoyGobricks](https://joygobricks.com) - Reseller of GoBricks parts and sets; ships from China. Covers alternative brands.
 - [KBS Shop](https://kbs-shop.com) - Technical and remote-controlled bricks: Mould King, CaDA, Reobrix, Wange, Jie Star, Panlos. Covers alternative brands.
 - [Latericius](https://latericius.com/) - Ships in original boxes, with brand guides, a builder quiz and TOP 10 packs; its founder presents it as the country's only shop specialised in quality compatible bricks. Covers alternative brands.
@@ -189,9 +193,9 @@ Online and physical shops selling official LEGO, alternative brick brands and ge
 - [MyGoBricks (Brickbulk)](https://bricksbulk.com/) - Authorised distributor of GoBricks bulk parts and sets; French version (bricksbulk.fr) run by SOUFEEL INTERNATIONAL TRADING CO., LIMITED, Beckenham, United Kingdom. Renamed Brickbulk: mygobricks.com redirects to bricksbulk.com. Covers alternative brands.
 - [Snoopy's Brick Shop](https://www.snoopysbrickshop.nl/) - Run by a couple from Brunssum since 2014, starting with a BrickLink store for loose parts; stocks COBI, CaDA, FunWhole, Reobrix, Mould King and Brixies Plus. Covers alternative brands.
 - [Spielzeug-Fuchs](https://spielzeug-fuchs.de) - Catalogue of COBI, CaDA, Mould King, Pantasy, Lumibricks, Reobrix and other brands. Covers alternative brands.
-- [Swissbrixx](https://swissbrixx.ch/) - Stock held in Zürich, delivered in 2 to 3 working days with free shipping; Reobrix, CaDA, Mould King and COBI, more brands announced. Covers alternative brands.
+- [Swissbrixx](https://swissbrixx.ch/) - Stock held in Switzerland, delivered in 2 to 3 working days; Reobrix, CaDA, Mould King and COBI, more brands announced. Covers alternative brands.
 - [TodoBloque](https://todobloque.es/) - Sells LEGO and compatible bricks together, takes custom-design orders and publishes buying guides on its blog; free shipping to France and seven other European countries from 99 €. Covers official LEGO and alternative brands.
-- [Universal Bricks](https://universalbricks.com.au/) - Wide brand range (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange and others) with Click and Collect and a missing-bricks service; VIP Black Friday sale at the reading. Covers alternative brands.
+- [Universal Bricks](https://universalbricks.com.au/) - Wide brand range (CaDA, Cobi, Mould King, Pantasy, Lumibricks, Sluban, Wange and others) with Click and Collect and a missing-bricks service. Covers alternative brands.
 - [Warbrix.fr](https://www.warbrix.fr) - COBI and Reobrix; states it was the first distributor to introduce COBI in France (2012). Covers alternative brands.
 - [YWOBB](https://yourwobb.com) - Multi-brand range, more than 60 brands in its menu (CaDA, Mould King, Pantasy, Sembo, Keeppley and others), prices in United States dollars; some CaDA sets offered as 'European Union warehouse' versions. Covers alternative brands.
 
@@ -220,18 +224,20 @@ Sites that compare set prices across shops, catalogue sets and parts, track seco
 
 ### Price comparators
 
-- [AltBrickScan](https://altbrickscan.com/fr-FR/) - Described as a prototype: multi-brand, announced as showing prices with delivery to the chosen country, plus price history and an email alert. Covers official LEGO and alternative brands.
-- [Avenue de la Brique](https://www.avenuedelabrique.com/) - Specialised in official LEGO, gathering French online shops. Covers official LEGO.
+- [AltBrickScan](https://altbrickscan.com/fr-FR/) - Multi-brand comparison of compatible brick brands, scanned four times a day, with delivery to the chosen country included, price history and an email alert. Covers official LEGO and alternative brands.
+- [Avenue de la Brique](https://www.avenuedelabrique.com/) - Specialised in official LEGO, gathering French online shops, with separate catalogues for seven alternative brands. Covers official LEGO and alternative brands.
 - [Brick Broker](https://brick-broker.com/) - Official LEGO and about 95 alternative brands in one search, with offers deliverable to France; published by Doux Labs SASU, based in Allonzier-la-Caille. Covers official LEGO and alternative brands.
 - [Brick Budget](https://www.brickbudget.com/) - Imports parts lists from BrickLink, Rebrickable or BrickStore and shows when a whole set costs less than the parts; budget kept in the browser, no account. Covers official LEGO.
 - [Brick Compare](https://brick.compare/) - Compares five retailers (Jadlam Toys & Models, The Entertainer, The Range, Tinney's Toys, Toy Barnhaus) on 1742 sets, with a page of drops and buying guides. Covers official LEGO.
+- [Brick Discounts](https://brickdiscounts.com/) - Lists only sets at least 10 percent below the list price at Amazon, LEGO.com and eBay, with a price chart per set and email alerts. Covers official LEGO.
 - [Brick-Tracker.de](https://www.brick-tracker.de/index.php) - Market analysis of retiring sets, with price alert, wish list and collection tool, for official LEGO. Covers official LEGO.
 - [Brickfact](https://brickfact.com/) - Secondary-market value of sealed sets, collection tracker shared with its application and regional sites (USD, GBP, CHF, EUR). Covers official LEGO.
-- [Brickfall](https://www.brickfall.com/) - Daily and weekly drop lists, 52-week-low markers and a discount shown per offer, across more than two dozen retail shops. Covers official LEGO.
+- [Brickfall](https://www.brickfall.com/) - Daily and weekly drop lists, 52-week-low markers and a discount shown per offer, across 15 listed retail shops. Covers official LEGO.
 - [brickguide.de](https://brickguide.de/) - Set base and collection manager for official LEGO, with prices from merchant feeds and a price history. Covers official LEGO.
 - [Brickmerge](https://www.brickmerge.de/) - Running since 2014 for official LEGO, with price alert, discount alert and price history. Covers official LEGO.
-- [Brickmitri](https://brickmitri.com/comparateur-lego/) - Built from the affiliate feeds of French retailers; no account required. Covers official LEGO.
-- [BrickPrism](https://brickprism.com/es) - History over 90 days, alerts before retirement and deals posted on Telegram and Bluesky; 1156 sets with prices checked three times a day. Covers official LEGO.
+- [Brickmitri](https://brickmitri.com/comparateur-lego/) - Built from the affiliate feeds of French retailers; no account required. Covers official LEGO and alternative brands.
+- [Brickonomics](https://brickonomics.net/) - Tool that finds the cheapest combination of Brick Owl stores and LEGO Pick a Brick for a parts list, next to a price watch on official sets. Covers official LEGO.
+- [BrickPrism](https://brickprism.com/es) - History over 90 days, alerts before retirement and deals posted on Telegram and Bluesky; 1139 sets with prices checked three times a day. Covers official LEGO.
 - [BricksDeal](https://bricksdeal.com/de-en) - Official LEGO compared by set number, with shops in the Netherlands, Belgium and Germany. Covers official LEGO.
 - [BricksValue](https://bricksvalue.com/fr) - Daily comparison of official LEGO sets, with tracking of sets about to be retired by LEGO and price per piece; one variant and one where-to-buy guide per country, 13 countries. Covers official LEGO.
 - [BrickTracker.eu](https://bricktracker.eu/fr) - Full history and alerts (price drop, back in stock, target price) on a free account. Covers official LEGO.
@@ -242,12 +248,13 @@ Sites that compare set prices across shops, catalogue sets and parts, track seco
 - [Briky](https://www.briky.cz/) - Offers from more than 30 shops and 4 second-hand sites, set database, collection and wish list, personal price watchers and its own marketplace; run by one enthusiast. Covers official LEGO.
 - [Ceneo](https://www.ceneo.pl/) - General service for comparing prices, usable for LEGO sets across Polish online shops. Covers official LEGO.
 - [Chez Emil](https://chezemil.fr/) - Multi-category (official LEGO, consumer electronics, video games), with merchant offers grouped per product and price history. Covers official LEGO.
+- [CompareTheBricks](https://comparethebricks.com/en-us/) - Collection and investment portfolio tracker next to the comparison of 42 retailers, with price history and alerts; every feature free, optional paid plans. Covers official LEGO.
 - [ComparoBrick](https://www.comparobrick.fr/) - Official LEGO sets identified by set number and barcode, with French merchants only. Covers official LEGO.
 - [Fandery](https://www.fandery.com/lego) - Checks Amazon, El Corte Inglés, LEGO.com, Fnac, Miravia, ToysRus, Carrefour and Abacus every day for about 1000 sets, with a Telegram channel and daily offers. Covers official LEGO.
 - [Geizhals](https://geizhals.at/) - General catalogue with a LEGO category and a separate category for alternative brick brands (CaDA, Cobi and others). Covers official LEGO and alternative brands.
 - [idealo](https://www.idealo.fr/) - LEGO category with offers per set, a price chart and reviews. Covers official LEGO.
-- [Klockometr](https://klockometr.pl/) - Five-level assessment of each offer against the previous 365 days and the median of offers for retired sets, on top of a price history for official LEGO. Useful as a method reference. Covers official LEGO.
-- [La Brique Libre](https://labriquelibre.fr/) - Brick brands (LEGO, Pantasy, Lumibricks, CaDA, BlueBrixx) with prices from verified shops and an editorial guide. Covers official LEGO and alternative brands.
+- [Klockometr](https://klockometr.pl/) - Five-level assessment of each offer against the previous 365 days and the median of offers for retired sets, with price history for official LEGO and 15 other brands. Useful as a method reference. Covers official LEGO and alternative brands.
+- [La Brique Libre](https://labriquelibre.fr/) - Brick brands (LEGO, Pantasy, Lumibricks, CaDA, IAMBRICK, BlueBrixx) with prices from 10 verified shops and an editorial guide. Covers official LEGO and alternative brands.
 - [Lakea](https://lakea.net/?lang=fr) - Independent service built on its own price collection for official LEGO, also covering parts, minifigures and display cases. Covers official LEGO.
 - [LeDénicheur](https://ledenicheur.fr/) - General catalogue with a LEGO category listing sets with best price. Covers official LEGO.
 - [LEGO Price Tracker](https://legopricetracker.co.nz/) - Comparison and history of prices for LEGO sets, with retailer pages, retiring-soon list, watchlist and collection tracking. Covers official LEGO.
@@ -255,7 +262,7 @@ Sites that compare set prices across shops, catalogue sets and parts, track seco
 - [Prisjakt](https://www.prisjakt.nu/c/lego) - LEGO category listing sets with age range, piece count and lowest price, and editorial buying guides. Covers official LEGO.
 - [promoklocki.pl](https://promoklocki.pl/) - Catalogue for LEGO sets with pages for the lowest prices in the official LEGO shop, retirements, a promotions calendar and Polish catalogues. Covers official LEGO.
 - [Temple of Bricks](https://www.templeofbricks.com/fr/) - Official LEGO sets and minifigures, secondary market included, with prices filtered by the country the merchant ships to. Covers official LEGO.
-- [Toy-Links](https://toy-links.com/mouldking) - Set lists by alternative brand (Mould King page read) with price comparison and availability filter. Covers alternative brands.
+- [Toy-Links](https://toy-links.com/mouldking) - Set lists by alternative brand (Mould King page read) with price comparison and availability filter. Covers alternative brands. Status: dead.
 - [ToySetFox](https://toysetfox.com/fr-fr/guides/alternatives-a-lego) - Toy sets compared by manufacturer set number (Playmobil, Schleich, COBI and others), with guides on alternative brick brands; official LEGO sets are listed too (LEGO brand page). Covers official LEGO and alternative brands.
 - [VERObricks](https://verobricks.com/) - Building-brick sets (LEGO, COBI, BlueBrixx, CaDA, Mould King, Reobrix and others); the price comparison was formerly under the reBricker name, which remains a sorting and used-brick service. Covers official LEGO and alternative brands.
 
@@ -285,39 +292,40 @@ Where to buy used sets and loose parts, find custom builds and instructions, and
 
 ### Marketplaces and classified ads
 
-- [2dehands and 2ememain](https://www.2dehands.be/) - One platform in two languages, Dutch as 2dehands and French as 2ememain; lego returned 52331 results on 25 Nov 2026, 44775 of them in the Duplo and Lego category.
+- [2dehands and 2ememain](https://www.2dehands.be/) - One platform in two languages, Dutch as 2dehands and French as 2ememain, with a Duplo and Lego category.
 - [afols.nl](https://afols.nl/) - For adult LEGO fans: forum where members buy, sell and look for sets, promotional gifts with purchase and play-theme sets. For adults.
-- [Bazoš.cz](https://www.bazos.cz/) - Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego returned 14551 results on 25 Nov 2026, some of them unrelated.
-- [Bazoš.sk](https://www.bazos.sk/) - Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego returned 7290 results on 25 Nov 2026, some of them unrelated.
+- [Bazoš.cz](https://www.bazos.cz/) - Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego matches some unrelated ads.
+- [Bazoš.sk](https://www.bazos.sk/) - Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego matches some unrelated ads.
 - [Blocket](https://www.blocket.se/) - General platform: a keyword search for LEGO returns listings of sets and parts.
-- [Bob Shop](https://www.bobshop.co.za/) - Auctions, Buy Now and Offers in one marketplace; its LEGO and building toys category mixes new sets, used lots described as complete, loose minifigures and other brands such as Cobi. Covers official LEGO.
+- [Bob Shop](https://www.bobshop.co.za/) - Auctions, Buy Now and Offers in one marketplace; its LEGO and building toys category mixes new sets, used lots described as complete, loose minifigures and other brands such as Cobi. Covers official LEGO and alternative brands.
 - [Brick Owl](https://www.brickowl.com/) - Independent alternative to BrickLink for LEGO parts, minifigures and sets, with a catalogue searchable by part number or set number. Covers official LEGO.
 - [BrickLink](https://www.bricklink.com/) - Specialised in new and used official LEGO sets, parts, minifigures and instructions; catalogue and price guide based on past sales. Covers official LEGO.
 - [Catawiki](https://www.catawiki.com/fr) - Curated online auctions of LEGO sets, lots, parts and vintage items. Covers official LEGO.
 - [DBA](https://www.dba.dk/) - General platform: a keyword search for LEGO returns listings of sets and parts.
-- [DoneDeal](https://www.donedeal.ie/) - Seller rating and ad age shown on each private-seller ad; the search for lego returned 631 ads on 25 Nov 2026, from lots at 1 € to a 375 € bundle.
+- [DoneDeal](https://www.donedeal.ie/) - Seller rating and ad age shown on each private-seller ad, from lots at 1 € to bundles at several hundred euros.
 - [eBay.fr](https://www.ebay.fr/) - Generalist: private and professional sellers list complete sets, lots and bulk bricks, sealed or used. Covers official LEGO and alternative brands.
 - [FINN.no](https://www.finn.no/) - General platform: a keyword search for LEGO returns listings of sets and parts.
 - [Gumtree UK](https://www.gumtree.com/) - Local pickup is the norm: boxes of mixed pieces marked collection only, Star Wars sets and Disney, Friends and Technic collections, from private sellers who can pay to feature their ad.
-- [Kijiji](https://www.kijiji.ca/) - Interface switchable between English and French; the search for lego returned 31492 ads across Canada on 25 Nov 2026, 31489 of them in Buy and Sell.
+- [Kijiji](https://www.kijiji.ca/) - Interface switchable between English and French, across all of Canada.
 - [Kleinanzeigen](https://www.kleinanzeigen.de/) - Used sets from private sellers, many of them Technic and City; formerly eBay Kleinanzeigen. Covers official LEGO.
 - [klodivo](https://klodivo.com/fr) - Recent platform of independent LEGO shops and collectors: sets, minifigures, parts and instructions, with one payment across several shops. Covers official LEGO.
 - [Leboncoin](https://www.leboncoin.fr/) - Sets, large lots, bulk and family collections, with hand-over in person possible. Covers official LEGO and alternative brands.
-- [Marktplaats](https://www.marktplaats.nl/) - Owned by eBay, with complete sets from private sellers. Covers official LEGO.
-- [OLX Portugal](https://www.olx.pt/) - Filter for ads available with OLX delivery and for ads with photos; the search for lego lists more than 1000 ads.
-- [OLX.pl](https://www.olx.pl/) - Filter for used or new condition and for ads with shipping; the search for lego lists more than 1000 ads, from single minifigures to a Simpsons Kwik-E-Mart set.
+- [Marktplaats](https://www.marktplaats.nl/) - Part of the Adevinta group, with complete sets from private sellers; Direct Kopen adds payment held by the platform and buyer protection for shipped items. Covers official LEGO.
+- [OLX Portugal](https://www.olx.pt/) - Filters for ads available with OLX delivery and for ads with photos.
+- [OLX.pl](https://www.olx.pl/) - Filter for used or new condition and for ads with shipping, from single minifigures to large mixed lots.
 - [r/Legomarket](https://www.reddit.com/r/Legomarket/) - Subreddit for selling, buying and trading LEGO. Covers official LEGO.
 - [Ricardo](https://www.ricardo.ch/) - Auctions with bid counts next to fixed-price offers: vintage 9V trains, 10 kg lots of loose bricks, minifigures and sealed sets, listed in German and in French.
 - [Subito](https://www.subito.it/) - LEGO ads mostly filed under collectibles, with the seller's town shown on each: mixed lots, sets such as the 10232 Cinema Palace, minifigures and BrickLink limited editions.
 - [TechLUG, buy and sell section](https://www.techlug.fr/Forum/viewforum.php?f=6) - Buy and sell section of a LEGO forum, with a seller white list and black list thread (2008 to 2017). Covers official LEGO. Status: no update for 6 months.
-- [todocoleccion](https://www.todocoleccion.net/) - Collectors' auctions and fixed-price lots, with a LEGO construction games category of vintage items: a 1960s System lot at 1850 €, catalogues such as the 1988 one at 3 €.
-- [Tori.fi](https://www.tori.fi/) - Filters for delivery option, condition and seller type, plus a saved-search alert; the search for lego listed more than 29000 ads on 25 Nov 2026, some of them unrelated.
+- [todocoleccion](https://www.todocoleccion.net/) - Collectors' auctions and fixed-price lots, with a LEGO construction games category of vintage items such as 1960s System lots and old catalogues.
+- [Tori.fi](https://www.tori.fi/) - Filters for delivery option, condition and seller type, plus a saved-search alert; the search for lego matches some unrelated ads.
 - [Vinted](https://www.vinted.fr/) - Peer-to-peer sales, used for small recent sets, minifigures and quick purchases from a mobile application. Covers official LEGO.
 - [Wallapop](https://www.wallapop.com/) - Application and website searchable by keyword for LEGO sets and loose parts, covering general classifieds.
 - [willhaben](https://www.willhaben.at/iad) - A LEGO shortcut on the home page and a category of its own, grouped with other brick systems and Playmobil; PayLivery adds secure online payment and parcel shipping to private sales.
 
 ### Second-hand and refurbished shops
 
+- [BAM Good Bricks](https://bamgoodbricks.com/) - Sets of 100 dollars or more checked complete piece by piece, bulk bricks washed and sold by weight, and trade-ins; also a retail showroom. Covers official LEGO.
 - [barando](https://www.barando.de/) - Cleaned used bricks sold by the kilogram, plus a BrickLink store of more than 23000 items and more than a million parts; its own brick skyline sets of Münster, Düsseldorf and Cologne. Covers official LEGO.
 - [Brickland](https://brickland.fr/) - LEGO sets checked piece by piece, bulk, minifigures and baseplates, with collection buy-back. Covers official LEGO.
 - [BrickPlus](https://brickplus.fr/) - Online, based in Paris 5: new and verified used LEGO sets and minifigures, with buy-back. Covers official LEGO.
@@ -333,13 +341,13 @@ Where to buy used sets and loose parts, find custom builds and instructions, and
 ### Parts, custom builds and instructions
 
 - [Bobby Brix](https://store.bobbybrix.com/) - Retired LEGO sets, GoBricks kits and custom build kits. Covers official LEGO and alternative brands.
-- [Brickmania](https://www.brickmania.com/) - Military and historical building kits, custom builds, with BrickArms weapons. Covers official LEGO.
-- [Brickwith (formerly Webrick)](https://www.brickwith.com/en) - Made by GoBricks: compatible bulk parts for custom builds; webrick.com now redirects to brickwith.com. Covers alternative brands.
+- [Brickmania](https://www.brickmania.com/) - Military and historical building kits, custom builds, with BrickArms weapons and Cobi kits. Covers official LEGO and alternative brands.
+- [Brickwith (formerly Webrick)](https://www.brickwith.com/en) - Official direct-to-consumer shop of GoBricks: compatible bulk parts for custom builds, orders sorted and bagged per part list; formerly Webrick. Covers alternative brands.
 - [BuildaMOC](https://buildamoc.com/) - Complete kits by independent designers: custom builds made only of original LEGO elements with the designer's instructions; custom kits for companies.
 - [BuyMeBricks](https://buymebricks.com/) - Studio, Rebrickable or BrickLink part lists imported to order GoBricks compatible parts, and custom build kits with PDF instructions. Covers alternative brands.
 - [LesDiy](https://www.lesdiy.de/) - Kits authorised by their independent designers, who are paid a commission on sales; part of the range ships from a warehouse in Czechia, 2 to 4 working days to Germany. Covers alternative brands.
-- [MOC Brick Land](https://mocbrickland.com/) - Kits made of compatible bricks, for custom builds. Covers alternative brands.
-- [Official LEGO building instructions](https://www.lego.com/fr-fr/service/building-instructions) - Official LEGO page to find the instructions of a set by name or number, and the LEGO Builder application. Covers official LEGO.
+- [MOC Brick Land](https://mocbrickland.com/) - Kits of compatible bricks from several brands and its own range, mostly modular buildings, Technic-style models and Star Wars-style builds. Covers alternative brands.
+- [Official LEGO building instructions](https://www.lego.com/fr-fr/service/building-instructions) - Official LEGO page to find the instructions of a set by name or number, and the LEGO Builder application with 3D mode and co-operative mode. Covers official LEGO.
 - [Open L-Gauge](https://open-l-gauge.eu/) - Community library with free instructions for LEGO train models, among them German locomotives (Baureihe 152, 185, 189, Vectron), shared under CC BY-NC-SA 4.0; resources page on track, electronics and digital building.
 - [OpenStuds and BrickVault](https://www.openstuds.com/) - Marketplace of digital files: instructions and parts lists for custom builds; BrickVault is a smaller hand-curated sister site.
 - [Pick a Brick (LEGO.com)](https://www.lego.com/fr-fr/pick-and-build/pick-a-brick) - Sold by LEGO: new individual parts, ordered on the French LEGO.com site. Covers official LEGO.
@@ -353,7 +361,7 @@ Where to buy used sets and loose parts, find custom builds and instructions, and
 - [Brick In It](https://brick-in-it.com/collections/lego-display-cases) - Tabletop and wall-mounted acrylic cases to display LEGO sets, with wall mounts and a custom size option. Covers official LEGO.
 - [Brickcessories](https://brickcessories.com/) - Do-it-yourself plywood brick sorter kits with trays of varying hole sizes, among display solutions and accessories.
 - [Brickstuff](https://www.brickstuff.com/) - Family business in Minnesota making small modular lights, sound modules and video screens for LEGO sets and custom builds, with guides and user forums.
-- [Bright My Bricks](https://brightmybricks.com/) - LED light kits, each designed for one LEGO set (570 kits stated), with lighting components, acrylic displays and a kit request form. Covers official LEGO.
+- [Bright My Bricks](https://brightmybricks.com/) - LED light kits, each designed for one LEGO set, with lighting components, acrylic displays and a kit request form. Covers official LEGO.
 - [BriquesaBrac](https://www.briquesabrac.com/vitrines-ensembles-lego) - Cast acrylic cases to display LEGO sets. Covers official LEGO.
 - [Game of Bricks EU](https://gameofbricks.eu/) - LED light kits for LEGO sets, with wall mounts for LEGO cars, lighting accessories and a set number finder. Covers official LEGO.
 - [Kadris Art](https://www.kadris-art.com/collections/plexiglas) - Snap-fit acrylic cubes for displaying one set, with a printed backdrop. Covers official LEGO.
@@ -371,10 +379,10 @@ Where to buy used sets and loose parts, find custom builds and instructions, and
 - [Brick Manufacture](https://brick-manufacture.com/en) - Hamburg workshop, active since 2023, printing and assembling personalised LEGO minifigures and bricks in house; site in four languages with a country selector including France.
 - [BrickForge](https://brickforge.com/) - Swords, helms, backpacks and firearms for minifigures, sold singly or in wholesale cases of 12; a blind bag of 10 discontinued or slightly misprinted pieces at $5.
 - [BrickTactical](https://bricktactical.com/) - Maker of injection-molded weapons, helmets, vests and accessories for LEGO-compatible minifigures, and printer of minifigures on genuine LEGO parts.
-- [BrickWarriors](https://www.brickwarriors.com/) - Founded in 2011: weapons, armor, helmets, heads and capes in ABS plastic, custom accessories for minifigures.
+- [BrickWarriors](https://www.brickwarriors.com/) - Founded in 2011: weapons, armor, helmets, heads and capes in ABS plastic, custom accessories for minifigures, also sold through international resellers.
 - [Briquestore](https://www.briquestore.fr/fr/) - Online shop of new LEGO minifigures and single parts (founded 2015, Charente-Maritime), with a figure composer and a personalisation service by UV printing. Covers official LEGO.
 - [Citizen Brick](https://citizenbrick.com/) - Maker active since 2010 of custom printed minifigures and bricks, with injection-molded parts and a custom printing service for businesses.
-- [FireStar Toys](https://www.firestartoys.com/) - Own designs, 3D-printed upgrades and buildable mini sets, plus parts by BrickArms, BrickForge and BrickWarriors; StarPoints loyalty rewards and themed events such as Halloween 2026. Covers official LEGO.
+- [FireStar Toys](https://www.firestartoys.com/) - Own designs, 3D-printed upgrades and buildable mini sets, plus parts by BrickArms, BrickForge and BrickWarriors; StarPoints loyalty rewards. Covers official LEGO.
 - [Hall of Bricks](https://hallofbricks.shop/) - Studio printing in house with UV printers on original LEGO elements, making custom minifigures since 2012; ships worldwide.
 - [Minifigs.me](https://minifigs.me/) - Printed onto genuine LEGO parts: custom minifigures, small builds and frames; ships worldwide from the United Kingdom.
 - [minifiguren.com](https://www.minifiguren.com/) - UV digital printing on original LEGO parts (names, text, graphics): configurable personalised minifigures, plus printed bricks and tiles and single parts.
@@ -394,7 +402,7 @@ Where to buy used sets and loose parts, find custom builds and instructions, and
 - [Big Ben Bricks](https://bigbenbricks.com/) - Train wheels only: 15 types from #4 flanged thin wheels to #13 drivers, fitted on Technic axles, from $3 each to an 8-wheel kit at $29.
 - [Brick Train Depot](https://www.bricktraindepot.com/) - Instructions, decals, wheels and track from 13 designers in one shop, in 1:48 and 8-wide scales; a BNSF train kit at $799.99, new locomotive instructions on 20 Nov 2026.
 - [BrickTracks](https://bricktracks.com/) - Curves of R56, R104 and R120 radius, with Power Functions variants, plus switch kits, wheelsets and metal axles for LEGO trains; also limited seasonal train kits with instruction books.
-- [BuWizz](https://buwizz.com/) - Driven from a phone application: Bluetooth controllers with a rechargeable battery and motors for LEGO Technic, System and train models. BuWizz 4.0 Ultra was announced on Kickstarter on 4 Nov 2026.
+- [BuWizz](https://buwizz.com/) - Driven from a phone application: Bluetooth controllers with a rechargeable battery and motors for LEGO Technic, System and train models. BuWizz 4.0 Ultra was on Kickstarter from 4 Nov to 4 Dec 2026.
 - [Fx Bricks](https://shop.fxbricks.com/) - Maker of L-Gauge train products: Fx Track metal track compatible with the 9V system (wide curves, switches), PFx Brick light and sound controller, and the Fx 9V electrical system.
 - [Trixbrix](https://trixbrix.eu/en/) - Curves from R24 to R184, many switch types, ballast plates, bridges, UV-printed tiles and automation parts (train detection, motorised points, signals), all in plastic made to fit LEGO trains.
 
@@ -412,9 +420,9 @@ Forums, subreddits, wikis, news and review sites, deal communities and chat serv
 - [Brick Fanatics](https://www.brickfanatics.com/) - Relays LEGO Insiders offers, with news, reviews and deals. Covers official LEGO.
 - [Brick Model Railroader](https://brickmodelrailroader.com/) - Free download of all 15 issues of the RAILBRICKS magazine (2008 to 2014); blog on LEGO trains since Jan 2017 (news, events, building articles) and store for train parts. Status: no update for 6 months.
 - [Brick News](https://www.bricknews.com.au/) - Founded in Cairns: upcoming sets, leaks and rumours, events, competitions and sales, with monthly prize draws.
-- [Brick.it Magazine](https://www.brickitmagazine.com/) - Magazine whose issue 28 came out in Aug 2026, with daily news, weekly LEGO Ideas review updates and event reports.
+- [Brick.it Magazine](https://www.brickitmagazine.com/) - Printed and digital magazine with daily news, weekly LEGO Ideas review updates and event reports.
 - [brick.news](https://brick.news/) - Searchable set database including third-party brands (Lumibricks, Mattel, Pantasy, COBI), with LEGO news, reviews and guides. Covers official LEGO and alternative brands.
-- [Brickfact: LEGO age guide](https://brickfact.com/en-gb/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co) - Parents' guide to choosing a first set by age: separates the age label from the small-parts warning and advises keeping younger siblings' pieces apart. Covers official LEGO. For children.
+- [Brickfact: LEGO age guide](https://brickfact.com/blog/guidebooks/lego-from-which-age-guide-for-duplo-and-co) - Parents' guide to choosing a first set by age: separates the age label from the small-parts warning and advises keeping younger siblings' pieces apart. Covers official LEGO. For children.
 - [BrickNerd](https://bricknerd.com/) - Deep dives, builder interviews, custom-build showcases, building techniques and event reports on the LEGO fan community, including Canadian and Australian conventions.
 - [Brickonaute](https://brickonaute.fr/) - Deals and a small forum alongside LEGO news and reviews by staff and readers. Covers official LEGO.
 - [BrickReport: LEGO competitors](https://www.brickreport.io/blog/lego-competitors) - Guide comparing alternatives to LEGO (Mattel, Lumibricks, Pantasy, COBI, CaDA, Mould King and others) with strengths and trade-offs per brand. Covers alternative brands.
@@ -430,7 +438,7 @@ Forums, subreddits, wikis, news and review sites, deal communities and chat serv
 - [Klemmbausteinlyrik](https://klemmbausteinlyrik.de/) - Weekly podcast and blog on LEGO from an adult fan's point of view, since 2011. Covers official LEGO. For adults.
 - [Kostkoviny](https://kostkoviny.cz/) - Coverage of 2027 City and Speed Champions ranges, with new LEGO sets, reviews, discounts and investment. Covers official LEGO.
 - [Matyho kostky](https://matyhokostky.cz/) - Archive of catalogues of sets of the LEGO brand sold in Czechia from 1987 to today, beside reviews, news and a selection of discounts in Czech shops, by a recognised fan creator. Covers official LEGO.
-- [Merlins Bricks (Merlins Steine)](https://www.merlinsbricks.com/) - Independent platform covering all brands (German version merlinssteine.de): SetDB, a database of more than 39000 sets, a reviews archive and a weekly podcast. Covers official LEGO and alternative brands.
+- [Merlins Bricks (Merlins Steine)](https://www.merlinsbricks.com/) - Independent platform covering all brands (German version merlinssteine.de): SetDB, a database of more than 40000 sets, a reviews archive and a weekly podcast. Covers official LEGO and alternative brands.
 - [New Elementary](https://www.newelementary.com/) - Tracking of Pick a Brick prices and new parts in sets, with articles on LEGO parts, sets and building techniques. Covers official LEGO.
 - [OrangeTeam LUG](https://www.orangeteamlug.it/) - Volunteer-written site of a LEGO user group of adult fans: news, set reviews, custom builds, tutorials, a forum and an event calendar. For children and adults.
 - [Promobricks](https://www.promobricks.de/) - Independent online magazine on construction bricks since 2013: LEGO news, reviews and deals, extended to Mattel Brick Shop, Revell Brick System, Lumibricks and Bryx. Covers official LEGO and alternative brands.
@@ -445,13 +453,14 @@ Forums, subreddits, wikis, news and review sites, deal communities and chat serv
 ### Forums and chat
 
 - [1000steine.de forum](https://www.1000steine.de/de/gemeinschaft/forum/) - Independent fan platform with forum, chat, classifieds and galleries. Covers official LEGO and alternative brands.
-- [BrickPirate](https://www.brickpirate.net/) - Gallery of member creations, with a blog and a forum on LEGO. Covers official LEGO. Status: no update for 6 months.
+- [BrickLink Discussion Forum](https://www.bricklink.com/messageTopics.asp) - Requests for catalogue, colour and inventory changes beside buying, selling and price guide discussion on the BrickLink marketplace, with topics in five other languages.
+- [BrickPirate](https://www.brickpirate.net/) - Gallery of member creations, with a blog and a forum on LEGO. Covers official LEGO.
 - [Brickset forum (Discord)](https://brickset.com/forum) - Hosted on Discord, with a Facebook group, for adult fans of LEGO. Covers official LEGO. For adults.
 - [BZPower](https://www.bzpower.com/) - Centred on BIONICLE, with sections for story theories, fan fiction, artwork, role-playing games and recurring creation contests; other themes share one general section. Covers official LEGO.
 - [CMNXT Chinese LEGO forum (中文乐高)](https://bbs.cmnxt.com/) - Robotics and programming with LEGO sets (EV3, SPIKE, FLL and WRO competitions), with shared programs and building instructions and a long archive of EV3 software threads.
 - [Das Klemmbrett](https://klemmbrett.info/) - Run by a registered association and given over to alternative brick brands, with separate sections for sets, reviews, manufacturers, custom builds and other brick formats. Covers alternative brands.
 - [Eurobricks Forums](https://www.eurobricks.com/forum/) - Sections on custom builds, reviews and marketplace for adult fans of LEGO, plus one on alternative brands. Covers official LEGO and alternative brands. For adults.
-- [Eurobricks Minifig Customisation Workshop](https://www.eurobricks.com/forum/forums/forum/90-minifig-customisation-workshop/) - Customising of minifigures and parts: techniques, work in progress, products, and tutorials on decals and printing. Status: no update for 6 months.
+- [Eurobricks Minifig Customisation Workshop](https://www.eurobricks.com/forum/forums/forum/90-minifig-customisation-workshop/) - Customising of minifigures and parts: techniques, work in progress, products, and tutorials on decals and printing.
 - [Eurobricks: LEGO Technic, Mindstorms, Model Team and Scale Modeling](https://www.eurobricks.com/forum/forums/forum/115-lego-technic-mindstorms-model-team-and-scale-modeling/) - Advanced construction: Technic custom builds with motorisation and gearboxes, Mindstorms and programmable LEGO, scale models, yearly set discussions and a thread on BuWizz. Covers official LEGO.
 - [Eurobricks: LEGO Train Tech](https://www.eurobricks.com/forum/forums/forum/122-lego-train-tech/) - Official sets, custom locomotives and rolling stock, track geometry, 9V, Power Functions and Powered Up electronics, third-party controllers and track. Covers official LEGO.
 - [Flickr: The LEGO Pool](https://www.flickr.com/groups/lego/) - Photo pool open since 9 Jun 2004 where members post pictures of what they have built, with a discussion board.
@@ -464,7 +473,7 @@ Forums, subreddits, wikis, news and review sites, deal communities and chat serv
 ### Reddit
 
 - [r/AFOL](https://www.reddit.com/r/AFOL/) - Collections, builds and hobby discussion among adult fans of LEGO. Covers official LEGO. For adults.
-- [r/ALTbricks](https://www.reddit.com/r/ALTbricks/) - Buying, collecting and building alternative bricks (Mould King, Sluban, Reobrix, CaDA, Pantasy); moderated by a YouTube reviewer. Covers alternative brands. Status: no update for 6 months.
+- [r/ALTbricks](https://www.reddit.com/r/ALTbricks/) - Buying, collecting and building alternative bricks (Mould King, Sluban, Reobrix, CaDA, Pantasy); moderated by a YouTube reviewer. Covers alternative brands.
 - [r/BlueBrixx](https://www.reddit.com/r/bluebrixx/) - BlueBrixx sets, sale weeks and build instructions. Covers alternative brands.
 - [r/BrickLink](https://www.reddit.com/r/Bricklink/) - BrickLink marketplace: orders, sellers, parts and Studio.
 - [r/buildingblocks](https://www.reddit.com/r/buildingblocks/) - Building blocks of all brands, LEGO and alternatives. Covers official LEGO and alternative brands.
@@ -472,18 +481,21 @@ Forums, subreddits, wikis, news and review sites, deal communities and chat serv
 - [r/customfigs](https://www.reddit.com/r/customfigs/) - Custom LEGO minifigures, with requests for designers and help finding parts.
 - [r/klemmbausteine](https://www.reddit.com/r/klemmbausteine/) - Construction bricks of all brands; Lepin-type counterfeits banned. Covers official LEGO and alternative brands.
 - [r/lego](https://www.reddit.com/r/lego/) - News, photos and discussion on LEGO; sales and trades are sent to other subreddits. Covers official LEGO.
-- [r/LEGOcustoms](https://www.reddit.com/r/LEGOcustoms/) - Custom LEGO minifigures and custom builds, including sourcing of custom parts and accessories.
+- [r/LEGOcustoms](https://www.reddit.com/r/LEGOcustoms/) - Custom LEGO minifigures and custom builds, including sourcing of custom parts and accessories. Status: no update for a year.
 - [r/legodeal](https://www.reddit.com/r/legodeal/) - Submission of LEGO deals, with a weekly discussion thread. Covers official LEGO.
 - [r/LegoFrance](https://www.reddit.com/r/LegoFrance/) - LEGO community in French. Covers official LEGO. Status: no update for a year.
 - [r/legoideas](https://www.reddit.com/r/legoideas/) - LEGO Ideas fan projects, reviews and set announcements. Covers official LEGO.
 - [r/legoinvesting](https://www.reddit.com/r/legoinvesting/) - LEGO sets as an investment: retirement dates, discounts and resale prices; mostly United States deals. Covers official LEGO.
 - [r/Legoleak](https://www.reddit.com/r/Legoleak/) - Leaked images and information on upcoming LEGO sets. Covers official LEGO.
 - [r/LegoMinifigure](https://www.reddit.com/r/LegoMinifigure/) - LEGO minifigures: collectible series, custom figures and identification. Covers official LEGO.
+- [r/legomoc](https://www.reddit.com/r/legomoc/) - Dedicated to showing custom builds that members designed themselves.
+- [r/legostarwars](https://www.reddit.com/r/legostarwars/) - Dedicated to one theme: Star Wars sets, builds and collections, with spoiler tags and a ban on leaks, knockoffs and sales. Covers official LEGO.
 - [r/LegoStorage](https://www.reddit.com/r/LegoStorage/) - Sorting and storage setups, container links and reviews.
 - [r/LEGOtechnic](https://www.reddit.com/r/legotechnic/) - LEGO Technic builds, motorisation, set discussion and custom builds. Covers official LEGO.
 - [r/LEGOtrains](https://www.reddit.com/r/LEGOtrains/) - LEGO trains, track layouts and Power Functions or Powered Up motorisation. Covers official LEGO.
 - [r/LegoUK](https://www.reddit.com/r/LegoUK/) - Deals, sets and discussion on LEGO in pounds sterling. Covers official LEGO.
 - [r/lepin](https://www.reddit.com/r/lepin/) - Unofficial community on alternative building bricks and minifigures, with guides and a shop-rating thread in the sidebar. Covers alternative brands.
+- [r/MattelBrickShop](https://www.reddit.com/r/MattelBrickShop/) - Unofficial community dedicated to a single brand, Mattel Brick Shop, started in Jan 2025. Covers alternative brands.
 - [r/MouldKing](https://www.reddit.com/r/MouldKing/) - For Mould King fans, open to CaDA, Happy Build and other brands. Covers alternative brands. Status: no update for a year.
 
 ### Wikis
@@ -531,7 +543,7 @@ English- and French-language YouTube channels and podcasts: reviews of official 
 - [CurKymBrickBuilds](https://www.youtube.com/@curkymbrickbuilds) - Husband-and-wife team building and reviewing sets from LEGO and other brick brands. Covers official LEGO and alternative brands.
 - [GodOfTheBricks](https://www.youtube.com/@godofthebricks) - Stop-motion, large projects and rare sets, on LEGO and alternative bricks. Covers official LEGO and alternative brands.
 - [Held der Steine](https://www.youtube.com/@HeldderSteine) - One billion views announced on 20 Nov 2026; set reviews of the LEGO brand and of alternative brands, catalogue walk-throughs, live builds and pre-Christmas brick news. Covers official LEGO and alternative brands.
-- [JANG's Other Bricks](https://www.youtube.com/@JANGsOtherBricks) - Run by the author of JANGBRiCKS; non-sponsored reviews of brick-built construction toys from many brands. Covers official LEGO and alternative brands.
+- [JANG's Other Bricks](https://www.youtube.com/@JANGsOtherBricks) - Run by the author of JANGBRiCKS; non-sponsored reviews of brick-built construction toys from many brands. Covers official LEGO and alternative brands. For adults.
 - [Mark Builds BRIX](https://www.youtube.com/@markbuildsbrix) - Live builds of Lumibricks, Pantasy and Barweer sets, with reviews. Covers alternative brands.
 - [Monster Brick Reviews](https://www.youtube.com/@MonsterBrickReviews) - Published a ranking of 32 alternative brands in Aug 2026; also unboxings, reviews and build impressions of sets beyond LEGO. Covers alternative brands.
 - [Mr.Bricksteen](https://www.youtube.com/@Mr.Bricksteen) - Comparisons of LEGO sets with alternative brands, alongside builds and reviews. Covers official LEGO and alternative brands.
@@ -550,7 +562,7 @@ English- and French-language YouTube channels and podcasts: reviews of official 
 - [BrickVault](https://www.youtube.com/channel/UCrhb3SP2lZBgguLHIWWuHOQ) - Weekly top-10 selections of LEGO custom builds, and display ideas. Covers official LEGO.
 - [Building Together](https://www.youtube.com/channel/UC6DN6B7FN7agEIJ6Gdyz2Cg) - Reviews of sets, tips and custom builds from the point of view of families, with the stated idea that family time with bricks supports children's development. Covers official LEGO. For children.
 - [JK Brickworks](https://www.youtube.com/@JKBrickworks) - Kinetic sculptures, automata and robots designed by a couple, with the mechanisms explained, including modified official sets such as a road bike.
-- [Mabrikville](https://www.youtube.com/@Mabrikville) - LEGO town project (landscape, trains, techniques), by a member of a French LEGO user group. Covers official LEGO. Status: no update for 6 months.
+- [Mabrikville](https://www.youtube.com/@Mabrikville) - LEGO town project (landscape, trains, techniques), by a member of a French LEGO user group. Covers official LEGO.
 - [Prof. Bricks](https://www.youtube.com/channel/UC2IErW2_erRVY81OVTERvog) - Tutorials on robots, from building to programming, with LEGO Education kits (EV3, SPIKE, WeDo 2.0, BOOST), run by a robotics engineer and teacher, with story-based challenges for children. Covers official LEGO. For children.
 
 ### News and community
@@ -559,7 +571,7 @@ English- and French-language YouTube channels and podcasts: reviews of official 
 - [Beyond the Brick](https://www.youtube.com/@BeyondtheBrick) - Began in Nov 2011 as an audio-only podcast, as the channel states; it also sells merchandise and covers LEGO news and reveals. Covers official LEGO.
 - [Brickonaute (YouTube)](https://www.youtube.com/@Brickonaute) - Channel of the blog brickonaute.fr, on LEGO news and reviews: new releases, tests and set information. Covers official LEGO.
 - [Briquefan](https://www.youtube.com/channel/UCeohvTWYjZDOubRaSIlpBCQ) - Show about LEGO fans and their community. Status: no update for 6 months.
-- [FrosTiize](https://www.youtube.com/@FrosTiize) - Challenges, tier lists, set reviews and news from a LEGO content creator. Covers official LEGO.
+- [FrosTiize](https://www.youtube.com/channel/UC5Rd7Kqz7TBEQMY5UCafytg) - Challenges, tier lists, set reviews, news and tests of alternative brands (Lumibricks, Pantasy, CaDA) from a LEGO content creator. Covers official LEGO and alternative brands.
 - [Jay's Brick Blog (YouTube)](https://www.youtube.com/@Jaysbrickblog) - Speed builds, reviews and reveal videos from the Jay's Brick Blog LEGO blog. Covers official LEGO.
 - [Promoklocki (YouTube)](https://www.youtube.com/channel/UC6ZhUr9Et5xw4eEC1ZMyFqQ) - Short daily videos on promotions, gifts with purchase and new sets, from the team of a Polish price comparator.
 - [Zusammengebaut (YouTube)](https://www.youtube.com/channel/UCQ6ONDG_QiSfQsdb0hwscGg) - Interviews and exhibition reports in German and English, with daily videos from the Zusammengebaut LEGO exhibition in Fritzlar.
@@ -578,7 +590,7 @@ English- and French-language YouTube channels and podcasts: reviews of official 
 - [Conversas em Construção](https://creators.spotify.com/pod/profile/conversasemconstrucao/) - Round-table conversations of Portuguese bloggers, YouTubers and a former LEGO designer (stated), each episode on one theme such as gift ideas or building contests. Covers official LEGO.
 - [Full of Brick](https://creators.spotify.com/pod/profile/gerald-dumol/) - Show and tell, and the week's LEGO news.
 - [London Calling LEGO Podcast](https://shows.acast.com/londoncalling) - Live show, audio edition, with guests from several countries discussing LEGO and life. For adults.
-- [Men in Bricks](https://www.meninbricks.fr/) - Three LEGO fans sharing their passion.
+- [Men in Bricks](https://www.meninbricks.fr/) - Three LEGO fans sharing their passion. Status: no update for 6 months.
 - [Quatschen & Bauen](https://quatschenundbauen.podigee.io/) - Audio version of the weekly Tuesday-evening livestream of a news blog: the week's news, set discussions and custom builds, each episode about two hours. Covers official LEGO.
 - [Steengoed](https://steengoed.show/) - Three hosts alternate news episodes and detailed reviews of one set built by all of them, such as Main Street, U.S.A. Covers official LEGO.
 - [The Bricks King Podcast](https://www.spreaker.com/podcast/the-bricks-king-podcast-lego--4920139) - Interviews of LEGO artists and reviews of recent models. Status: no update for 6 months.
@@ -596,7 +608,8 @@ Conventions, fan exhibitions, artist shows, public competitions and calendars li
 
 - [Bauspielbahn-Treffen (BSBT)](https://lbrick.de/bauspielbahn-treffen/) - Yearly meeting of LEGO train builders in the old tram depot near Leipzig, organised by LBRICK e.V.; the organiser calls it the largest LEGO train fan event in Europe. For children.
 - [Berliner SteineWAHN!](https://www.steinewahn.de/) - Organised by LEGO fans, with visitor and exhibitor votes for the best custom builds. Covers official LEGO. For children and adults.
-- [Brick Convention](https://brickconvention.com/) - Timed sessions of about three hours with brick pits, open build zones, fan displays and a vendor market, touring about 25 cities. Described as built for kids of all ages. For children.
+- [Brick Blast](https://brickblastlive.com/) - Hosted by fans, with creations from BayLUG and other user groups, build zones, a glow zone, a derby, robotics and a three-day pass for adult fans. Covers official LEGO. For children and adults.
+- [Brick Convention](https://www.brickconvention.com/) - Timed sessions of about three hours with brick pits, open build zones, fan displays and a vendor market, touring about 25 cities. Described as built for kids of all ages. For children.
 - [Brick Fan Event](https://brickfanevent.com/) - One-day family events with a kids zone, build and race tracks, a bridge-strength test, STEM challenges and a community mosaic. Free entry for children aged 3 and under. For children.
 - [Brick Féile](https://www.xn--brickfile-g4a.ie/) - Organised by the community Brick.ie for Fairy Bricks, the main LEGO fan event in Ireland, with custom builds, brick pits, a Great Ball Contraption and a big build. Covers official LEGO. For children.
 - [Brick Mania Antwerpen](https://www.belug.be/brickmania/antwerpen/) - Organised by the Belgian LEGO User Group BeLUG at Antwerp Expo, the largest LEGO exhibition in Belgium, with layouts, a Great Ball Contraption, workshops and sales. Covers official LEGO. For children.
@@ -611,8 +624,10 @@ Conventions, fan exhibitions, artist shows, public competitions and calendars li
 - [Brickish Weekend](https://www.spacecentre.co.uk/whats-on/brickish-weekend/) - LEGO fan weekend at the National Space Centre, with fan builds from across the United Kingdom, in partnership with the club Brickish and Fairy Bricks. Covers official LEGO. For children.
 - [Brickomanie](https://brickomanie.ca/en) - Brickfilm Festival and games during the adult LEGO fan convention, then a public exhibition near Montreal; bilingual in French and English. For adults.
 - [Bricks and Friends](https://bricksandfriends.wordpress.com/) - Held since 2021 at the Motorworld, with a LEGO trading area and its own custom-builds club. Covers official LEGO.
+- [Bricks Cascade](https://brickscascade.com/) - Two public days in a convention hall with fan builds, workshops, building contests and a marketplace, plus a four-day private convention for adult fans. Covers official LEGO. For children and adults.
 - [Bricks For All](https://brickantiers.com/events/) - Touring series run by the group Brickantiers in Dutch and Flemish towns, with exhibitors, sales stands and a play corner: Harmelen, Torhout and Houthalen-Helchteren in 2027. Covers official LEGO.
 - [Bricks in the Six](https://bricksinthe6.ca/) - Presented by the organisers as the largest LEGO fan event in Canada, with a convention, public exhibition, workshops and building games mainly aimed at adults, in the Toronto area. For children and adults.
+- [BrickSlopes](https://brickslopes.com/) - Three public days of fan creations, brick pits, racing tracks, artists and vendors inside a four-day convention for adult fans. Covers official LEGO. For children and adults.
 - [Bricktastic](https://bricktastic.org/) - Largest recognised LEGO fan event in the United Kingdom, for the charity Fairy Bricks, with exhibitors, a giant mosaic, brick pits and independent retailers. Covers official LEGO. For children.
 - [Bricktopia World](https://bricktopia-world.com/) - International LEGO fan event organised by Dutchbricks in the MECC Maastricht; the second edition moves to a larger hall. Covers official LEGO. For children.
 - [BrickUniverse](https://www.brickuniverseusa.com/) - Touring LEGO fan show run by a family company since 2014, with creations by professional and amateur builders, build zones and vendors.
@@ -623,7 +638,7 @@ Conventions, fan exhibitions, artist shows, public competitions and calendars li
 - [Christchurch Brick Show](https://imagination-station.org.nz/pages/the-christchurch-brick-show) - Run by the user group LUG 4/2 in the Wolfbrook Arena during the July school holidays, billed as the biggest LEGO show in New Zealand since 2012; profits go to charities and education projects. Covers official LEGO.
 - [Cremona & Bricks](https://cremonaebricks.it/) - Co-organised by CremonaFiere and the association Cremona Bricks, billed as the largest Italian brick event, with a city diorama, a vintage area, a conference area and a school robotics contest. Covers official LEGO. For children.
 - [Edinbrick](https://www.brickm8.org/edinbrick) - Charity LEGO display show run by BrickM8 for Fairy Bricks, presented as the largest in Scotland; a second hall is added for 2027. Covers official LEGO.
-- [ENBLOCK](https://bugs.rocks/tag/enblock/) - Flagship show of the Bricks User Group Singapore, open to the public, with trains, city layouts and collaborative builds; the venue changes each year, Changi Airport Terminal 2 in 2025. Covers official LEGO.
+- [ENBLOCK](https://bugs.rocks/tag/enblock/) - Flagship show of the Bricks User Group Singapore, open to the public, with trains, city layouts and collaborative builds; the venue changes each year, Playground Singapore in 2026. Covers official LEGO.
 - [Fana'briques](https://expo.fanabriques.fr/fr/) - Organised by volunteers of the association Fanabriques at the Parc des expositions, with dioramas, mosaics, new and second-hand LEGO shops and artists' stalls. Covers official LEGO. For children.
 - [Gold Coast Brick Show](https://www.qlug.org/event-info/qlug-gold-coast-brick-show-2/form) - Two-day fan show of the Queensland LEGO Users Group in a school campus, moved to a larger site in 2026; tickets cost 5 AUD. Covers official LEGO. For children.
 - [Great Western Brick Show](https://greatwesternbrickshow.co.uk/) - Flagship show of the club Brickish, held since 2002 in the STEAM museum, with robot battles and a long Great Ball Contraption. Covers official LEGO.
@@ -635,7 +650,7 @@ Conventions, fan exhibitions, artist shows, public competitions and calendars li
 - [LEGO World Utrecht](https://www.legoworld.nl/) - Family event organised by the LEGO Group at the Jaarbeurs during the autumn holiday, with official themed areas, talks and a fan zone showing builds by selected adult fans. Covers official LEGO. For children.
 - [Lëtzbrick](https://afol55.afol.lu/) - Run by the recognised fan community AFOL.lu, with a public LEGO fan exhibition. Covers official LEGO.
 - [Melbourne Brick Show](https://mugsmelbourne.com.au/melbourne-brick-show/) - Volunteer-run show of the Melbourne LEGO User Group in Coburg Town Hall; the second edition took place on 5 and 6 Sep 2026, the third is planned for 2027. Covers official LEGO.
-- [National Brick Events](https://nationalbrickevents.co.uk/) - One-day touring shows with a play area where children build with hundreds of bricks, brick-built displays, and rare and retired sets for sale. For children.
+- [National Brick Events](https://www.nationalbrickevents.co.uk/) - One-day touring shows with a play area where children build with hundreds of bricks, brick-built displays, and rare and retired sets for sale. For children.
 - [Northern Bricks](https://northernbricks.ca/) - Run by the Northern Alberta LEGO Users Group at the Alberta Aviation Museum, with an adult builders' area and public days. For children and adults.
 - [Paredes de Coura Fan Weekend](https://fanweekend.pt/) - Three-day international gathering of adult fans of LEGO in northern Portugal, hosted by Comunidade 0937, with accommodation, meals, workshops and an adult-fan lounge included. Covers official LEGO. For adults.
 - [PisaBrickArt](https://www.pisabrickart.it/) - Free show of custom builds by OrangeTeam LUG, recognised by the LEGO Group since 2014, in the former Leopolda station, with a public vote, a contest for children under 13 and a radio-controlled crawler track. Covers official LEGO. For children.
@@ -646,7 +661,7 @@ Conventions, fan exhibitions, artist shows, public competitions and calendars li
 ### Competitions
 
 - [Brick Train Awards](https://www.bricktrainawards.com/) - Yearly online awards for LEGO and compatible brick train builders, in 17 categories including three for teenagers, judged by members of the train community and organised by LEGO UK Railway.
-- [BrickContests](https://brickcontests.com/) - Free platform where community organisers run contests, with jury scoring by criteria, leaderboards and builder profiles; running on 25 Nov 2026: a Narnia contest, Brickscalibur 2026 and a pirate contest.
+- [BrickContests](https://brickcontests.com/) - Free platform where community organisers run contests, with jury scoring by criteria, leaderboards and builder profiles.
 - [BrickLink Designer Program](https://www.bricklink.com/v3/designer-program/main.page) - Fan designers submit digital models with a restricted parts palette; finalists are crowdfunded and produced as sets. Covers official LEGO.
 - [Eurobricks May the 4th contest](https://www.eurobricks.com/forum/forums/topic/213112-may-the-4th-contest-2026/) - Annual Star Wars building contest on the Eurobricks forum, running from 1 May to 1 Jul, judged by a team on storytelling, aesthetics and technical ability, with three categories in 2026. Covers official LEGO.
 - [Iron Builder](https://iron.builders/) - One-on-one building duels around a seed part, each lasting 16 days and judged by three experienced builders; an open yearly qualifier, the Iron Forge, selects new challengers.
@@ -663,10 +678,10 @@ Conventions, fan exhibitions, artist shows, public competitions and calendars li
 - [BeeToys: agenda des expos LEGO](https://beetoys.ch/agenda.php) - Agenda of LEGO exhibitions and trading fairs in French-speaking Switzerland and neighbouring France, updated monthly by a Swiss shop. Covers official LEGO and alternative brands.
 - [brick.news: events calendar](https://brick.news/calendar) - Worldwide listing of LEGO and brick fan events, conventions, exhibitions, workshops and meetups, with a page per event. Covers official LEGO and alternative brands.
 - [BrickDb: événements](https://www.brickdb.fr/events) - Community-submitted listings of LEGO fan events, moderated before publication, filterable by country, with flyer reading to help organisers. Covers official LEGO and alternative brands.
-- [Brickmaniacos: eventos LEGO en España y Latinoamérica](https://brickmaniacos.com/eventos) - Dated list of fan events and exhibitions with organiser and admission, updated on 20 Nov 2026, plus a form to report a missing event; 11 events in Spain and 1 in Mexico when read. Covers official LEGO.
+- [Brickmaniacos: eventos LEGO en España y Latinoamérica](https://brickmaniacos.com/eventos) - Organiser and admission for each fan event and exhibition, updated on 3 Dec 2026, plus a form to report a missing event; 13 events in Spain, 1 in Chile and 2 in Mexico. Covers official LEGO.
 - [Bricks McGee: UK and Ireland LEGO fan events 2027](https://www.bricksmcgee.com/blog/2027-lego-fan-events-in-the-uk-ireland/) - Yearly list for 2027 of LEGO fan events, with date, venue, organiser and size class. Covers official LEGO and alternative brands.
 - [Deparkatre: agenda des expositions LEGO](https://deparkatre.fr/expositions) - Agenda of past and upcoming LEGO exhibitions, festivals and fan weekends, highlighting those of the visitor's country and marking events where Deparkatre takes part. Covers official LEGO and alternative brands.
-- [Fani Klocków: kalendarz klockowych eventów 2027](https://faniklockow.pl/2026/10/17/kalendarz-klockowych-eventow-w-polsce-2027-rok/) - Agenda for 2027 posted on 17 Oct 2026, with date, venue, organiser, description and ticket price of each event, and a colour-coded month grid. Covers official LEGO and alternative brands.
+- [Fani Klocków: kalendarz klockowych eventów 2027](https://faniklockow.pl/2026/11/29/kalendarz-klockowych-eventow-w-polsce-2027-rok/) - Agenda for 2027 posted on 29 Nov 2026, with date, venue, organiser, description and ticket price of each event, and a colour-coded month grid. Covers official LEGO and alternative brands.
 - [FreeLUG: calendrier des expositions 2027](https://forum.freelug.org/t/calendrier-des-expositions-lego-prevues-pour-2027-toutes-associations/3629) - Pinned forum topic of the association FreeLUG listing the LEGO exhibitions planned for 2027 by all associations, completed by members. Covers official LEGO and alternative brands.
 - [hothbricks: expositions et événements LEGO](https://www.hothbricks.com/expos/) - Agenda of LEGO exhibitions, plus international events where LEGO is present. Covers official LEGO.
 - [LEGO Fan CoLab events](https://fancolab.lego.com/events/) - Official LEGO platform listing events of recognised fan communities, including flagship events, searchable by location. Covers official LEGO.
@@ -694,7 +709,7 @@ Venues of the brick world that can be visited: official LEGO venues and stores, 
 - [LEGO Stores directory](https://www.lego.com/fr-fr/stores) - Pages with address, opening hours and features (Pick and Build wall, Build a Minifigure, LEGO Insiders) for each official LEGO Store. Certified Stores run by partners are marked in the same directory. Covers official LEGO.
 - [LEGOLAND Discovery Centers](https://www.legolanddiscoverycenter.com/) - Indoor centres still under the LEGOLAND Discovery Centre name: Berlin, Oberhausen, Scheveningen and Manchester in Europe, plus North America, Asia and Australia. Acquired by the LEGO Group on 27 Feb 2026. Covers official LEGO. For children and adults.
 - [LEGOLAND Discovery Centre Hong Kong](https://www.legolanddiscoverycentre.com/hong-kong/en/) - A Miniland of Hong Kong landmarks built with more than 1.5 million bricks, plus 2 rides and a 4D studio, in the K11 MUSEA mall in Tsim Sha Tsui. Covers official LEGO. For children.
-- [LEGOLAND Discovery Centre Melbourne](https://www.legolanddiscoverycentre.com/melbourne/) - Adult Nights for guests aged 16 and over, with workshops by a Master Model Builder, build challenges, set auctions and a 4D cinema; the next one is on Saturday 12 Dec 2026. Covers official LEGO. For children and adults.
+- [LEGOLAND Discovery Centre Melbourne](https://www.legolanddiscoverycentre.com/melbourne/) - Adult Nights for guests aged 16 and over, with workshops by a Master Model Builder, build challenges, set auctions and a 4D cinema. Covers official LEGO. For children and adults.
 - [LEGOLAND Discovery Centre Osaka](https://www.legolanddiscoverycenter.com/osaka/) - On the third floor of the Tempozan Marketplace, with 11 attractions; the site is in Japanese, English and Chinese. Covers official LEGO. For children.
 - [LEGOLAND Discovery Centre Scheveningen](https://www.legolanddiscoverycentre.com/scheveningen/) - On the Strandweg, with more than 3 million bricks, 7 or more play zones and one ride; the only LEGOLAND Discovery Centre of the Netherlands. Covers official LEGO. For children.
 - [LEGOLAND Discovery Centre Tokyo](https://www.legolanddiscoverycenter.com/tokyo/) - In the DECKS Tokyo Beach mall in Odaiba, with 11 attractions: Miniland, LEGO Factory, LEGO NINJAGO City Adventure, Creative Workshop and City Builders. Covers official LEGO. For children.
@@ -702,12 +717,12 @@ Venues of the brick world that can be visited: official LEGO venues and stores, 
 
 ### Theme parks
 
-- [LEGOLAND Billund Resort](https://www.legoland.dk/) - The original LEGOLAND, opened in 1968 next to LEGO House in Billund. Open in winter for Christmas events; season passes for 2027 on sale. Covers official LEGO. For children.
-- [LEGOLAND California Resort](https://www.legoland.com/california/) - SEA LIFE Aquarium, two themed hotels and a water park on the same resort; the new space-themed land LEGO Galaxy has the Galacticoaster, an indoor family coaster. Covers official LEGO. For children.
+- [LEGOLAND Billund Resort](https://www.legoland.dk/) - The original LEGOLAND, opened in 1968 next to LEGO House in Billund, with a themed hotel and a Christmas season in winter. Covers official LEGO. For children.
+- [LEGOLAND California Resort](https://www.legoland.com/california/) - SEA LIFE Aquarium, two themed hotels and a water park on the same resort; the space-themed land LEGO Galaxy has the Galacticoaster, an indoor family coaster. Covers official LEGO. For children.
 - [LEGOLAND Deutschland Resort](https://www.legoland.de/) - Winter opening on selected dates from 28 Nov 2026 to 10 Jan 2027; announces a 25th anniversary season for 2027. In Günzburg, Bavaria. Covers official LEGO. For children.
-- [LEGOLAND Dubai](https://www.legoland.com/dubai/) - With a themed hotel and a water park of more than 20 slides and attractions, inside Dubai Parks and Resorts; the Festive Season runs from 12 Dec 2026 to 10 Jan 2027. Covers official LEGO. For children.
+- [LEGOLAND Dubai](https://www.legoland.com/dubai/) - With a themed hotel and a water park of more than 20 slides and attractions, inside Dubai Parks and Resorts. Covers official LEGO. For children.
 - [LEGOLAND Florida Resort](https://www.legoland.com/florida/) - Home to Peppa Pig Theme Park as well as LEGOLAND, with a water park, a SEA LIFE Aquarium, a botanical garden and three themed hotels. Covers official LEGO. For children.
-- [LEGOLAND Japan Resort](https://www.legoland.jp/) - More than 40 attractions suited from age 3, workshops, a themed hotel and the Nagoya SEA LIFE Aquarium; the site shows an expansion area under construction and the Christmas Night event. Covers official LEGO. For children.
+- [LEGOLAND Japan Resort](https://www.legoland.jp/) - More than 40 attractions suited from age 3, workshops, a themed hotel and the Nagoya SEA LIFE Aquarium; the site announces the completion of a new LEGO NINJAGO World area (3 Dec 2026). Covers official LEGO. For children.
 - [LEGOLAND Korea Resort](https://www.legoland.kr/) - One hour from Seoul according to its site, with more than 40 LEGO-themed attractions and a themed hotel; Christmas at LEGOLAND runs from 20 Nov to 27 Dec 2026. Covers official LEGO. For children.
 - [LEGOLAND Malaysia Resort](https://www.legoland.com.my/) - Self-described only LEGOLAND resort in Southeast Asia: more than 80 rides, a water park, a SEA LIFE Aquarium and a themed hotel, with annual family passes for Malaysia and for Singapore. Covers official LEGO. For children.
 - [LEGOLAND New York Resort](https://www.legoland.com/new-york/) - Seasonal opening in the Hudson Valley, 60 miles from New York City, with 7 themed lands and a themed hotel; Holiday Bricktacular runs on every open date from 27 Nov to 2 Jan. Covers official LEGO. For children.
@@ -718,26 +733,32 @@ Venues of the brick world that can be visited: official LEGO venues and stores, 
 
 ### Museums and permanent exhibitions
 
+- [ACT Museum](https://actmuseum.org/) - Tells the history of over 200 American building toys, from wooden blocks to LEGO and K'NEX, with free building tables and a shop where used sets can be traded for store credit. Covers official LEGO.
+- [Bob Brickman und Brickstory Museum](https://bobstory.de/) - Themed worlds and a space room known from YouTube, brought to life by moving trains, lit houses, sound effects and a day and night simulation, with a shop open on most days. Covers official LEGO and alternative brands.
 - [Brick Ark Museum](https://www.brickark.com/) - Self-described first brick museum in Asia: more than one million bricks and over 1000 exhibits, from early brick prototypes to works by American master builders; open every day of the year. Covers official LEGO.
 - [BRICK HAUS Klemmbaustein-Museum](https://www.brick-brick.de/) - Announced to open on 1 Jul 2026 in Bad Birnbach, Bavaria, as a permanent version of a travelling brick exhibition; its site now shows only a closure notice. Covers official LEGO and alternative brands. Status: dead.
 - [Brick Museum Karpacz](https://www.muzeumklockow.pl/en/) - Interactive models run with buttons and joysticks (trains, rockets, a disco) in what it calls the first permanent brick model museum in Poland; a combined ticket adds a Video Game Museum. Covers official LEGO. For children.
 - [Brickiseum](https://www.brickiseum.com/) - A Star Wars Wing with nearly 1600 minifigures and every Ultimate Collector Series set, plus a nine-hole LEGO-inspired mini golf, a LEGO store and a food truck. Covers official LEGO.
+- [Brickolino](https://www.brickolino.de/) - Model leisure park with themed areas (New York with Avengers, Route 66, Wild West, Asia, pirates) and moving rides, built from bricks next to the fairground; guided tours and children's birthdays. Covers alternative brands. For children and adults.
 - [Bricks & Figs](https://bricksandfigs.pl/en/) - Centred on LEGO minifigures and original sets, with a café and a shop. Private museum in Kraków, not affiliated with the LEGO Group. Covers official LEGO.
+- [Bricks4All](https://bricks4all.com/) - Miniature worlds in LEGO (towns, amusement park, pirates, space) with a search-and-find game and creation rooms upstairs; a building activity is included in the 7 € admission. Covers official LEGO. For children.
 - [Brickseum](https://brickseum.com/) - Self-described first purpose-built, privately owned brick museum in the Philippines, with a vintage LEGO collection of early wooden toys, a shop of hard-to-find sets, a play area and a kiddie zipline. Covers official LEGO. For children.
 - [Brickz Museum](https://brickzmuseum.com/) - Large builds (pirates, Star Wars, underwater creatures), a history of LEGO and items made for Asian and American markets; opened in Apr 2025. Private museum, not affiliated with the LEGO Group. Covers official LEGO.
 - [Bunte Steine Dorsten e.V.](https://www.bunte-steine-dorsten.de/) - Volunteer-run building workshop where children from 5 play free of charge, with exhibition space, brick storage, holiday workshops for ages 10 and over and a room that can be booked for birthdays. For children and adults.
-- [Campona KockaPark](https://kockapark.com/en/) - Dioramas by local builders, including a three-year build of Budapest's Western Railway Station, with a playhouse holding a sea of bricks and a shop selling sets, inside the Campona mall. Covers official LEGO. For children.
-- [de Bonte Bouwplaats](https://www.debontebouwplaats.nl/) - About one million bricks on 140 square metres, used for children's parties (2 hours, up to 12 children), holiday days and camps, a teenage club and Monday and Tuesday LEGO clubs. For children.
+- [Campona KockaPark](https://kockapark.com/en/) - Dioramas by local builders, including a three-year build of Budapest's Western Railway Station, with a playhouse holding a sea of bricks and a shop selling sets, inside the Campona mall. Covers official LEGO. For children and adults.
+- [de Bonte Bouwplaats](https://www.debontebouwplaats.nl/) - About one million bricks on 140 square metres, used for children's parties (2 hours, up to 12 children), holiday days and camps, a teenage club and Monday and Tuesday LEGO clubs. For children and adults.
 - [ElbaBrick](https://www.elbabrick.it/) - Former aquarium on Elba island: hundreds of official sets from the first bricks to the latest releases, dioramas, original creations and two play areas. Private initiative, not linked to the LEGO Group. Covers official LEGO.
 - [Frankensteins Klemmbaustein Museum](https://frankensteins.de/) - LEGO and compatible brands (COBI, Mould King, Wange, Cada, Reobrix, Sembo and others) on show, plus a building room, a shop and a café. Opened in Oct 2021 in Eckental near Nuremberg. Covers official LEGO and alternative brands. For children.
-- [Karalisbrick Museo del Mattoncino](https://www.karalisbrick.com/en/home-en/) - Founded in Cagliari in Apr 2021 by builder Maurizio Lampis, with 18 themed areas. After years as a travelling exhibition in Sardinia it states that it has a permanent home in Capoterra. Covers official LEGO. For children and adults.
+- [Karalisbrick Museo del Mattoncino](https://www.karalisbrick.com/en/home-en/) - Founded in Cagliari in Apr 2021 by builder Maurizio Lampis, with 18 themed areas. After years as a travelling exhibition in Sardinia it now has a permanent home in Capoterra, visited by appointment only. Covers official LEGO. For children and adults.
 - [LEbrickGO Museum](https://www.lebrickgo.ch/) - Sets from every decade, rotating guest displays of fan creations and a shop; open since 2017 in Binningen near Basel. Private LEGO museum, not related to the LEGO Group. Covers official LEGO. For children.
 - [LEGiO Museum](https://www.museumpleingrootegast.nl/) - In the former LEGO Nederland building on the Legolaan (1963 to 1998), with a new floor opened on 29 Mar 2026; one ticket also admits to the Victory Museum and the Vintage Motor Museum. Covers official LEGO.
+- [LEGO Millyard at SEE Science Center](https://see-sciencecenter.org/exhibits/) - Model of a 1910s textile mill district built with more than 3 million LEGO bricks, inside a science centre with a Millyard Design Zone of hands-on exhibits and free build spaces. Covers official LEGO.
 - [Merlins Steine: permanent exhibitions](https://www.merlinssteine.de/dauerausstellungen/) - Venue list for Germany, Switzerland, Austria and central Europe covering permanent brick exhibitions and museums; readers can report missing venues by email. Covers official LEGO and alternative brands.
 - [Museum of Bricks](https://museumofbricks.cz/) - Built on the collection of Miloš Křeček, with 5 sites: Prague flagship on Národní třída, Kutná Hora, Špindlerův Mlýn, Poděbrady, Hatě near Znojmo. Private LEGO museum, not run by the LEGO Group. Covers official LEGO.
 - [Museum van de 20e Eeuw: LEGO in het Museum](https://www.museumhoorn.nl/en/) - Two galleries from what the museum calls one of the largest LEGO collections in Europe, with towering models and running trains; Brick-City at Hoorn railway station is a second site. Covers official LEGO. For children.
 - [Muzeum LEGA Tábor](https://brickmuzeumtabor.cz/) - In the historic centre of Tábor since Jul 2012, from the collection of one collector: themed halls (Architecture, Technic, Ideas), a Star Wars light display and a shop. Private LEGO museum. Covers official LEGO. For children.
 - [Palais de la Maquette - Musée du Jouet](http://www.palaisdelamaquette.com/) - Giant animated LEGO and K'NEX models: seaside resort, harbour, medieval town, amusement park. Building tables available for up to one hour after the visit. Toy museum in Valras-Plage (Hérault). Covers official LEGO.
+- [Pieces of History at Duino Castle](https://pezzidistoria-duino.it/) - Seven LEGO installations retell the history of a castle, from a 1:45 model of the castle to a life-size poet; made by a Paris studio, shown in the historic rooms. Covers official LEGO.
 - [Railway Brick Museum](https://www.railway-brickmuseum.eu/) - Former bakery in Leut built around more than 50 years of LEGO trains, opened in 2021: themed landscapes where visitors start the trains, a mosaic wall and a shop with new and used LEGO. Covers official LEGO.
 - [Steinchenbrüder](https://steinchenbrueder.de/) - Event location called BauWerk where LEGO birthdays for up to 14 children last three hours in a private room, led by a LEGO enthusiast, with school groups, workshops and playdates on request. For children.
 - [Toy and Plastic Brick Museum](https://brickmuseum.com/) - Nonprofit since opening in 2006, with, according to its operator, a Guinness record for the largest LEGO image laid out on the basement floor; seasonal, Tuesday to Sunday from 15 May 2026. Covers official LEGO.
@@ -750,7 +771,7 @@ Venues of the brick world that can be visited: official LEGO venues and stores, 
 - [Brickfun 1974](https://www.brickfun-1974.fr/) - Single parts, sets and minifigures from used LEGO at Saint-Martin-Bellevue near Annecy. Open Wednesday, Friday and Saturday from 14:00 to 18:00. Covers official LEGO.
 - [Enjeu Briques](https://enjeubriques.fr/) - Inside the 250 m² Sortilèges l'Annexe store in Saint-Malo: used LEGO sets, new sets from alternative brands (Pantasy, Mould King, Wange), parts, minifigures, buying back of collections, a play room and activities. Covers official LEGO and alternative brands.
 - [La Boîte à Briques](https://laboiteabriques.com/) - Complete sets, minifigures and loose parts of used LEGO in 55 m² (8 rue Balard, Montpellier). Buys collections of any condition by appointment only, after estimate. Covers official LEGO.
-- [Steingemachtes](https://steingemachtes.de/) - Organises a spring festival of bricks in Paderborn (29 and 30 May 2026); sells alternative brands and bulk bricks at Detmolder Straße 190, with an online shop. Covers alternative brands.
+- [Steingemachtes](https://steingemachtes.de/) - Sets of other brands and mixed pieces in bulk at 20 € per kilogram, sold in a shop at Detmolder Straße 200 and online; the manager also runs the YouTube channel Johnny's World. Covers alternative brands.
 - [Time For Bricks](https://www.timeforbricks.fr/) - About thirty brands of alternative bricks compatible with standard bricks, sold in Chambéry (since 2023) and Annecy (opened in Jul 2026), with free building tables and a hot drink corner in Annecy. Covers alternative brands. For children and adults.
 - [Toysngo COBI Store](https://www.toysngo.com/) - COBI only, near Toulouse, with more than 150 m² of assembled models on display, free click and collect and an online shop. First opened in Aug 2020. Covers alternative brands.
 
@@ -760,7 +781,7 @@ Venues of the brick world that can be visited: official LEGO venues and stores, 
 - [Brick Bank Café](https://www.brickbankcafe.org/) - LEGO sets or trays of loose bricks hired by the half hour or hour and built at the table, in a former bank, opened in Jun 2025 in Bingley (West Yorkshire). Pre-loved LEGO sold. Covers official LEGO. For children.
 - [Bricks Factory](https://bricksfactory.fr/) - LEGO workshops, holiday courses, parties and free building sessions (Bricks Academy, Bricks en Famille), with a Bricks Café serving hot and cold drinks; Vedène near Avignon. Covers official LEGO. For children.
 - [Builder's Brew Café](https://buildersbrewcafe.com/) - LEGO sets built at the table while having a drink, in Sheffield city centre (2-3 East Parade). Tables can be booked upstairs to build from 45 pre-sorted boxes on The Brick Wall. Covers official LEGO.
-- [Coffee & Bricks by BRICKONAS](https://brickonas.info/coffee-and-bricks/) - Building at the table, sets, minifigures and loose parts, photo mosaics, building evenings and parties, in a café with shop and creative room at Hospitalstraße 1. Opening announced for 14 Nov 2026. Covers alternative brands. For children.
+- [Coffee & Bricks by BRICKONAS](https://brickonas.info/coffee-and-bricks/) - Building at the table, sets, minifigures and loose parts, photo mosaics, building evenings and parties, in a café with shop and creative room. Opening announced for 14 Nov 2026, not confirmed since. Covers alternative brands. For children.
 - [D-Brick Café](https://www.d-brick.com/) - New and used sets built at the table on a tray without time limit, or taken away; workshops and parties. Shop at rue de la Boucherie 1, Liège, not affiliated with the LEGO Group. Covers official LEGO.
 - [HeartBrickCafé](https://heartbrickcafe.de/) - Current and retired sets, rare minifigures and a children's corner, in a shop with a café area opened in Sep 2025 by an authorised LEGO dealer (Rödergasse 18). Covers official LEGO.
 
@@ -780,7 +801,7 @@ User groups, clubs and associations of LEGO and brick fans, from the LEGO Fan Co
 - [Brickish](https://brickish.org/) - Active since 2002 and self-described as the first user group in the United Kingdom; local meet-ups, public shows and a members-only forum for adult fans of LEGO. Covers official LEGO. For adults.
 - [Brikkelauget](https://www.brikkelauget.no/) - Described as the largest group of adult LEGO fans in Norway, with a public forum including a buy and sell section. For adults.
 - [Byggepladen](https://www.byggepladen.dk/) - Building meetings, exhibitions, a members' magazine and collaborative projects for adult LEGO fans; the association is chosen for the Danish Diner in the international Modulars Around the World project of 2027. Covers official LEGO.
-- [Comunidade 0937](https://comunidade0937.com/portal/) - Organises exhibitions and meetings and runs an online discussion forum; LEGO fan group founded in 2006, announcing the Paredes de Coura Fan Weekend.
+- [Comunidade 0937](https://comunidade0937.com/portal/) - Organises exhibitions and meetings, notably the Paredes de Coura Fan Weekend, and runs an active online forum; LEGO fan group founded in 2006.
 - [FreeLUG](https://www.freelug.org/) - Discourse forum, exhibitions and meeting reports; national non-profit association of LEGO fans since 2003. Covers official LEGO.
 - [HispaLUG](https://hispalug.com/) - Large public forum and events; non-profit association of LEGO fans founded in 2006 and recognised in 2010. Covers official LEGO.
 - [ItLUG](https://itlug.org/) - Founded in 1999 and legally constituted in Nov 2010; forum, national events and local exhibitions for adult LEGO fans. Full name: Italian LEGO Users Group. Covers official LEGO. For adults.
@@ -817,39 +838,47 @@ User groups, clubs and associations of LEGO and brick fans, from the LEGO Fan Co
 - [BRISY](https://brisy.fr/) - Organises the Expo 100% Briques in Le Perray-en-Yvelines and takes part in other exhibitions and workshops; association of adult fans of LEGO in the Yvelines. Covers official LEGO. For adults.
 - [Canberra LEGO User Group](https://clug.com.au/) - Junior membership for ages 0 to 17 at 10 Australian dollars a year, next to adult membership; monthly meetings, group builds and a yearly brick show. For children and adults.
 - [Ch'ti LUG](https://www.chtilug.fr/) - Organises the Ch'ti Brick exhibitions in several towns each year; LEGO user group of northern France (Nord and Pas-de-Calais). Covers official LEGO.
+- [Charm City LUG](https://www.charmcitylug.com/) - Monthly meetings at a public library, displays across the state and an annual holiday display with a shopping-centre train garden; documents a 20 Years of Modular Buildings project. Covers official LEGO. For adults.
 - [ChiLUG - Chicagoland LEGO User Group](https://www.chilug.com/) - No membership dues: members keep an active status by attending meetings and public displays; recognised by the LEGO Group, founded in 2012 and run as a not-for-profit organisation. Covers official LEGO.
-- [DFW LUG - Dallas/Fort Worth LEGO Users Group](https://dfwlug.com/) - Meets about 30 times a year around Dallas and Fort Worth, with a themed build contest each month (December: a toy from Santa's workshop at full scale) and charity displays. Covers official LEGO. For adults.
+- [DENLUG - Denver LEGO Users Group](https://denlug.net/) - Monthly general meetings and many public displays across the Front Range of Colorado, with member talks on techniques and web resources; adults only, joining by application. Covers official LEGO. For adults.
+- [DFW LUG - Dallas/Fort Worth LEGO Users Group](https://dfwlug.com/) - Meets about 30 times a year around Dallas and Fort Worth, with a themed build contest each month and charity displays. Covers official LEGO. For adults.
 - [Dutchbricks](https://www.dutchbricks.com/) - Recognised by the LEGO Group, organiser of the Bricktopia events; association of the Dutch and Belgian Limburg Euroregion founded in 2015. Covers official LEGO. For children and adults.
 - [Fana'briques (club)](https://fanabriques.fr/) - Organises the annual Fana'briques LEGO exhibition, described by another French club as the main yearly event of French LEGO fans; association from Alsace. Covers official LEGO.
-- [French'Brick - Île-de-France](https://frenchbrickidf.forumgaming.fr/) - Forum and group purchases for its members; association (loi 1901) of the Paris region organising LEGO exhibitions. Covers official LEGO. For adults.
+- [French'Brick - Île-de-France](https://frenchbrickidf.forumgaming.fr/) - Organises LEGO exhibitions in the Essonne, the latest in Nozay on 14 and 15 Nov 2026; its own site is a dormant forum, so recent facts come from the municipality. Covers official LEGO.
 - [GertLUG](https://gertlug.co.uk/) - More than 170 members from across the United Kingdom, monthly meet-ups and two shows of its own, Bristol Brick Show and Supersonic Brick Show; more than 130000 pounds raised for charity since 2019. Covers official LEGO.
 - [HamLUG - Hamilton LEGO User Group](https://hamlug.co.nz/) - Around 80 members across the Waikato and a flagship two-day Brick Show each August at Claudelands Event Centre, run by volunteers, with part of the proceeds given to local charities. Covers official LEGO. For children and adults.
+- [Houston Brick Club](https://houstonbrickclub.com/) - Themed build challenges at monthly meetings in stores around the city, public displays at museums and hospitals, and a hand in organising the Brick Rodeo convention; formerly TexLUG-Houston. Covers official LEGO. For children and adults.
+- [KC Brick Lab](https://kcbricklab.org/) - Two permanent displays in the model railroad section of Union Station and a new winter creation each year for its Holiday Reflections display; free annual showcase open to the public. Covers official LEGO. For adults.
 - [LELUG - Léman Lego User Group](https://www.lelug.ch/) - Agenda of its own exhibitions up to 2028: Broye Briqu'Expo in Payerne (24 and 25 Apr 2027, 1 and 2 Apr 2028), Valtrabrique in Fleurier and Léman Briqu'Expo in Morges (7 and 8 Oct 2028). Covers official LEGO. For adults.
 - [Les Briques en Folie](https://www.lesbriquesenfolie.fr/) - Organises exhibitions, giant mosaics and workshops in Normandy; association of adult fans of LEGO based in Rouen and recognised by the LEGO Group. Covers official LEGO. For children and adults.
 - [Libraries NI: Lego Club events](https://www.librariesni.org.uk/events/lego-club-events/) - Weekly sessions in public libraries, mostly for children aged 4 to 12 with a search by library, plus an adult session on Monday mornings; sessions listed to Jun 2027. For children and adults.
+- [LOLUG - Lincoln and Omaha LEGO User Group](https://www.lolugclub.org/) - Hosts the Brick Days conventions; open monthly meetings alternate between its two cities, with friendly build competitions, set drafts and talks on techniques. Covers official LEGO. For adults.
 - [London AFOLs](https://londonafols.uk/) - Monthly gathering of adult fans of LEGO in a central London pub; open to residents and visitors, with dates listed on Meetup. Covers official LEGO. For adults.
-- [LUG 4/2](https://www.lug4x2.org/) - First registered LEGO user group of New Zealand (2012), an incorporated society and charity behind the Christchurch Brick Show and Imagination Station; Top of the South Brick Show on 14 and 15 Nov 2026. Covers official LEGO. For children and adults.
+- [LUG 4/2](https://www.lug4x2.org/) - First registered LEGO user group of New Zealand (2012), an incorporated society and charity behind the Christchurch Brick Show and Imagination Station. Covers official LEGO. For children and adults.
 - [LUG South](https://www.lug-south.org.nz/) - Recognised by the LEGO Group since late 2015, with no-fee membership at three levels; Southland Brick Show on 5 and 6 Sep 2026 and Great Little Train Show on 24 and 25 Oct 2026. Covers official LEGO. For children and adults.
 - [LUG'Est](https://lugest.fr/) - Organises exhibitions, hospital workshops and charity events; association (loi 1901) created in 2014 in Bourgogne-Franche-Comté and recognised by the LEGO Group. Covers official LEGO. For children.
 - [MUGs - Melbourne LEGO User Group](https://mugsmelbourne.com.au/) - Monthly meetings open to the public on the second Sunday at The Baseplate in Preston; host of the Melbourne Brick Show (5 and 6 Sep 2026) and of Queenscliffe Bricks and Echuca Bricks. Covers official LEGO. For children and adults.
-- [NALUG - Northern Alberta LEGO Users Group](https://www.nalug.ca/) - Founded in 1999, claims to be the northernmost LEGO user group in the world; organiser of the Northern Bricks convention, with a members' garage sale on 21 Nov 2026. Covers official LEGO. For adults.
+- [NALUG - Northern Alberta LEGO Users Group](https://www.nalug.ca/) - Founded in 1999, claims to be the northernmost LEGO user group in the world; organiser of the Northern Bricks convention. Covers official LEGO. For adults.
 - [NELUG - New England LEGO Users Group](https://www.nelug.org/) - Formed in Aug 1999, with a forum, displays and large exhibitions; group of adult LEGO fans in the north-east of the United States. Covers official LEGO. For adults.
-- [ParLUGment](https://parlugment.ca/) - Monthly build challenge for custom builds only, with no official sets, shown at a private mini-exhibition at each meeting; potluck and garage sale on 2 Dec 2026, about a dozen public shows a year. Covers official LEGO. For adults.
+- [ParLUGment](https://parlugment.ca/) - Monthly build challenge for custom builds only, with no official sets, shown at a private mini-exhibition at each meeting; about a dozen public shows a year. Covers official LEGO. For adults.
 - [PerthLUG](https://perthlug.com/) - Monthly Buildapalooza build night on the second Monday at the John McGrath Pavilion, free membership via its Facebook group (more than 6100 members) and the Bricktober exhibition each October. Covers official LEGO. For adults.
 - [QuéLUG](https://quelug.org/) - Quarterly meetings, a forum, group orders and attendance at Canadian exhibitions; association of LEGO fans of Quebec, in French. Covers official LEGO. For adults.
 - [Ruz-de-Brick's](https://ruzdebricks.ch/) - Yearly festival, first held on 31 Oct and 1 Nov 2026 at La Rebatte, and a LEGO Trophy building contest on 15 May 2027, organised with Briqu'à Loris. Covers official LEGO.
 - [Schwabenstein 2x4 e.V.](https://schwabenstein.org/) - Runs the LEGO fan area of the Stuttgart games fair (Spielemesse) and a public calendar of fan events; about 30000 visitors in 2025 according to the association, 19 to 22 Nov 2026 this year. Covers official LEGO.
-- [SEALUG - Seattle LEGO Users Group](https://sealug.org/) - Meetings and displays across Western Washington, listed in a public calendar and open to anyone aged 18 and over; display at Grit City Comic Show on 7 Nov 2026. Covers official LEGO. For adults.
+- [SEALUG - Seattle LEGO Users Group](https://sealug.org/) - Meetings and displays across Western Washington, listed in a public calendar, for anyone aged 18 and over; also publishes a glossary of LEGO terms. Covers official LEGO. For adults.
 - [Southern Bricks LEGO User Group](https://www.sblug.club/) - Monthly meets at Findon Community Centre (next on 6 Dec 2026, Christmas theme), a monthly Discord evening and BRI XPO, described as the largest fan-run LEGO exhibition in South Australia. Covers official LEGO. For adults.
+- [Steel City LUG](https://steelcitylug.com/) - Monthly displays at museums and conventions, quarterly build challenges and collaborative city and train layouts across Western Pennsylvania; public calendar of meetings and seasonal displays. Covers official LEGO. For adults.
 - [Stein Hanse e.V.](https://steinhanse.eu/) - More than 500 members across northern Germany, in regional sections, with its own yearly exhibition in Kaltenkirchen (3407 visitors on 11 and 12 Apr 2026) and trips such as a Baltic Sea cruise. Covers official LEGO.
 - [SydLUG](https://www.sydlug.com/) - Stated to be Sydney's only recognised LEGO users group, with members across Greater Sydney, the Central Coast and Wollongong, monthly meetups in Croydon and charity displays. For adults.
 - [Tartan LUG](https://www.tartanlug.com/) - Focused on charity fundraising, with public shows, collaborative builds and meet-ups; first public show in Jul 2015. User group for adult fans of LEGO. Covers official LEGO. For adults.
 - [ToroLUG](https://torolug.ca/) - For adult fans over 18: regular meetings, collaborative displays and individual creations shown at conventions and shows in Ontario and beyond; full name Toronto LEGO User Group. For adults.
-- [ToscanaBricks](https://www.toscanabricks.it/) - Organiser of Bricks in Florence Festival (ninth edition on 14 and 15 Nov 2026) and of the Prato Brick Show; users group of Tuscany recognised by the LEGO Group since 2014.
+- [ToscanaBricks](https://www.toscanabricks.it/) - Organiser of Bricks in Florence Festival (ninth edition in Nov 2026) and of the Prato Brick Show; users group of Tuscany recognised by the LEGO Group since 2014.
+- [ULUG - Utah Lego Users Group](https://www.utahlug.org/) - Founded in 2006 and self-described as the state's largest group of adult and teen fans; monthly public meetings with parts drafts, displays across the state and BrickSlopes 2026 awards. Covers official LEGO. For children and adults.
 - [VALBRICK](https://valbrick.com/) - Non-profit association founded on 17 Jul 2017 and recognised by the LEGO Group since 2018; organises the Castell Brick exhibition at the Castell d'Alaquàs over the Christmas period. Covers official LEGO.
 - [VLC - Vancouver LEGO Club](https://vlc.ca/) - More than 50 active members according to a post of Jul 2025, 25 years of history and displays at the Cloverdale Rodeo (May 2026), the Burnaby Central Railway (Jun 2026) and train shows. Covers official LEGO.
-- [WAWLUG - Warsaw LEGO User Group](https://wawlug.pl/) - Founded in 2018, more than 30 local exhibitions; 2026 shows at Bazyliszek (11 and 12 Jul), Pyrkon in Poznań (19 to 21 Jun) and BrickDay in Płock (13 Jun), plus free building instructions. Covers official LEGO. For adults.
+- [WAWLUG - Warsaw LEGO User Group](https://wawlug.pl/) - Founded in 2018, more than 30 local exhibitions, among them Bazyliszek (11 and 12 Jul 2026) and a Warsaw show on 12 and 13 Dec 2026; free building instructions. Covers official LEGO. For adults.
 - [Well-LUG](https://www.well-lug.nz/) - Four branches (Wellington, Palmerston North, Hawke's Bay, Whanganui), organiser of New Zealand's brick shows and of an adult fans day drawing fans from across New Zealand and Australia; full name Wellington LEGO User Group. For children and adults.
+- [WisLUG - Wisconsin LEGO User Group](https://wislug.org/) - No dues; monthly meetings in two cities, public displays across the state and an annual bulk parts purchase for adult members; teen membership from age 13. Covers official LEGO. For children and adults.
 
 ### Clubs for alternative brands
 
@@ -917,7 +946,7 @@ Guides, glossaries, history, compatibility and legal references, education and c
 
 ### Education and competitions
 
-- [Bricks 4 Kidz](https://www.bricks4kidz.com/) - Network of franchises of after-school programmes, holiday camps, birthday parties and school workshops with LEGO bricks; camps are for ages 5 to 13. For children.
+- [Bricks 4 Kidz](https://bricks4kidz.com/) - Network of franchises of after-school programmes, holiday camps, birthday parties and school workshops with LEGO bricks; camps are for ages 5 to 13. For children.
 - [Edukido](https://edukido.com.pl/) - Workshops with LEGO bricks for ages 3 to 10 in schools and kindergartens, built around school subjects (medieval castle, gravity, the power of wind), plus weekly courses, birthdays and day camps. For children.
 - [FIRST LEGO League (FIRST, United States and Canada)](https://www.firstinspires.org/programs/fll/) - Registration run by FIRST itself: a Founders Edition team costs 150 USD (Explore) or 285 USD (Challenge) per season, before sales tax and shipping; other countries go through their national partner. Covers official LEGO. For children.
 - [FIRST LEGO League (Germany, Austria, Switzerland)](https://www.first-lego-league.org/en/) - Transition to LEGO League in three seasons; 2026-2027 includes 12 Future Edition events, 46 Explore exhibitions and 52 Challenge regional tournaments. Covers official LEGO. For children.
@@ -932,19 +961,20 @@ Guides, glossaries, history, compatibility and legal references, education and c
 - [LEGO Education](https://education.lego.com/) - Classroom solutions in science, computer science and artificial intelligence, from kindergarten to grade 8; the partnership with FIRST for the competition program ends after the 2026-2027 season. Covers official LEGO. For children.
 - [LEGO SERIOUS PLAY](https://www.lego.com/en-us/themes/serious-play) - Workshop method that uses bricks with adults to prompt dialogue, reflection and problem solving, with four kits on sale from the Starter Kit to the Identity and Landscape Kit. Covers official LEGO. For adults.
 - [Liga der Roboter](https://ligaderroboter.de/) - Weekly robotics courses for ages 5 to 12 with LEGO sets (four levels, from a first robot without screen to artificial intelligence), plus holiday camps, five-day intensive courses and birthday parties. For children.
+- [Snapology](https://www.snapology.com/) - Franchised programmes for ages 4 to 14 with LEGO bricks, K'Nex and technology: classes, camps, workshops and birthday parties, in Discovery Centers, classrooms and community venues. For children.
 
 ### Books and magazines
 
-- [Blocks magazine](https://blocksmag.com/) - Monthly, 116 pages, for adult fans of LEGO, published in the United Kingdom since Nov 2014 by Silverback Publishing. Issue 145 went online on 30 Oct 2026. Covers official LEGO. For adults.
+- [Blocks magazine](https://blocksmag.com/) - Monthly, 116 pages, for adult fans of LEGO, published in the United Kingdom since Nov 2014 by Silverback Publishing. Issue 146 went online on 27 Nov 2026. Covers official LEGO. For adults.
 - [Blue Ocean: LEGO magazines](https://www.blue-ocean.de/magazine-comics/) - Each issue includes comics, puzzles, a poster and a small set or minifigure, on LEGO City (ages 5 to 9), Ninjago and Friends (ages 6 to 12) and others; issue dates published to 2027. Covers official LEGO. For children.
 - [BRICKA](https://www.brickamag.com/) - Independent quarterly for adult fans of LEGO, based in the United States: artist profiles, builds, techniques. First issue in Dec 2025; issue 4 in fall 2026, issue 5 shipping soon. Covers official LEGO. For adults.
-- [BrickJournal](https://twomorrows.com/blog/tnt/brickjournal-magazine-is-ending-with-92-and-moving-to-blocks-magazine/) - Final issue, number 92, scheduled for Jul 2026 after the death of editor Joe Meno; remaining subscriptions are filled with Blocks. Magazine of the LEGO fan community. Covers official LEGO. Status: archived.
+- [BrickJournal](https://twomorrows.com/blog/tnt/brickjournal-magazine-is-ending-with-92-and-moving-to-blocks-magazine/) - Final issue, number 92, released in Jul 2026 after the death of editor Joe Meno; remaining subscriptions are filled with Blocks. Magazine of the LEGO fan community. Covers official LEGO. Status: archived.
 - [Briques MAG](https://jmag286.wixsite.com/briquesmag1) - Print title on construction bricks, first issue on 13 Nov 2019; the 39th issue is the last, as announced on 4 Jun 2026. Covers alternative brands. Status: dead.
 - [DK: LEGO books](https://dk.com/en-us/collections/lego-books) - Publisher of the official LEGO reference and idea books: visual dictionaries, character encyclopedias, The LEGO Ideas Book (new edition 2022, 200 pages, over 200 building ideas by fan builders). Covers official LEGO. For children and adults.
 - [dpunkt.verlag: Lego & Co.](https://dpunkt.de/produkt-kategorie/technik-kreatives/lego-co-technik-kreatives/) - Titles in German on building, lighting, trains, Technic and robotics, in print, e-book or bundle: LEGO-Eisenbahnwelt, LEGO-Ingenieurskunst, LEGO-Modelle beleuchten and others.
 - [HispaBrick Magazine](https://hispabrickmagazine.com/) - Identical content in Spanish and English editions; free magazine and blog about building with LEGO, started in 2008 by Spanish adult fans.
 - [LEGO Magazine (free magazine for children)](https://www.lego.com/en-us/magazine) - Free for ages 5 to 9, sent in print five times a year, with building challenges, comics, puzzles and creations by young fans; formerly LEGO Life Magazine. Digital issues can be downloaded. Covers official LEGO. For children.
-- [No Starch Press: LEGO books](https://nostarch.com/catalog/lego) - Publisher catalogue of unofficial LEGO books for builders: technique, Technic, robotics, lighting, trains and art. Sep 2026: Building LEGO Worlds; Dec 2026: Awesome Black Creativity. Covers official LEGO.
+- [No Starch Press: LEGO books](https://nostarch.com/catalog/lego) - Publisher catalogue of unofficial LEGO books for builders: technique, Technic, robotics, lighting, trains and art. Dec 2026: Awesome Black Creativity; Jul 2027: LEGO Habitats. Covers official LEGO.
 - [NuiNui: LEGO books](https://nuinui.ch/collections/lego) - Building guides in French: castles and fortresses, animals, a city, Leonardo da Vinci's inventions and Le maître constructeur LEGO, published on 5 Nov 2026.
 - [The Unofficial LEGO Technic Builder's Guide, 2nd Edition](https://nostarch.com/technicbuilder2) - Gears, linkages, differentials, steering, motors, tracked vehicles, planetary gearing and scaling a model, in 424 pages by Paweł Kmieć (Sariel), Oct 2016. Covers official LEGO.
 
@@ -957,7 +987,7 @@ Guides, glossaries, history, compatibility and legal references, education and c
 - [Georg Schmitt](https://lpro.fr/) - LEGO Certified Professional making monumental models, exhibitions and workshops for brands, shopping centres, museums and local authorities; Brickmaster in LEGO Masters on M6, per the site. Covers official LEGO.
 - [LEGO Certified Professionals (official LEGO list)](https://www.lego.com/en-us/aboutus/lego-certified-professionals) - Adult builders officially recognised by LEGO who run a business with bricks, listed by region, with the rules on what they may build for clients. Covers official LEGO.
 - [M'BricK](https://mbrickart.bigcartel.com/) - Relief mosaics from LEGO bricks by an artist working under a pseudonym, based in Dijon; street pieces since 2020 per local press. Covers official LEGO.
-- [Nathan Sawaya: The Art of the Brick](https://brickartist.com/) - Touring exhibition The Art of the Brick, running since 2007, by a contemporary artist working with LEGO bricks; the site lists exhibitions, one running in Nantes at the reading date. Covers official LEGO.
+- [Nathan Sawaya: The Art of the Brick](https://brickartist.com/) - Touring exhibition The Art of the Brick, running since 2007, by a contemporary artist working with LEGO bricks; the site lists exhibitions. Covers official LEGO.
 - [Nico71's Technic Creations](https://www.nico71.fr/) - Motorised LEGO Technic vehicles and machines, PDF instructions, custom kits, videos explaining design choices and models built to order for companies, by an independent mechanical engineer.
 - [Sean Kenney](https://www.seankenney.com/) - Sculpture and portraiture from LEGO bricks for over 20 years by a New York-born artist based in Amsterdam; exhibitions in over 100 cities, over 500 commissions. Covers official LEGO.
 - [The Brick Art Lab (Pablo González)](https://thebrickartlab.com/) - Studio founded in 2024 by Pablo González, the first LEGO Certified Professional in Spain and a former model designer in Billund: sculptures, installations, collaborative mosaics and corporate gifts for brands and events. Covers official LEGO.
@@ -979,14 +1009,14 @@ Design software, apps, APIs, open data and open-source projects around LEGO and 
 - [LDCad](https://www.melkert.net/LDCad) - Multiplatform LDraw editor for editing virtual LEGO model documents in real time. Covers official LEGO. Status: no update for 6 months.
 - [LDView](https://github.com/tcobbs/ldview) - Real-time 3D viewer for LDraw models (Windows, macOS, Linux). Covers official LEGO.
 - [LeoCAD](https://www.leocad.org/) - Open-source program to build virtual LEGO models on the LDraw library, for Windows, macOS and Linux. Covers official LEGO.
-- [LPub3D](https://trevorsandy.github.io/lpub3d/) - Open-source what-you-see-is-what-you-get editor for LEGO-style digital building instructions from LDraw files, with PDF, image, POV-Ray, STL and parts list export. Covers official LEGO.
+- [LPub3D](https://trevorsandy.github.io/lpub3d/) - Open-source what-you-see-is-what-you-get editor for LEGO-style digital building instructions from LDraw files, with PDF, image, POV-Ray, STL and parts list export. Covers official LEGO. Status: no update for a year.
 - [Mecabricks](https://www.mecabricks.com/) - In-browser 3D LEGO model editor with Blender add-on for photorealistic renders and a BrickLink parts list export. Covers official LEGO and alternative brands.
 
 ### Apps
 
-- [Brick Search](https://bricksearch.app/) - Scans QR codes of collectible minifigures on iOS and Android, with collection tracking, wish list, set archive and price comparison by country. Covers official LEGO.
+- [Brick Search](https://bricksearch.app/) - Scans QR codes of collectible minifigure boxes and F1 Collectible Race Cars, with collection tracking, wish list and set archive; the Plus tier adds offline scanning. Covers official LEGO.
 - [Brick.Deals minifigure identifier](https://brick.deals/tools/identify-minifigure) - Web tool that suggests catalog matches for a photo of one assembled minifigure and lists the sets it appears in; the user confirms the match. Covers official LEGO.
-- [Brickfact app](https://brickfact.com/blog/guides/brickfact-app-the-best-tool-for-every-lego-fan) - Collection tracking, value, offers, price alerts and price history, with an account shared with the Brickfact website. Covers official LEGO.
+- [Brickfact app](https://brickfact.com/blog/guides/brickfact-app-the-best-tool-for-every-lego-fan) - Collection tracking, value, offers, price alerts and price history, without subscription or in-app purchases, with an account shared with the Brickfact website. Covers official LEGO.
 - [Brickit](https://brickit.app/) - Recognises loose bricks on one photo of a pile, shows where each part lies and suggests builds from the pieces owned; a digital inventory is kept in numbered pockets. Covers official LEGO. For children.
 - [Bricklog](https://bricklog.co/) - Web collection tracker on the Rebrickable catalogue: owned sets, aggregated parts inventory, storage-location tags, missing parts and loose-part matching.
 - [BrickScan](https://brickscan.com/) - Identifies loose minifigures and parts from a photo taken with a phone, with exports to BrickStore and similar inventory software (formerly BrickMonkey). Covers official LEGO.
@@ -1015,13 +1045,14 @@ Design software, apps, APIs, open data and open-source projects around LEGO and 
 
 ### Open-source projects
 
-- [basicallysource sorter](https://github.com/basicallysource/sorter) - Machine-learning LEGO sorting machine developed by a group of makers, with an open repository. Status: no update for 6 months.
+- [basicallysource sorter](https://github.com/basicallysource/sorter) - Machine-learning LEGO sorting machine developed by a group of makers, with an open repository. Status: no update for a year.
 - [Brick Work](https://github.com/Ulef1005/brick-work) - Self-hosted collection app: set copies, loose parts, missing-parts workbench, BrickLink orders, REST API, command line and MCP server. Covers official LEGO.
+- [BrickGPT (Carnegie Mellon University)](https://github.com/AvaLovelace1/BrickGPT) - Generates stable, buildable brick models from a text prompt; code, model weights and dataset of the Carnegie Mellon University research project, not the paid brickgpt.online service.
 - [BrickHoard](https://github.com/ZehJulianLp/brickhoard) - Flask self-hosted app with Rebrickable set lists, parts checklists and printable missing-parts sheets. Covers official LEGO.
-- [bricks-mcp (wendehals)](https://github.com/wendehals/bricks-mcp) - MCP server in Go for the Rebrickable API: set overview, parts, user sets and lists. Covers official LEGO. Status: no update for 6 months.
+- [bricks-mcp (wendehals)](https://github.com/wendehals/bricks-mcp) - MCP server in Go for the Rebrickable API: set overview, parts, user sets and lists. Covers official LEGO. Status: no update for a year.
 - [BrickSortingMachine](https://bricksortingmachine.com) - DIY plans (scanner, electronics) and open-source software stack for an automated LEGO brick sorting machine, with a classification web service. Status: no update for a year.
 - [BrickStore](https://github.com/rgriebl/brickstore) - Offline BrickLink inventory management tool for Windows, macOS, Linux, iOS and Android. Covers official LEGO and alternative brands.
-- [BrickTracker (ssmiller25 mirror)](https://github.com/ssmiller25/bricktracker) - Web app tracking sets, parts, minifigures and missing pieces through the Rebrickable API; mirror of a Gitea repository by FrederikBaerentsen. Covers official LEGO. Status: no update for 6 months.
+- [BrickTracker (ssmiller25 mirror)](https://github.com/ssmiller25/bricktracker) - Web app tracking sets, parts, minifigures and missing pieces through the Rebrickable API; mirror of a Gitea repository by FrederikBaerentsen. Covers official LEGO. Status: no update for a year.
 - [ImportLDraw](https://github.com/TobyLobster/ImportLDraw) - Blender add-on that imports LDraw, MPD and BrickLink Studio models for photorealistic renders or a building-instructions look, with textures for printed parts and bricks that emit light. Covers official LEGO.
 - [LEGO.scad](https://github.com/cfinke/LEGO.scad) - Parametric OpenSCAD generator of LEGO-compatible bricks, tiles, slopes, wings, round pieces and Technic-style holes for 3D printing, with Customizer support and DUPLO-style variants.
 - [Nupplo SE (formerly Brickfolio)](https://github.com/Melle79/nupplo) - Self-hosted installable web app: photo identification through Brickognize, family collection, prices and contents through BrickLink and Rebrickable. Covers official LEGO.
@@ -1047,29 +1078,32 @@ Existing directories, awesome lists and lists of channels and brands about LEGO 
 
 ### Site directories and awesome lists
 
-- [Avenue de la brique - Associations de fans de LEGO](https://www.avenuedelabrique.com/associations-lego) - Fan associations, each with its own page and exhibitions, across France, Belgium and Switzerland. Covers official LEGO.
+- [Avenue de la brique - Associations de fans de LEGO](https://www.avenuedelabrique.com/associations-lego) - Fan associations, each with its own page, across France, Belgium, Switzerland and Luxembourg. Covers official LEGO.
 - [awesome-lego (ad-si)](https://github.com/ad-si/awesome-lego) - LEGO software, archives, libraries, marketplaces, channels, books, blogs and games, curated by the community. Covers official LEGO.
 - [awesome-lego (brickventory)](https://github.com/brickventory/awesome-lego) - Short selection of official LEGO links, marketplaces, resources and software. Covers official LEGO. Status: no update for a year.
 - [awesome-lego-machine-learning](https://github.com/360er0/awesome-lego-machine-learning) - Curated machine-learning resources applied to LEGO bricks: part classification, datasets, applications such as Brickognize. Status: no update for a year.
-- [Brick Discovery](https://www.brickdiscovery.com/buy-sell-invest/) - Curated, with tags and free or paid labels: LEGO communities, shops, marketplaces, price trackers and tools. Covers official LEGO and alternative brands.
-- [Brick Discovery: Community & Events](https://www.brickdiscovery.com/community-events/) - Curated listing of 171 forums, Discords, podcasts and event pages, tagged by language and cost, with a category for officially supported communities.
+- [Brick Discovery](https://www.brickdiscovery.com/buy-sell-invest/) - Curated shops, marketplaces, price trackers, investment tools and calculators with tags and free or paid labels, for adult fans. Covers official LEGO and alternative brands. For adults.
+- [Brick Discovery: Community & Events](https://www.brickdiscovery.com/community-events/) - Curated listing of 171 forums, Discords, podcasts and event pages, tagged by language and cost, with a category for officially supported communities. For adults.
 - [BrickMap](https://brickmap.info/) - LEGO-related business and service websites, mapped by category. Covers official LEGO and alternative brands. Status: archived.
 - [Brickset app directory](https://brickset.com/article/131478/app-directory) - Apps, websites, code libraries and utilities using the Brickset API, grouped by iOS, Android, websites and other. Covers official LEGO.
 - [Deparkatre clubs and associations directory](https://deparkatre.fr/associations) - LEGO user groups, clubs and online communities, national, regional and local, in France, Europe and elsewhere. Covers official LEGO.
-- [Deparkatre: LEGO creators and designers directory](https://deparkatre.fr/en/lego-creators) - LEGO Certified Professionals, artists, custom-build creators, designers and studios, with profiles and locations. Covers official LEGO.
+- [Deparkatre: LEGO creators and designers directory](https://deparkatre.fr/en/lego-creators) - LEGO Certified Professionals, artists, custom-build creators, designers, studios and platform designers, with profiles and locations. Covers official LEGO.
 - [Eurobricks LEGO Site Directory](https://www.eurobricks.com/forum/forums/topic/38481-lego-site-directory/) - Overview of every LEGO-related website, started as a forum thread in 2010. Covers official LEGO. Status: archived.
 - [Kostky.eu](https://kostky.eu/) - Practical LEGO websites: Czech blogs, a forum registered as a user group, marketplaces, set databases, global blogs and a section on where to buy LEGO in Czechia.
-- [Lakea: store list by shipping country](https://lakea.net/retailers) - Each store with its tracked sets, share in stock and a data-quality score, filtered by shipping country, refreshed minutes before the reading. Covers official LEGO.
-- [LEGO Fan CoLab community directory](https://fancolab.lego.com/communities/) - Fan communities recognised by LEGO, French associations among them. Covers official LEGO.
+- [Lakea: store list by shipping country](https://lakea.net/retailers) - Each store with its tracked sets, share in stock and a data-quality score, filtered by shipping country, refreshed several times a day. Covers official LEGO.
+- [LEGO Fan CoLab community directory](https://fancolab.lego.com/communities/) - Fan communities recognised by LEGO, French associations among them. Covers official LEGO. For adults.
 - [Spielzeug-Fuchs: price comparison platforms for building bricks](https://spielzeug-fuchs.de/klemmbaustein-preisvergleichsplattformen/) - Guide in German with a table of price comparison platforms for LEGO and compatible bricks (Brickfact, BrickLink, Brickmerge, BrickEconomy and others). Covers official LEGO and alternative brands.
 
 ### Channel and podcast lists
 
+- [Brick Discovery: Watch & Listen](https://www.brickdiscovery.com/watch-listen/) - Selection for adult fans, tagged by topic and free or paid, of YouTube channels and podcasts, with some German and Dutch-language shows. Covers official LEGO. For adults.
 - [Bricks in Bits: Spanish-language LEGO podcasts](https://www.bricksinbits.com/los-mejores-podcasts-sobre-lego-de-habla-hispana/) - Article of 27 Dec 2024 presenting six Spanish-language podcasts, each with its hosts and where to watch or listen; all are in video format. Covers official LEGO.
-- [BrickTubed channel directory](https://bricktubed.com/channels/) - Subscribers, views, video count, country, last video and active status for each LEGO YouTube channel; a podcast page also exists. Covers official LEGO and alternative brands.
+- [BrickTubed channel directory](https://bricktubed.com/channels/) - Subscribers, views, video count, country, last video and active status for each LEGO YouTube channel. Covers official LEGO and alternative brands.
+- [BrickTubed podcast directory](https://bricktubed.com/podcasts-2/) - Host, average views over the last 4 months, latest episode date and active status for each listed LEGO podcast. Covers official LEGO.
 - [Deparkatre LEGO influencer directory](https://deparkatre.fr/influenceurs) - Creators with an interactive map: LEGO YouTube channels, Instagram accounts, blogs and others. Covers official LEGO and alternative brands.
-- [Feedspot LEGO podcasts](https://podcast.feedspot.com/lego_podcasts/) - Automatically generated ranking of LEGO podcasts. Covers official LEGO.
-- [Feedspot LEGO YouTubers](https://videos.feedspot.com/lego_youtube_channels/) - 100 YouTubers with subscriber figures, ordered by following and engagement; updated on 2 Jul 2026. Covers official LEGO and alternative brands.
+- [Feedspot LEGO podcasts](https://podcast.feedspot.com/lego_podcasts/) - Automatically generated ranking of LEGO podcasts with Apple ratings and estimated listeners, offered as a podcast outreach database. Covers official LEGO.
+- [Feedspot LEGO YouTubers](https://videos.feedspot.com/lego_youtube_channels/) - Ordered by following and engagement, with subscriber figures and creator descriptions; presented as a database for outreach campaigns. Covers official LEGO and alternative brands.
+- [LEGO Fan CoLab creator directory](https://fancolab.lego.com/creators) - Creators recognised by LEGO, each with a profile giving language, channel focus and favourite themes: content creators, brickfilm makers, set reviewers, fan websites and magazines. Covers official LEGO.
 - [podcast.de: LEGO podcasts](https://www.podcast.de/podcasts/lego) - Automatically generated index of 49 German-language podcasts tagged LEGO, each with its latest episode title; the newest is dated 23 Nov 2026. Covers official LEGO.
 - [Polscy LEGO Youtuberzy (promoklocki.pl)](https://promoklocki.pl/polscy-lego-youtuberzy) - Subscriber, video and view counts for Polish YouTube channels about LEGO, sortable by subscribers.
 - [QuéLUG thread: interesting YouTube channels](https://forums.quelug.org/t/canaux-youtube-interessants/3294) - Members recommend LEGO YouTube channels (Mabrikville, Brickmitri, Brick Science) in a forum thread. Covers official LEGO. Status: no update for a year.
@@ -1077,10 +1111,10 @@ Existing directories, awesome lists and lists of channels and brands about LEGO 
 ### Brand lists
 
 - [Klemmbaustein Hersteller (Spielzeug-Fuchs)](https://spielzeug-fuchs.de/klemmbaustein-hersteller/) - Table, in German, of brick brands with set maker, brick maker, country and remarks. Covers official LEGO and alternative brands.
-- [Klemmbaustein Hersteller Lexikon (Steine-Kanal)](https://www.steine-kanal.de/klemmbaustein-hersteller-lexikon/) - Lexicon of established brick manufacturers by country, in German, with themes and notes; excludes copy brands. Covers official LEGO and alternative brands. Status: no update for 6 months.
+- [Klemmbaustein Hersteller Lexikon (Steine-Kanal)](https://www.steine-kanal.de/klemmbaustein-hersteller-lexikon/) - Lexicon of established brick manufacturers, in German, with country and theme notes; excludes copy brands and short-lived brands. Covers official LEGO and alternative brands.
 - [Liste von Klemmbausteinherstellern (German Wikipedia)](https://de.wikipedia.org/wiki/Liste_von_Klemmbausteinherstellern) - Table of LEGO-compatible brick manufacturers with set maker, brick maker, stud pitch and remarks. Covers official LEGO and alternative brands.
 - [other-bricks.com brands](https://other-bricks.com/en/brands/) - Pages comparing building block brands by origin, quality and collection size, with set counts. Covers alternative brands.
-- [Welt des Steins (baustein.info)](https://baustein.info/welt-des-steins/) - Overview of brick brands that reached the German market, in German, without claim to completeness. Covers alternative brands. Status: no update for a year.
+- [Welt des Steins (baustein.info)](https://baustein.info/welt-des-steins/) - Overview of brick brands that matter for the German market, in German, with part maker and quality notes; no claim to completeness. Covers alternative brands. Status: archived.
 
 ## Contributing
 

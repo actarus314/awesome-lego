@@ -104,7 +104,7 @@ Official LEGO, European and Chinese alternative brands, toy-industry entrants, b
 
 ### Other formats
 
-- [nanoblock (Kawada)](https://www.kawada-toys.com/en/brand/nanoblock/) - Micro-blocks whose smallest piece measures 4 mm by 4 mm by 5 mm, on sale since Oct 2008: animals, landmarks, ships and castles, with an Advanced Hobby series for adults. Covers alternative brands.
+- [nanoblock (Kawada)](https://www.kawada-toys.com/en/brand/nanoblock/) - Micro-blocks whose smallest piece measures 4 mm by 4 mm by 5 mm, on sale since Oct 2008: animals, landmarks, ships and castles, with an Advanced Hobby series for adults. Covers alternative brands. For adults.
 
 <br>
 
@@ -164,11 +164,11 @@ Where to buy used sets and loose parts, find custom builds and instructions, and
 
 ### Services and accessories (lighting, display, sorting, data)
 
-- [Bright My Bricks](https://brightmybricks.com/) - LED light kits, each designed for one LEGO set (570 kits stated), with lighting components, acrylic displays and a kit request form. Covers official LEGO.
+- [Bright My Bricks](https://brightmybricks.com/) - LED light kits, each designed for one LEGO set, with lighting components, acrylic displays and a kit request form. Covers official LEGO.
 
 ### Custom minifigures and accessories
 
-- [Hall of Bricks](https://hallofbricks.shop/) - Studio printing in house with UV printers on original LEGO elements, making custom minifigures since 2012; ships worldwide.
+- [FireStar Toys](https://www.firestartoys.com/) - Own designs, 3D-printed upgrades and buildable mini sets, plus parts by BrickArms, BrickForge and BrickWarriors; StarPoints loyalty rewards. Covers official LEGO.
 
 ### Decals and stickers
 
@@ -188,7 +188,7 @@ Forums, subreddits, wikis, news and review sites, deal communities and chat serv
 
 ### News and reviews
 
-- [Merlins Bricks (Merlins Steine)](https://www.merlinsbricks.com/) - Independent platform covering all brands (German version merlinssteine.de): SetDB, a database of more than 39000 sets, a reviews archive and a weekly podcast. Covers official LEGO and alternative brands.
+- [Merlins Bricks (Merlins Steine)](https://www.merlinsbricks.com/) - Independent platform covering all brands (German version merlinssteine.de): SetDB, a database of more than 40000 sets, a reviews archive and a weekly podcast. Covers official LEGO and alternative brands.
 
 ### Forums and chat
 
@@ -220,7 +220,7 @@ English- and French-language YouTube channels and podcasts: reviews of official 
 
 ### Alternative brand reviews
 
-- [JANG's Other Bricks](https://www.youtube.com/@JANGsOtherBricks) - Run by the author of JANGBRiCKS; non-sponsored reviews of brick-built construction toys from many brands. Covers official LEGO and alternative brands.
+- [JANG's Other Bricks](https://www.youtube.com/@JANGsOtherBricks) - Run by the author of JANGBRiCKS; non-sponsored reviews of brick-built construction toys from many brands. Covers official LEGO and alternative brands. For adults.
 
 ### Building and custom builds
 
@@ -268,7 +268,7 @@ Venues of the brick world that can be visited: official LEGO venues and stores, 
 
 ### Theme parks
 
-- [LEGOLAND Billund Resort](https://www.legoland.dk/) - The original LEGOLAND, opened in 1968 next to LEGO House in Billund. Covers official LEGO. For children.
+- [LEGOLAND Billund Resort](https://www.legoland.dk/) - The original LEGOLAND, opened in 1968 next to LEGO House in Billund, with a themed hotel and a Christmas season in winter. Covers official LEGO. For children.
 
 ### Museums and permanent exhibitions
 
@@ -380,7 +380,7 @@ Existing directories, awesome lists and lists of channels and brands about LEGO 
 
 ### Channel and podcast lists
 
-- [BrickTubed channel directory](https://bricktubed.com/channels/) - Subscribers, views, video count, country, last video and active status for each LEGO YouTube channel; a podcast page also exists. Covers official LEGO and alternative brands.
+- [BrickTubed channel directory](https://bricktubed.com/channels/) - Subscribers, views, video count, country, last video and active status for each LEGO YouTube channel. Covers official LEGO and alternative brands.
 
 ### Brand lists
 
