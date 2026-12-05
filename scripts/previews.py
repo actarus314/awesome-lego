@@ -66,7 +66,7 @@ def mark(page, n, sha, url, merged=True, version=None, commits=None):
                  f' · <a href="{html.escape(re.sub(r"c/$", "compare/", commits))}" style="color:#fff">{SIDE[lang]}</a>' if commits else "") + '</div>')
     # the banner scrolls away with the page; the sticky header stays red-tinted with a red band, and the tab title says it
     keep = ('<style>header.top,#vault header{background:color-mix(in srgb,#c62828 16%,color-mix(in srgb,var(--bg) 88%,transparent))!important;'
-            'box-shadow:inset 0 -4px 0 #c62828}</style>')
+            'box-shadow:inset 0 -4px 0 #c62828}header.top nav.tabs a:hover{background:color-mix(in srgb,#c62828 12%,transparent)}</style>')  # a tab under the pointer stays in the tint
     page = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + '<meta name="robots" content="noindex, nofollow">' + keep, page, count=1)
     tag = html.escape(f"{TAB[lang]} #{n} · ")
     if not re.search(r"<title[^>]*>\s*" + re.escape(TAB[lang]), page):  # a page of a failed build already says it

@@ -465,6 +465,25 @@ def main():
                 out.append(("list in parts", "#langbtn", "the change of language keeps no place"))
             elif top is None or abs(top - at["dy"]) > 4:
                 out.append(("list in parts", "#langbtn", f"after the change of language, #{at['id']} moved from {at['dy']} to {top} px"))
+            pg.evaluate("localStorage.removeItem('lang')")  # the button wrote the choice of French, which would send the English page to /fr/
+            load("#q=COBI")  # the same from a card of the unfolded block "more" of a brand mode: the block comes back open (AL-97)
+            pg.wait_for_selector("details.more", state="attached")
+            pg.mouse.wheel(0, 10)  # a visitor's scroll ends the place held since the page opened (holdAt)
+            pg.evaluate("(()=>{const d=document.querySelector('details.more');d.open=true;const c=d.querySelectorAll('article.card[id]');c[Math.min(2,c.length-1)].scrollIntoView({block:'start'})})()")
+            pg.wait_for_timeout(300)
+            pg.evaluate("document.getElementById('langbtn').addEventListener('click',e=>e.preventDefault(),{once:true})")
+            pg.click("#langbtn")
+            at = pg.evaluate("(()=>{try{return JSON.parse(sessionStorage.getItem('langpos'))}catch(e){return null}})()") or {}
+            pg.goto(pg.evaluate("document.getElementById('langbtn').href"))
+            pg.wait_for_selector("html[lang=fr].ready", state="attached")
+            pg.wait_for_timeout(3000)
+            top = pg.evaluate(f"(()=>{{const e=document.getElementById({json.dumps(at.get('id', ''))});return e&&e.offsetParent?Math.round(e.getBoundingClientRect().top):null}})()")
+            if not pg.evaluate("!!document.querySelector('#list details.more[open]')"):
+                out.append(("list in parts", "#langbtn in brand mode", 'after the change of language, the block "more" is folded'))
+            if not at.get("id"):
+                out.append(("list in parts", "#langbtn in brand mode", "the change of language keeps no place"))
+            elif top is None or abs(top - at["dy"]) > 4:
+                out.append(("list in parts", "#langbtn in brand mode", f"after the change of language, #{at['id']} (block \"more\") moved from {at['dy']} to {top} px"))
         record(where, out + [("script error", "", e[:160]) for e in errs])
         c.close()
 
