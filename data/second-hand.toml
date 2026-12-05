@@ -2538,6 +2538,7 @@ kind = "third-party"
 id = "bricktraders"
 name = "Bricktraders"
 url = "https://bricktraders.co.uk/"
+feed = "https://bricktraders.co.uk/feed/"
 group = "second-hand-shops"
 rank = {intl = 4, GB = 1}
 rank_reason_en = "Buys, sells and trades new and pre-loved sets, minifigures and bricks in a shop in St Albans, with a Make a Minifig counter, Brick'n'mix loose parts and retired sets."
@@ -2644,6 +2645,7 @@ kind = "read"
 id = "wobrick"
 name = "Wobrick"
 url = "https://wobrick.com/"
+feed = "https://wobrick.com/feed/"
 group = "parts-and-custom-builds"
 covers = ["alternative", "parts", "custom-builds"]
 languages = ["en"]

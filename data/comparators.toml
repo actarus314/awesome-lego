@@ -1454,6 +1454,7 @@ added = "2026-11-25"
 id = "brickprism"
 name = "BrickPrism"
 url = "https://brickprism.com/es"
+feed = "https://brickprism.com/es/feeds/new-arrivals.xml"
 group = "price-comparators"
 covers = ["official"]
 languages = ["es", "pt", "en", "de", "it", "nl"]
