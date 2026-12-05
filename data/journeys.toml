@@ -11,7 +11,7 @@ title_fr = "Acheter un set"
 category = "shops"
 groups = ["shops/official-lego", "shops/alternative-brands", "shops/general-retailers", "comparators/price-comparators"]
 scope = "country"
-reference = {FR = "brick-broker", DE = "brickmerge", PL = "promoklocki", DK = "brickzone-dk", SE = "prisjakt-se", NO = "prisjakt-se", FI = "prisjakt-se", NL = "bricksdeal", BE = "bricksdeal", GB = "brick-compare", US = "brickfall", ES = "brickprism", PT = "brickprism", CZ = "briky", AU = "brickturtle", NZ = "lego-price-tracker-nz", default = "lakea-store-list"}
+reference = {FR = "brick-broker", DE = "brickmerge", PL = "promoklocki", DK = "brickzone-dk", SE = "prisjakt-se", NO = "prisjakt-se", FI = "prisjakt-se", NL = "bricksdeal", BE = "bricksdeal", GB = "brick-compare", US = "brickfall", ES = "brickprism", PT = "brickprism", CZ = "briky", AU = "brickturtle", NZ = "lego-price-tracker-nz", AT = "geizhals", CA = "bricksvalue", IT = "bricksvalue", CH = "bricksvalue", default = "lakea-store-list"}
 
 [[need]]
 id = "second-hand"
@@ -20,7 +20,7 @@ title_fr = "Occasion et pièces"
 category = "second-hand"
 groups = ["second-hand/marketplaces", "second-hand/second-hand-shops", "second-hand/parts-and-custom-builds"]
 scope = "country"
-reference = {FR = "leboncoin", DE = "kleinanzeigen", BE = "2dehands-be", SE = "blocket-se", DK = "dba-dk", NO = "finn-no", IT = "subito", AT = "willhaben", CH = "ricardo", PL = "olx-pl", CZ = "bazos-cz", GB = "gumtree-uk", CA = "kijiji", default = "bricklink-marketplace"}
+reference = {FR = "leboncoin", DE = "kleinanzeigen", BE = "2dehands-be", SE = "blocket-se", DK = "dba-dk", NO = "finn-no", IT = "subito", AT = "willhaben", CH = "ricardo", PL = "olx-pl", CZ = "bazos-cz", GB = "gumtree-uk", CA = "kijiji", NL = "marktplaats", PT = "olx-pt", FI = "tori-fi", IE = "donedeal", SK = "bazos-sk", ZA = "bob-shop", default = "bricklink-marketplace"}
 
 [[need]]
 id = "brand"
@@ -38,6 +38,7 @@ title_fr = "Suivre l'actualité"
 category = "community"
 groups = ["community/news-and-reviews", "video/news", "video/official-lego-reviews", "video/alternative-brand-reviews"]
 scope = "language"
+reference = {fr = "deparkatre-influenceurs", pl = "promoklocki-youtuberzy", default = "lego-fan-colab-creators"}
 
 [[need]]
 id = "exhibition"
@@ -46,7 +47,7 @@ title_fr = "Trouver une exposition"
 category = "events"
 groups = ["events/conventions", "events/calendars"]
 scope = "country"
-reference = {FR = "avenue-de-la-brique-expositions", BE = "avenue-de-la-brique-expositions", CH = "swiss-brick-events", DE = "steine-kanal-veranstaltungskalender", AT = "steine-kanal-veranstaltungskalender", GB = "bricks-mcgee-uk-ireland-events", IE = "bricks-mcgee-uk-ireland-events", NL = "lowlug-calendar", IT = "alego73-eventi", ES = "brickmaniacos-eventos", MX = "brickmaniacos-eventos", PL = "fani-klockow-kalendarz-2027", default = "brick-news-calendar"}
+reference = {FR = "avenue-de-la-brique-expositions", BE = "avenue-de-la-brique-expositions", CH = "swiss-brick-events", DE = "steine-kanal-veranstaltungskalender", AT = "steine-kanal-veranstaltungskalender", GB = "bricks-mcgee-uk-ireland-events", IE = "bricks-mcgee-uk-ireland-events", NL = "lowlug-calendar", IT = "alego73-eventi", ES = "brickmaniacos-eventos", MX = "brickmaniacos-eventos", PL = "fani-klockow-kalendarz-2027", LU = "steine-kanal-veranstaltungskalender", default = "brick-news-calendar"}
 
 [[need]]
 id = "club"

@@ -70,28 +70,28 @@ weaknesses_en = ["Located in Billund, far from most large cities", "Advance book
 weaknesses_fr = ["Situé à Billund, loin de la plupart des grandes villes", "Réservation à l'avance recommandée ; la visite des zones d'expérience dure en moyenne 3 à 4 heures"]
 size = [{n = 12000, unit = "square-metres"}, {n = 25000000, unit = "bricks"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Billund"
 
 [[resource.sources]]
 url = "https://legohouse.com/en-gb"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://legohouse.com/en-gb/plan-your-visit/faq"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [resource.contact]
 address = "Ole Kirks Plads 1, 7190 Billund"
 phone = "+45 82 82 04 00"
 email = "info@LEGOHouse.com"
 url = "https://legohouse.com/en-gb/plan-your-visit/faq"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "lego-store-locator"
@@ -143,18 +143,18 @@ summary_en = "Official help page on branded LEGO stores run by local partners, w
 summary_fr = "Page d'aide officielle sur les magasins sous enseigne LEGO exploités par des partenaires locaux, avec la liste des pays où ils existent. Ils apparaissent dans l'annuaire des LEGO Stores avec une étiquette jaune."
 strengths_en = ["Official reference on what a Certified Store is and where they exist", "Run by local partners under licence from the LEGO Group"]
 strengths_fr = ["Référence officielle sur ce qu'est un Certified Store et où ils se trouvent", "Exploités par des partenaires locaux sous licence du groupe LEGO"]
-weaknesses_en = ["LEGO gift cards and LEGO promotions are not valid there, and LEGO Insiders points cannot be earned or redeemed", "Content of the page only seen through a search snippet"]
-weaknesses_fr = ["Cartes-cadeaux LEGO et promotions LEGO non valables, points LEGO Insiders ni gagnés ni utilisables", "Contenu de la page vu uniquement par un extrait de recherche"]
+weaknesses_en = ["LEGO gift cards and LEGO promotions are not valid there, and LEGO Insiders points cannot be earned or redeemed", "The page lists countries only, with no store addresses"]
+weaknesses_fr = ["Cartes-cadeaux LEGO et promotions LEGO non valables, points LEGO Insiders ni gagnés ni utilisables", "La page liste seulement des pays, sans adresses de magasins"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/service/help-topics/article/lego-certified-stores"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/service/help-topics/article/lego-insiders-participating-partners-and-locations"
@@ -181,8 +181,8 @@ weaknesses_en = ["In central London, a tourist area: high footfall"]
 weaknesses_fr = ["En plein centre de Londres, zone touristique : forte fréquentation"]
 size = [{n = 914, unit = "square-metres"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "London"
@@ -202,7 +202,7 @@ kind = "third-party"
 address = "3 Swiss Court, London W1D 6AP"
 phone = "+44 20 7665 0413"
 url = "https://www.lego.com/en-gb/stores/store/lsq"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "lego-store-paris-les-halles"
@@ -223,22 +223,22 @@ strengths_fr = ["Emplacement central à Paris, horaires de 10 h à 20 h 30 du lu
 weaknesses_en = ["Other LEGO Stores in the Paris area exist (for example Les 4 Temps); only this one was checked in detail"]
 weaknesses_fr = ["D'autres LEGO Stores existent en région parisienne (par exemple Les 4 Temps) ; seul celui-ci a été examiné en détail"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Paris"
 
 [[resource.sources]]
 url = "https://www.lego.com/fr-fr/stores/store/paris-les-halles"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "1, Passage de la Canopée, 75001 Paris"
 phone = "+33 1 59 02 03 78"
 url = "https://www.lego.com/fr-fr/stores/store/paris-les-halles"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "lego-discovery-centres"
@@ -258,24 +258,24 @@ summary_en = "Indoor play centres under the new LEGO Discovery Centre name: Brus
 summary_fr = "Centres de jeu intérieurs au nouveau nom LEGO Discovery Centre : Bruxelles, Hambourg, Atlanta, Boston et Washington DC. Rachetés avec les LEGOLAND Discovery Centres par le groupe LEGO à Merlin Entertainments le 27 févr. 2026."
 strengths_en = ["Hamburg runs LEGO After Work evenings reserved for adult LEGO fans", "Miniland models of local landmarks, rides, 4D cinema", "In Europe (Brussels, Hamburg) and North America (Atlanta, Boston, Washington DC)", "Size figures are those of the Brussels centre, which has 12 activity zones"]
 strengths_fr = ["Hambourg organise des soirées LEGO After Work réservées aux adultes fans de LEGO", "Modèles Miniland de monuments locaux, attractions, cinéma 4D", "En Europe (Bruxelles, Hambourg) et en Amérique du Nord (Atlanta, Boston, Washington DC)", "Chiffres de taille ceux du centre de Bruxelles, qui compte 12 zones d'activités"]
-weaknesses_en = ["Aimed mainly at children aged 2 to 12 with their families (Brussels)", "Brussels centre closed from 30 Nov to 2 Dec 2026 for updates"]
-weaknesses_fr = ["Destiné surtout aux enfants de 2 à 12 ans avec leur famille (Bruxelles)", "Centre de Bruxelles fermé du 30 nov. au 2 déc. 2026 pour mises à jour"]
+weaknesses_en = ["Aimed mainly at children aged 2 to 12 with their families (Brussels)", "Adults without a child are admitted only at adult events, and in Brussels on weekday afternoons from 15:00"]
+weaknesses_fr = ["Destiné surtout aux enfants de 2 à 12 ans avec leur famille (Bruxelles)", "Adultes sans enfant admis seulement lors d'événements pour adultes, et à Bruxelles les après-midi de semaine dès 15 h"]
 size = [{n = 3000, unit = "square-metres", approx = "more-than"}, {n = 2000000, unit = "bricks", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.legodiscoverycentre.com/hamburg/en/plan-your-visit/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.legodiscoverycentre.com/brussels/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-at/aboutus/news/2026/february/the-lego-group-completes-acquisition-of-lego-discovery-centres-and-legoland-discovery-centres-from-merlin-entertainments"
@@ -300,14 +300,14 @@ strengths_fr = ["Plusieurs centres européens dans ou près de grandes villes", 
 weaknesses_en = ["Aimed at families with young children, not at adult builders", "Brand and site naming in transition after the acquisition by the LEGO Group on 27 Feb 2026; the home page of this site shows no readable content without scripts"]
 weaknesses_fr = ["Destiné aux familles avec de jeunes enfants, pas aux constructeurs adultes", "Noms de marque et de site en transition après le rachat par le groupe LEGO le 27 févr. 2026 ; la page d'accueil de ce site n'affiche aucun contenu lisible sans script"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.legoland.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -342,14 +342,14 @@ weaknesses_en = ["Aimed at families with children, not at adult builders"]
 weaknesses_fr = ["Destiné aux familles avec enfants, pas aux constructeurs adultes"]
 size = [{n = 11, unit = "parks"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.legoland.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -371,22 +371,22 @@ audience = ["children"]
 languages = ["da", "en", "de"]
 countries = ["DK"]
 access = "paid"
-summary_en = "The original LEGOLAND, opened in 1968 next to LEGO House in Billund. Open in winter for Christmas events; season passes for 2027 on sale."
-summary_fr = "Le LEGOLAND d'origine, ouvert en 1968 à Billund, à côté de LEGO House. Ouvert en hiver pour des événements de Noël ; abonnements de saison 2027 en vente."
+summary_en = "The original LEGOLAND, opened in 1968 next to LEGO House in Billund, with a themed hotel and a Christmas season in winter."
+summary_fr = "Le LEGOLAND d'origine, ouvert en 1968 à Billund, à côté de LEGO House, avec un hôtel à thème et une saison de Noël en hiver."
 strengths_en = ["Birthplace of the LEGOLAND concept, more than 80 million bricks according to the park", "Combined tickets with LEGO House"]
 strengths_fr = ["Lieu de naissance du concept LEGOLAND, plus de 80 millions de briques selon le parc", "Billets combinés avec LEGO House"]
 weaknesses_en = ["Aimed at families with children"]
 weaknesses_fr = ["Destiné aux familles avec enfants"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Billund"
 
 [[resource.sources]]
 url = "https://www.legoland.dk/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -395,11 +395,11 @@ date = "2026-11-23"
 kind = "third-party"
 
 [resource.contact]
-address = "Åstvej 10, 7190 Billund"
-phone = "+45 75 33 12 44"
+address = "Nordmarksvej 9, 7190 Billund"
+phone = "+45 79 50 17 17"
 email = "info@LEGOLAND.dk"
 url = "https://www.legoland.dk/en/plan-your-day/help/contact/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "legoland-windsor"
@@ -422,15 +422,15 @@ strengths_fr = ["Facile à associer à un séjour à Londres", "Chambres d'hôte
 weaknesses_en = ["Aimed at families with children"]
 weaknesses_fr = ["Destiné aux familles avec enfants"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Windsor"
 
 [[resource.sources]]
 url = "https://www.legoland.co.uk/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -442,7 +442,7 @@ kind = "third-party"
 address = "Winkfield Road, Windsor, Berkshire SL4 4AY"
 phone = "+44 1753 626416"
 url = "https://www.legoland.co.uk/plan-your-day/help-centre/contact-us/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "legoland-deutschland"
@@ -465,15 +465,15 @@ strengths_fr = ["LEGOLAND le plus proche de l'est de la France", "Village de vac
 weaknesses_en = ["Aimed at families with children; site in German only"]
 weaknesses_fr = ["Destiné aux familles avec enfants ; site en allemand uniquement"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Günzburg"
 
 [[resource.sources]]
 url = "https://www.legoland.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -486,7 +486,7 @@ address = "LEGOLAND Allee 1, 89312 Günzburg"
 phone = "+49 8221 257 355 0"
 email = "info@legoland.de"
 url = "https://www.legoland.de/impressum/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "museum-of-bricks"
@@ -508,8 +508,8 @@ weaknesses_en = ["Collection size is stated differently across pages (more than 
 weaknesses_fr = ["La taille de la collection varie selon les pages (plus de 9000 modèles en page d'accueil, 6751 sets en page d'histoire)", "Les horaires diffèrent selon le site, entre 9 h et 20 h"]
 size = [{n = 9000, unit = "models", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Prague"
@@ -517,7 +517,7 @@ city_local = "Praha"
 
 [[resource.sources]]
 url = "https://museumofbricks.cz/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -556,15 +556,15 @@ strengths_fr = ["Plus de 3 millions de briques et des centaines de modèles sur 
 weaknesses_en = ["Closed on weekdays from September to June"]
 weaknesses_fr = ["Fermé en semaine de septembre à juin"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Tábor"
 
 [[resource.sources]]
 url = "https://brickmuzeumtabor.cz/en/about-us/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -572,7 +572,7 @@ address = "Betlémská ulice 275/2, 390 01 Tábor"
 phone = "+420 602 697 207"
 email = "info@brickmuzeumtabor.cz"
 url = "https://brickmuzeumtabor.cz/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "lebrickgo"
@@ -596,27 +596,27 @@ weaknesses_fr = ["Fermé le lundi ; entrée en francs suisses"]
 size = [{n = 570, unit = "square-metres"}]
 status = "active"
 last_activity = "2026-11-04"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Binningen"
 
 [[resource.sources]]
 url = "https://www.lebrickgo.ch/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.lebrickgo.ch/de/Infos/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [resource.contact]
 address = "Oberwilerstrasse 20, 4102 Binningen"
 phone = "+41 61 501 10 00"
 email = "info@lebrickgo.ch"
 url = "https://www.lebrickgo.ch/de/Infos/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "frankensteins-klemmbaustein-museum"
@@ -640,8 +640,8 @@ strengths_fr = ["L'un des rares musées qui montrent des marques alternatives à
 weaknesses_en = ["Open only some days of the week, hours differ in winter"]
 weaknesses_fr = ["Ouvert seulement certains jours, horaires différents en hiver"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi", "mould-king", "wange", "cada", "reobrix", "sembo-block"]
@@ -649,7 +649,7 @@ city = "Eckental"
 
 [[resource.sources]]
 url = "https://frankensteins.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -717,20 +717,26 @@ weaknesses_fr = ["Non accessible aux fauteuils roulants", "Horaires réduits hor
 size = [{n = 200, unit = "square-metres"}]
 status = "active"
 last_activity = "2026-11-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Valras-Plage"
 
 [[resource.sources]]
 url = "http://www.palaisdelamaquette.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.beziers-mediterranee.com/patrimoine-culturel/le-palais-de-la-maquette-musee-du-jouet/"
 date = "2026-11-23"
 kind = "third-party"
+
+[resource.contact]
+address = "11 rue du Lieutenant Panis, 34350 Valras-Plage"
+phone = "+33 6 98 70 58 72"
+url = "http://www.palaisdelamaquette.com/"
+date = "2026-12-05"
 
 [[resource]]
 id = "railway-brick-museum"
@@ -751,15 +757,15 @@ weaknesses_en = ["Open Friday to Sunday outside school holidays; card payment no
 weaknesses_fr = ["Ouvert du vendredi au dimanche hors vacances scolaires ; paiement par carte impossible selon un site tiers", "Surface (après agrandissement) relevée sur un site tiers"]
 size = [{n = 300, unit = "square-metres", approx = "about"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Maasmechelen"
 
 [[resource.sources]]
 url = "https://railway-brickmuseum.eu/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -793,15 +799,15 @@ strengths_fr = ["Ouvert tous les jours, de 10 h à 13 h et de 15 h à 19 h, ouve
 weaknesses_en = ["Island location; opening hours outside the summer season not stated on the site"]
 weaknesses_fr = ["Situé sur une île ; horaires hors saison estivale non précisés sur le site"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Marina di Campo"
 
 [[resource.sources]]
 url = "https://www.elbabrick.it/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -813,7 +819,7 @@ kind = "third-party"
 address = "Trav di via Segagnana, 245, Marina di Campo"
 phone = "+39 0565 977885"
 url = "https://www.elbabrick.it/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "karalisbrick"
@@ -821,36 +827,36 @@ name = "Karalisbrick Museo del Mattoncino"
 url = "https://www.karalisbrick.com/en/home-en/"
 group = "museums-and-exhibitions"
 rank = {IT = 2}
-rank_reason_en = "More than 1000000 bricks over 18 themed areas, with the main dioramas of Maurizio Lampis; permanent home in Capoterra recently established, opening hours not confirmed."
-rank_reason_fr = "Plus de 1000000 briques sur 18 espaces thématiques, avec les principaux dioramas de Maurizio Lampis ; site permanent à Capoterra récemment établi, horaires non confirmés."
+rank_reason_en = "More than 1000000 bricks over 18 themed areas, with the main dioramas of Maurizio Lampis; permanent home in Capoterra, by appointment only."
+rank_reason_fr = "Plus de 1000000 briques sur 18 espaces thématiques, avec les principaux dioramas de Maurizio Lampis ; lieu permanent à Capoterra, sur rendez-vous seulement."
 covers = ["official", "places"]
 audience = ["children", "adults"]
 languages = ["it", "en"]
 countries = ["IT"]
 access = "paid"
-summary_en = "Founded in Cagliari in Apr 2021 by builder Maurizio Lampis, with 18 themed areas. After years as a travelling exhibition in Sardinia it states that it has a permanent home in Capoterra."
-summary_fr = "Fondé à Cagliari en avr. 2021 par le constructeur Maurizio Lampis, avec 18 zones thématiques. Après plusieurs années d'exposition itinérante en Sardaigne, il indique avoir un lieu permanent à Capoterra."
+summary_en = "Founded in Cagliari in Apr 2021 by builder Maurizio Lampis, with 18 themed areas. After years as a travelling exhibition in Sardinia it now has a permanent home in Capoterra, visited by appointment only."
+summary_fr = "Fondé à Cagliari en avr. 2021 par le constructeur Maurizio Lampis, avec 18 zones thématiques. Après plusieurs années d'exposition itinérante en Sardaigne, il a un lieu permanent à Capoterra, visité sur rendez-vous seulement."
 strengths_en = ["Houses the main dioramas of Maurizio Lampis (Trevi Fountain, St. Mark's Square, Cathedral of Trani)", "Life-size 1:1 British phone booth", "Run as a cultural association"]
 strengths_fr = ["Réunit les principaux dioramas de Maurizio Lampis (fontaine de Trevi, place Saint-Marc, cathédrale de Trani)", "Cabine téléphonique britannique grandeur nature (échelle 1:1)", "Exploité comme une association culturelle"]
-weaknesses_en = ["Permanent site recently established: opening hours and address not confirmed", "Home page could be read through a reader tool only, not with a direct request"]
-weaknesses_fr = ["Site permanent récemment établi : horaires et adresse non confirmés", "Page d'accueil lisible seulement par un outil de lecture, pas par requête directe"]
+weaknesses_en = ["Visits by appointment only; opening hours differ between pages of the site", "Home page could be read through a reader tool only, not with a direct request"]
+weaknesses_fr = ["Visites sur rendez-vous seulement ; horaires différents selon les pages du site", "Page d'accueil lisible seulement par un outil de lecture, pas par requête directe"]
 size = [{n = 1000000, unit = "bricks", approx = "more-than"}]
 status = "active"
 last_activity = "2025-05-18"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Capoterra"
 
 [[resource.sources]]
 url = "https://www.karalisbrick.com/en/home-en/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "VIA AMENDOLA 52/B, 09012 Capoterra (CA)"
 url = "https://www.karalisbrick.com/en/contacts/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "bricks-and-figs"
@@ -872,8 +878,8 @@ weaknesses_en = ["Claims such as largest in the world and review counts come fro
 weaknesses_fr = ["Les affirmations comme « plus grand du monde » et les nombres d'avis viennent du musée lui-même"]
 size = [{n = 14000, unit = "minifigures", approx = "more-than"}, {n = 700, unit = "sets"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Kraków"
@@ -881,15 +887,15 @@ city_fr = "Cracovie"
 
 [[resource.sources]]
 url = "https://bricksandfigs.pl/en/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "ul. Henryka Dąbrowskiego 20, 30-532 Kraków"
 phone = "+48 577 977 545"
-email = "kontakt@bricksandfigs.pl"
+email = "hello@bricksandfigs.pl"
 url = "https://bricksandfigs.pl/en/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "brickz-museum"
@@ -911,15 +917,15 @@ weaknesses_en = ["Recent venue; the figure of five million bricks is stated by t
 weaknesses_fr = ["Lieu récent ; le chiffre de cinq millions de briques vient du musée"]
 size = [{n = 5000000, unit = "bricks", approx = "about"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Milton Keynes"
 
 [[resource.sources]]
 url = "https://brickzmuseum.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -938,9 +944,9 @@ id = "merlins-steine-permanent-exhibitions"
 name = "Merlins Steine: permanent exhibitions"
 url = "https://www.merlinssteine.de/dauerausstellungen/"
 group = "museums-and-exhibitions"
-rank = {DE = 2, CH = 2, AT = 1}
-rank_reason_en = "List of permanent brick exhibitions and museums for Germany, Switzerland and Austria, with 3 venues read on 23 Nov 2026."
-rank_reason_fr = "Liste d'expositions permanentes et de musées de briques pour l'Allemagne, la Suisse et l'Autriche, avec 3 lieux relevés le 23 nov. 2026."
+rank = {DE = 3, CH = 2, AT = 1}
+rank_reason_en = "List of permanent brick exhibitions and museums for Germany, Switzerland and Austria, with 8 venues."
+rank_reason_fr = "Liste d'expositions permanentes et de musées de briques pour l'Allemagne, la Suisse et l'Autriche, avec 8 lieux."
 covers = ["official", "alternative", "places"]
 languages = ["de"]
 countries = ["DE", "CH", "AT"]
@@ -948,19 +954,19 @@ summary_en = "Venue list for Germany, Switzerland, Austria and central Europe co
 summary_fr = "Liste de lieux pour l'Allemagne, la Suisse, l'Autriche et l'Europe centrale, consacrée aux expositions permanentes de briques et aux musées ; les lecteurs peuvent signaler un lieu manquant par courriel."
 strengths_en = ["Dedicated to permanent venues, kept apart from short-lived events", "Independent site financed by affiliate links"]
 strengths_fr = ["Consacrée aux lieux permanents, distincts des événements éphémères", "Site indépendant financé par des liens d'affiliation"]
-weaknesses_en = ["Short list: three venues read on 23 Nov 2026 (LEGO House, LEbrickGO, BRICK HAUS); Frankensteins and Czech museums not listed"]
-weaknesses_fr = ["Liste courte : trois lieux lus le 23 nov. 2026 (LEGO House, LEbrickGO, BRICK HAUS) ; Frankensteins et musées tchèques absents"]
-size = [{n = 3, unit = "entries"}]
+weaknesses_en = ["Short list of 8 venues; it includes a touring exhibition (LEGO Star Wars: The Exhibition, shown in Melbourne in 2025)"]
+weaknesses_fr = ["Liste courte de 8 lieux ; elle comprend une exposition itinérante (LEGO Star Wars: The Exhibition, présentée à Melbourne en 2025)"]
+size = [{n = 8, unit = "entries"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
 
 [[resource.sources]]
 url = "https://www.merlinssteine.de/dauerausstellungen/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -983,7 +989,7 @@ weaknesses_fr = ["Des magasins ouvrent, ferment et déménagent régulièrement"
 size = [{n = 39, unit = "shops"}]
 status = "active"
 last_activity = "2026-09-11"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -999,7 +1005,7 @@ kind = "third-party"
 
 [[resource.sources]]
 url = "https://www.bluebrixx.com/de/stores/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1023,7 +1029,7 @@ weaknesses_en = ["Limited opening days (closed Monday and Sunday)", "Claim of 10
 weaknesses_fr = ["Jours d'ouverture limités (fermé le lundi et le dimanche)", "L'affirmation de marques 100 % européennes vient de la boutique ; livraison par Mondial Relay"]
 status = "active"
 last_activity = "2026-07-28"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi", "lumibricks", "reobrix"]
@@ -1031,7 +1037,7 @@ city = "Chambéry"
 
 [[resource.sources]]
 url = "https://www.timeforbricks.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1044,7 +1050,7 @@ address = "200 avenue Pierre Lanfrey, 73000 Chambéry ; 16 avenue d'Alery, 74000
 phone = "+33 4 56 11 36 83"
 email = "hello@timeforbricks.fr"
 url = "https://www.timeforbricks.fr/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "toysngo-cobi-store"
@@ -1065,8 +1071,8 @@ strengths_fr = ["Modèles exposés montés, boîtes remises en caisse", "Plus de
 weaknesses_en = ["Single brand only; open Tuesday to Saturday"]
 weaknesses_fr = ["Une seule marque ; ouvert du mardi au samedi"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi"]
@@ -1074,7 +1080,7 @@ city = "Saint-Orens-de-Gameville"
 
 [[resource.sources]]
 url = "https://www.toysngo.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1108,8 +1114,8 @@ strengths_fr = ["Sets d'occasion et de marques alternatives dans la même boutiq
 weaknesses_en = ["Opening hours not stated on the home page"]
 weaknesses_fr = ["Horaires non indiqués en page d'accueil"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["pantasy", "mould-king", "jiestar", "wange"]
@@ -1117,14 +1123,14 @@ city = "Saint-Malo"
 
 [[resource.sources]]
 url = "https://enjeubriques.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "55 rue de la Pie, 35400 Saint-Malo"
 phone = "+33 9 61 51 64 95"
 url = "https://enjeubriques.fr/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "la-boite-a-briques"
@@ -1145,20 +1151,20 @@ weaknesses_en = ["Irregular opening hours, summer hours changing week by week: c
 weaknesses_fr = ["Horaires irréguliers, horaires d'été variables d'une semaine à l'autre : vérifier avant de se déplacer"]
 status = "active"
 last_activity = "2026-07-08"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Montpellier"
 
 [[resource.sources]]
 url = "https://laboiteabriques.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "8 rue Balard, Montpellier"
 url = "https://laboiteabriques.com/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "brickfun-1974"
@@ -1175,15 +1181,15 @@ strengths_fr = ["Pièces vendues à l'unité, rare en boutique physique"]
 weaknesses_en = ["Three half-days of opening per week; a business listing gives different days (Wednesday and Saturday)"]
 weaknesses_fr = ["Trois demi-journées d'ouverture par semaine ; une fiche d'entreprise indique d'autres jours (mercredi et samedi)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Saint-Martin-Bellevue"
 
 [[resource.sources]]
 url = "https://www.brickfun-1974.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -1212,8 +1218,8 @@ strengths_fr = ["Pièces LEGO vendues à l'unité avec niveaux de stock affiché
 weaknesses_en = ["Small rural location; visits by appointment only"]
 weaknesses_fr = ["Petite localité rurale ; visites uniquement sur rendez-vous"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi"]
@@ -1221,7 +1227,7 @@ city = "Marcillat-en-Combraille"
 
 [[resource.sources]]
 url = "https://autourdesbriques.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1233,50 +1239,50 @@ kind = "read"
 address = "Grand Rue 62, 03420 Marcillat-en-Combraille"
 phone = "+33 9 67 32 02 07"
 url = "https://autourdesbriques.fr/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "steingemachtes"
 name = "Steingemachtes"
 url = "https://steingemachtes.de/"
 rank = {DE = 2}
-rank_reason_en = "Alternative brands and mixed bulk bricks (1 kilogram for 20 €) in Paderborn, and organiser of a spring festival of bricks."
-rank_reason_fr = "Marques alternatives et briques mélangées en vrac (1 kilogramme pour 20 €) à Paderborn, et organisateur d'un festival de briques au printemps."
+rank_reason_en = "Alternative brands and mixed bulk bricks (1 kilogram for 20 €) in Paderborn, sold in the shop and online."
+rank_reason_fr = "Marques alternatives et briques mélangées en vrac (1 kilogramme pour 20 €) à Paderborn, vendues en magasin et en ligne."
 feed = "https://steingemachtes.de/rss.xml"
 group = "physical-shops"
 covers = ["alternative", "parts", "places"]
 languages = ["de"]
 countries = ["DE"]
-summary_en = "Organises a spring festival of bricks in Paderborn (29 and 30 May 2026); sells alternative brands and bulk bricks at Detmolder Straße 190, with an online shop."
-summary_fr = "Organise un festival de printemps de la brique à Paderborn (29 et 30 mai 2026) ; vend des marques alternatives et des briques en vrac au Detmolder Straße 190, avec boutique en ligne."
-strengths_en = ["Alternative brands and mixed bulk bricks (1 kg for 20 €)"]
-strengths_fr = ["Marques alternatives et briques mixtes en vrac (1 kg pour 20 €)"]
-weaknesses_en = ["Shop hours (Friday and Saturday) only seen in a business listing, not on the site"]
-weaknesses_fr = ["Horaires du magasin (vendredi et samedi) vus seulement dans une fiche d'entreprise, pas sur le site"]
+summary_en = "Sets of other brands and mixed pieces in bulk at 20 € per kilogram, sold in a shop at Detmolder Straße 200 and online; the manager also runs the YouTube channel Johnny's World."
+summary_fr = "Vente au kilo de briques mixtes (20 € le kilogramme) et de sets d'autres marques, dans un magasin au Detmolder Straße 200 et en ligne ; le gérant tient aussi la chaîne YouTube Johnny's World."
+strengths_en = ["Alternative brands and mixed bulk bricks (1 kg for 20 €)", "Shop open Monday to Saturday, 11:00 to 18:30"]
+strengths_fr = ["Marques alternatives et briques mixtes en vrac (1 kg pour 20 €)", "Magasin ouvert du lundi au samedi, de 11 h à 18 h 30"]
+weaknesses_en = ["Shop moved recently and is now inside another shop (Ranzenshop24)"]
+weaknesses_fr = ["Magasin déménagé récemment, installé dans un autre magasin (Ranzenshop24)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
-brands = ["cada", "cobi", "lumibricks", "loz", "mattel-brick-shop", "mould-king", "panlos", "pantasy", "reobrix", "revell-brick-system", "sembo-block", "wange"]
+confidence = "high"
+brands = ["cada", "cobi", "kiddicraft", "lumibricks", "loz", "mattel-brick-shop", "mould-king", "panlos", "pantasy", "reobrix", "revell-brick-system", "sembo-block", "wange"]
 city = "Paderborn"
 
 [[resource.sources]]
 url = "https://www.steingemachtes.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://www.steine-kanal.de/veranstaltungskalender-2026-alle-lego-fan-veranstaltungen-und-boersen-im-uberblick/"
-date = "2026-11-23"
-kind = "third-party"
+url = "https://steingemachtes.de/Unser-Laden"
+date = "2026-12-05"
+kind = "read"
 
 [resource.contact]
 address = "Detmolder Str. 200, 33100 Paderborn"
 phone = "+49 5251 5310468"
 email = "kontakt@steingemachtes.de"
 url = "https://steingemachtes.de/Impressum"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "brick-bank-cafe"
@@ -1299,14 +1305,14 @@ weaknesses_en = ["Hired models cannot be bought; LEGO hire charged separately fr
 weaknesses_fr = ["Les modèles loués ne sont pas à vendre ; location LEGO facturée à part de la restauration"]
 status = "active"
 last_activity = "2026-11-09"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Bingley"
 
 [[resource.sources]]
 url = "https://www.brickbankcafe.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1343,15 +1349,15 @@ strengths_fr = ["Grande bibliothèque de sets LEGO, cuisine faite sur place"]
 weaknesses_en = ["Closed Monday and Thursday; booking recommended, especially in school holidays"]
 weaknesses_fr = ["Fermé le lundi et le jeudi ; réservation recommandée, surtout pendant les vacances scolaires"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Sheffield"
 
 [[resource.sources]]
 url = "https://buildersbrewcafe.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1364,7 +1370,7 @@ address = "2-3 East Parade, Sheffield S1 2ET"
 phone = "+44 114 312 4335"
 email = "build@buildersbrewcafe.com"
 url = "https://buildersbrewcafe.com/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "d-brick-cafe"
@@ -1385,15 +1391,15 @@ strengths_fr = ["Formule set et boisson pour deux personnes, 20 €, sans limite
 weaknesses_en = ["Very small: 7 to 8 seats inside, 18 on the terrace; closed Monday and Tuesday"]
 weaknesses_fr = ["Très petit : 7 à 8 places à l'intérieur, 18 en terrasse ; fermé le lundi et le mardi"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Liège"
 
 [[resource.sources]]
 url = "https://www.d-brick.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -1401,7 +1407,7 @@ address = "Rue de la Boucherie 1, 4000 Liège"
 phone = "+32 465 78 22 76"
 email = "d-brickcafe@hotmail.com"
 url = "https://www.d-brick.com/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "coffee-and-bricks-limburg"
@@ -1415,15 +1421,15 @@ covers = ["alternative", "places"]
 audience = ["children"]
 languages = ["de"]
 countries = ["DE"]
-summary_en = "Building at the table, sets, minifigures and loose parts, photo mosaics, building evenings and parties, in a café with shop and creative room at Hospitalstraße 1. Opening announced for 14 Nov 2026."
-summary_fr = "Construction à table, sets, figurines et pièces détachées, mosaïques photo, soirées de construction et anniversaires, dans un café avec boutique et salle créative au Hospitalstraße 1. Ouverture annoncée le 14 nov. 2026."
+summary_en = "Building at the table, sets, minifigures and loose parts, photo mosaics, building evenings and parties, in a café with shop and creative room. Opening announced for 14 Nov 2026, not confirmed since."
+summary_fr = "Construction à table, sets, figurines et pièces détachées, mosaïques photo, soirées de construction et anniversaires, dans un café avec boutique et salle créative. Ouverture annoncée le 14 nov. 2026, non confirmée depuis."
 strengths_en = ["Building evenings and company or school sessions"]
 strengths_fr = ["Soirées de construction et séances pour entreprises ou écoles"]
 weaknesses_en = ["Very recent: opening is announced on the site, effective opening not confirmed"]
 weaknesses_fr = ["Très récent : l'ouverture est annoncée sur le site, l'ouverture effective n'est pas confirmée"]
 status = "active"
 last_activity = "2026-11-14"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
@@ -1431,7 +1437,7 @@ city = "Limburg an der Lahn"
 
 [[resource.sources]]
 url = "https://brickonas.info/coffee-and-bricks/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -1439,7 +1445,7 @@ address = "Hospitalstraße 1, 65549 Limburg an der Lahn"
 phone = "+49 159 08173983"
 email = "info@brickonas.com"
 url = "https://brickonas.info/coffee-and-bricks/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "heartbrickcafe"
@@ -1460,14 +1466,14 @@ weaknesses_en = ["Site partly unfinished (placeholder text on the about page); o
 weaknesses_fr = ["Site en partie inachevé (texte provisoire en page « à propos ») ; dates d'ouverture tirées d'un article de presse locale"]
 status = "active"
 last_activity = "2026-03-11"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Rothenburg ob der Tauber"
 
 [[resource.sources]]
 url = "https://heartbrickcafe.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1502,15 +1508,15 @@ strengths_fr = ["Format calme, pas une aire de jeux ; réservation recommandée 
 weaknesses_en = ["Opening hours differ between school term and summer holidays; sets mostly stay on site"]
 weaknesses_fr = ["Horaires différents entre période scolaire et vacances d'été ; sets surtout conservés sur place"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Höhr-Grenzhausen"
 
 [[resource.sources]]
 url = "https://steinequelle.de/baupause/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -1518,7 +1524,7 @@ address = "Rudolf-Diesel-Straße 9, 56203 Höhr-Grenzhausen"
 phone = "+49 176 66554734"
 email = "info@steinequelle.de"
 url = "https://steinequelle.de/baupause/"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "bricks-factory"
@@ -1542,14 +1548,14 @@ weaknesses_en = ["Oriented to children and families rather than adult builders"]
 weaknesses_fr = ["Orienté vers les enfants et les familles plutôt que vers les constructeurs adultes"]
 status = "active"
 last_activity = "2025-01-30"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Vedène"
 
 [[resource.sources]]
 url = "https://bricksfactory.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1577,22 +1583,22 @@ audience = ["children"]
 languages = ["en"]
 countries = ["US"]
 access = "paid"
-summary_en = "SEA LIFE Aquarium, two themed hotels and a water park on the same resort; the new space-themed land LEGO Galaxy has the Galacticoaster, an indoor family coaster."
-summary_fr = "Aquarium SEA LIFE et deux hôtels à thème sur le même site, avec un parc aquatique ; la nouvelle zone spatiale LEGO Galaxy compte le Galacticoaster, une montagne russe familiale couverte."
-strengths_en = ["More than 60 rides, shows and attractions", "Two themed hotels on site: LEGOLAND Hotel and LEGOLAND Castle Hotel", "Christmas Bricktacular on select dates until 3 Jan"]
-strengths_fr = ["Plus de 60 attractions et spectacles", "Deux hôtels à thème sur place : LEGOLAND Hotel et LEGOLAND Castle Hotel", "Christmas Bricktacular à dates choisies jusqu'au 3 janv."]
-weaknesses_en = ["Aimed at families with children aged 2 to 12", "LEGOLAND Water Park closed on the day read (25 Nov 2026)"]
-weaknesses_fr = ["Destiné aux familles avec des enfants de 2 à 12 ans", "LEGOLAND Water Park fermé le jour de la lecture (25 nov. 2026)"]
+summary_en = "SEA LIFE Aquarium, two themed hotels and a water park on the same resort; the space-themed land LEGO Galaxy has the Galacticoaster, an indoor family coaster."
+summary_fr = "Aquarium SEA LIFE et deux hôtels à thème sur le même site, avec un parc aquatique ; la zone spatiale LEGO Galaxy compte le Galacticoaster, une montagne russe familiale couverte."
+strengths_en = ["More than 60 rides, shows and attractions", "Two themed hotels on site: LEGOLAND Hotel and LEGOLAND Castle Hotel"]
+strengths_fr = ["Plus de 60 attractions et spectacles", "Deux hôtels à thème sur place : LEGOLAND Hotel et LEGOLAND Castle Hotel"]
+weaknesses_en = ["Aimed at families with children aged 2 to 12"]
+weaknesses_fr = ["Destiné aux familles avec des enfants de 2 à 12 ans"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Carlsbad"
 
 [[resource.sources]]
 url = "https://www.legoland.com/california/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1623,20 +1629,20 @@ countries = ["US"]
 access = "paid"
 summary_en = "Home to Peppa Pig Theme Park as well as LEGOLAND, with a water park, a SEA LIFE Aquarium, a botanical garden and three themed hotels."
 summary_fr = "Abrite aussi Peppa Pig Theme Park en plus de LEGOLAND, avec un parc aquatique, un aquarium SEA LIFE, un jardin botanique et trois hôtels à thème."
-strengths_en = ["Theme park of 150 acres with more than 50 rides, shows and attractions", "Three themed hotels: LEGOLAND Hotel, Pirate Island Hotel and the seasonal LEGOLAND Beach Retreat", "Park open on the day read, 10am to 6pm"]
-strengths_fr = ["Parc de 150 acres avec plus de 50 attractions et spectacles", "Trois hôtels à thème : LEGOLAND Hotel, Pirate Island Hotel et le LEGOLAND Beach Retreat, saisonnier", "Parc ouvert le jour de la lecture, de 10 h à 18 h"]
-weaknesses_en = ["Described by the resort as a vacation destination built for kids", "LEGOLAND Water Park closed on the day read (25 Nov 2026)"]
-weaknesses_fr = ["Décrit par le site comme une destination de vacances conçue pour les enfants", "LEGOLAND Water Park fermé le jour de la lecture (25 nov. 2026)"]
+strengths_en = ["Theme park of 150 acres with more than 50 rides, shows and attractions", "Three themed hotels: LEGOLAND Hotel, Pirate Island Hotel and the seasonal LEGOLAND Beach Retreat"]
+strengths_fr = ["Parc de 150 acres avec plus de 50 attractions et spectacles", "Trois hôtels à thème : LEGOLAND Hotel, Pirate Island Hotel et le LEGOLAND Beach Retreat, saisonnier"]
+weaknesses_en = ["Described by the resort as a vacation destination built for kids"]
+weaknesses_fr = ["Décrit par le site comme une destination de vacances conçue pour les enfants"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Winter Haven"
 
 [[resource.sources]]
 url = "https://www.legoland.com/florida/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1657,8 +1663,8 @@ name = "LEGOLAND New York Resort"
 url = "https://www.legoland.com/new-york/"
 group = "theme-parks"
 rank = {US = 3}
-rank_reason_en = "Seasonal opening in the Hudson Valley with 7 themed lands and a themed hotel; tickets for 2027 already on sale."
-rank_reason_fr = "Ouverture saisonnière dans la vallée de l'Hudson avec 7 univers thématiques et un hôtel thématique ; billets 2027 déjà en vente."
+rank_reason_en = "Seasonal opening in the Hudson Valley with 7 themed lands and a themed hotel."
+rank_reason_fr = "Ouverture saisonnière dans la vallée de l'Hudson avec 7 univers thématiques et un hôtel thématique."
 operator = "licensee"
 covers = ["official", "places"]
 audience = ["children"]
@@ -1667,20 +1673,20 @@ countries = ["US"]
 access = "paid"
 summary_en = "Seasonal opening in the Hudson Valley, 60 miles from New York City, with 7 themed lands and a themed hotel; Holiday Bricktacular runs on every open date from 27 Nov to 2 Jan."
 summary_fr = "Saisonnier, dans la vallée de l'Hudson à 60 miles de New York, avec 7 zones à thème et un hôtel ; Holiday Bricktacular a lieu à chaque date d'ouverture, du 27 nov. au 2 janv."
-strengths_en = ["Open-dated tickets for 2027 already on sale", "Premium season pass includes unlimited admission to more than 20 Merlin attractions", "7 themed lands and an immersive LEGOLAND Hotel"]
-strengths_fr = ["Billets à date ouverte pour 2027 déjà en vente", "L'abonnement de saison Premium inclut l'accès illimité à plus de 20 attractions Merlin", "7 zones à thème et un hôtel LEGOLAND immersif"]
-weaknesses_en = ["Seasonal: closed on the day read (25 Nov 2026)", "Aimed at families, with children's rides and entertainment"]
-weaknesses_fr = ["Saisonnier : fermé le jour de la lecture (25 nov. 2026)", "Destiné aux familles, avec des attractions et des animations pour enfants"]
+strengths_en = ["Premium season pass includes unlimited admission to more than 20 Merlin attractions", "7 themed lands and an immersive LEGOLAND Hotel"]
+strengths_fr = ["L'abonnement de saison Premium inclut l'accès illimité à plus de 20 attractions Merlin", "7 zones à thème et un hôtel LEGOLAND immersif"]
+weaknesses_en = ["Seasonal: open on listed dates only", "Aimed at families, with children's rides and entertainment"]
+weaknesses_fr = ["Saisonnier : ouvert seulement aux dates indiquées", "Destiné aux familles, avec des attractions et des animations pour enfants"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Goshen"
 
 [[resource.sources]]
 url = "https://www.legoland.com/new-york/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1714,15 +1720,15 @@ audience = ["children"]
 languages = ["en", "ar"]
 countries = ["AE"]
 access = "paid"
-summary_en = "With a themed hotel and a water park of more than 20 slides and attractions, inside Dubai Parks and Resorts; the Festive Season runs from 12 Dec 2026 to 10 Jan 2027."
-summary_fr = "Avec un hôtel à thème et un parc aquatique de plus de 20 toboggans et attractions, au sein de Dubai Parks and Resorts ; saison festive du 12 déc. 2026 au 10 janv. 2027."
-strengths_en = ["More than 40 rides and attractions, indoor and outdoor", "Site in English and Arabic", "55th Eid Al Etihad programme from 27 Nov to 6 Dec 2026"]
-strengths_fr = ["Plus de 40 attractions, en intérieur et en extérieur", "Site en anglais et en arabe", "Programme du 55e Eid Al Etihad du 27 nov. au 6 déc. 2026"]
+summary_en = "With a themed hotel and a water park of more than 20 slides and attractions, inside Dubai Parks and Resorts."
+summary_fr = "Avec un hôtel à thème et un parc aquatique de plus de 20 toboggans et attractions, au sein de Dubai Parks and Resorts."
+strengths_en = ["More than 40 rides and attractions, indoor and outdoor", "Site in English and Arabic", "Hotel with fully themed LEGO rooms"]
+strengths_fr = ["Plus de 40 attractions, en intérieur et en extérieur", "Site en anglais et en arabe", "Hôtel avec des chambres entièrement à thème LEGO"]
 weaknesses_en = ["Presented as a family park with a kids' water park"]
 weaknesses_fr = ["Présenté comme un parc familial avec un parc aquatique pour enfants"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Dubai"
@@ -1731,7 +1737,7 @@ city_local = "دبي"
 
 [[resource.sources]]
 url = "https://www.legoland.com/dubai/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1765,15 +1771,15 @@ audience = ["children"]
 languages = ["ja", "en", "zh"]
 countries = ["JP"]
 access = "paid"
-summary_en = "More than 40 attractions suited from age 3, workshops, a themed hotel and the Nagoya SEA LIFE Aquarium; the site shows an expansion area under construction and the Christmas Night event."
-summary_fr = "Plus de 40 attractions accessibles dès 3 ans, des ateliers, un hôtel à thème et l'aquarium SEA LIFE de Nagoya ; le site présente une zone d'extension en construction et l'événement Christmas Night."
-strengths_en = ["Tickets for Christmas Night 2026 on sale since 16 Nov 2026", "Site in Japanese, English and Chinese", "Hotel described as the only LEGO-themed hotel in Japan"]
-strengths_fr = ["Billets de Christmas Night 2026 en vente depuis le 16 nov. 2026", "Site en japonais, en anglais et en chinois", "Hôtel présenté comme le seul hôtel à thème LEGO du Japon"]
+summary_en = "More than 40 attractions suited from age 3, workshops, a themed hotel and the Nagoya SEA LIFE Aquarium; the site announces the completion of a new LEGO NINJAGO World area (3 Dec 2026)."
+summary_fr = "Plus de 40 attractions accessibles dès 3 ans, des ateliers, un hôtel à thème et l'aquarium SEA LIFE de Nagoya ; le site annonce l'achèvement d'une nouvelle zone LEGO NINJAGO World (3 déc. 2026)."
+strengths_en = ["Night events in four seasons a year", "Site in Japanese, English and Chinese", "Hotel described as the only LEGO-themed hotel in Japan"]
+strengths_fr = ["Événements nocturnes à quatre saisons par an", "Site en japonais, en anglais et en chinois", "Hôtel présenté comme le seul hôtel à thème LEGO du Japon"]
 weaknesses_en = ["Presented as a kids' resort", "Notice of 18 Nov 2026 on unauthorized access to the personal data of annual pass buyers"]
 weaknesses_fr = ["Présenté comme un resort pour enfants", "Avis du 18 nov. 2026 sur un accès non autorisé aux données personnelles d'acheteurs de passeports annuels"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-03"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Nagoya"
@@ -1781,7 +1787,7 @@ city_local = "名古屋"
 
 [[resource.sources]]
 url = "https://www.legoland.jp/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1811,13 +1817,13 @@ countries = ["KR"]
 access = "paid"
 summary_en = "One hour from Seoul according to its site, with more than 40 LEGO-themed attractions and a themed hotel; Christmas at LEGOLAND runs from 20 Nov to 27 Dec 2026."
 summary_fr = "À une heure de Séoul selon son site, avec plus de 40 attractions sur le thème LEGO et un hôtel à thème ; Christmas at LEGOLAND dure du 20 nov. au 27 déc. 2026."
-strengths_en = ["Up to 20 percent off one-day tickets bought on the official site", "Winter-season operating calendar and hotel packages published", "Site in Korean and English"]
-strengths_fr = ["Jusqu'à 20 % de réduction sur les billets d'un jour achetés sur le site officiel", "Calendrier d'ouverture de la saison d'hiver et formules hôtel publiés", "Site en coréen et en anglais"]
-weaknesses_en = ["Closed on the day read (25 Nov 2026); the site asks visitors to check operating days and hours before visiting"]
-weaknesses_fr = ["Fermé le jour de la lecture (25 nov. 2026) ; le site demande de vérifier les jours et horaires d'ouverture avant la visite"]
+strengths_en = ["Annual pass shared with SEA LIFE Coex and SEA LIFE Busan", "Winter-season operating calendar and hotel packages published", "Site in Korean and English"]
+strengths_fr = ["Abonnement annuel commun avec SEA LIFE Coex et SEA LIFE Busan", "Calendrier d'ouverture de la saison d'hiver et formules hôtel publiés", "Site en coréen et en anglais"]
+weaknesses_en = ["The site asks visitors to check operating days and hours before visiting"]
+weaknesses_fr = ["Le site demande de vérifier les jours et horaires d'ouverture avant la visite"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Chuncheon"
@@ -1825,7 +1831,7 @@ city_local = "춘천"
 
 [[resource.sources]]
 url = "https://www.legoland.kr/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -1833,7 +1839,7 @@ address = "강원도 춘천시 하중도길128"
 phone = "+82 33 815 2300"
 email = "LLKR.Experiences@legoland.com"
 url = "https://www.legoland.kr/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "legoland-malaysia"
@@ -1851,20 +1857,20 @@ countries = ["MY"]
 access = "paid"
 summary_en = "Self-described only LEGOLAND resort in Southeast Asia: more than 80 rides, a water park, a SEA LIFE Aquarium and a themed hotel, with annual family passes for Malaysia and for Singapore."
 summary_fr = "Se présente comme le seul resort LEGOLAND d'Asie du Sud-Est : plus de 80 attractions, parc aquatique, aquarium SEA LIFE, hôtel à thème, avec des abonnements annuels famille pour la Malaisie et Singapour."
-strengths_en = ["Theme park, water park and SEA LIFE Aquarium on one site", "Open on the day read, 10am to 6pm (last entry at 5pm for the theme park and the aquarium)", "Brick-tacular holiday season listed on the site"]
-strengths_fr = ["Parc, parc aquatique et aquarium SEA LIFE sur un même site", "Ouvert le jour de la lecture, de 10 h à 18 h (dernière entrée à 17 h pour le parc et l'aquarium)", "Saison des fêtes Brick-tacular présentée sur le site"]
+strengths_en = ["Theme park, water park and SEA LIFE Aquarium on one site", "Hotel with 6 themed rooms, each sleeping up to 5 guests", "Brick-tacular holiday season listed on the site"]
+strengths_fr = ["Parc, parc aquatique et aquarium SEA LIFE sur un même site", "Hôtel avec 6 types de chambres à thème, pour 5 personnes au plus", "Saison des fêtes Brick-tacular présentée sur le site"]
 weaknesses_en = ["Aimed at families, with children's rides and birthday packages"]
 weaknesses_fr = ["Destiné aux familles, avec des attractions et des formules d'anniversaire pour enfants"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Johor Bahru"
 
 [[resource.sources]]
 url = "https://www.legoland.com.my/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1895,14 +1901,14 @@ countries = ["CN"]
 access = "paid"
 summary_en = "Eight themed lands and more than 75 rides, shows and attractions, plus a hotel with five types of themed rooms; the site counts more than 85 million bricks in the models."
 summary_fr = "Huit zones thématiques et plus de 75 attractions, manèges et spectacles, plus un hôtel avec cinq types de chambres à thème ; le site compte plus de 85 millions de briques dans les modèles."
-strengths_en = ["Opening hours published day by day: 10:00 to 18:00 on 25 Nov 2026", "A ticket can be upgraded to an annual pass with the full ticket price credited", "Site also in English"]
-strengths_fr = ["Horaires publiés jour par jour : de 10 h à 18 h le 25 nov. 2026", "Un billet peut être converti en abonnement annuel, prix du billet déduit en totalité", "Site aussi en anglais"]
+strengths_en = ["Opening hours published day by day, with more than 330 bookable entry days", "A ticket can be upgraded to an annual pass with the full ticket price credited", "Site also in English"]
+strengths_fr = ["Horaires publiés jour par jour, avec plus de 330 jours d'entrée réservables", "Un billet peut être converti en abonnement annuel, prix du billet déduit en totalité", "Site aussi en anglais"]
 weaknesses_en = ["Designed for families with children aged 2 to 12", "Home page is a script-driven application, readable only with scripts or a reader"]
 weaknesses_fr = ["Conçu pour les familles avec des enfants de 2 à 12 ans", "Page d'accueil construite en application à scripts, lisible seulement avec les scripts ou un lecteur"]
 size = [{n = 85000000, unit = "bricks", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Shanghai"
@@ -1910,13 +1916,13 @@ city_local = "上海"
 
 [[resource.sources]]
 url = "https://legolandshanghai.cn/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "上海市金山区枫泾镇乐缤路999号"
 url = "https://legolandshanghai.cn/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "legoland-water-park-gardaland"
@@ -1936,18 +1942,18 @@ summary_en = "Fully LEGO-themed water slides and pools inside Gardaland, includi
 summary_fr = "Toboggans et bassins entièrement sur le thème LEGO dans Gardaland, dont une piscine DUPLO Splash et les toboggans Jungle Adventures ; entrée seulement avec un billet combiné ou un supplément sur un billet Gardaland."
 strengths_en = ["Described as the first fully LEGO-themed water park in Europe", "People over 18 may enter alone or as accompanying adults", "Site in Italian, English and German"]
 strengths_fr = ["Présenté comme le premier parc aquatique entièrement sur le thème LEGO en Europe", "Les personnes de plus de 18 ans peuvent entrer seules ou comme adultes accompagnateurs", "Site en italien, en anglais et en allemand"]
-weaknesses_en = ["Designed for families with children; under-14s only with an adult", "No season dates on the page; the Gardaland site showed the park closed on the day read (25 Nov 2026)"]
-weaknesses_fr = ["Conçu pour les familles avec enfants ; moins de 14 ans seulement avec un adulte", "Aucune date de saison sur la page ; le site de Gardaland indiquait le parc fermé le jour de la lecture (25 nov. 2026)"]
+weaknesses_en = ["Designed for families with children; under-14s only with an adult", "No season dates on the page: the opening calendar of Gardaland must be checked before visiting"]
+weaknesses_fr = ["Conçu pour les familles avec enfants ; moins de 14 ans seulement avec un adulte", "Aucune date de saison sur la page : le calendrier d'ouverture de Gardaland est à consulter avant la visite"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Castelnuovo del Garda"
 
 [[resource.sources]]
 url = "https://www.gardaland.it/en/explore-gardaland/legoland-water-park/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1976,13 +1982,13 @@ countries = ["JP"]
 access = "paid"
 summary_en = "In the DECKS Tokyo Beach mall in Odaiba, with 11 attractions: Miniland, LEGO Factory, LEGO NINJAGO City Adventure, Creative Workshop and City Builders."
 summary_fr = "Dans le centre commercial DECKS Tokyo Beach à Odaiba, avec 11 attractions : Miniland, LEGO Factory, LEGO NINJAGO City Adventure, Creative Workshop et City Builders."
-strengths_en = ["Tickets bought by the day before are up to 550 yen cheaper", "Annual pass valid for 12 months", "Site in Japanese and English"]
-strengths_fr = ["Billets achetés au plus tard la veille jusqu'à 550 yens moins chers", "Abonnement annuel valable 12 mois", "Site en japonais et en anglais"]
-weaknesses_en = ["4D cinema closed for periodic inspection from 30 Nov to 4 Dec 2026", "Attractions presented as designed to stimulate children's creativity"]
-weaknesses_fr = ["Cinéma 4D fermé pour contrôle périodique du 30 nov. au 4 déc. 2026", "Attractions présentées comme conçues pour stimuler la créativité des enfants"]
+strengths_en = ["Online tickets bought up to the day before are cheaper", "Annual pass valid for 12 months", "Site in Japanese and English"]
+strengths_fr = ["Billets en ligne achetés au plus tard la veille moins chers", "Abonnement annuel valable 12 mois", "Site en japonais et en anglais"]
+weaknesses_en = ["Attractions presented as designed to stimulate children's creativity"]
+weaknesses_fr = ["Attractions présentées comme conçues pour stimuler la créativité des enfants"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Tokyo"
@@ -1990,7 +1996,7 @@ city_local = "東京"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycenter.com/tokyo/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2020,13 +2026,13 @@ countries = ["JP"]
 access = "paid"
 summary_en = "On the third floor of the Tempozan Marketplace, with 11 attractions; the site is in Japanese, English and Chinese."
 summary_fr = "Au troisième étage du Tempozan Marketplace, avec 11 attractions ; le site est en japonais, en anglais et en chinois."
-strengths_en = ["Annual pass valid for 12 months, usable at events too", "Opening hours published for the day: 10:00 to 18:00 on 25 Nov 2026"]
-strengths_fr = ["Abonnement annuel valable 12 mois, utilisable aussi pour les événements", "Horaires publiés pour le jour : de 10 h à 18 h le 25 nov. 2026"]
+strengths_en = ["Annual pass valid for 12 months, usable at events too", "Site in Japanese, English and Chinese"]
+strengths_fr = ["Abonnement annuel valable 12 mois, utilisable aussi pour les événements", "Site en japonais, en anglais et en chinois"]
 weaknesses_en = ["Attractions presented as designed to stimulate children's creativity"]
 weaknesses_fr = ["Attractions présentées comme conçues pour stimuler la créativité des enfants"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Osaka"
@@ -2034,7 +2040,7 @@ city_local = "大阪"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycenter.com/osaka/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2066,12 +2072,12 @@ summary_en = "On the Strandweg, with more than 3 million bricks, 7 or more play 
 summary_fr = "Sur le Strandweg, avec plus de 3 millions de briques, 7 zones de jeu ou plus et une attraction ; le seul LEGOLAND Discovery Centre des Pays-Bas."
 strengths_en = ["Tickets from 21 euros when bought online", "Annual pass for 12 months of unlimited play", "Site in Dutch, English and German"]
 strengths_fr = ["Billets à partir de 21 euros en ligne", "Abonnement annuel de 12 mois de jeu illimité", "Site en néerlandais, en anglais et en allemand"]
-weaknesses_en = ["Entry closed at 14:30 on the day read (open until 17:00 on 25 Nov 2026)"]
-weaknesses_fr = ["Entrée close à 14 h 30 le jour de la lecture (ouvert jusqu'à 17 h le 25 nov. 2026)"]
+weaknesses_en = ["Aimed at families with children aged 4 to 12"]
+weaknesses_fr = ["Destiné aux familles avec des enfants de 4 à 12 ans"]
 size = [{n = 3000000, unit = "bricks", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "The Hague"
@@ -2080,12 +2086,12 @@ city_local = "Den Haag"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/scheveningen/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/scheveningen/overige-informatie/contact/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -2093,7 +2099,7 @@ address = "Strandweg 13K, 2586 JK Den Haag"
 phone = "+31 488 715017"
 email = "ldc-nl@support.lego.com"
 url = "https://www.legolanddiscoverycentre.com/scheveningen/overige-informatie/contact/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "legoland-discovery-centre-toronto"
@@ -2116,27 +2122,27 @@ strengths_fr = ["L'heure du billet peut être modifiée en ligne par un portail 
 weaknesses_en = ["Described as made for children aged 3 to 10"]
 weaknesses_fr = ["Décrit comme conçu pour les enfants de 3 à 10 ans"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Vaughan"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/toronto/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/toronto/plan-your-day/information/contact-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "1 Bass Pro Mills Drive, Vaughan ON L4K 5W4, Canada"
 email = "ldc@support.lego.com"
 url = "https://www.legolanddiscoverycentre.com/toronto/plan-your-day/information/contact-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "legoland-discovery-centre-melbourne"
@@ -2152,23 +2158,23 @@ audience = ["children", "adults"]
 languages = ["en"]
 countries = ["AU"]
 access = "paid"
-summary_en = "Adult Nights for guests aged 16 and over, with workshops by a Master Model Builder, build challenges, set auctions and a 4D cinema; the next one is on Saturday 12 Dec 2026."
-summary_fr = "Soirées adultes dès 16 ans, avec ateliers d'un Master Model Builder, défis de construction, ventes aux enchères de sets et cinéma 4D ; la prochaine a lieu le samedi 12 déc. 2026."
+summary_en = "Adult Nights for guests aged 16 and over, with workshops by a Master Model Builder, build challenges, set auctions and a 4D cinema."
+summary_fr = "Soirées adultes dès 16 ans, avec ateliers d'un Master Model Builder, défis de construction, ventes aux enchères de sets et cinéma 4D."
 strengths_en = ["13 attractions and more than 2 million bricks, including a Miniland of Melbourne", "On level 2 of the Chadstone shopping centre, with a LEGO retail store on site"]
 strengths_fr = ["13 attractions et plus de 2 millions de briques, dont un Miniland de Melbourne", "Au niveau 2 du centre commercial Chadstone, avec une boutique de produits de marque LEGO sur place"]
 weaknesses_en = ["During standard hours adults must be accompanied by a child aged 17 or under", "Designed primarily for children aged 3 to 10"]
 weaknesses_fr = ["Aux horaires habituels, les adultes doivent être accompagnés d'un enfant de 17 ans ou moins", "Conçu avant tout pour les enfants de 3 à 10 ans"]
 size = [{n = 2000000, unit = "bricks", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Melbourne"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/melbourne/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2178,14 +2184,14 @@ kind = "read"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/melbourne/plan-your-day/information/contact-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "Level 2, Chadstone – The Fashion Capital, 1341 Dandenong Road, Chadstone VIC 3148"
 email = "ldc.melbourne@lego.com"
 url = "https://www.legolanddiscoverycentre.com/melbourne/plan-your-day/information/contact-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "legoland-discovery-centre-hong-kong"
@@ -2203,14 +2209,14 @@ countries = ["HK"]
 access = "paid"
 summary_en = "A Miniland of Hong Kong landmarks built with more than 1.5 million bricks, plus 2 rides and a 4D studio, in the K11 MUSEA mall in Tsim Sha Tsui."
 summary_fr = "Un Miniland de monuments de Hong Kong construit avec plus de 1,5 million de briques, plus 2 attractions et un studio 4D, dans le centre commercial K11 MUSEA à Tsim Sha Tsui."
-strengths_en = ["Holiday Workshop of seasonal creative building", "Contact by WhatsApp from Monday to Friday, 11am to 5pm, public holidays excluded", "Gift shop with more than 400 products"]
-strengths_fr = ["Holiday Workshop : construction créative de saison", "Contact par WhatsApp du lundi au vendredi de 11 h à 17 h, jours fériés exclus", "Boutique avec plus de 400 produits"]
+strengths_en = ["Contact by WhatsApp from Monday to Friday, 11am to 5pm, public holidays excluded", "Gift shop with more than 400 products"]
+strengths_fr = ["Contact par WhatsApp du lundi au vendredi de 11 h à 17 h, jours fériés exclus", "Boutique avec plus de 400 produits"]
 weaknesses_en = ["Adults must bring at least one child into the attraction"]
 weaknesses_fr = ["Les adultes doivent entrer avec au moins un enfant"]
 size = [{n = 1500000, unit = "bricks", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Hong Kong"
@@ -2218,18 +2224,19 @@ city_local = "香港"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/hong-kong/en/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.legolanddiscoverycentre.com/hong-kong/en/information/contact-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "Shop B131-133, B1, K11 MUSEA, Victoria Dockside, 18 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong"
+email = "LDCHK.info@legodiscoverycentre.com"
 url = "https://www.legolanddiscoverycentre.com/hong-kong/en/information/contact-us/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "brick-museum-karpacz"
@@ -2246,20 +2253,20 @@ countries = ["PL"]
 access = "paid"
 summary_en = "Interactive models run with buttons and joysticks (trains, rockets, a disco) in what it calls the first permanent brick model museum in Poland; a combined ticket adds a Video Game Museum."
 summary_fr = "Modèles interactifs actionnés par boutons et manettes (trains, fusées, discothèque), dans ce qui se présente comme le premier musée permanent de modèles en briques de Pologne ; billet combiné avec un musée du jeu vidéo."
-strengths_en = ["Open every day, 10:00 to 18:00; open on the day read (25 Nov 2026)", "Combined ticket Bricks + Video Games cheaper than two separate tickets", "Site in Polish, English, German and Czech"]
-strengths_fr = ["Ouvert tous les jours de 10 h à 18 h ; ouvert le jour de la lecture (25 nov. 2026)", "Billet combiné Bricks + Video Games moins cher que deux billets séparés", "Site en polonais, en anglais, en allemand et en tchèque"]
+strengths_en = ["Open every day, 10:00 to 18:00, all year round except 1 Nov", "Combined ticket Bricks + Video Games cheaper than two separate tickets", "Site in Polish, English, German and Czech"]
+strengths_fr = ["Ouvert tous les jours de 10 h à 18 h, toute l'année sauf le 1er nov.", "Billet combiné Bricks + Video Games moins cher que deux billets séparés", "Site en polonais, en anglais, en allemand et en tchèque"]
 weaknesses_en = ["Presented as a family attraction, for ages 0 to 100, not for adult builders", "Claims such as first permanent brick museum in Poland come from the museum itself"]
 weaknesses_fr = ["Présenté comme une attraction familiale, de 0 à 100 ans, et non pour les constructeurs adultes", "Les affirmations comme « premier musée permanent de briques de Pologne » viennent du musée lui-même"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Karpacz"
 
 [[resource.sources]]
 url = "https://www.muzeumklockow.pl/en/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2292,15 +2299,15 @@ strengths_fr = ["Sets originaux, dioramas et vitrines, avec des briques LEGO pou
 weaknesses_en = ["Open Wednesday, Friday, Saturday and Sunday only", "Museumkaart not valid"]
 weaknesses_fr = ["Ouvert seulement du mercredi, vendredi, samedi et dimanche", "Museumkaart non valable"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Grootegast"
 
 [[resource.sources]]
 url = "https://www.museumpleingrootegast.nl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2313,7 +2320,7 @@ address = "Legolaan 1C, 9861 AT Grootegast"
 phone = "+31 594 745605"
 email = "info@legiomuseum.nl"
 url = "https://www.museumpleingrootegast.nl/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "museum-van-de-20e-eeuw-lego"
@@ -2335,15 +2342,15 @@ strengths_fr = ["Collection reprise d'un musée LEGO entier, réaménagée et pr
 weaknesses_en = ["Part of a general museum of the 20th century, with one ticket for all exhibitions", "Brick-City has its own admission price"]
 weaknesses_fr = ["Intégré à un musée généraliste du XXe siècle, avec un seul billet pour toutes les expositions", "Brick-City a son propre tarif d'entrée"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Hoorn"
 
 [[resource.sources]]
 url = "https://www.museumhoorn.nl/en/exhibitions/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2370,29 +2377,29 @@ url = "https://kockapark.com/en/"
 feed = "https://kockapark.com/en/blog/feed/"
 group = "museums-and-exhibitions"
 rank = {HU = 1}
-rank_reason_en = "Dioramas by local builders, open every day from 10:00 to 19:00, with site news dated 27 Oct 2026."
-rank_reason_fr = "Dioramas de constructeurs locaux, ouvert tous les jours de 10 h à 19 h, avec une actualité du site datée du 27 oct. 2026."
+rank_reason_en = "Dioramas by local builders, open every day from 10:00 to 19:00, with a playhouse and a shop."
+rank_reason_fr = "Dioramas de constructeurs locaux, ouvert tous les jours de 10 h à 19 h, avec une aire de jeu et une boutique."
 covers = ["official", "places"]
-audience = ["children"]
+audience = ["children", "adults"]
 languages = ["hu", "en"]
 countries = ["HU"]
 access = "paid"
 summary_en = "Dioramas by local builders, including a three-year build of Budapest's Western Railway Station, with a playhouse holding a sea of bricks and a shop selling sets, inside the Campona mall."
 summary_fr = "Dioramas de constructeurs locaux, dont la gare de l'Ouest de Budapest reconstituée en trois ans, avec une aire de jeu remplie de briques et une boutique de sets, dans le centre commercial Campona."
-strengths_en = ["Exhibits change regularly", "Open every day, 10:00 to 19:00 (to 20:00 on Friday and Saturday)", "Site news dated 27 Oct 2026"]
-strengths_fr = ["Les modèles exposés changent régulièrement", "Ouvert tous les jours de 10 h à 19 h (jusqu'à 20 h le vendredi et le samedi)", "Actualités du site datées du 27 oct. 2026"]
+strengths_en = ["Exhibits change regularly", "Open every day, 10:00 to 19:00 (to 20:00 on Friday and Saturday)", "Hungarian creations by local builders and a section for adult collectors"]
+strengths_fr = ["Les modèles exposés changent régulièrement", "Ouvert tous les jours de 10 h à 19 h (jusqu'à 20 h le vendredi et le samedi)", "Créations hongroises de constructeurs locaux et une section pour collectionneurs adultes"]
 weaknesses_en = ["Token-based activities need an additional ticket", "Some pages are out of date: a play pass is shown as valid until 31 Dec 2021"]
 weaknesses_fr = ["Les activités à jetons demandent un billet supplémentaire", "Certaines pages sont périmées : un abonnement de jeu y est indiqué valable jusqu'au 31 déc. 2021"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Budapest"
 
 [[resource.sources]]
 url = "https://kockapark.com/en/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2418,8 +2425,8 @@ name = "Vanha Palikka"
 url = "https://vanha-palikka.com/"
 group = "museums-and-exhibitions"
 rank = {FI = 1}
-rank_reason_en = "Thousands of sets from several decades in themed rooms, open on listed dates from 15 Nov 2026 to 3 Jan 2027, with a web shop of used products."
-rank_reason_fr = "Des milliers de sets de plusieurs décennies dans des salles thématiques, ouvert à des dates indiquées du 15 nov. 2026 au 3 janv. 2027, avec une boutique en ligne de produits d'occasion."
+rank_reason_en = "Thousands of sets from several decades in themed rooms and a children's play room, open on listed dates until 3 Jan 2027, with a web shop of used products."
+rank_reason_fr = "Des milliers de sets de plusieurs décennies dans des salles thématiques et une salle de jeu pour enfants, ouvert à des dates indiquées jusqu'au 3 janv. 2027, avec une boutique en ligne de produits d'occasion."
 covers = ["official", "second-hand", "places"]
 audience = ["children"]
 languages = ["fi"]
@@ -2427,27 +2434,28 @@ countries = ["FI"]
 access = "paid"
 summary_en = "Self-described largest LEGO museum in Finland: thousands of sets from several decades, themed rooms and a children's play room, with a web shop of used LEGO products; open only on listed dates."
 summary_fr = "Se présente comme le plus grand musée LEGO de Finlande : des milliers de sets, salles à thème, salle de jeu et boutique en ligne de produits d'occasion ; ouvert seulement à certaines dates."
-strengths_en = ["Collection from classics to rarities: Star Wars, NINJAGO, Technic, Friends", "Web shop with 3448 parts, 196 minifigures and 202 sets listed on the day read", "Used products can also be bought on site"]
-strengths_fr = ["Collection des classiques aux raretés : Star Wars, NINJAGO, Technic, Friends", "Boutique en ligne avec 3448 pièces, 196 figurines et 202 sets le jour de la lecture", "Produits d'occasion aussi achetables sur place"]
-weaknesses_en = ["Open only on listed dates, mostly 13:00 to 16:00, from 15 Nov 2026 to 3 Jan 2027", "Site in Finnish only"]
-weaknesses_fr = ["Ouvert seulement aux dates indiquées, surtout de 13 h à 16 h, du 15 nov. 2026 au 3 janv. 2027", "Site en finnois seulement"]
+strengths_en = ["Collection from classics to rarities: Star Wars, NINJAGO, Technic, Friends", "Web shop of used parts, minifigures and sets; used products can also be bought on site", "Admission 6 € for adults, 4 € for children aged 2 to 12, pensioners and students"]
+strengths_fr = ["Collection des classiques aux raretés : Star Wars, NINJAGO, Technic, Friends", "Boutique en ligne de pièces, figurines et sets d'occasion ; produits d'occasion aussi achetables sur place", "Entrée 6 € pour les adultes, 4 € pour les enfants de 2 à 12 ans, les retraités et les étudiants"]
+weaknesses_en = ["Open only on listed dates, mostly 13:00 to 16:00, until 3 Jan 2027", "Site in Finnish only"]
+weaknesses_fr = ["Ouvert seulement aux dates indiquées, surtout de 13 h à 16 h, jusqu'au 3 janv. 2027", "Site en finnois seulement"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Pöytyä"
 
 [[resource.sources]]
-url = "https://www.vanha-palikka.com/"
-date = "2026-11-25"
+url = "https://vanha-palikka.com/"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
 address = "Kyröntie 75, 21800 Kyrö, Pöytyä"
+phone = "+358 40 6535 109"
 email = "vanha.palikka@gmail.com"
-url = "https://www.vanha-palikka.com/"
-date = "2026-11-25"
+url = "https://vanha-palikka.com/"
+date = "2026-12-05"
 
 [[resource]]
 id = "brickiseum"
@@ -2469,15 +2477,15 @@ weaknesses_en = ["Open Saturday and Sunday only, 10:00 to 16:00", "A LEGO City W
 weaknesses_fr = ["Ouvert seulement le samedi et le dimanche, de 10 h à 16 h", "Une aile LEGO City est annoncée mais pas encore ouverte"]
 size = [{n = 1600, unit = "minifigures", approx = "about"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Sunbury"
 
 [[resource.sources]]
 url = "https://www.brickiseum.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2510,8 +2518,8 @@ weaknesses_en = ["No food, drink, pets or strollers inside; entry only after a s
 weaknesses_fr = ["Ni nourriture, ni boissons, ni animaux, ni poussettes à l'intérieur ; entrée seulement après les explications du personnel", "Les affirmations comme « premier musée de briques d'Asie » viennent du musée lui-même"]
 size = [{n = 1000000, unit = "bricks", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Yilan"
@@ -2519,7 +2527,7 @@ city_local = "宜蘭"
 
 [[resource.sources]]
 url = "https://www.brickark.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [resource.contact]
@@ -2527,7 +2535,7 @@ address = "260011 宜蘭縣宜蘭市縣政北路 2 號"
 phone = "+886 3 925 6180"
 email = "museumbrick@gmail.com"
 url = "https://www.brickark.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "brickseum"
@@ -2550,24 +2558,24 @@ strengths_fr = ["L'accès à la journée comprend les galeries, une aire de jeu 
 weaknesses_en = ["Closed on Tuesday and Wednesday", "No street address, phone or email on the site: the location is given only as Buho-Talon Road near Tagaytay Rotonda; the town comes from a newspaper article"]
 weaknesses_fr = ["Fermé le mardi et le mercredi", "Ni adresse postale, ni téléphone, ni courriel sur le site : l'emplacement est donné seulement comme Buho-Talon Road près de Tagaytay Rotonda ; la commune vient d'un article de presse"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Amadeo"
 
 [[resource.sources]]
 url = "https://brickseum.com/visit/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://brickseum.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://next.manilatimes.net/2026/08/02/the-sunday-times/cover-story/the-legacy-he-built-brick-by-brick/2396317"
+url = "https://www.manilatimes.net/2026/08/02/the-sunday-times/cover-story/the-legacy-he-built-brick-by-brick/2396317"
 date = "2026-08-02"
 kind = "third-party"
 
@@ -2588,18 +2596,18 @@ summary_en = "Nonprofit since opening in 2006, with, according to its operator, 
 summary_fr = "Sans but lucratif depuis son ouverture en 2006, avec, selon son exploitante, un record Guinness de la plus grande image en LEGO, au sous-sol ; saisonnier, du mardi au dimanche dès le 15 mai 2026."
 strengths_en = ["More than 4 million bricks, 500 statues, more than 1000 creations and about 20 themed rooms, according to its operator quoted by The Times Leader", "Open 10:00 to 17:00, Tuesday to Sunday"]
 strengths_fr = ["Plus de 4 millions de briques, 500 statues, plus de 1000 créations et une vingtaine de salles à thème, selon son exploitante citée par The Times Leader", "Ouvert de 10 h à 17 h, du mardi au dimanche"]
-weaknesses_en = ["Seasonal, from May to September: closed on the day read, and the site announces no date for 2027", "Official home page is thin: dates, prices and contact only"]
-weaknesses_fr = ["Saisonnier, de mai à septembre : fermé le jour de la lecture, et le site n'annonce aucune date pour 2027", "Page d'accueil officielle succincte : dates, tarifs et contact seulement"]
+weaknesses_en = ["Seasonal, from May to September: the site announces no date for 2027", "Official home page is thin: dates, prices and contact only"]
+weaknesses_fr = ["Saisonnier, de mai à septembre : le site n'annonce aucune date pour 2027", "Page d'accueil officielle succincte : dates, tarifs et contact seulement"]
 status = "active"
 last_activity = "2026-05-15"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Bellaire"
 
 [[resource.sources]]
 url = "https://brickmuseum.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2624,7 +2632,7 @@ id = "bunte-steine-dorsten"
 name = "Bunte Steine Dorsten e.V."
 url = "https://www.bunte-steine-dorsten.de/"
 group = "museums-and-exhibitions"
-rank = {DE = 3}
+rank = {DE = 5}
 rank_reason_en = "Volunteer building workshop where children play free of charge, with exhibitions and holiday workshops; read on 25 Nov 2026."
 rank_reason_fr = "Atelier de construction bénévole où les enfants jouent gratuitement, avec expositions et ateliers de vacances ; lu le 25 nov. 2026."
 regime = "operating"
@@ -2635,27 +2643,27 @@ access = "free"
 audience = ["children", "adults"]
 summary_en = "Volunteer-run building workshop where children from 5 play free of charge, with exhibition space, brick storage, holiday workshops for ages 10 and over and a room that can be booked for birthdays."
 summary_fr = "Atelier de construction tenu par des bénévoles où les enfants dès 5 ans jouent gratuitement, avec espace d'exposition, stock de briques, ateliers de vacances dès 10 ans et salle réservable pour les anniversaires."
-strengths_en = ["Free use for children and free holiday workshops (31 Oct 2026, 22 and 29 Aug 2026, 8 places each)", "Opening hours on Monday, Friday and Saturday", "Room available to schools, municipalities and groups; birthdays outside opening hours"]
-strengths_fr = ["Accès gratuit pour les enfants et ateliers de vacances gratuits (31 oct. 2026, 22 et 29 août 2026, 8 places chacun)", "Ouvert le lundi, le vendredi et le samedi", "Salle ouverte aux écoles, communes et groupes ; anniversaires en dehors des heures d'ouverture"]
+strengths_en = ["Free use for children and free holiday workshops of 8 places each", "Opening hours on Monday, Friday and Saturday", "Room available to schools, municipalities and groups; birthdays outside opening hours"]
+strengths_fr = ["Accès gratuit pour les enfants et ateliers de vacances gratuits de 8 places chacun", "Ouvert le lundi, le vendredi et le samedi", "Salle ouverte aux écoles, communes et groupes ; anniversaires en dehors des heures d'ouverture"]
 weaknesses_en = ["Run by volunteers; registration for workshops by email, telephone or on site", "Small groups: workshops limited to 8 places", "Mobile trailer for schools and nurseries is still being funded by donations"]
 weaknesses_fr = ["Tenu par des bénévoles ; inscription aux ateliers par courriel, téléphone ou sur place", "Petits groupes : ateliers limités à 8 places", "La remorque mobile pour écoles et crèches est encore en cours de financement par des dons"]
 status = "active"
 last_activity = "2026-11-06"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Dorsten"
 
 [[resource.sources]]
 url = "https://www.bunte-steine-dorsten.de/"
-date = "2026-11-06"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 address = "Lippestraße 13, 46282 Dorsten"
 email = "info@bunte-steine-dorsten.de"
 url = "https://www.bunte-steine-dorsten.de/"
-date = "2026-11-25"
+date = "2026-12-05"
 
 [[resource]]
 id = "de-bonte-bouwplaats"
@@ -2670,7 +2678,7 @@ covers = ["places", "events"]
 languages = ["nl", "en"]
 countries = ["NL"]
 access = "paid"
-audience = ["children"]
+audience = ["children", "adults"]
 summary_en = "About one million bricks on 140 square metres, used for children's parties (2 hours, up to 12 children), holiday days and camps, a teenage club and Monday and Tuesday LEGO clubs."
 summary_fr = "Environ un million de briques sur 140 mètres carrés, pour anniversaires d'enfants (2 heures, 12 enfants au plus), journées et stages de vacances, club d'adolescents et clubs LEGO du lundi et du mardi."
 strengths_en = ["Prices stated: party for 7 children 175 €, holiday day 85 €, four-day camp 320 €", "Parties also in English; parties for adults on request", "Home party kit for 10 children, 65 € plus a 35 € deposit"]
@@ -2678,15 +2686,15 @@ strengths_fr = ["Prix indiqués : fête pour 7 enfants 175 €, journée de vaca
 weaknesses_en = ["Small by design: holiday groups of at most 10 children", "One person runs the activities", "Open for booked activities, not as a free-entry play hall"]
 weaknesses_fr = ["Petite par choix : groupes de vacances de 10 enfants au plus", "Les activités reposent sur une seule personne", "Ouvert pour des activités réservées, non comme salle de jeu en accès libre"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 city = "Delft"
 
 [[resource.sources]]
 url = "https://www.debontebouwplaats.nl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2706,9 +2714,6 @@ name = "Steinchenbrüder"
 url = "https://steinchenbrueder.de/"
 feed = "https://steinchenbrueder.de/feed"
 group = "museums-and-exhibitions"
-rank = {DE = 4}
-rank_reason_en = "Brick play space with workshops and birthdays for children; read on 25 Nov 2026, medium confidence."
-rank_reason_fr = "Espace de jeu de briques avec ateliers et anniversaires pour enfants ; lu le 25 nov. 2026, confiance moyenne."
 regime = "operating"
 covers = ["places", "events"]
 languages = ["de"]
@@ -2722,8 +2727,8 @@ strengths_fr = ["Prix fixe comprenant invitations, collations, boissons, cadeaux
 weaknesses_en = ["Mainly a birthday venue, not a free-entry play space", "Price not shown on the home page read", "Single city"]
 weaknesses_fr = ["Surtout un lieu d'anniversaires, non une salle de jeu en accès libre", "Prix absent de la page d'accueil lue", "Une seule ville"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 city = "Hannover"
@@ -2731,11 +2736,262 @@ city_fr = "Hanovre"
 
 [[resource.sources]]
 url = "https://steinchenbrueder.de/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 address = "Wredestraße 6, 30173 Hannover"
 phone = "+49 511 85066816"
 url = "https://steinchenbrueder.de/"
-date = "2026-11-25"
+date = "2026-12-05"
+
+[[resource]]
+id = "act-museum"
+name = "ACT Museum"
+url = "https://actmuseum.org/"
+group = "museums-and-exhibitions"
+rank = {US = 3}
+rank_reason_en = "History of over 200 building toys with free building tables and a shop of new and retired LEGO sets; read on 5 Dec 2026."
+rank_reason_fr = "Histoire de plus de 200 jouets de construction avec tables de construction libres et boutique de sets LEGO neufs et retirés ; lu le 5 déc. 2026."
+covers = ["official", "second-hand", "places"]
+languages = ["en"]
+countries = ["US"]
+access = "paid"
+summary_en = "Tells the history of over 200 American building toys, from wooden blocks to LEGO and K'NEX, with free building tables and a shop where used sets can be traded for store credit."
+summary_fr = "Retrace l'histoire de plus de 200 jouets de construction américains, des blocs en bois à LEGO et K'NEX, avec tables de construction libres et boutique où les sets d'occasion s'échangent contre du crédit."
+strengths_en = ["Free building with about 30 toys and more than 50 sets to build", "Shop open without admission, with LEGO and K'NEX dump tables and a minifigure builder", "Admission 4 $ per person, 2 $ for an adult with children aged 12 and under"]
+strengths_fr = ["Construction libre avec une trentaine de jouets et plus de 50 sets à monter", "Boutique accessible sans billet, avec bacs en vrac LEGO et K'NEX et atelier de figurines", "Entrée 4 $ par personne, 2 $ pour un adulte accompagnant des enfants de 12 ans et moins"]
+weaknesses_en = ["Covers building toys in general, not LEGO alone", "Short opening hours, closed on Monday and Tuesday"]
+weaknesses_fr = ["Consacré aux jouets de construction en général, pas seulement à LEGO", "Horaires courts, fermé le lundi et le mardi"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Norwood"
+
+[[resource.sources]]
+url = "https://actmuseum.org/visit/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://actmuseum.org/"
+date = "2026-12-05"
+kind = "read"
+
+[resource.contact]
+address = "5230 Montgomery Road, Norwood, OH 45212"
+phone = "+1 513 400 2030"
+email = "info@actmuseum.org"
+url = "https://actmuseum.org/"
+date = "2026-12-05"
+
+[[resource]]
+id = "see-science-center-lego-millyard"
+name = "LEGO Millyard at SEE Science Center"
+url = "https://see-sciencecenter.org/exhibits/"
+group = "museums-and-exhibitions"
+rank = {US = 2}
+rank_reason_en = "Permanent model of the Manchester Millyard in more than 3000000 bricks, recognised by Guinness World Records as the largest permanent LEGO installation at minifigure scale."
+rank_reason_fr = "Maquette permanente de la Millyard de Manchester en plus de 3000000 de briques, reconnue par le Guinness World Records comme la plus grande installation LEGO permanente à l'échelle des minifigurines."
+covers = ["official", "places"]
+languages = ["en"]
+countries = ["US"]
+access = "paid"
+summary_en = "Model of a 1910s textile mill district built with more than 3 million LEGO bricks, inside a science centre with a Millyard Design Zone of hands-on exhibits and free build spaces."
+summary_fr = "Maquette d'un quartier de filatures des années 1910 en plus de 3 millions de briques LEGO, dans un centre de sciences avec une zone de conception et des espaces de construction libres."
+strengths_en = ["Recognised by Guinness World Records as the largest permanent LEGO installation at minifigure scale", "Millyard Design Zone with more than 15 hands-on experiences and free build spaces"]
+strengths_fr = ["Reconnue par le Guinness World Records comme la plus grande installation LEGO permanente à l'échelle des minifigurines", "Zone de conception avec plus de 15 expériences interactives et des espaces de construction libres"]
+weaknesses_en = ["Part of a general science centre: one admission of 15 $ covers all exhibits", "Reduced hours in winter, closed on Monday outside holidays"]
+weaknesses_fr = ["Partie d'un centre de sciences généraliste : un seul billet de 15 $ pour tous les espaces", "Horaires réduits en hiver, fermé le lundi hors vacances"]
+size = [{n = 3000000, approx = "more-than", unit = "bricks"}]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Manchester"
+
+[[resource.sources]]
+url = "https://see-sciencecenter.org/exhibits/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://see-sciencecenter.org/plan-your-visit/"
+date = "2026-12-05"
+kind = "official"
+
+[resource.contact]
+address = "200 Bedford Street, Manchester, NH"
+phone = "+1 603 669 0400"
+url = "https://see-sciencecenter.org/lego-millyard-project-homecoming/"
+date = "2026-12-05"
+
+[[resource]]
+id = "bob-brickman-brickstory-museum"
+name = "Bob Brickman und Brickstory Museum"
+url = "https://bobstory.de/"
+group = "museums-and-exhibitions"
+rank = {DE = 2}
+rank_reason_en = "Themed worlds and a space room of two YouTube builders with moving trains, lit houses and a day and night simulation; read on 5 Dec 2026."
+rank_reason_fr = "Mondes à thème et salle spatiale de deux vidéastes avec trains en marche, maisons éclairées et simulation jour et nuit ; lu le 5 déc. 2026."
+covers = ["official", "places", "alternative"]
+languages = ["de"]
+countries = ["DE"]
+access = "paid"
+summary_en = "Themed worlds and a space room known from YouTube, brought to life by moving trains, lit houses, sound effects and a day and night simulation, with a shop open on most days."
+summary_fr = "Mondes à thème et salle spatiale connus de YouTube, animés par des trains en marche, des maisons éclairées, des effets sonores et une simulation jour et nuit, avec une boutique ouverte la plupart des jours."
+strengths_en = ["Number of visitors limited at a time, tickets booked online in advance", "Shop open on the same days as the museum, except on days marked on the site"]
+strengths_fr = ["Nombre de visiteurs limité à la fois, billets réservés en ligne à l'avance", "Boutique ouverte les mêmes jours que le musée, sauf les jours signalés sur le site"]
+weaknesses_en = ["Open only on listed dates; the last one listed is 13 Feb 2027", "Tickets may be unavailable at the door on busy days"]
+weaknesses_fr = ["Ouvert seulement aux dates indiquées ; la dernière indiquée est le 13 févr. 2027", "Billets parfois indisponibles sur place les jours de forte affluence"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Rosenheim"
+
+[[resource.sources]]
+url = "https://bobstory.de/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://bobstory.de/kontakt/"
+date = "2026-12-05"
+kind = "read"
+
+[resource.contact]
+address = "Ellmaierstraße 18, 83022 Rosenheim"
+phone = "+49 8031 2477172"
+email = "info@bobstory.de"
+url = "https://bobstory.de/impressum/"
+date = "2026-12-05"
+
+[[resource]]
+id = "brickolino"
+name = "Brickolino"
+url = "https://www.brickolino.de/"
+group = "museums-and-exhibitions"
+rank = {DE = 4}
+rank_reason_en = "Model leisure park of themed areas built from bricks, with adult admission from 16 years at 8 €; read on 5 Dec 2026."
+rank_reason_fr = "Parc de loisirs miniature à zones thématiques en briques, entrée adulte dès 16 ans à 8 € ; lu le 5 déc. 2026."
+covers = ["places", "alternative"]
+audience = ["children", "adults"]
+languages = ["de"]
+countries = ["DE"]
+access = "paid"
+summary_en = "Model leisure park with themed areas (New York with Avengers, Route 66, Wild West, Asia, pirates) and moving rides, built from bricks next to the fairground; guided tours and children's birthdays."
+summary_fr = "Parc de loisirs miniature à zones thématiques (New York et Avengers, Route 66, Far West, Asie, pirates) et attractions animées en briques, près du champ de foire ; visites guidées et anniversaires d'enfants."
+strengths_en = ["Admission 8 € from 16 years, 5 € for children aged 3 to 15", "Guided tours of 30 minutes and children's birthdays offered"]
+strengths_fr = ["Entrée 8 € dès 16 ans, 5 € pour les enfants de 3 à 15 ans", "Visites guidées de 30 minutes et anniversaires d'enfants proposés"]
+weaknesses_en = ["Short opening hours on weekdays, listed per school holiday", "Site in German only"]
+weaknesses_fr = ["Horaires courts en semaine, publiés pour chaque période de vacances", "Site en allemand seulement"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Neustadt an der Donau"
+
+[[resource.sources]]
+url = "https://www.brickolino.de/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.brickolino.de/impressum"
+date = "2026-12-05"
+kind = "read"
+
+[resource.contact]
+email = "brickolino@gmx.de"
+url = "https://www.brickolino.de/impressum"
+date = "2026-12-05"
+
+[[resource]]
+id = "bricks4all"
+name = "Bricks4All"
+url = "https://bricks4all.com/"
+group = "museums-and-exhibitions"
+rank = {FR = 2}
+rank_reason_en = "Miniature worlds in LEGO with a search-and-find game and creation rooms; opened on 18 Apr 2026 according to Sud Ouest, read at one page only."
+rank_reason_fr = "Mondes miniatures en LEGO avec jeu de cherche et trouve et salles de création ; ouvert le 18 avr. 2026 selon Sud Ouest, une seule page lue."
+covers = ["official", "places"]
+audience = ["children"]
+languages = ["fr", "nl", "es"]
+countries = ["FR"]
+access = "paid"
+summary_en = "Miniature worlds in LEGO (towns, amusement park, pirates, space) with a search-and-find game and creation rooms upstairs; a building activity is included in the 7 € admission."
+summary_fr = "Mondes miniatures en LEGO (villes, parc d'attractions, pirates, espace) avec un jeu de cherche et trouve et des salles de création à l'étage ; une activité de construction est incluse dans l'entrée à 7 €."
+strengths_en = ["Admission 7 € per person including a building activity", "Open Wednesday to Sunday from 10:00 to 18:00"]
+strengths_fr = ["Entrée 7 € par personne avec activité de construction", "Ouvert du mercredi au dimanche de 10 h à 18 h"]
+weaknesses_en = ["Opened in 2026: little history", "Home page refuses automatic reading: only the visit page was read"]
+weaknesses_fr = ["Ouvert en 2026 : peu de recul", "Page d'accueil fermée à la lecture automatique : seule la page de visite a été lue"]
+status = "active"
+last_activity = "2026-05-17"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "medium"
+city = "Castets"
+
+[[resource.sources]]
+url = "https://bricks4all.com/plan-je-bezoek/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.sudouest.fr/landes/castets/castets-nous-voulons-que-les-visiteurs-prennent-le-temps-d-observer-tous-les-petits-details-un-nouveau-musee-dedie-aux-lego-ouvre-ses-portes-29106363.php"
+date = "2026-05-17"
+kind = "third-party"
+
+[resource.contact]
+address = "66 Rue du Marensin, 40260 Castets"
+url = "https://bricks4all.com/plan-je-bezoek/"
+date = "2026-12-05"
+
+[[resource]]
+id = "duino-castle-pieces-of-history"
+name = "Pieces of History at Duino Castle"
+url = "https://pezzidistoria-duino.it/"
+group = "museums-and-exhibitions"
+rank = {IT = 3}
+rank_reason_en = "Seven installations of 354705 bricks by a Paris studio inside a historic castle, included in the castle ticket; read on 5 Dec 2026."
+rank_reason_fr = "Sept installations de 354705 briques par un studio parisien dans un château historique, incluses dans le billet du château ; lu le 5 déc. 2026."
+covers = ["official", "places"]
+languages = ["it"]
+countries = ["IT"]
+access = "paid"
+summary_en = "Seven LEGO installations retell the history of a castle, from a 1:45 model of the castle to a life-size poet; made by a Paris studio, shown in the historic rooms."
+summary_fr = "Sept installations LEGO racontent l'histoire d'un château, de sa maquette au 1:45 à un poète grandeur nature ; réalisées par un studio parisien et exposées dans les salles historiques."
+strengths_en = ["Included in the castle ticket", "Figures published: 354705 bricks, 963 hours of work, models from 42 centimetres to life size"]
+strengths_fr = ["Incluses dans le billet d'entrée du château", "Chiffres publiés : 354705 briques, 963 heures de travail, pièces de 42 centimètres à grandeur nature"]
+weaknesses_en = ["Castle open every day from March to October, on weekends and holidays the rest of the year", "Site in Italian only"]
+weaknesses_fr = ["Château ouvert tous les jours de mars à octobre, les week-ends et jours fériés le reste de l'année", "Site en italien seulement"]
+size = [{n = 354705, unit = "bricks"}]
+status = "active"
+last_activity = "2026-04-17"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Duino-Aurisina"
+
+[[resource.sources]]
+url = "https://pezzidistoria-duino.it/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://castellodiduino.it/"
+date = "2026-12-05"
+kind = "official"
+
+[resource.contact]
+address = "Frazione Duino 32, 34011 Duino-Aurisina (TS)"
+phone = "+39 040 208120"
+email = "visite@castellodiduino.it"
+url = "https://pezzidistoria-duino.it/"
+date = "2026-12-05"

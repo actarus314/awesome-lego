@@ -87,14 +87,14 @@ strengths_fr = ["Catalogue très précis (références, couleurs, variantes)", "
 weaknesses_en = ["Shipping is charged shop by shop, so an order split across many shops costs more", "Offline from 5 to 12 Nov 2026 after a cyber incident, and again from 19 to 24 Nov 2026"]
 weaknesses_fr = ["Le port est facturé boutique par boutique : une commande éclatée coûte plus cher", "Hors ligne du 5 au 12 nov. 2026 après un incident de cybersécurité, puis du 19 au 24 nov. 2026"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.bricklink.com/v3/main.page"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -126,14 +126,15 @@ strengths_fr = ["Recherche au catalogue par numéro de pièce ou de set, avec la
 weaknesses_en = ["Fewer shops than BrickLink, so rare parts are less often available (third-party article)", "Shipping and import duties depend on each shop"]
 weaknesses_fr = ["Moins de boutiques que BrickLink : pièces rares moins souvent disponibles (article tiers)", "Port et droits d'importation propres à chaque boutique"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://www.brickowl.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -166,13 +167,13 @@ weaknesses_en = ["Since 1 Sep 2026 a mandatory buyer protection fee is included 
 weaknesses_fr = ["Depuis le 1er sept. 2026, des frais obligatoires de protection acheteurs sont inclus dans le prix pour les achats auprès de vendeurs particuliers en France ou en Italie", "Qualité des annonces très variable"]
 status = "active"
 last_activity = "2026-09-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.ebay.fr/help/buying/paying-items/frais-de-protection-de-lacheteur?id=5594"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -199,8 +200,8 @@ strengths_fr = ["Pratique pour les petits sets récents et la comparaison de pri
 weaknesses_en = ["Buyer fee generally 5 % + 0.70 €, taxes included, added at payment (read on the French site only)", "Sellers are rarely specialists: completeness, minifigures and photos need checking"]
 weaknesses_fr = ["Frais acheteur généralement 5 % + 0.70 €, taxes comprises, ajoutés au paiement (lus sur le site français uniquement)", "Vendeurs rarement spécialistes : complétude, figurines et photos à vérifier"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -210,8 +211,8 @@ date = "2026-11-23"
 kind = "read"
 
 [[resource.sources]]
-url = "https://www.vinted.de/catalog?search_text=lego"
-date = "2026-11-25"
+url = "https://www.vinted.fr/catalog?search_text=lego"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -220,8 +221,8 @@ name = "Leboncoin"
 url = "https://www.leboncoin.fr/"
 group = "marketplaces"
 rank = {intl = 5, FR = 1}
-rank_reason_en = "339511 ads, with hand-over in person (check before paying, no shipping) and direct negotiation for large lots and family collections."
-rank_reason_fr = "339511 annonces, avec remise en main propre (vérification avant paiement, pas de port) et négociation directe pour les gros lots et les collections familiales."
+rank_reason_en = "Largest volume of ads of the French marketplaces, with hand-over in person (check before paying, no shipping) and direct negotiation for large lots and family collections."
+rank_reason_fr = "Plus gros volume d'annonces des places de marché françaises, avec remise en main propre (vérification avant paiement, pas de port) et négociation directe pour les gros lots et les collections familiales."
 covers = ["official", "alternative", "second-hand", "parts", "minifigures"]
 languages = ["fr"]
 countries = ["FR"]
@@ -232,18 +233,18 @@ strengths_en = ["Hand-over in person: check before paying, no shipping", "Direct
 strengths_fr = ["Remise en main propre : vérification avant paiement, pas de port", "Négociation directe, utile pour les gros lots"]
 weaknesses_en = ["Non-LEGO copies, missing parts and swapped minifigures are reported", "Shipped purchases use a paid secured transaction"]
 weaknesses_fr = ["Copies non LEGO, pièces manquantes et figurines remplacées signalées", "Les achats livrés passent par une transaction sécurisée payante"]
-size = [{n = 339511, unit = "ads"}]
+size = [{n = 417114, unit = "ads"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://www.leboncoin.fr/c/jeux_jouets/games_and_toys_brand:lego"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://brickland.fr/ou-acheter-des-lego-doccasion-en-toute-securite/"
@@ -256,27 +257,28 @@ name = "Catawiki"
 url = "https://www.catawiki.com/fr"
 group = "marketplaces"
 rank = {intl = 4}
-rank_reason_en = "Curated online auctions of LEGO sets, lots, parts and vintage items, with weekly themed LEGO auctions selected by experts and 826 objects in the LEGO collection."
-rank_reason_fr = "Enchères en ligne sélectionnées de sets, lots, pièces et objets vintage LEGO, avec des enchères thématiques hebdomadaires choisies par des experts et 826 objets dans la collection LEGO."
+rank_reason_en = "Curated online auctions of LEGO sets, lots, parts and vintage items, with weekly themed LEGO auctions selected by experts."
+rank_reason_fr = "Enchères en ligne sélectionnées de sets, lots, pièces et objets vintage LEGO, avec des enchères thématiques hebdomadaires choisies par des experts."
 covers = ["official", "second-hand", "parts"]
 languages = ["fr", "en", "nl", "de"]
 countries = ["international"]
 ships_to_france = true
 summary_en = "Curated online auctions of LEGO sets, lots, parts and vintage items."
 summary_fr = "Enchères en ligne sélectionnées de sets, lots, pièces et objets vintage LEGO."
-strengths_en = ["Vintage and rare sets", "Weekly themed LEGO auctions curated by experts", "826 objects in the LEGO collection"]
-strengths_fr = ["Sets vintage et rares", "Enchères thématiques hebdomadaires sélectionnées par des experts", "826 objets dans la collection LEGO"]
+strengths_en = ["Vintage and rare sets", "Weekly themed LEGO auctions curated by experts"]
+strengths_fr = ["Sets vintage et rares", "Enchères thématiques hebdomadaires sélectionnées par des experts"]
 weaknesses_en = ["A buyer protection fee applies on top of the winning bid, plus shipping", "Import duties and taxes possible depending on the seller"]
 weaknesses_fr = ["Des frais de protection acheteur s'ajoutent à l'enchère gagnante, ainsi que le port", "Droits et taxes à l'importation possibles selon le vendeur"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+size = [{n = 826, unit = "products"}]
 
 [[resource.sources]]
 url = "https://www.catawiki.com/en/c/1461-lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -290,32 +292,37 @@ name = "Marktplaats"
 url = "https://www.marktplaats.nl/"
 group = "marketplaces"
 rank = {NL = 1}
-rank_reason_en = "Owned by eBay, with a large volume of private listings of complete sets in the Netherlands; shipping through the platform is described for the Netherlands."
-rank_reason_fr = "Propriété d'eBay, avec un grand volume d'annonces de particuliers de sets complets aux Pays-Bas ; l'envoi via la plateforme est décrit pour les Pays-Bas."
+rank_reason_en = "Largest online trading platform of the Netherlands according to its owner Adevinta, with private listings of complete sets; Direct Kopen with buyer protection works for items sent through the platform, within the Netherlands."
+rank_reason_fr = "Plus grande plateforme de vente en ligne des Pays-Bas selon son propriétaire Adevinta, avec des annonces de particuliers de sets complets ; Direct Kopen avec protection acheteur pour les articles envoyés via la plateforme, aux Pays-Bas."
 covers = ["official", "second-hand"]
 languages = ["nl"]
 countries = ["NL"]
-summary_en = "Owned by eBay, with complete sets from private sellers."
-summary_fr = "Propriété d'eBay, avec des sets complets de particuliers."
-strengths_en = ["Large volume of private listings in the Netherlands"]
-strengths_fr = ["Grand volume d'annonces de particuliers aux Pays-Bas"]
-weaknesses_en = ["Site in Dutch", "Shipping through the platform is described for the Netherlands; shipping abroad depends on each seller"]
-weaknesses_fr = ["Site en néerlandais", "L'envoi via la plateforme est décrit pour les Pays-Bas ; l'envoi à l'étranger dépend de chaque vendeur"]
+summary_en = "Part of the Adevinta group, with complete sets from private sellers; Direct Kopen adds payment held by the platform and buyer protection for shipped items."
+summary_fr = "Fait partie du groupe Adevinta, avec des sets complets de particuliers ; Direct Kopen ajoute un paiement conservé par la plateforme et la protection acheteur pour les envois."
+strengths_en = ["Large volume of private listings in the Netherlands", "Direct Kopen: payment held until the buyer confirms, buyer protection applied automatically"]
+strengths_fr = ["Grand volume d'annonces de particuliers aux Pays-Bas", "Direct Kopen : paiement conservé jusqu'à la confirmation de l'acheteur, protection acheteur appliquée automatiquement"]
+weaknesses_en = ["Site in Dutch", "Shipping and buyer protection fees are paid by the buyer; shipping through the platform is described for the Netherlands"]
+weaknesses_fr = ["Site en néerlandais", "Frais d'envoi et de protection acheteur à la charge de l'acheteur ; l'envoi via la plateforme est décrit pour les Pays-Bas"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.marktplaats.nl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://help.marktplaats.nl/articles/nl_NL/Knowledge/hoe-werkt-direct-kopen-voor-verkopers"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://adevinta.com/brand/marktplaats/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "kleinanzeigen"
@@ -335,14 +342,14 @@ strengths_fr = ["Gros volume d'annonces, prix parfois bas"]
 weaknesses_en = ["Secured payment with shipping and buyer protection only inside Germany; shipping abroad happens outside the platform without protection", "Site in German"]
 weaknesses_fr = ["Paiement sécurisé avec envoi et protection acheteur seulement en Allemagne ; envoi à l'étranger hors plateforme, sans protection", "Site en allemand"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.kleinanzeigen.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -370,19 +377,19 @@ strengths_fr = ["Panier unique multi-boutiques, port de chaque boutique affiché
 weaknesses_en = ["Young service run by a sole proprietorship in Næstved, Denmark: size and reliability not established", "Fee of 2.5 % per sale, paid by sellers"]
 weaknesses_fr = ["Service jeune exploité par une entreprise individuelle à Næstved (Danemark) : taille et fiabilité non établies", "Frais de 2.5 % par vente, payés par les vendeurs"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://klodivo.com/fr/about"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://klodivo.com/fr"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -391,36 +398,37 @@ name = "De BrickPlaats"
 url = "https://brickplaats.nl/"
 group = "second-hand-shops"
 rank = {NL = 1, DE = 2}
-rank_reason_en = "Shop in Oss with used sets checked before sale and 3020 products on the German-language site brickplaats.de, with online orders that can be picked up in the shop."
-rank_reason_fr = "Boutique installée à Oss avec sets d'occasion contrôlés avant la vente et 3020 produits sur le site en allemand brickplaats.de, avec retrait en magasin possible pour les commandes en ligne."
+rank_reason_en = "Shop in Oss with used sets checked before sale, 2845 products on the German-language site brickplaats.de, a rating of 9.8 out of 10 on the review platform WebwinkelKeur (55 reviews) and online orders that can be picked up in the shop."
+rank_reason_fr = "Boutique installée à Oss avec sets d'occasion contrôlés avant la vente, 2845 produits sur le site en allemand brickplaats.de, une note de 9.8 sur 10 sur la plateforme d'avis WebwinkelKeur (55 avis) et retrait en magasin possible pour les commandes en ligne."
 covers = ["official", "second-hand", "parts", "minifigures", "custom-builds", "instructions"]
 languages = ["nl", "de", "en"]
 countries = ["NL", "DE"]
 summary_en = "Based in Oss: new sealed and checked used sets, parts, minifigures and a few custom builds."
 summary_fr = "Installée à Oss : sets neufs scellés et d'occasion contrôlés, pièces, figurines et quelques créations originales."
-strengths_en = ["Used sets checked before sale", "Several themes including vintage, instructions and BrickLink Designer Program", "German-language site brickplaats.de with 3020 products and customer reviews dated up to 11 Nov 2026", "Online orders can be picked up in the shop in Oss"]
-strengths_fr = ["Sets d'occasion contrôlés avant la vente", "Plusieurs thèmes dont vintage, notices et BrickLink Designer Program", "Site en allemand brickplaats.de avec 3020 produits et des avis clients datés jusqu'au 11 nov. 2026", "Retrait en magasin à Oss pour les commandes en ligne"]
-weaknesses_en = ["Free shipping threshold shown as 75 € on some pages and 89.95 € on others", "Shipping to France not established"]
-weaknesses_fr = ["Seuil de livraison gratuite affiché à 75 € sur certaines pages et à 89.95 € sur d'autres", "Livraison vers la France non établie"]
+strengths_en = ["Used sets checked before sale", "Several themes including vintage, instructions and BrickLink Designer Program", "German-language site brickplaats.de with 2845 products", "Rated 9.8 out of 10 on WebwinkelKeur, an independent review platform (55 reviews)", "Online orders can be picked up in the shop in Oss"]
+strengths_fr = ["Sets d'occasion contrôlés avant la vente", "Plusieurs thèmes dont vintage, notices et BrickLink Designer Program", "Site en allemand brickplaats.de avec 2845 produits", "Note de 9.8 sur 10 sur WebwinkelKeur, plateforme d'avis indépendante (55 avis)", "Retrait en magasin à Oss pour les commandes en ligne"]
+weaknesses_en = ["Free shipping from 75 €; the shipping policy does not list the destination countries"]
+weaknesses_fr = ["Livraison gratuite dès 75 € ; la politique d'expédition ne liste pas les pays desservis"]
 status = "active"
-last_activity = "2026-11-24"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://brickplaats.nl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://brickplaats.nl/blogs/nieuws/gebruikte-lego-sets-kopen"
-date = "2026-08-11"
-kind = "read"
+url = "https://brickplaats.nl/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://brickplaats.de/collections/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -440,23 +448,24 @@ summary_en = "LEGO sets checked piece by piece, bulk, minifigures and baseplates
 summary_fr = "Sets LEGO contrôlés pièce par pièce, vrac, figurines et plaques ; rachat de collections."
 strengths_en = ["Inventory checked piece by piece", "Google reviews displayed on the home page", "Also new sets, bulk by the kilo, rental and buy-back"]
 strengths_fr = ["Inventaire contrôlé pièce par pièce", "Avis Google affichés sur la page d'accueil", "Aussi sets neufs, vrac au kilo, location et rachat"]
-weaknesses_en = ["Review figures are those displayed by the shop itself"]
-weaknesses_fr = ["Chiffres d'avis affichés par la boutique elle-même"]
+weaknesses_en = ["Review figures are those displayed by the shop itself", "Prices carry no VAT (small-business exemption); duties may be due outside the European Union"]
+weaknesses_fr = ["Chiffres d'avis fournis par la boutique elle-même", "Prix sans TVA (franchise en base) ; droits de douane possibles hors Union européenne"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://brickland.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://brickland.fr/ou-acheter-des-lego-doccasion-en-toute-securite/"
-date = "2026-05-06"
-kind = "third-party"
+url = "https://www.brickland.fr/mentions-legales/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brickplus"
@@ -479,19 +488,20 @@ strengths_fr = ["État, contenu et présence de la boîte ou de la notice indiqu
 weaknesses_en = ["No physical shop", "Figures such as 5/5, more than 800 customers and more than 1500 sets bought back and resold are self-declared"]
 weaknesses_fr = ["Pas de magasin physique", "Chiffres tels que 5/5, plus de 800 clients et plus de 1500 sets rachetés et revendus, déclarés par le site lui-même"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://brickplus.fr/brickplus-informations/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brickplus.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -500,8 +510,8 @@ name = "Retrobriques"
 url = "https://www.retrobriques.com/"
 group = "second-hand-shops"
 rank = {FR = 3}
-rank_reason_en = "New and used sets browsable by theme and release year (before 2010 to 2024) with a used section and prices shown in the listing; independent reviews and shipping terms not checked."
-rank_reason_fr = "Sets neufs et d'occasion classés par thème et année de sortie (avant 2010 à 2024) avec une rubrique d'occasion et des prix affichés dans les listes ; avis indépendants et conditions de livraison non vérifiés."
+rank_reason_en = "New and used sets browsable by theme and release year, with a used section, prices shown in the listing and delivery to France and 16 other European countries, free from 100 € by Mondial Relay."
+rank_reason_fr = "Sets neufs et d'occasion classés par thème et année de sortie, avec une rubrique d'occasion, des prix affichés dans les listes et livraison en France et dans 16 autres pays européens, gratuite dès 100 € par Mondial Relay."
 covers = ["official", "second-hand"]
 languages = ["fr"]
 countries = ["FR"]
@@ -510,18 +520,24 @@ summary_en = "New and used LEGO sets browsable by theme and release year (before
 summary_fr = "Sets LEGO neufs et d'occasion classés par thème et année de sortie (avant 2010 à 2024), avec une rubrique d'occasion."
 strengths_en = ["Navigation by release year and theme", "Prices shown in the listing"]
 strengths_fr = ["Navigation par année de sortie et par thème", "Prix affichés dans les listes"]
-weaknesses_en = ["Independent reviews and shipping terms not checked"]
-weaknesses_fr = ["Avis indépendants et conditions de livraison non vérifiés"]
+weaknesses_en = ["Free delivery from 100 € only with the carrier Mondial Relay"]
+weaknesses_fr = ["Livraison gratuite dès 100 € avec le seul transporteur Mondial Relay"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://www.retrobriques.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.retrobriques.com/content/1-livraison-transporteurs-tarifs"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "rebloxe"
@@ -534,29 +550,40 @@ countries = ["international"]
 ships_to_france = true
 summary_en = "Used LEGO sets checked piece by piece, with condition grades (used, damaged box) and adult-oriented themes."
 summary_fr = "Sets LEGO vérifiés pièce par pièce, d'occasion, avec grades d'état (occasion, boîte abîmée) et thèmes pour adultes."
-strengths_en = ["Condition grades and condition guide", "Free worldwide delivery without minimum and free returns within 14 days (as displayed)", "Prices in euros"]
-strengths_fr = ["Grades d'état et guide des états", "Livraison gratuite dans le monde sans minimum et retours gratuits sous 14 jours (selon le site)", "Prix en euros"]
-weaknesses_en = ["Country of the operator not established", "No independent review found", "Set count obtained by adding the price brackets"]
-weaknesses_fr = ["Pays de l'exploitant non établi", "Aucun avis indépendant relevé", "Nombre de sets obtenu en additionnant les tranches de prix"]
-size = [{n = 4980, unit = "sets", approx = "about"}]
+strengths_en = ["Condition grades and condition guide", "Free delivery worldwide without minimum and free returns within 14 days", "Prices in euros on the French site"]
+strengths_fr = ["Grades d'état et guide des états", "Livraison gratuite dans le monde sans minimum et retours gratuits sous 14 jours", "Prix en euros sur le site français"]
+weaknesses_en = ["Operated by REBLOXE LLC, registered in Wyoming (United States)", "Sets are found through independent resellers in several countries and resold"]
+weaknesses_fr = ["Exploité par REBLOXE LLC, société enregistrée dans le Wyoming (États-Unis)", "Sets trouvés auprès de revendeurs indépendants de plusieurs pays, puis revendus"]
+size = [{n = 4987, unit = "sets"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://www.rebloxe.com/fr-fr"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.rebloxe.com/pages/refund-policy"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.rebloxe.com/pages/terms-of-service"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "reliczone"
 name = "Reliczone"
 url = "https://reliczone.fr/collections/lego"
 rank = {FR = 4}
-rank_reason_en = "Used and vintage sets, bricks and minifigures shipped from France from 3 € by Mondial Relay, in a collection made of small sets and lots."
-rank_reason_fr = "Sets, briques et figurines d'occasion et vintage expédiés depuis la France dès 3 € en Mondial Relay, dans une collection composée de petits sets et de lots."
+rank_reason_en = "Used and vintage sets, bricks and minifigures shipped from France from 3 € by Mondial Relay, with prices including taxes, in a collection made of small sets and lots."
+rank_reason_fr = "Sets, briques et figurines d'occasion et vintage expédiés depuis la France dès 3 € en Mondial Relay, avec prix taxes comprises, dans une collection composée de petits sets et de lots."
 feed = "https://reliczone.fr/collections/lego.atom"
 group = "second-hand-shops"
 covers = ["official", "second-hand", "minifigures"]
@@ -565,20 +592,26 @@ countries = ["FR"]
 ships_to_france = true
 summary_en = "Online sales of vintage used LEGO sets, bricks and minifigures."
 summary_fr = "Vente en ligne de sets, briques et figurines LEGO d'occasion et vintage."
-strengths_en = ["Shipping from France, from 3 € by Mondial Relay"]
-strengths_fr = ["Livraison depuis la France, dès 3 € en Mondial Relay"]
-weaknesses_en = ["Collection made of small sets and lots", "Guarantees and reviews not checked"]
-weaknesses_fr = ["Collection composée de petits sets et de lots", "Garanties et avis non vérifiés"]
+strengths_en = ["Shipping from France, from 3 € by Mondial Relay, within 2 to 3 working days", "Prices including taxes"]
+strengths_fr = ["Livraison depuis la France, dès 3 € en Mondial Relay, expédition sous 2 à 3 jours ouvrables", "Prix taxes comprises"]
+weaknesses_en = ["Collection made of small sets and lots", "Items may be sold on other platforms at the same time, so an order can be cancelled for lack of stock"]
+weaknesses_fr = ["Collection composée de petits sets et de lots", "Articles parfois vendus en même temps sur d'autres plateformes : une commande peut être annulée faute de stock"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://reliczone.fr/collections/lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://reliczone.fr/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "reddit-legomarket"
@@ -594,16 +627,22 @@ languages = ["en"]
 countries = ["US"]
 summary_en = "Subreddit for selling, buying and trading LEGO."
 summary_fr = "Sous-reddit de vente, d'achat et d'échange de LEGO."
-strengths_en = ["Public posts, sellers identifiable by account"]
-strengths_fr = ["Annonces publiques, vendeurs identifiables par leur compte"]
+strengths_en = ["Public posts, sellers identifiable by account", "Sidebar with rules, a shipping guide, a price check thread and a thread to confirm trades"]
+strengths_fr = ["Annonces publiques, vendeurs identifiables par leur compte", "Colonne latérale avec règles, guide d'expédition, fil de vérification de prix et fil de confirmation des échanges"]
 weaknesses_en = ["United States-centred (payment, shipping)", "Fraud risk; no payment protection"]
 weaknesses_fr = ["Centré sur les États-Unis (paiement, port)", "Risque de fraude ; aucune protection de paiement"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 subreddit = "Legomarket"
+size = [{n = 60365, unit = "subscribers"}]
+
+[[resource.sources]]
+url = "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Legomarket&limit=1"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource.sources]]
 url = "https://www.brickdiscovery.com/tools/reddit-legomarket/"
@@ -630,13 +669,13 @@ weaknesses_en = ["Low activity", "No payment protection"]
 weaknesses_fr = ["Activité faible", "Pas de protection de paiement"]
 status = "slow"
 last_activity = "2026-03-25"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.techlug.fr/Forum/viewforum.php?f=6"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -656,14 +695,20 @@ strengths_fr = ["Pièces authentiques neuves"]
 weaknesses_en = ["Pick a Brick orders may carry extra fees compared with the standard 5.95 € delivery (free from 55 €)", "LEGO.com France delivers to French addresses only"]
 weaknesses_fr = ["Les commandes Pick a Brick peuvent comporter des frais supplémentaires par rapport à la livraison standard à 5.95 € (gratuite dès 55 €)", "LEGO.com France livre uniquement des adresses en France"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://www.lego.com/fr-fr/page/shipping-handling"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.lego.com/fr-fr/pick-and-build/pick-a-brick"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -685,14 +730,15 @@ strengths_fr = ["Grand choix de pièces", "Livraison gratuite vers la France dè
 weaknesses_en = ["Shipping to France from 5.99 € by letter (up to 400 g); parcels above", "Free shipping does not apply to complete sets", "Service fee of 1.95 € under 15 €"]
 weaknesses_fr = ["Port vers la France dès 5.99 € en courrier (jusqu'à 400 g) ; colis au-delà", "Livraison gratuite non applicable aux sets complets", "Frais de service de 1.95 € sous 15 €"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://www.toypro.com/fr/page/21/expedition-et-livraison"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -704,23 +750,28 @@ covers = ["alternative", "parts", "custom-builds"]
 languages = ["en"]
 countries = ["international"]
 ships_to_france = true
-summary_en = "Made by GoBricks: compatible bulk parts for custom builds; webrick.com now redirects to brickwith.com."
-summary_fr = "Produits compatibles fabriqués par GoBricks : pièces en vrac pour créations originales ; webrick.com redirige désormais vers brickwith.com."
-strengths_en = ["Delivery from China reported at 5 working days to the United Kingdom without customs charges (forum, 23 Aug 2026)", "Parts in colours outside the LEGO range"]
-strengths_fr = ["Livraison depuis la Chine rapportée à 5 jours ouvrés vers le Royaume-Uni sans frais de douane (forum, 23 août 2026)", "Pièces dans des couleurs hors gamme LEGO"]
-weaknesses_en = ["Made-to-order colours can take about a month (one forum report)", "Shop content is not readable without scripts: details unverified"]
-weaknesses_fr = ["Couleurs fabriquées à la demande : environ un mois (un témoignage de forum)", "Contenu de la boutique illisible sans scripts : détails non vérifiés"]
+summary_en = "Official direct-to-consumer shop of GoBricks: compatible bulk parts for custom builds, orders sorted and bagged per part list; formerly Webrick."
+summary_fr = "Boutique officielle de vente directe de GoBricks : pièces compatibles en vrac pour créations originales, commandes triées et ensachées par liste de pièces ; anciennement Webrick."
+strengths_en = ["Part list feature: each list is picked and bagged separately", "Most orders shipped within one week, no stock counters shown (as stated, Jul 2026)", "Parts in colours outside the LEGO range"]
+strengths_fr = ["Fonction liste de pièces : chaque liste est préparée et ensachée séparément", "La plupart des commandes expédiées sous une semaine, sans compteur de stock (selon le site, juil. 2026)", "Pièces dans des coloris hors gamme LEGO"]
+weaknesses_en = ["Made-to-order colours can take about a month (one forum report, Aug 2026)", "Shop catalogue is not readable without scripts"]
+weaknesses_fr = ["Couleurs fabriquées à la demande : environ un mois (un témoignage de forum, août 2026)", "Catalogue de la boutique illisible sans scripts"]
 status = "active"
 last_activity = "2026-08-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 brands = ["gobricks"]
 
 [[resource.sources]]
 url = "https://www.brickwith.com/en"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://blog.brickwith.com/infinite-mode-why-brickwith-never-runs-out-of-stock/"
+date = "2026-07-02"
+kind = "official"
 
 [[resource.sources]]
 url = "https://www.eurobricks.com/forum/forums/topic/213867-brickwith-experiences/"
@@ -747,15 +798,15 @@ weaknesses_en = ["Shipping from China: 2 to 4 weeks door to door to Europe", "Im
 weaknesses_fr = ["Envoi depuis la Chine : 2 à 4 semaines porte à porte vers l'Europe", "Droits d'importation possibles"]
 size = [{n = 41000, unit = "parts", approx = "more-than"}]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["gobricks"]
 
 [[resource.sources]]
 url = "https://buymebricks.com/faq"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -774,17 +825,23 @@ summary_en = "Complete kits by independent designers: custom builds made only of
 summary_fr = "Kits complets de créateurs indépendants : créations originales en éléments LEGO d'origine uniquement, avec les instructions du créateur ; kits sur mesure pour entreprises."
 strengths_en = ["One box with parts and instructions", "At least 10 % of each kit goes to the designer", "Original LEGO elements only"]
 strengths_fr = ["Une boîte avec pièces et instructions", "Au moins 10 % de chaque kit reversé au créateur", "Éléments LEGO d'origine uniquement"]
-weaknesses_en = ["Shipping cost to France not established"]
-weaknesses_fr = ["Frais de port vers la France non établis"]
+weaknesses_en = ["Most kits are prepared on demand: 5 to 25 working days before dispatch; ready-to-ship kits leave in 1 to 3 working days"]
+weaknesses_fr = ["La plupart des kits sont préparés à la demande : 5 à 25 jours ouvrés avant expédition ; kits prêts à expédier partis sous 1 à 3 jours ouvrés"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://buildamoc.com/pages/about"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://buildamoc.com/pages/faqs"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -802,14 +859,14 @@ strengths_fr = ["Dépôt libre par les créateurs", "Téléchargements à constr
 weaknesses_en = ["Digital files only, no parts sold directly (as described)"]
 weaknesses_fr = ["Fichiers numériques uniquement, pas de pièces vendues directement (selon la description)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.openstuds.com/wiki/faq"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -828,10 +885,10 @@ strengths_fr = ["Articles expédiés de Bratislava : dès 3.50 €, 3 à 5 jours
 weaknesses_en = ["GoBricks kits ship from China: 10 to 20 business days"]
 weaknesses_fr = ["Kits GoBricks expédiés de Chine : 10 à 20 jours ouvrables"]
 status = "active"
-last_activity = "2026-06-04"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 brands = ["gobricks"]
 
 [[resource.sources]]
@@ -848,47 +905,60 @@ covers = ["custom-builds", "alternative"]
 languages = ["en"]
 countries = ["international"]
 ships_to_france = true
-summary_en = "Kits made of compatible bricks, for custom builds."
-summary_fr = "Kits en briques compatibles, pour créations originales."
-strengths_en = ["Free shipping from 50 dollars (shipping page, previous reading)"]
-strengths_fr = ["Livraison gratuite dès 50 dollars (page de livraison, lecture précédente)"]
-weaknesses_en = ["Site unreachable from the review environment: nothing re-verified", "Customs duties not covered"]
-weaknesses_fr = ["Site inaccessible depuis l'environnement de revue : rien revérifié", "Droits de douane non couverts"]
+summary_en = "Kits of compatible bricks from several brands and its own range, mostly modular buildings, Technic-style models and Star Wars-style builds."
+summary_fr = "Kits en briques compatibles de plusieurs marques et de sa propre gamme, surtout des bâtiments modulaires, des modèles de type Technic et des constructions de type Star Wars."
+strengths_en = ["Free shipping from 50 dollars; below, 5 dollars to the United States and 10 dollars to other countries", "Ships to over 200 countries, delivery estimated at 15 to 20 days to Europe"]
+strengths_fr = ["Livraison gratuite dès 50 dollars ; en dessous, 5 dollars vers les États-Unis et 10 dollars vers les autres pays", "Livraison dans plus de 200 pays, délai estimé de 15 à 20 jours vers l'Europe"]
+weaknesses_en = ["Customs duties and taxes not covered by the shop; prices shown in dollars", "Delivery terms name other shops (shared template); operator not stated"]
+weaknesses_fr = ["Droits de douane et taxes non pris en charge par la boutique ; prix affichés en dollars", "Les conditions de livraison citent d'autres boutiques (modèle commun) ; exploitant non indiqué"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+brands = ["mould-king", "xingbao", "jiestar", "sembo-block", "jaki", "12go", "gobricks", "loz"]
+
+[[resource.sources]]
+url = "https://mocbrickland.com/"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://mocbrickland.com/shipping-delivery/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "brickmania"
 name = "Brickmania"
 url = "https://www.brickmania.com/"
 group = "parts-and-custom-builds"
-covers = ["custom-builds", "official"]
+covers = ["custom-builds", "official", "alternative"]
 languages = ["en"]
 countries = ["US"]
-summary_en = "Military and historical building kits, custom builds, with BrickArms weapons."
-summary_fr = "Kits militaires et historiques en briques, créations originales, avec armes BrickArms."
-strengths_en = ["Limited preorder restocks and seasonal discounts"]
-strengths_fr = ["Réassorts limités en précommande et remises saisonnières"]
-weaknesses_en = ["Shipping to Europe not checked", "Independent reviews mixed (previous reading)"]
-weaknesses_fr = ["Livraison vers l'Europe non vérifiée", "Avis indépendants mitigés (lecture précédente)"]
+summary_en = "Military and historical building kits, custom builds, with BrickArms weapons and Cobi kits."
+summary_fr = "Kits militaires et historiques en briques, créations originales, avec armes BrickArms et kits Cobi."
+strengths_en = ["Limited preorder restocks and seasonal discounts", "International checkout shows the total with VAT and duties", "Shipping within 1 to 3 business days from the United States"]
+strengths_fr = ["Réassorts limités en précommande et remises saisonnières", "Le paiement international affiche le total avec TVA et droits de douane", "Expédition sous 1 à 3 jours ouvrés depuis les États-Unis"]
+weaknesses_en = ["Shipped from the United States; orders for Europe are also taken by a European retailer, BRiCKiZiMO"]
+weaknesses_fr = ["Expédié depuis les États-Unis ; une enseigne européenne, BRiCKiZiMO, prend aussi les commandes pour l'Europe"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
+brands = ["cobi"]
 
 [[resource.sources]]
 url = "https://www.brickmania.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickmania.com/shipping-returns/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "lego-building-instructions"
@@ -902,21 +972,21 @@ operator = "lego-group"
 covers = ["official", "instructions"]
 languages = ["fr", "en"]
 countries = ["international"]
-summary_en = "Official LEGO page to find the instructions of a set by name or number, and the LEGO Builder application."
-summary_fr = "Page du groupe LEGO pour retrouver les instructions d'un set par nom ou numéro, et application LEGO Builder."
+summary_en = "Official LEGO page to find the instructions of a set by name or number, and the LEGO Builder application with 3D mode and co-operative mode."
+summary_fr = "Page de LEGO pour retrouver les notices d'un set par nom ou numéro, et application LEGO Builder avec mode 3D et mode coopératif."
 strengths_en = ["Search by set number or name", "LEGO Builder application with instructions of old and new sets"]
 strengths_fr = ["Recherche par numéro ou nom de set", "Application LEGO Builder avec instructions de sets anciens et récents"]
 weaknesses_en = ["Official LEGO sets only"]
 weaknesses_fr = ["Sets de marque LEGO uniquement"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/fr-fr/service/buildinginstructions"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -935,17 +1005,22 @@ summary_en = "LED light kits for specific LEGO sets, sold as kits without the se
 summary_fr = "Kits à LED pour éclairer des sets LEGO précis, vendus sans le set."
 strengths_en = ["Search by set number", "Several versions per set (Briksmax 2.0, remote control, RGB, sound)"]
 strengths_fr = ["Recherche par numéro de set", "Plusieurs versions par set (Briksmax 2.0, télécommande, RVB, sonore)"]
-weaknesses_en = ["Kits are designed for one set each", "Shipping from China: import duties possible"]
-weaknesses_fr = ["Kits conçus pour un seul set chacun", "Envoi depuis la Chine : droits d'importation possibles"]
+weaknesses_en = ["Kits are designed for one set each", "Shipped from a warehouse in China, mostly within 10 to 15 working days; import duties possible; free standard shipping from 49 dollars except to some countries"]
+weaknesses_fr = ["Kits conçus pour un seul set chacun", "Envoi depuis un entrepôt en Chine, le plus souvent sous 10 à 15 jours ouvrés ; droits d'importation possibles ; livraison standard gratuite dès 49 dollars sauf vers certains pays"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lightailing.com/fr/pages/faq"
-date = "2026-11-23"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.lightailing.com/fr/pages/shipping"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -963,20 +1038,25 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Kits with numbered instructions to light LEGO sets."
 summary_fr = "Kits à instructions numérotées pour éclairer des sets LEGO."
-strengths_en = ["Kits researched per set, instructions modelled on LEGO guides (as stated)"]
-strengths_fr = ["Kits conçus par set, instructions calquées sur les guides LEGO (selon le site)"]
-weaknesses_en = ["Operator, shipping to France and prices not checked (United States version of the site)"]
-weaknesses_fr = ["Exploitant, livraison vers la France et prix non vérifiés (version États-Unis du site)"]
+strengths_en = ["Kits researched per set, instructions modelled on LEGO guides (as stated)", "Ultra-thin 0.2 mm cables; lighting installed while building or after the build", "Safety certifications stated: CE, UKCA, FCC, RCM, RoHS"]
+strengths_fr = ["Kits conçus par set, instructions calquées sur les guides LEGO (selon le site)", "Câbles ultra-fins de 0.2 mm ; éclairage installé pendant ou après la construction", "Certifications de sécurité indiquées : CE, UKCA, FCC, RCM, RoHS"]
+weaknesses_en = ["United States version of the site, prices in dollars, free shipping over 100 dollars; delivery to France not stated"]
+weaknesses_fr = ["Version États-Unis du site, prix en dollars, livraison gratuite au-delà de 100 dollars ; livraison vers la France non indiquée"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lightmybricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.lightmybricks.com/pages/refund-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "vitrinefactory"
@@ -989,20 +1069,25 @@ countries = ["FR"]
 ships_to_france = true
 summary_en = "Maker of cast acrylic display cases for LEGO sets, with a made-to-measure configurator."
 summary_fr = "Acrylique coulé : fabricant de vitrines pour sets LEGO, avec configurateur sur mesure."
-strengths_en = ["Cast PMMA (Altuglas), UV resistant, made in France (as stated)", "Catalogue by set and custom dimensions"]
-strengths_fr = ["PMMA coulé (Altuglas), résistant aux UV, fabrication française (selon le site)", "Catalogue par set et dimensions sur mesure"]
-weaknesses_en = ["Prices and lead times not checked"]
-weaknesses_fr = ["Prix et délais non vérifiés"]
+strengths_en = ["Cast PMMA (Altuglas), UV resistant, made in France (as stated)", "Catalogue by set and made-to-measure configurator", "Prices in euros, taxes included, excluding delivery"]
+strengths_fr = ["PMMA coulé (Altuglas), résistant aux UV, fabrication française (selon le site)", "Catalogue par set et configurateur sur mesure", "Prix en euros, taxes comprises, hors livraison"]
+weaknesses_en = ["Run by a sole proprietor in Saint-Rémy-sur-Avre; some product images are made or retouched with artificial intelligence (terms of sale)"]
+weaknesses_fr = ["Tenu par un micro-entrepreneur à Saint-Rémy-sur-Avre ; certains visuels sont créés ou retouchés par intelligence artificielle (conditions de vente)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://vitrinefactory.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://vitrinefactory.com/cgv/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "kadris-art"
@@ -1016,20 +1101,25 @@ countries = ["FR"]
 ships_to_france = true
 summary_en = "Snap-fit acrylic cubes for displaying one set, with a printed backdrop."
 summary_fr = "Cubes de présentation en plexiglas emboîtables pour un set, avec décor imprimé."
-strengths_en = ["No visible screws or magnets", "Design made for each set"]
-strengths_fr = ["Ni vis ni aimants apparents", "Décor conçu pour chaque set"]
-weaknesses_en = ["Prices and lead times not checked"]
-weaknesses_fr = ["Prix et délais non vérifiés"]
+strengths_en = ["No visible screws or magnets", "Design made for each set", "Delivery offered in Europe"]
+strengths_fr = ["Ni vis ni aimants apparents", "Décor conçu pour chaque set", "Livraison offerte en Europe"]
+weaknesses_en = ["Made to order in 10 to 15 working days, then 1 to 3 working days of delivery in France", "Prices seen from 336.99 € to 599.99 € for large sets"]
+weaknesses_fr = ["Fabrication à la commande en 10 à 15 jours ouvrés, puis 1 à 3 jours ouvrés de livraison en France", "Prix relevés de 336.99 € à 599.99 € pour de grands sets"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.kadris-art.com/collections/plexiglas"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.kadris-art.com/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "briquesabrac"
@@ -1042,20 +1132,25 @@ countries = ["FR"]
 ships_to_france = true
 summary_en = "Cast acrylic cases to display LEGO sets."
 summary_fr = "Plexiglas coulé pour exposer des sets LEGO dans des vitrines."
-strengths_en = ["Made in France, UV resistant (as stated)", "Prices seen from 98.99 € to 134.99 €"]
-strengths_fr = ["Fabrication française, résistance aux UV (selon le site)", "Prix relevés de 98.99 € à 134.99 €"]
-weaknesses_en = ["Other terms not checked"]
-weaknesses_fr = ["Autres conditions non vérifiées"]
+strengths_en = ["Made in France in an Île-de-France workshop, cast PMMA 3 mm, UV filtering (as stated)", "Prices seen from 29.99 € to 249.99 € depending on the set", "Pick-up at the workshop by appointment"]
+strengths_fr = ["Fabrication en Île-de-France, PMMA coulé de 3 mm, filtre les UV (selon le site)", "Prix relevés de 29.99 € à 249.99 € selon le set", "Retrait à l'atelier sur rendez-vous"]
+weaknesses_en = ["Cases are delivered as a kit to assemble"]
+weaknesses_fr = ["Vitrines livrées en kit à assembler"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.briquesabrac.com/vitrines-ensembles-lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.briquesabrac.com/faq"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "wicked-brick"
@@ -1073,18 +1168,23 @@ summary_en = "Made-to-order acrylic display cases and stands for LEGO sets and m
 summary_fr = "Fabriqués à la commande : vitrines et supports acryliques pour sets et figurines LEGO, avec une boutique pour l'Europe."
 strengths_en = ["Large catalogue by set (for example the 75192 case)", "European version of the store in euros"]
 strengths_fr = ["Grand catalogue par set (par exemple vitrine du 75192)", "Version européenne de la boutique en euros"]
-weaknesses_en = ["Made to order: lead time to check before ordering"]
-weaknesses_fr = ["Fabriqué à la commande : délai à vérifier avant de commander"]
+weaknesses_en = ["Ready-to-ship items leave within 5 working days; made-to-order cases take about 6 to 8 weeks", "Free EU delivery from 150 €; below, cost by weight; made in the United Kingdom"]
+weaknesses_fr = ["Articles prêts à expédier partis sous 5 jours ouvrés ; vitrines fabriquées à la commande en 6 à 8 semaines environ", "Livraison gratuite dans l'Union européenne dès 150 € ; en dessous, selon le poids ; fabriqué au Royaume-Uni"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.wickedbrick.com/fr-eu"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.wickedbrick.com/fr-eu/pages/delivery"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "sora-lego"
@@ -1098,26 +1198,32 @@ summary_en = "Made-to-measure clear acrylic covers for LEGO sets, delivered as a
 summary_fr = "Acrylique transparent sur mesure : vitrines pour sets LEGO livrées en kit à visser, avec configurateur de prix."
 strengths_en = ["Dismountable, spare parts available (as stated)", "Made in Germany (as stated)"]
 strengths_fr = ["Démontable, pièces de rechange disponibles (selon le site)", "Fabrication en Allemagne (selon le site)"]
-weaknesses_en = ["Acrylic does not block UV for the displayed model (stated by the shop)", "Site in German only"]
-weaknesses_fr = ["L'acrylique ne protège pas le modèle exposé des UV (indiqué par la boutique)", "Site en allemand uniquement"]
+weaknesses_en = ["Acrylic does not block UV for the displayed model (stated by the shop)", "Site in German only", "Delivers to Germany and 26 other European countries, France included except islands"]
+weaknesses_fr = ["L'acrylique ne protège pas le modèle exposé des UV (indiqué par la boutique)", "Site en allemand uniquement", "Livre en Allemagne et dans 26 autres pays européens, France comprise hors îles"]
 status = "active"
-last_activity = "2026-11-14"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.sora.de/sammelwelten/lego/"
-date = "2026-11-14"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.sora.de/versand.html"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brick-in-it"
 name = "Brick In It"
 url = "https://brick-in-it.com/collections/lego-display-cases"
 rank = {intl = 5}
-rank_reason_en = "Tabletop and wall-mounted acrylic display cases searchable by set number, with 453 products listed, a custom size option and worldwide shipping stated."
-rank_reason_fr = "Vitrines en acrylique de table ou murales avec recherche par numéro de set, 453 produits listés, option sur mesure et envoi dans le monde indiqué."
+rank_reason_en = "Tabletop and wall-mounted acrylic display cases searchable by set number, with a custom size option and worldwide shipping stated."
+rank_reason_fr = "Vitrines en acrylique de table ou murales avec recherche par numéro de set, option sur mesure et envoi dans le monde indiqué."
 feed = "https://brick-in-it.com/collections/lego-display-cases.atom"
 group = "services-and-accessories"
 covers = ["official"]
@@ -1125,20 +1231,25 @@ languages = ["en"]
 countries = ["GB", "international"]
 summary_en = "Tabletop and wall-mounted acrylic cases to display LEGO sets, with wall mounts and a custom size option."
 summary_fr = "En acrylique, de table ou murales : vitrines pour sets LEGO, avec supports muraux et option sur mesure."
-strengths_en = ["Search by set number; 453 products listed", "Worldwide shipping stated"]
-strengths_fr = ["Recherche par numéro de set ; 453 produits listés", "Envoi dans le monde indiqué"]
-weaknesses_en = ["Delivery to France, duties and prices not checked"]
-weaknesses_fr = ["Livraison vers la France, droits et prix non vérifiés"]
+strengths_en = ["Search by set number", "International orders handled through Global-e: shipping, duties and taxes shown at checkout"]
+strengths_fr = ["Recherche par numéro de set", "Commandes internationales traitées via Global-e : port, droits et taxes affichés au paiement"]
+weaknesses_en = ["Made to order, dispatched within 7 working days; delivery to France depends on the checkout of the destination", "Prices in pounds sterling; run by JJ Custom Creations Ltd, United Kingdom"]
+weaknesses_fr = ["Fabriqué à la commande, expédié sous 7 jours ouvrés ; la livraison vers la France dépend du paiement selon la destination", "Prix en livres sterling ; exploité par JJ Custom Creations Ltd, Royaume-Uni"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://brick-in-it.com/collections/lego-display-cases"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brick-in-it.com/pages/delivery"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "minifigures-display"
@@ -1152,18 +1263,24 @@ summary_en = "Frames for presenting LEGO minifigures, designed and manufactured 
 summary_fr = "Cadres de présentation pour figurines LEGO, conçus et fabriqués à Barcelone depuis 2014, par série à collectionner, thème ou disposition personnalisée."
 strengths_en = ["Frames per minifigure series and theme", "Create-your-frame option"]
 strengths_fr = ["Cadres par série de figurines et par thème", "Option de cadre personnalisé"]
-weaknesses_en = ["Delivery to France and prices not checked"]
-weaknesses_fr = ["Livraison vers la France et prix non vérifiés"]
+weaknesses_en = ["Made to order; transit by DHL Express or UPS in 4 to 6 days to Europe", "Prices in euros; customs fees outside the European Union are paid by the buyer"]
+weaknesses_fr = ["Fabriqué à la commande ; transit par DHL Express ou UPS en 4 à 6 jours vers l'Europe", "Prix en euros ; frais de douane hors Union européenne à la charge de l'acheteur"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.minifiguresdisplay.com/en-us"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://help.minifiguresdisplay.com/topic/55-shipping-and-delivery"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "sticknbricks"
@@ -1177,18 +1294,24 @@ summary_en = "Maker of frames for LEGO minifigures (25x25, 30x40 and 50x50 cm fo
 summary_fr = "Fabricant de cadres pour figurines LEGO (formats 25x25, 30x40 et 50x50 cm), fonds de cadre et stickers personnalisés."
 strengths_en = ["Frames by theme and series", "Made in France, artisanal (as stated)"]
 strengths_fr = ["Cadres par thème et par série", "Fabrication artisanale en France (selon le site)"]
-weaknesses_en = ["Prices and delivery times not checked"]
-weaknesses_fr = ["Prix et délais non vérifiés"]
+weaknesses_en = ["Custom work: parcels shipped 7 to 10 days after payment, by letter or Mondial Relay"]
+weaknesses_fr = ["Travail sur mesure : colis expédiés 7 à 10 jours après le paiement, en lettre ou en Mondial Relay"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://sticknbricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://sticknbricks.com/index.php?id_cms=1&controller=cms"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "bright-my-bricks"
@@ -1196,27 +1319,38 @@ name = "Bright My Bricks"
 url = "https://brightmybricks.com/"
 group = "services-and-accessories"
 rank = {intl = 1}
-rank_reason_en = "LED light kits each designed for one LEGO set (570 kits stated), with lighting components, acrylic displays, a kit request form and a site in English, French and German."
-rank_reason_fr = "Kits à LED chacun conçu pour un set LEGO (570 kits annoncés), avec composants d'éclairage, vitrines en acrylique, formulaire de demande de kit et site en anglais, français et allemand."
+rank_reason_en = "LED light kits each designed for one LEGO set, with lighting components, acrylic displays, a kit request form, a site in English, French and German and delivery to 62 countries."
+rank_reason_fr = "Kits à LED chacun conçu pour un set LEGO, avec composants d'éclairage, vitrines en acrylique, formulaire de demande de kit, site en anglais, français et allemand et livraison dans 62 pays."
 covers = ["official"]
 languages = ["en", "fr", "de"]
 countries = ["international"]
-summary_en = "LED light kits, each designed for one LEGO set (570 kits stated), with lighting components, acrylic displays and a kit request form."
-summary_fr = "Kits à LED, chacun conçu pour un set LEGO (570 kits annoncés), avec composants d'éclairage, vitrines en acrylique et formulaire de demande de kit."
-strengths_en = ["Site in English, French and German", "Free shipping from 80 € (as displayed)"]
-strengths_fr = ["Site en anglais, français et allemand", "Livraison gratuite dès 80 € (selon le site)"]
-weaknesses_en = ["Operator and country of origin not checked", "Independent kits, not official LEGO"]
-weaknesses_fr = ["Exploitant et pays d'origine non vérifiés", "Kits indépendants, non officiels"]
+summary_en = "LED light kits, each designed for one LEGO set, with lighting components, acrylic displays and a kit request form."
+summary_fr = "Kits à LED, chacun conçu pour un set LEGO, avec composants d'éclairage, vitrines en acrylique et formulaire de demande de kit."
+strengths_en = ["Site in English, French and German", "Free shipping from 80 € to France, 8 € below; delivery estimated at 9 to 11 business days"]
+strengths_fr = ["Site en anglais, français et allemand", "Livraison gratuite dès 80 € vers la France, 8 € en dessous ; délai estimé à 9 à 11 jours ouvrés"]
+weaknesses_en = ["Run by Bright My Bricks, a French company in Lunéville", "Independent kits, not official LEGO"]
+weaknesses_fr = ["Exploité par Bright My Bricks, société française à Lunéville", "Kits indépendants, non officiels"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://brightmybricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brightmybricks.com/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://brightmybricks.com/policies/terms-of-service"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "game-of-bricks-eu"
@@ -1230,18 +1364,24 @@ summary_en = "LED light kits for LEGO sets, with wall mounts for LEGO cars, ligh
 summary_fr = "Kits à LED pour éclairer des sets LEGO, avec supports muraux pour voitures LEGO, accessoires d'éclairage et recherche par numéro de set."
 strengths_en = ["Taxes included in displayed prices", "Two-year warranty stated"]
 strengths_fr = ["Taxes comprises dans les prix affichés", "Garantie de deux ans indiquée"]
-weaknesses_en = ["Operator not checked", "Independent kits, not official LEGO"]
-weaknesses_fr = ["Exploitant non vérifié", "Kits indépendants, non officiels"]
+weaknesses_en = ["Delivery estimated at 4 to 7 calendar days to 48 destinations, France included, after dispatch within one business day", "Independent kits, not official LEGO"]
+weaknesses_fr = ["Livraison estimée à 4 à 7 jours calendaires vers 48 destinations, France comprise, après expédition sous un jour ouvré", "Kits indépendants, non officiels"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://gameofbricks.eu/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://gameofbricks.eu/pages/shipping-delivery"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brickstuff"
@@ -1259,18 +1399,24 @@ summary_en = "Family business in Minnesota making small modular lights, sound mo
 summary_fr = "Entreprise familiale du Minnesota fabriquant de petits éclairages modulaires, modules sonores et écrans vidéo pour sets LEGO et créations originales, avec guides et forums."
 strengths_en = ["Parts work together, from starter kits to bulk", "Guides and user forums"]
 strengths_fr = ["Les pièces sont compatibles entre elles, des kits de départ au vrac", "Guides et forums d'utilisateurs"]
-weaknesses_en = ["Shipping to France and duties not checked"]
-weaknesses_fr = ["Livraison vers la France et droits non vérifiés"]
+weaknesses_en = ["Shipped from the United States: duties and import taxes paid by the buyer, sometimes more than half the price of the purchase"]
+weaknesses_fr = ["Expédié depuis les États-Unis : droits et taxes d'importation à la charge de l'acheteur, parfois plus de la moitié du prix de l'achat"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.brickstuff.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickstuff.com/shipping-policies.html"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brickcessories"
@@ -1282,25 +1428,26 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Do-it-yourself plywood brick sorter kits with trays of varying hole sizes, among display solutions and accessories."
 summary_fr = "Kits de trieuses de briques en contreplaqué à assembler, avec plateaux à trous de tailles variées, parmi des solutions d'exposition et des accessoires."
-strengths_en = ["Sorter kit in 6 mm Baltic birch plywood (product page)"]
-strengths_fr = ["Kit de trieuse en contreplaqué de bouleau de la Baltique de 6 mm (page produit)"]
-weaknesses_en = ["United States shop; shipping to France not checked"]
-weaknesses_fr = ["Boutique des États-Unis ; livraison vers la France non vérifiée"]
+strengths_en = ["Sorter kit in 6 mm Baltic birch plywood (product page)", "Made in Corbin, Kentucky; orders shipped within 1 to 2 business days; worldwide shipping by USPS, FedEx or DHL"]
+strengths_fr = ["Kit de trieuse en contreplaqué de bouleau de la Baltique de 6 mm (page produit)", "Fabriqué à Corbin (Kentucky) ; commandes expédiées sous 1 à 2 jours ouvrés ; envoi dans le monde par USPS, FedEx ou DHL"]
+weaknesses_en = ["United States shop, prices in dollars; rates outside the United States and Canada calculated at checkout"]
+weaknesses_fr = ["Boutique des États-Unis, prix en dollars ; tarifs hors États-Unis et Canada calculés au paiement"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://brickcessories.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://brickcessories.com/products/14-6-tray-brick-sorter-kit"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://brickcessories.com/pages/shipping-returns"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "bricktactical"
@@ -1314,53 +1461,65 @@ summary_en = "Maker of injection-molded weapons, helmets, vests and accessories 
 summary_fr = "Fabricant d'armes, casques, gilets et accessoires moulés par injection pour minifigurines compatibles LEGO, et imprimeur de minifigurines sur pièces LEGO authentiques."
 strengths_en = ["Molded parts in ABS plastic, made in the United States, each design tested on real minifigures (as stated by the maker)", "Printed minifigures use genuine LEGO parts"]
 strengths_fr = ["Pièces moulées en ABS, fabriquées aux États-Unis, chaque modèle testé sur de vraies minifigurines (selon le fabricant)", "Minifigurines imprimées sur pièces LEGO authentiques"]
-weaknesses_en = ["Prices in US dollars; shipping to Europe not checked", "Military and weapon themes dominate the range"]
-weaknesses_fr = ["Prix en dollars américains ; livraison vers l'Europe non vérifiée", "Gammes dominées par les thèmes militaires et les armes"]
+weaknesses_en = ["Prices in US dollars; processing 5 to 7 business days, then 10 to 17 business days to other countries", "International orders may carry VAT, customs fee or duties; military and weapon themes dominate the range"]
+weaknesses_fr = ["Prix en dollars ; traitement de 5 à 7 jours ouvrés, puis 10 à 17 jours ouvrés vers l'étranger", "Les commandes internationales peuvent entraîner TVA, frais de douane ou droits ; thèmes militaires et armes dominants"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://bricktactical.com/pages/about"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://bricktactical.com/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brickwarriors"
 name = "BrickWarriors"
 url = "https://www.brickwarriors.com/"
 group = "custom-minifigures-and-accessories"
-rank = {intl = 3}
+rank = {intl = 4}
 rank_reason_en = "Founded in 2011, weapons, armor, helmets, heads and capes in ABS plastic, with a range of more than 400 items (as published) and volume discounts shown on the site."
 rank_reason_fr = "Fondé en 2011 : armes, armures, casques, têtes et capes en plastique ABS, avec une gamme de plus de 400 articles (selon le site) et des remises de volume affichées sur le site."
 covers = ["custom-builds", "minifigures", "parts"]
 languages = ["en"]
 countries = ["US"]
-summary_en = "Founded in 2011: weapons, armor, helmets, heads and capes in ABS plastic, custom accessories for minifigures."
-summary_fr = "Fondé en 2011 : armes, armures, casques, têtes et capes en plastique ABS, accessoires sur mesure pour minifigurines."
+summary_en = "Founded in 2011: weapons, armor, helmets, heads and capes in ABS plastic, custom accessories for minifigures, also sold through international resellers."
+summary_fr = "Fondée en 2011 : armes, armures, casques, têtes et capes en plastique ABS, accessoires sur mesure pour figurines, aussi vendus par des revendeurs internationaux."
 strengths_en = ["Range of more than 400 items across ancient, medieval, World War II and science-fiction themes (as published)", "Volume discounts shown on the site"]
 strengths_fr = ["Gamme de plus de 400 articles : antique, médiéval, Seconde Guerre mondiale, science-fiction (selon le site)", "Remises de volume affichées sur le site"]
-weaknesses_en = ["Prices in US dollars; shipping to Europe not checked"]
-weaknesses_fr = ["Prix en dollars américains ; livraison vers l'Europe non vérifiée"]
+weaknesses_en = ["Prices in US dollars", "International orders ship by USPS First-Class International; VAT, import taxes and customs charges are paid by the buyer"]
+weaknesses_fr = ["Prix en dollars", "Envois internationaux par USPS First-Class International ; TVA, taxes d'importation et frais de douane à la charge de l'acheteur"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.brickwarriors.com/about-us/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.brickwarriors.com/shipping-policies/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "citizen-brick"
 name = "Citizen Brick"
 url = "https://citizenbrick.com/"
 group = "custom-minifigures-and-accessories"
-rank = {intl = 4}
+rank = {intl = 5}
 rank_reason_en = "Maker active since 2010 of custom printed minifigures and bricks with original designs rather than licensed characters, injection-molded parts and a custom printing service for businesses."
 rank_reason_fr = "Fabricant actif depuis 2010 de minifigurines et de briques imprimées sur mesure, avec créations originales plutôt que personnages sous licence, pièces moulées par injection et service d'impression pour entreprises."
 covers = ["custom-builds", "minifigures", "parts"]
@@ -1370,25 +1529,31 @@ summary_en = "Maker active since 2010 of custom printed minifigures and bricks, 
 summary_fr = "Fabricant actif depuis 2010 de minifigurines et de briques imprimées sur mesure, avec pièces moulées par injection et service d'impression pour entreprises."
 strengths_en = ["Original designs rather than licensed characters", "Catalog with injection-molded parts, accessories and mini building kits"]
 strengths_fr = ["Créations originales plutôt que personnages sous licence", "Catalogue avec pièces moulées par injection, accessoires et petits kits de construction"]
-weaknesses_en = ["Store set to United States and US dollars; shipping to Europe not checked"]
-weaknesses_fr = ["Boutique réglée sur les États-Unis et le dollar américain ; livraison vers l'Europe non vérifiée"]
+weaknesses_en = ["Store set to United States and US dollars", "Ships worldwide by DHL; no custom printing offered to individuals (FAQ)"]
+weaknesses_fr = ["Boutique réglée sur les États-Unis et les dollars", "Envoi dans le monde par DHL ; pas d'impression sur mesure pour les particuliers (FAQ)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://citizenbrick.com/pages/about-us"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://citizenbrick.com/pages/faq-old"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "minifigs-me"
 name = "Minifigs.me"
 url = "https://minifigs.me/"
 group = "custom-minifigures-and-accessories"
-rank = {intl = 2}
+rank = {intl = 3}
 rank_reason_en = "Custom minifigures, small builds and frames printed onto genuine LEGO parts, shipped worldwide from the United Kingdom with 2 to 5 days of processing (as stated on the site)."
 rank_reason_fr = "Minifigurines sur mesure, petites constructions et cadres imprimés sur pièces LEGO authentiques, expédiés dans le monde depuis le Royaume-Uni avec 2 à 5 jours de préparation (selon le site)."
 covers = ["custom-builds", "minifigures", "parts"]
@@ -1398,46 +1563,60 @@ summary_en = "Printed onto genuine LEGO parts: custom minifigures, small builds 
 summary_fr = "Impression sur pièces LEGO authentiques : minifigurines sur mesure, petites constructions et cadres ; expédie dans le monde depuis le Royaume-Uni."
 strengths_en = ["Shipping worldwide with 2 to 5 days of processing (as stated on the site)", "Customisable figures offered"]
 strengths_fr = ["Expédition dans le monde avec 2 à 5 jours de préparation (selon le site)", "Figurines personnalisables proposées"]
-weaknesses_en = ["Prices in pounds sterling", "Duties and fees for the European Union not checked"]
-weaknesses_fr = ["Prix en livres sterling", "Droits et frais pour l'Union européenne non vérifiés"]
+weaknesses_en = ["Prices in pounds sterling", "Shipped from the United Kingdom: EU delivery in 5 to 15 business days (standard) after 2 to 5 working days of processing"]
+weaknesses_fr = ["Prix en livres sterling", "Expédié depuis le Royaume-Uni : livraison dans l'Union européenne en 5 à 15 jours ouvrés (standard) après 2 à 5 jours ouvrés de préparation"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
+brands = []
 
 [[resource.sources]]
 url = "https://minifigs.me/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://minifigs.me/pages/shipping-times-and-costs"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "hall-of-bricks"
 name = "Hall of Bricks"
 url = "https://hallofbricks.shop/"
 group = "custom-minifigures-and-accessories"
-rank = {intl = 1}
-rank_reason_en = "Studio printing custom minifigures in house with UV printers on original LEGO elements since 2012, with its own designs, prices in euros, worldwide shipping and a rating of 4.86 stars on 946 reviews given by the shop itself."
-rank_reason_fr = "Studio imprimant sur place des minifigurines sur mesure par impression UV sur éléments LEGO d'origine depuis 2012, avec créations propres, prix en euros, expédition dans le monde et note de 4.86 étoiles sur 946 avis fournie par la boutique elle-même."
+rank = {intl = 2}
+rank_reason_en = "Three-person studio printing custom minifigures in house with UV printers on original LEGO elements since 2012, with its own designs, prices in euros, worldwide shipping and a rating of 4.85 stars on 973 reviews displayed by the shop itself."
+rank_reason_fr = "Studio de trois personnes imprimant sur place des minifigurines sur mesure par impression UV sur éléments LEGO d'origine depuis 2012, avec créations propres, prix en euros, expédition dans le monde et note de 4.85 étoiles sur 973 avis affichée par la boutique elle-même."
 covers = ["custom-builds", "minifigures"]
 languages = ["de", "en"]
 countries = ["DE", "international"]
 summary_en = "Studio printing in house with UV printers on original LEGO elements, making custom minifigures since 2012; ships worldwide."
 summary_fr = "Studio qui imprime sur place, par impression UV sur éléments LEGO d'origine, des minifigurines sur mesure depuis 2012 ; expédie dans le monde."
-strengths_en = ["Prices in euros", "Own designs (western, zombie, science-fiction) rather than copies of licensed characters, with some Star Wars-style customs"]
-strengths_fr = ["Prix en euros", "Créations propres (western, zombies, science-fiction) plutôt que des copies de personnages sous licence, avec quelques figurines de style Star Wars"]
-weaknesses_en = ["Customer rating of 4.86 stars on 946 reviews is the shop's own figure, not checked"]
-weaknesses_fr = ["Note de 4.86 étoiles sur 946 avis fournie par la boutique, non vérifiée"]
+strengths_en = ["Prices in euros; Europe from 6.99 €, free from 100 €", "Own designs (western, zombie, science-fiction) rather than copies of licensed characters, with some Star Wars-style customs", "Many items made to order, up to 10 working days"]
+strengths_fr = ["Prix en euros ; Europe dès 6.99 €, gratuit dès 100 €", "Créations propres (western, zombies, science-fiction) plutôt que des copies de personnages sous licence, avec quelques figurines de style Star Wars", "Nombreux articles fabriqués à la commande, jusqu'à 10 jours ouvrés"]
+weaknesses_en = ["Customer rating of 4.85 stars on 973 reviews is the shop's own figure, not checked", "Duties and taxes outside the European Union not included in the price; minimum order 15 €"]
+weaknesses_fr = ["Note de 4.85 étoiles sur 973 avis fournie par la boutique, non vérifiée", "Droits et taxes hors Union européenne non compris dans le prix ; commande minimale de 15 €"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
+brands = []
 
 [[resource.sources]]
 url = "https://hallofbricks.shop/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://hallofbricks.shop/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brick-manufacture"
@@ -1449,20 +1628,26 @@ languages = ["de", "en", "fr", "es"]
 countries = ["DE", "FR", "international"]
 summary_en = "Hamburg workshop, active since 2023, printing and assembling personalised LEGO minifigures and bricks in house; site in four languages with a country selector including France."
 summary_fr = "Atelier de Hambourg, actif depuis 2023, qui imprime et assemble sur place des minifigurines et briques LEGO personnalisées ; site en quatre langues avec sélecteur de pays incluant la France."
-strengths_en = ["Site available in French", "Free shipping from 59 euros for Germany (as stated)"]
-strengths_fr = ["Site disponible en français", "Livraison offerte dès 59 euros pour l'Allemagne (selon le site)"]
-weaknesses_en = ["Young business (2023)", "Free-shipping threshold for France not checked"]
-weaknesses_fr = ["Entreprise récente (2023)", "Seuil de livraison offerte pour la France non vérifié"]
+strengths_en = ["Site available in French", "Free shipping from 59 euros for Germany; abroad from 7.99 euros, EU delivery in 3 to 7 working days"]
+strengths_fr = ["Site disponible en français", "Livraison gratuite dès 59 euros pour l'Allemagne ; à l'étranger dès 7.99 euros, livraison dans l'Union européenne en 3 à 7 jours ouvrés"]
+weaknesses_en = ["Young business (2023)", "Duties and import charges possible outside the European Union"]
+weaknesses_fr = ["Entreprise jeune (2023)", "Droits et frais d'importation possibles hors Union européenne"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://brick-manufacture.com/en/pages/about-us"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brick-manufacture.com/en/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "minifiguren-com"
@@ -1477,17 +1662,24 @@ summary_en = "UV digital printing on original LEGO parts (names, text, graphics)
 summary_fr = "Impression numérique UV sur pièces LEGO d'origine (noms, textes, graphiques) : minifigurines configurables et personnalisées, plus briques et tuiles imprimées et pièces à l'unité."
 strengths_en = ["Online configurator for heads, hair, torsos and legs", "Prices published in euros"]
 strengths_fr = ["Configurateur en ligne pour têtes, cheveux, torses et jambes", "Prix publiés en euros"]
-weaknesses_en = ["Site in German only", "Shipping to France not checked"]
-weaknesses_fr = ["Site en allemand uniquement", "Livraison vers la France non vérifiée"]
+weaknesses_en = ["Site in German only", "Delivers to Germany, Austria and Switzerland only"]
+weaknesses_fr = ["Site en allemand uniquement", "Livre en Allemagne, en Autriche et en Suisse seulement"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
+last_activity = "2026-12-05"
+ships_to_france = false
 
 [[resource.sources]]
 url = "https://www.minifiguren.com/Individuelle-Minifiguren"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.minifiguren.com/Versandinformationen"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "bedrukjeblokje"
@@ -1501,18 +1693,23 @@ summary_en = "Printing of user designs (photo, logo, text) onto LEGO parts such 
 summary_fr = "Impression de motifs fournis (photo, logo, texte) sur des pièces LEGO telles que torses et tuiles, avec un outil de conception en ligne ; vend aussi des minifigurines imprimées et de collection."
 strengths_en = ["Shipping advertised at 3.95 euros for the Netherlands and 4.95 euros for Europe", "Personalised white torso offered from 4.95 euros"]
 strengths_fr = ["Expédition annoncée à 3.95 euros pour les Pays-Bas et 4.95 euros pour l'Europe", "Torse blanc personnalisé proposé à partir de 4.95 euros"]
-weaknesses_en = ["Site mostly in Dutch", "Origin of the printed parts not stated on the pages read"]
-weaknesses_fr = ["Site surtout en néerlandais", "Origine des pièces imprimées non indiquée sur les pages lues"]
+weaknesses_en = ["Site mostly in Dutch", "Origin of the printed parts not stated on the pages read", "Most orders are sent as letterbox parcels by PostNL"]
+weaknesses_fr = ["Site surtout en néerlandais", "Origine des pièces imprimées non indiquée sur les pages lues", "La plupart des commandes partent en colis boîte aux lettres par PostNL"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://bedrukjeblokje.nl/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://bedrukjeblokje.nl/pages/verzenden-levering"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "pepe-bricks"
@@ -1524,19 +1721,26 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Torsos, heads, shields, tiles and minifigures, custom printed, on classic space, castle and game themes, with prices in euros."
 summary_fr = "Torses, têtes, boucliers, tuiles et minifigurines imprimés sur mesure, sur les thèmes espace classique, château et jeux, avec prix en euros."
-strengths_en = ["Classic space themes (Blacktron, M:Tron, Ice Planet) printed as separate torsos, legs and heads", "Prices in euros"]
-strengths_fr = ["Thèmes de l'espace classique (Blacktron, M:Tron, Planète de glace) imprimés en torses, jambes et têtes séparés", "Prix en euros"]
-weaknesses_en = ["Shipping conditions and printing method not read", "Single-contact small business"]
-weaknesses_fr = ["Conditions de livraison et procédé d'impression non lus", "Petite entreprise à contact unique"]
+strengths_en = ["Classic space themes (Blacktron, M:Tron, Ice Planet) printed as separate torsos, legs and heads", "Prices in euros; UV printing on new genuine LEGO parts, with designs by the seller", "Ships worldwide"]
+strengths_fr = ["Thèmes de l'espace classique (Blacktron, M:Tron, Planète de glace) imprimés en torses, jambes et têtes séparés", "Prix en euros ; impression UV sur pièces LEGO neuves d'origine, avec des créations du vendeur", "Expédie dans le monde entier"]
+weaknesses_en = ["Printed after the order: processing from a few days to 4 weeks", "Run by a private seller as a hobby, with a single contact"]
+weaknesses_fr = ["Impression après la commande : traitement de quelques jours à 4 semaines", "Tenu par un vendeur particulier, par passion, avec un seul contact"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+last_activity = "2026-12-05"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.pepebricks.com/minifigures"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.pepebricks.com/obchodne-podmienky"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "briquestore"
@@ -1548,24 +1752,25 @@ languages = ["fr", "en", "es", "de", "it"]
 countries = ["FR"]
 summary_en = "Online shop of new LEGO minifigures and single parts (founded 2015, Charente-Maritime), with a figure composer and a personalisation service by UV printing."
 summary_fr = "Boutique en ligne de minifigurines et pièces LEGO neuves à l'unité (fondée en 2015, Charente-Maritime), avec composeur de figurines et service de personnalisation par impression UV."
-strengths_en = ["Delivery free from 55 euros in France (as stated)", "Figures and parts searchable by theme"]
-strengths_fr = ["Livraison offerte dès 55 euros en France (selon le site)", "Figurines et pièces classées par thème"]
-weaknesses_en = ["Personalisation details read only in a search snippet", "Pricing of printed items not checked"]
-weaknesses_fr = ["Détails de la personnalisation lus seulement dans un extrait de recherche", "Prix des articles imprimés non vérifiés"]
+strengths_en = ["Delivery free from 55 euros in France (as stated)", "Figures and parts searchable by theme", "Delivers to over 40 countries"]
+strengths_fr = ["Livraison gratuite dès 55 euros en France (selon le site)", "Figures et pièces classées par thème", "Livre dans plus de 40 pays"]
+weaknesses_en = ["Pricing of printed items not stated on the pages read"]
+weaknesses_fr = ["Prix des articles imprimés non indiqués sur les pages lues"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.briquestore.fr/fr/content/4-a-propos"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://www.briquestore.fr/en/1426-compose-your-figure"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://www.briquestore.fr/fr/content/1-livraison"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brickstickershop"
@@ -1581,25 +1786,26 @@ languages = ["en"]
 countries = ["NL", "international"]
 summary_en = "Replacement and custom vinyl stickers for LEGO sets and builds, vector drawn, with ink calibrated to brick colours; ships worldwide."
 summary_fr = "De remplacement et sur mesure, en vinyle : autocollants pour sets et constructions LEGO, dessinés en vectoriel, avec encre calibrée sur les couleurs des briques ; expédie dans le monde."
-strengths_en = ["Replacement sheets for old sets by theme and year", "Prices shown with and without value-added tax"]
-strengths_fr = ["Planches de remplacement pour anciens sets, par thème et année", "Prix affichés avec et sans taxe"]
-weaknesses_en = ["Delivery time of 3 weeks shown on a product page read", "Not official LEGO products (as stated by the shop)"]
-weaknesses_fr = ["Délai de 3 semaines indiqué sur une fiche lue", "Produits qui ne sont pas de marque LEGO (selon la boutique)"]
+strengths_en = ["Replacement sheets for old sets by theme and year", "Prices shown with and without value-added tax", "Fixed shipping rates: 5.95 € to the European Union, dispatch within 7 working days"]
+strengths_fr = ["Planches de remplacement pour d'anciens sets par thème et année", "Prix affichés avec et sans taxe sur la valeur ajoutée", "Port forfaitaire : 5.95 € vers l'Union européenne, expédition sous 7 jours ouvrés"]
+weaknesses_en = ["Shipments to the United States are untracked by default; tracking costs 15 € more", "Not official LEGO products (as stated by the shop)"]
+weaknesses_fr = ["Envois vers les États-Unis sans suivi par défaut ; le suivi coûte 15 € de plus", "Produits non officiels de marque LEGO (selon la boutique)"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.brickstickershop.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://www.brickstickershop.com/Replacement-Sticker-for-Set-6399-Airport-Shuttle"
-date = "2026-11-23"
-kind = "read"
+url = "https://www.brickstickershop.com/Delivery-Time-Shipping"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "ultimate-collector-stickers"
@@ -1616,18 +1822,24 @@ summary_en = "Die-cut, colour-matched stickers in the style of LEGO Ultimate Col
 summary_fr = "Découpés aux couleurs ajustées, autocollants dans le style des sets LEGO Ultimate Collector Series, avec un service de conception et d'impression sur mesure à partir de 20 livres."
 strengths_en = ["Custom service covers design, printing and cutting, with a quote after contact", "Professional printing in CMYK inks (as stated)"]
 strengths_fr = ["Service sur mesure couvrant conception, impression et découpe, avec devis après contact", "Impression professionnelle en encres CMJN (selon le site)"]
-weaknesses_en = ["Prices in pounds sterling; shipping to France not checked"]
-weaknesses_fr = ["Prix en livres sterling ; livraison vers la France non vérifiée"]
+weaknesses_en = ["Prices in pounds sterling", "Most orders ship untracked by Royal Mail International Standard; tracked services on request"]
+weaknesses_fr = ["Prix en livres sterling", "La plupart des commandes partent sans suivi en Royal Mail International Standard ; services avec suivi sur demande"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.ultimatecollectorstickers.co.uk/customs"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.ultimatecollectorstickers.co.uk/general-5"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "forwartsticker"
@@ -1644,18 +1856,24 @@ summary_en = "Die-cut self-adhesive stickers for LEGO sets and custom builds des
 summary_fr = "Adhésifs prédécoupés pour sets LEGO et créations originales, conçus avec des concepteurs de créations, avec un service sur mesure, exemplaire unique compris."
 strengths_en = ["Worldwide shipping; refund guarantee stated", "Sheets for community models and Icons sets, priced in euros"]
 strengths_fr = ["Expédition dans le monde ; garantie de remboursement annoncée", "Planches pour modèles de la communauté et sets Icons, prix en euros"]
-weaknesses_en = ["Country of the operator not stated on the pages read", "Custom prints excluded from the stock guarantee"]
-weaknesses_fr = ["Pays de l'exploitant non indiqué sur les pages lues", "Impressions sur mesure exclues de la garantie de stock"]
+weaknesses_en = ["Shipped as untracked letter mail by Hungarian Post, 5 to 25 days within Europe", "Custom prints excluded from the stock guarantee"]
+weaknesses_fr = ["Expédié en lettre sans suivi par la poste hongroise, 5 à 25 jours en Europe", "Impressions sur mesure exclues de la garantie de stock"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://forwartsticker.com/about-us/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://forwartsticker.com/delivery-shipping/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "moc-sticker-shop"
@@ -1675,14 +1893,15 @@ strengths_fr = ["Travaux sur mesure à partir de 5 livres pour un motif, épreuv
 weaknesses_en = ["Refuses franchise, brand and minifigure artwork", "Import taxes may be collected on delivery"]
 weaknesses_fr = ["Refuse les motifs de franchises, de marques et de minifigurines", "Taxes d'importation possibles à la livraison"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://themocstickershop.com/custom-stickers"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1735,7 +1954,7 @@ weaknesses_en = ["Small community compared with Marktplaats", "Date of the last 
 weaknesses_fr = ["Petite communauté comparée à Marktplaats", "Date de la dernière annonce non visible"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -1750,26 +1969,26 @@ name = "2dehands and 2ememain"
 url = "https://www.2dehands.be/"
 group = "marketplaces"
 rank = {BE = 1}
-rank_reason_en = "One platform in two languages, 2dehands in Dutch and 2ememain in French, with 52331 results for the search lego on 25 Nov 2026, 44775 of them in the Duplo and Lego category."
-rank_reason_fr = "Une même plateforme en deux langues, 2dehands en néerlandais et 2ememain en français, avec 52331 résultats pour la recherche lego le 25 nov. 2026, dont 44775 dans la catégorie Duplo et Lego."
+rank_reason_en = "One platform in two languages, 2dehands in Dutch and 2ememain in French, with a Duplo and Lego category."
+rank_reason_fr = "Une même plateforme en deux langues, 2dehands en néerlandais et 2ememain en français, avec une catégorie Duplo et Lego."
 covers = ["second-hand"]
 languages = ["nl", "fr"]
 countries = ["BE"]
-summary_en = "One platform in two languages, Dutch as 2dehands and French as 2ememain; lego returned 52331 results on 25 Nov 2026, 44775 of them in the Duplo and Lego category."
-summary_fr = "Une même plateforme en deux langues, néerlandais sous 2dehands et français sous 2ememain ; lego a renvoyé 52331 résultats le 25 nov. 2026, dont 44775 dans la catégorie Duplo et Lego."
+summary_en = "One platform in two languages, Dutch as 2dehands and French as 2ememain, with a Duplo and Lego category."
+summary_fr = "Une même plateforme en deux langues, néerlandais sous 2dehands et français sous 2ememain, avec une catégorie Duplo et Lego."
 strengths_en = ["Main general classifieds in Dutch-speaking Belgium", "The French-language site 2ememain.be describes itself as the largest classifieds site in Belgium"]
 strengths_fr = ["Principale plateforme généraliste en Belgique néerlandophone", "Le site francophone 2ememain.be se décrit comme le plus grand site de petites annonces de Belgique"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.2dehands.be/q/lego/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1795,10 +2014,11 @@ strengths_fr = ["Principale plateforme généraliste en Suède"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
+size = [{n = 9408, unit = "ads"}]
 
 [[resource.sources]]
 url = "https://www.blocket.se/annonser/hela_sverige?q=lego"
@@ -1823,8 +2043,8 @@ strengths_fr = ["Principale plateforme généraliste en Danemark"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -1851,8 +2071,8 @@ strengths_fr = ["Principale plateforme généraliste en Norvège"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -1866,29 +2086,35 @@ id = "buwizz"
 name = "BuWizz"
 url = "https://buwizz.com/"
 rank = {intl = 1}
-rank_reason_en = "Bluetooth controllers with a rechargeable battery and motors for LEGO Technic, System and train models, the BuWizz 3.0 Pro driving Power Functions, 9V and Powered Up motors; BuWizz 4.0 Ultra announced on Kickstarter on 4 Nov 2026."
-rank_reason_fr = "Contrôleurs Bluetooth à batterie rechargeable et moteurs pour modèles LEGO Technic, System et trains, le BuWizz 3.0 Pro pilotant des moteurs Power Functions, 9V et Powered Up ; BuWizz 4.0 Ultra annoncé sur Kickstarter le 4 nov. 2026."
+rank_reason_en = "Bluetooth controllers with a rechargeable battery and motors for LEGO Technic, System and train models, the BuWizz 3.0 Pro driving Power Functions, 9V and Powered Up motors; BuWizz 4.0 Ultra was on Kickstarter from 4 Nov to 4 Dec 2026."
+rank_reason_fr = "Contrôleurs Bluetooth à batterie rechargeable et moteurs pour modèles LEGO Technic, System et trains, le BuWizz 3.0 Pro pilotant des moteurs Power Functions, 9V et Powered Up ; BuWizz 4.0 Ultra a été sur Kickstarter du 4 nov. au 4 déc. 2026."
 feed = "https://buwizz.com/feed/"
 group = "motors-and-track"
 covers = ["parts"]
 languages = ["en", "sl"]
 countries = ["international"]
-summary_en = "Driven from a phone application: Bluetooth controllers with a rechargeable battery and motors for LEGO Technic, System and train models. BuWizz 4.0 Ultra was announced on Kickstarter on 4 Nov 2026."
-summary_fr = "Pilotés depuis une application mobile : contrôleurs Bluetooth à batterie rechargeable et moteurs pour modèles LEGO Technic, System et trains. BuWizz 4.0 Ultra a été annoncé sur Kickstarter le 4 nov. 2026."
+summary_en = "Driven from a phone application: Bluetooth controllers with a rechargeable battery and motors for LEGO Technic, System and train models. BuWizz 4.0 Ultra was on Kickstarter from 4 Nov to 4 Dec 2026."
+summary_fr = "Pilotés depuis une application mobile : contrôleurs Bluetooth à batterie rechargeable et moteurs pour modèles LEGO Technic, System et trains. BuWizz 4.0 Ultra a été sur Kickstarter du 4 nov. au 4 déc. 2026."
 strengths_en = ["BuWizz 3.0 Pro drives Power Functions, 9V and Powered Up motors", "Replaceable battery, USB-C charging", "Recommended by Eurobricks members for trains and models", "Crowdfunding campaigns on Kickstarter"]
 strengths_fr = ["BuWizz 3.0 Pro pilote des moteurs Power Functions, 9V et Powered Up", "Batterie remplaçable, recharge USB-C", "Recommandé par des membres d'Eurobricks pour les trains et les modèles", "Campagnes de financement participatif sur Kickstarter"]
-weaknesses_en = ["Direct reading of the site blocked (403), content read through a search index", "Shipping to France and tax-inclusive prices not checked", "4.0 Ultra delivery estimated for Feb 2027 (Kickstarter)"]
-weaknesses_fr = ["Lecture directe du site bloquée (403), contenu lu par un index de recherche", "Livraison vers la France et prix taxes comprises non vérifiés", "Livraison du 4.0 Ultra estimée en févr. 2027 (Kickstarter)"]
+weaknesses_en = ["Shop prices shown without VAT: EU VAT is added at checkout; orders ship from the European Union or, for the United States, from a United States warehouse", "4.0 Ultra delivery estimated for Feb 2027 (Kickstarter)"]
+weaknesses_fr = ["Prix de la boutique affichés hors TVA : la TVA de l'Union européenne est ajoutée au paiement ; envois depuis l'Union européenne ou, pour les États-Unis, depuis un entrepôt américain", "Livraison du 4.0 Ultra estimée en févr. 2027 (Kickstarter)"]
 status = "active"
 last_activity = "2026-11-04"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://buwizz.com/shop/buwizz-4-0-ultra/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://buwizz.com/terms-and-conditions/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://brickset.com/article/135926/buwizz-4-0-launches-on-kickstarter"
@@ -1914,9 +2140,10 @@ weaknesses_en = ["Stock arrives by shipping container in waves by region (blog o
 weaknesses_fr = ["Stocks arrivant par conteneurs en vagues selon les régions (blog du 3 juin 2026)", "Plusieurs voies indiquées en rupture dans l'index de recherche"]
 status = "active"
 last_activity = "2026-06-03"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://shop.fxbricks.com/blogs/news/new-products-available"
@@ -1941,25 +2168,26 @@ languages = ["en", "de"]
 countries = ["international"]
 summary_en = "Curves from R24 to R184, many switch types, ballast plates, bridges, UV-printed tiles and automation parts (train detection, motorised points, signals), all in plastic made to fit LEGO trains."
 summary_fr = "Courbes de R24 à R184, nombreux types d'aiguillages, plaques de ballast, ponts, tuiles imprimées en UV et éléments d'automatisation (détection de trains, aiguillages motorisés, signaux), en plastique fait pour les trains LEGO."
-strengths_en = ["Delivery from Poland in 2 to 4 working days within the European Union (as stated)", "Beginner's guide covering radius numbers and switch selection", "Global sponsor of the Brick Train Awards 2026"]
-strengths_fr = ["Livraison depuis la Pologne en 2 à 4 jours ouvrés dans l'Union européenne (selon le site)", "Guide du débutant sur les rayons de courbure et le choix des aiguillages", "Sponsor mondial des Brick Train Awards 2026"]
-weaknesses_en = ["Plastic track for battery-powered trains: no 9V track, a choice the maker explains on its site", "Prices and shipping to France not checked"]
-weaknesses_fr = ["Voie en plastique pour trains à batterie : pas de voie 9V, choix expliqué par le fabricant sur son site", "Prix et livraison vers la France non vérifiés"]
+strengths_en = ["Shipped from Poland: 2 to 4 working days within the European Union, worldwide delivery", "Prices in six currencies; United Kingdom VAT included and United States duties paid at checkout", "Beginner's guide covering radius numbers and switch selection", "Global sponsor of the Brick Train Awards 2026"]
+strengths_fr = ["Expédié depuis la Pologne : 2 à 4 jours ouvrés dans l'Union européenne, livraison dans le monde", "Prix en six devises ; TVA britannique comprise et droits américains payés au paiement", "Guide du débutant sur les rayons et le choix des aiguillages", "Sponsor mondial des Brick Train Awards 2026"]
+weaknesses_en = ["Plastic track for battery-powered trains: no 9V track, a choice the maker explains on its site"]
+weaknesses_fr = ["Voie en plastique pour trains à piles : pas de voie 9V, choix expliqué par le fabricant sur son site"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://trixbrix.eu/en/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://trixbrix.eu/en/9v-track"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://trixbrix.eu/en/payment-and-shipping"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://www.bricktrainawards.com/winners/brick-train-awards-2026/"
@@ -1985,7 +2213,7 @@ weaknesses_en = ["Non-commercial use only", "Instructions only: no parts supply"
 weaknesses_fr = ["Usage non commercial uniquement", "Instructions seulement : pas de fourniture de pièces"]
 status = "active"
 last_activity = "2026-11-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 feed = "https://open-l-gauge.eu/feed/"
@@ -2017,22 +2245,24 @@ summary_en = "Sale of plans of French railway models built 8 studs wide, designe
 summary_fr = "Vente de plans de matériel ferroviaire français construit sur 8 tenons de large, conçus pour systèmes 9V, avec page pratique sur la voie 9V et souscription pour locomotive BB25525 de la SNCF montée."
 strengths_en = ["French prototypes", "Guide comparing 9V, Power Functions and Powered Up, with sources of 9V track"]
 strengths_fr = ["Matériel français", "Guide comparant 9V, Power Functions et Powered Up, avec des sources de voie 9V"]
-weaknesses_en = ["No dated content found: activity not established", "Direct reading meets a verification page, content read through a search index"]
-weaknesses_fr = ["Aucun contenu daté trouvé : activité non établie", "La lecture directe rencontre une page de vérification, contenu lu par un index de recherche"]
+weaknesses_en = ["No dated content found on the pages read", "Subscription paid by PayPal transfer and an email to the maker, no online cart"]
+weaknesses_fr = ["Aucun contenu daté trouvé sur les pages lues", "Souscription réglée par virement PayPal et courriel au fabricant, sans panier en ligne"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "high"
+last_activity = "2026-12-05"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://train-moc.com/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.train-moc.com/trucs-train-9v.html"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "brickville"
@@ -2049,18 +2279,25 @@ summary_en = "Melbourne LEGO store selling retired, vintage and pre-loved sets (
 summary_fr = "À Melbourne, vente de sets LEGO retirés, anciens et d'occasion (vérifiés pour leur complétude par la boutique), de sets neufs et de minifigurines, en ligne avec prix en dollars australiens et néo-zélandais."
 strengths_en = ["Large catalogue of retired and vintage sets", "Physical store in Kensington, Victoria"]
 strengths_fr = ["Large catalogue de sets retirés et anciens", "Boutique physique à Kensington, Victoria"]
-weaknesses_en = ["Collector prices for retired sets", "Shipping destinations not verified"]
-weaknesses_fr = ["Prix de collection pour les sets retirés", "Destinations de livraison non vérifiées"]
+weaknesses_en = ["Collector prices for retired sets", "The Australian store delivers within Australia only; New Zealand has its own store"]
+weaknesses_fr = ["Prix de collection pour les sets retirés", "La boutique australienne livre uniquement en Australie ; la Nouvelle-Zélande a sa propre boutique"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
+brands = []
+ships_to_france = false
 
 [[resource.sources]]
 url = "https://brickville.com.au/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brickville.com.au/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://brickville.co.nz/"
@@ -2085,14 +2322,14 @@ strengths_fr = ["Sets, lots mélangés et minifigurines vendus par des particuli
 weaknesses_en = ["Not specific to LEGO: a search for lego in the used goods section returns mostly cars and wheel rims"]
 weaknesses_fr = ["Pas spécifique à LEGO : la recherche lego dans la rubrique occasion renvoie surtout des voitures et des jantes"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.subito.it/annunci-italia/vendita/hobby-collezionismo/?q=lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2106,26 +2343,27 @@ name = "willhaben"
 url = "https://www.willhaben.at/iad"
 group = "marketplaces"
 rank = {AT = 1}
-rank_reason_en = "Presents itself as the largest digital marketplace in Austria, with a category of its own holding 139940 ads on 25 Nov 2026 and secure payment and parcel shipping through PayLivery."
-rank_reason_fr = "Se présente comme la plus grande place de marché numérique d'Autriche, avec une catégorie dédiée de 139940 annonces le 25 nov. 2026 et un paiement sécurisé et un envoi de colis par PayLivery."
+rank_reason_en = "Presents itself as the largest digital marketplace in Austria, with a category of its own and secure payment and parcel shipping through PayLivery."
+rank_reason_fr = "Se présente comme la plus grande place de marché numérique d'Autriche, avec une catégorie dédiée et paiement sécurisé avec envoi de colis via PayLivery."
 covers = ["second-hand"]
 languages = ["de"]
 countries = ["AT"]
 summary_en = "A LEGO shortcut on the home page and a category of its own, grouped with other brick systems and Playmobil; PayLivery adds secure online payment and parcel shipping to private sales."
 summary_fr = "Un raccourci LEGO en page d'accueil et une catégorie dédiée, regroupée avec d'autres systèmes de briques et Playmobil ; PayLivery ajoute paiement en ligne sécurisé et envoi de colis aux ventes entre particuliers."
-strengths_en = ["139940 ads in the Lego category on 25 Nov 2026", "Presents itself as the largest digital marketplace in Austria, with 14207909 ads in all categories"]
-strengths_fr = ["139940 annonces dans la catégorie Lego le 25 nov. 2026", "Se présente comme la plus grande place de marché numérique d'Autriche, avec 14207909 annonces toutes catégories"]
+strengths_en = ["Category of its own for LEGO, with the number of ads shown", "Presents itself as the largest digital marketplace in Austria"]
+strengths_fr = ["Catégorie dédiée à LEGO, avec le nombre d'annonces affiché", "Se présente comme la plus grande place de marché numérique d'Autriche"]
 weaknesses_en = ["Not specific to LEGO: the category is shared with Playmobil and other brick systems"]
 weaknesses_fr = ["Pas spécifique à LEGO : la catégorie est partagée avec Playmobil et d'autres systèmes de briques"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
+size = [{n = 141405, unit = "ads"}]
 
 [[resource.sources]]
 url = "https://www.willhaben.at/iad/kaufen-und-verkaufen/marktplatz/klemmbausteine-lego-playmobil/lego-5191"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2151,14 +2389,14 @@ strengths_fr = ["Enchères et achat immédiat sur la même page de recherche"]
 weaknesses_en = ["Not specific to LEGO: the search for lego also returns games, figurines and a copy of a LEGO set"]
 weaknesses_fr = ["Pas spécifique à LEGO : la recherche lego renvoie aussi des jeux, des figurines et une copie d'un set de marque LEGO"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.ricardo.ch/de/s/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2172,26 +2410,26 @@ name = "OLX.pl"
 url = "https://www.olx.pl/"
 group = "marketplaces"
 rank = {PL = 1}
-rank_reason_en = "Filter for used or new condition and for ads with shipping; the search for lego lists more than 1000 ads, each showing its last refresh date."
-rank_reason_fr = "Filtre par état, neuf ou occasion, et par annonces avec envoi ; la recherche lego liste plus de 1000 annonces, chacune affichant sa date d'actualisation."
+rank_reason_en = "Filter for used or new condition and for ads with shipping, each ad showing its last refresh date."
+rank_reason_fr = "Filtre par état, neuf ou occasion, et par annonces avec envoi, chaque annonce affichant sa date d'actualisation."
 covers = ["second-hand"]
 languages = ["pl"]
 countries = ["PL"]
-summary_en = "Filter for used or new condition and for ads with shipping; the search for lego lists more than 1000 ads, from single minifigures to a Simpsons Kwik-E-Mart set."
-summary_fr = "Filtre par état, neuf ou occasion, et par annonces avec envoi ; la recherche lego liste plus de 1000 annonces, de la minifigurine seule au set Simpsons Kwik-E-Mart."
-strengths_en = ["Ads show their last refresh date, such as 24 Nov 2026", "Some ads are marked with free delivery"]
-strengths_fr = ["Les annonces affichent leur date d'actualisation, comme le 24 nov. 2026", "Certaines annonces portent la mention de livraison gratuite"]
+summary_en = "Filter for used or new condition and for ads with shipping, from single minifigures to large mixed lots."
+summary_fr = "Filtre par état, neuf ou occasion, et par annonces avec envoi, de la minifigurine seule aux gros lots mélangés."
+strengths_en = ["Ads show their last refresh date", "Some ads are marked with free delivery"]
+strengths_fr = ["Les annonces affichent leur date d'actualisation", "Certaines annonces portent la mention de livraison gratuite"]
 weaknesses_en = ["Not specific to LEGO: the search also returns Duplo and other toys"]
 weaknesses_fr = ["Pas spécifique à LEGO : la recherche renvoie aussi du Duplo et d'autres jouets"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.olx.pl/q-lego/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2205,26 +2443,26 @@ name = "Bazoš.cz"
 url = "https://www.bazos.cz/"
 group = "marketplaces"
 rank = {CZ = 1}
-rank_reason_en = "Free ads browsable without an account, with 1590422 ads online in all categories and 14551 results for the search lego on 25 Nov 2026, each ad showing its posting date."
-rank_reason_fr = "Annonces gratuites consultables sans compte, avec 1590422 annonces en ligne toutes rubriques et 14551 résultats pour la recherche lego le 25 nov. 2026, chaque annonce affichant sa date de publication."
+rank_reason_en = "Free ads browsable without an account, each ad showing its posting date."
+rank_reason_fr = "Annonces gratuites consultables sans compte, chaque annonce affichant sa date de publication."
 covers = ["second-hand"]
 languages = ["cs"]
 countries = ["CZ"]
-summary_en = "Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego returned 14551 results on 25 Nov 2026, some of them unrelated."
-summary_fr = "Gratuit et consultable sans compte, avec des annonces promues datées du jour même ; la recherche lego a renvoyé 14551 résultats le 25 nov. 2026, dont certains sans rapport."
-strengths_en = ["1590422 ads online and 65728 posted in the last 24 hours, all categories", "Each ad shows its posting date"]
-strengths_fr = ["1590422 annonces en ligne et 65728 publiées en 24 heures, toutes rubriques", "Chaque annonce affiche sa date de publication"]
+summary_en = "Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego matches some unrelated ads."
+summary_fr = "Gratuit et consultable sans compte, avec des annonces promues datées du jour même ; la recherche lego renvoie aussi des annonces sans rapport."
+strengths_en = ["Each ad shows its posting date"]
+strengths_fr = ["Chaque annonce affiche sa date de publication"]
 weaknesses_en = ["Not specific to LEGO: the search matches unrelated ads"]
 weaknesses_fr = ["Pas spécifique à LEGO : la recherche renvoie des annonces sans rapport"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.bazos.cz/search.php?hledat=lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2238,26 +2476,26 @@ name = "Bazoš.sk"
 url = "https://www.bazos.sk/"
 group = "marketplaces"
 rank = {SK = 1}
-rank_reason_en = "Free ads browsable without an account, with 1039802 ads online in all categories and 7290 results for the search lego on 25 Nov 2026, each ad showing its posting date."
-rank_reason_fr = "Annonces gratuites consultables sans compte, avec 1039802 annonces en ligne toutes rubriques et 7290 résultats pour la recherche lego le 25 nov. 2026, chaque annonce affichant sa date de publication."
+rank_reason_en = "Free ads browsable without an account, each ad showing its posting date."
+rank_reason_fr = "Annonces gratuites consultables sans compte, chaque annonce affichant sa date de publication."
 covers = ["second-hand"]
 languages = ["sk"]
 countries = ["SK"]
-summary_en = "Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego returned 7290 results on 25 Nov 2026, some of them unrelated."
-summary_fr = "Gratuit et consultable sans compte, avec des annonces promues datées du jour même ; la recherche lego a renvoyé 7290 résultats le 25 nov. 2026, dont certains sans rapport."
-strengths_en = ["1039802 ads online, all categories", "Each ad shows its posting date"]
-strengths_fr = ["1039802 annonces en ligne, toutes rubriques", "Chaque annonce affiche sa date de publication"]
+summary_en = "Free ads that can be browsed without an account, with promoted ads dated the day itself; the search for lego matches some unrelated ads."
+summary_fr = "Gratuit et consultable sans compte, avec des annonces promues datées du jour même ; la recherche lego renvoie aussi des annonces sans rapport."
+strengths_en = ["Each ad shows its posting date"]
+strengths_fr = ["Chaque annonce affiche sa date de publication"]
 weaknesses_en = ["Not specific to LEGO: the search matches unrelated ads"]
 weaknesses_fr = ["Pas spécifique à LEGO : la recherche renvoie des annonces sans rapport"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
-url = "https://www.bazos.sk/search.php?hladat=lego&rubriky=www&hlokalita=&humkreis=25&cenaod=&cenado=&order=&crp=&kitx=ano"
-date = "2026-11-25"
+url = "https://www.bazos.sk/search.php?hladat=lego&rubriky=www"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2271,26 +2509,26 @@ name = "OLX Portugal"
 url = "https://www.olx.pt/"
 group = "marketplaces"
 rank = {PT = 1}
-rank_reason_en = "Filters for OLX delivery and for ads with photos; the search for lego lists more than 1000 ads showing their date, with the delivery service of the platform on part of them."
-rank_reason_fr = "Filtres sur la livraison OLX et sur les photos ; la recherche lego liste plus de 1000 annonces datées, avec le service de livraison de la plateforme sur une partie d'entre elles."
+rank_reason_en = "Filters for OLX delivery and for ads with photos, with the delivery service of the platform on part of the ads."
+rank_reason_fr = "Filtres sur la livraison OLX et sur les photos, avec le service de livraison de la plateforme sur une partie des annonces."
 covers = ["second-hand"]
 languages = ["pt"]
 countries = ["PT"]
-summary_en = "Filter for ads available with OLX delivery and for ads with photos; the search for lego lists more than 1000 ads."
-summary_fr = "Filtres sur la livraison OLX et sur les photos ; la recherche lego liste plus de 1000 annonces."
-strengths_en = ["Ads show their date, such as 24 Nov 2026", "Delivery service of the platform on part of the ads"]
-strengths_fr = ["Les annonces affichent leur date, comme le 24 nov. 2026", "Service de livraison de la plateforme sur une partie des annonces"]
+summary_en = "Filters for ads available with OLX delivery and for ads with photos."
+summary_fr = "Filtres sur la livraison OLX et sur les photos."
+strengths_en = ["Ads show their date", "Delivery service of the platform on part of the ads"]
+strengths_fr = ["Les annonces affichent leur date", "Service de livraison de la plateforme sur une partie des annonces"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.olx.pt/ads/q-lego/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2304,26 +2542,26 @@ name = "Tori.fi"
 url = "https://www.tori.fi/"
 group = "marketplaces"
 rank = {FI = 1}
-rank_reason_en = "Filters for delivery option, condition and seller type with a saved-search alert, newest-first sorting and a map view; more than 29000 ads for the search lego on 25 Nov 2026."
-rank_reason_fr = "Filtres par mode de livraison, état et type de vendeur avec alerte de recherche enregistrée, tri des plus récentes en premier et vue sur carte ; plus de 29000 annonces pour la recherche lego le 25 nov. 2026."
+rank_reason_en = "Filters for delivery option, condition and seller type with a saved-search alert, newest-first sorting and a map view."
+rank_reason_fr = "Filtres par mode de livraison, état et type de vendeur avec alerte de recherche enregistrée, tri des plus récentes en premier et vue sur carte."
 covers = ["second-hand"]
 languages = ["fi"]
 countries = ["FI"]
-summary_en = "Filters for delivery option, condition and seller type, plus a saved-search alert; the search for lego listed more than 29000 ads on 25 Nov 2026, some of them unrelated."
-summary_fr = "Filtres par mode de livraison, état et type de vendeur, avec une alerte de recherche enregistrée ; la recherche lego a listé plus de 29000 annonces le 25 nov. 2026, dont certaines sans rapport."
+summary_en = "Filters for delivery option, condition and seller type, plus a saved-search alert; the search for lego matches some unrelated ads."
+summary_fr = "Filtres par mode de livraison, état et type de vendeur, avec une alerte de recherche enregistrée ; la recherche lego renvoie aussi des annonces sans rapport."
 strengths_en = ["Newest-first sorting", "Map view of the ads"]
 strengths_fr = ["Tri des plus récentes en premier", "Vue des annonces sur une carte"]
 weaknesses_en = ["Not specific to LEGO: the search matches unrelated ads"]
 weaknesses_fr = ["Pas spécifique à LEGO : la recherche renvoie des annonces sans rapport"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.tori.fi/recommerce/forsale/search?q=lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2349,15 +2587,16 @@ strengths_fr = ["Grandes boîtes et collections de sets près de l'acheteur, par
 weaknesses_en = ["Not specific to LEGO", "Many ads are collection only"]
 weaknesses_fr = ["Pas spécifique à LEGO", "Beaucoup d'annonces sont en retrait sur place uniquement"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+size = [{n = 7286, unit = "ads"}]
 
 [[resource.sources]]
 url = "https://www.gumtree.com/search?q=lego"
-date = "2026-11-25"
-kind = "official"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.gumtree.com/"
@@ -2370,27 +2609,28 @@ name = "Kijiji"
 url = "https://www.kijiji.ca/"
 group = "marketplaces"
 rank = {CA = 1}
-rank_reason_en = "Interface switchable between English and French, with 31492 ads for the search lego across Canada on 25 Nov 2026, a filter for verified ads and notifications of new ads."
-rank_reason_fr = "Site bilingue, bascule d'un clic de langue, avec 31492 annonces pour la recherche lego dans tout le pays le 25 nov. 2026, un filtre des annonces vérifiées et des notifications de nouvelles annonces."
+rank_reason_en = "Interface switchable between English and French, with a filter for verified ads and notifications of new ads."
+rank_reason_fr = "Interface bilingue, avec un filtre des annonces vérifiées et des notifications de nouvelles annonces."
 covers = ["second-hand"]
 languages = ["en", "fr"]
 countries = ["CA"]
-summary_en = "Interface switchable between English and French; the search for lego returned 31492 ads across Canada on 25 Nov 2026, 31489 of them in Buy and Sell."
-summary_fr = "Site bilingue, bascule d'un clic de langue ; la recherche lego a renvoyé 31492 annonces dans tout le pays le 25 nov. 2026, dont 31489 dans Acheter et vendre."
+summary_en = "Interface switchable between English and French, across all of Canada."
+summary_fr = "Site bilingue, bascule d'un clic de langue, pour tout le Canada."
 strengths_en = ["Filter for verified ads", "Notification when new ads matching the search are posted"]
 strengths_fr = ["Filtre des annonces vérifiées", "Notification lors de la publication de nouvelles annonces correspondant à la recherche"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+size = [{n = 31965, unit = "ads"}]
 
 [[resource.sources]]
 url = "https://www.kijiji.ca/b-canada/lego/k0l0"
-date = "2026-11-25"
-kind = "official"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.kijiji.ca/"
@@ -2403,26 +2643,27 @@ name = "DoneDeal"
 url = "https://www.donedeal.ie/"
 group = "marketplaces"
 rank = {IE = 1}
-rank_reason_en = "Seller rating and ad age shown on each private-seller ad, with 631 ads for the search lego on 25 Nov 2026."
-rank_reason_fr = "Note du vendeur et ancienneté affichées sur chaque annonce de particulier, avec 631 annonces pour la recherche lego le 25 nov. 2026."
+rank_reason_en = "Seller rating and ad age shown on each private-seller ad."
+rank_reason_fr = "Note du vendeur et ancienneté affichées sur chaque annonce de particulier."
 covers = ["second-hand"]
 languages = ["en"]
 countries = ["IE"]
-summary_en = "Seller rating and ad age shown on each private-seller ad; the search for lego returned 631 ads on 25 Nov 2026, from lots at 1 € to a 375 € bundle."
-summary_fr = "Note du vendeur et ancienneté affichées sur chaque annonce de particulier ; la recherche lego a renvoyé 631 annonces le 25 nov. 2026, de lots à 1 € à un ensemble à 375 €."
+summary_en = "Seller rating and ad age shown on each private-seller ad, from lots at 1 € to bundles at several hundred euros."
+summary_fr = "Note du vendeur et ancienneté affichées sur chaque annonce de particulier, de lots à 1 € à des ensembles à plusieurs centaines d'euros."
 strengths_en = ["Seller ratings shown on ads, such as 4.5 and 5", "Ads dated by age in minutes, hours or days"]
 strengths_fr = ["Notes des vendeurs affichées sur les annonces, comme 4.5 et 5", "Annonces datées par ancienneté en minutes, heures ou jours"]
 weaknesses_en = ["Not specific to LEGO"]
 weaknesses_fr = ["Pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+size = [{n = 631, unit = "ads"}]
 
 [[resource.sources]]
 url = "https://www.donedeal.ie/all?words=lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2438,7 +2679,7 @@ group = "marketplaces"
 rank = {ZA = 1}
 rank_reason_en = "Auctions, Buy Now and Offers in one marketplace, operating since 1999 under the name bidorbuy and renamed Bob Shop in Mar 2023, with buyer protection stated on the platform."
 rank_reason_fr = "Enchères, achat immédiat et offres dans une même place de marché, active depuis 1999 sous le nom bidorbuy et renommée Bob Shop en mars 2023, avec protection des acheteurs annoncée par la plateforme."
-covers = ["official", "second-hand"]
+covers = ["official", "second-hand", "alternative"]
 languages = ["en"]
 countries = ["ZA"]
 summary_en = "Auctions, Buy Now and Offers in one marketplace; its LEGO and building toys category mixes new sets, used lots described as complete, loose minifigures and other brands such as Cobi."
@@ -2448,14 +2689,15 @@ strengths_fr = ["Actif depuis 1999 sous le nom bidorbuy, renommé Bob Shop en ma
 weaknesses_en = ["Not specific to LEGO: the category also holds other building toys"]
 weaknesses_fr = ["Pas spécifique à LEGO : la catégorie contient aussi d'autres jeux de construction"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+brands = ["cobi"]
 
 [[resource.sources]]
 url = "https://www.bobshop.co.za/toys-hobbies/lego-building-toys/c/5517"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2469,31 +2711,31 @@ name = "todocoleccion"
 url = "https://www.todocoleccion.net/"
 group = "marketplaces"
 rank = {ES = 2}
-rank_reason_en = "Collectors' auctions and fixed-price lots with a LEGO category of vintage items, such as a 1960s System lot at 1850 € and a 1988 catalogue at 3 €, that general classifieds rarely list."
-rank_reason_fr = "Enchères et lots à prix fixe pour collectionneurs avec une catégorie LEGO d'objets anciens, comme un lot System des années 1960 à 1850 € et un catalogue de 1988 à 3 €, que les petites annonces généralistes listent rarement."
+rank_reason_en = "Collectors' auctions and fixed-price lots with a LEGO category of vintage items, such as 1960s System lots and old catalogues, that general classifieds rarely list."
+rank_reason_fr = "Enchères et lots à prix fixe pour collectionneurs avec une catégorie d'objets anciens LEGO, comme des lots System des années 1960 et d'anciens catalogues, que les petites annonces généralistes listent rarement."
 covers = ["second-hand"]
 languages = ["es", "en"]
 countries = ["ES"]
-summary_en = "Collectors' auctions and fixed-price lots, with a LEGO construction games category of vintage items: a 1960s System lot at 1850 €, catalogues such as the 1988 one at 3 €."
-summary_fr = "Enchères et lots à prix fixe pour collectionneurs, avec une catégorie d'objets anciens LEGO : un lot System des années 1960 à 1850 €, des catalogues comme celui de 1988 à 3 €."
+summary_en = "Collectors' auctions and fixed-price lots, with a LEGO construction games category of vintage items such as 1960s System lots and old catalogues."
+summary_fr = "Enchères et lots à prix fixe pour collectionneurs, avec une catégorie d'objets anciens LEGO comme des lots System des années 1960 et d'anciens catalogues."
 strengths_en = ["Vintage and retired lots that general classifieds rarely list", "Auctions with bid counts alongside fixed-price lots"]
 strengths_fr = ["Lots anciens et retirés que les petites annonces généralistes listent rarement", "Enchères avec nombre d'offres à côté de lots à prix fixe"]
 weaknesses_en = ["General collectibles catalogue, not specific to LEGO"]
 weaknesses_fr = ["Catalogue généraliste de collection, pas spécifique à LEGO"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.todocoleccion.net/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.todocoleccion.net/juegos-construccion-lego/lego~x192953820"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2515,13 +2757,14 @@ weaknesses_en = ["Only genuine LEGO bricks are bought: imitation brands are refu
 weaknesses_fr = ["Seules les briques de marque LEGO authentiques sont rachetées : les marques d'imitation sont refusées", "Les offres de reprise suivent un modèle de revendeur, sous les prix de collection", "Pas de devis par téléphone : évaluation en magasin ; le stock varie d'un magasin à l'autre"]
 status = "active"
 last_activity = "2026-11-21"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://bricksandminifigs.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2557,6 +2800,7 @@ last_activity = "2026-11-21"
 checked = "2026-11-25"
 added = "2026-11-25"
 confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://bricktraders.co.uk/"
@@ -2591,6 +2835,7 @@ last_activity = "2026-11-24"
 checked = "2026-11-25"
 added = "2026-11-25"
 confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://hadleybricks.co.uk/"
@@ -2625,6 +2870,7 @@ last_activity = "2026-11-24"
 checked = "2026-11-25"
 added = "2026-11-25"
 confidence = "high"
+brands = []
 
 [[resource.sources]]
 url = "https://www.barando.de/"
@@ -2654,19 +2900,19 @@ brands = ["gobricks"]
 ships_to_france = true
 summary_en = "Exclusive overseas agent for GoBricks: loose parts by the piece, an upload tool matching Studio, Rebrickable and CSV lists, and brick kits made from designers' parts lists on a free quote."
 summary_fr = "Agent exclusif de GoBricks à l'étranger : pièces détachées à l'unité, outil d'import comparant les listes Studio, Rebrickable et CSV, et kits de briques tirés des listes de pièces de concepteurs, sur devis gratuit."
-strengths_en = ["Upload of Studio, Rebrickable or custom files to check availability, with a stated match rate above 95%", "Free global shipping over $20", "Discount codes by order size, from 10% to 16%"]
-strengths_fr = ["Import de fichiers Studio, Rebrickable ou personnalisés pour vérifier la disponibilité, avec un taux de correspondance annoncé supérieur à 95 %", "Livraison mondiale gratuite au-delà de 20 $", "Codes de réduction selon le montant, de 10 % à 16 %"]
+strengths_en = ["Upload of Studio, Rebrickable or custom files to check availability, with a stated match rate above 95%", "Free shipping over $20 ($30 for the United States)", "Discount codes by order size, from 10% to 16%"]
+strengths_fr = ["Dépôt de fichiers Studio, Rebrickable ou personnalisés pour vérifier la disponibilité, avec un taux de correspondance annoncé supérieur à 95 %", "Livraison gratuite dès 20 dollars (30 dollars pour les États-Unis)", "Codes de réduction selon le montant de la commande, de 10 % à 16 %"]
 weaknesses_en = ["Prices in US dollars", "Surcharge of $5.60 on orders to the European Union", "Out-of-stock items take about 15 days; in-stock orders about 5 working days"]
 weaknesses_fr = ["Prix en dollars américains", "Supplément de 5.60 $ sur les commandes vers l'Union européenne", "Articles en rupture : environ 15 jours ; commandes en stock : environ 5 jours ouvrés"]
 status = "active"
-last_activity = "2026-11-18"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://wobrick.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2689,6 +2935,7 @@ last_activity = "2026-11-23"
 checked = "2026-11-25"
 added = "2026-11-25"
 confidence = "high"
+brands = ["gobricks"]
 
 [[resource.sources]]
 url = "https://www.lesdiy.de/"
@@ -2710,9 +2957,6 @@ id = "united-bricks"
 name = "United Bricks"
 url = "https://www.unitedbricks.com/"
 group = "custom-minifigures-and-accessories"
-rank = {intl = 5}
-rank_reason_en = "Historical and military figures printed in the United Kingdom by UV process on new LEGO parts, with a monthly Brick Legends Box on one-time or subscription terms."
-rank_reason_fr = "Figurines historiques et militaires imprimées au Royaume-Uni par procédé UV sur des pièces LEGO neuves, avec une Brick Legends Box mensuelle à l'unité ou par abonnement."
 covers = ["minifigures", "custom-builds", "parts"]
 languages = ["en"]
 countries = ["GB", "international"]
@@ -2720,28 +2964,29 @@ summary_en = "Historical and military figures printed in the United Kingdom on n
 summary_fr = "Figurines historiques et militaires imprimées au Royaume-Uni sur des pièces de marque LEGO neuves, avec une Brick Legends Box mensuelle à l'unité ou par abonnement ; revend aussi des pièces BrickArms."
 strengths_en = ["Army builder figures from £8.75, with 10% off for 10 or more on selected figures", "Printed in house by UV process on genuine new LEGO parts (as stated)", "Brick Legends Box in one-time, 3-month and 6-month subscription options"]
 strengths_fr = ["Figurines d'armées dès 8.75 £, 10 % de moins à partir de 10 sur certaines figurines", "Impression dans l'atelier par procédé UV sur des pièces LEGO authentiques neuves (selon la boutique)", "Brick Legends Box à l'unité ou en abonnement de 3 ou 6 mois"]
-weaknesses_en = ["Prices shown excluding VAT", "Bulky items cost extra postage, more for international customers", "Products for ages 14 and over"]
-weaknesses_fr = ["Prix affichés hors TVA", "Frais de port supplémentaires pour les articles volumineux, plus élevés à l'international", "Produits pour 14 ans et plus"]
+weaknesses_en = ["Prices shown excluding VAT", "Bulky items cost extra postage, more for international customers", "Europe by Royal Mail in 5 to 10 working days; products for ages 14 and over"]
+weaknesses_fr = ["Prix affichés hors TVA", "Les articles volumineux coûtent un port supplémentaire, plus élevé à l'international", "Europe par Royal Mail en 5 à 10 jours ouvrés ; produits pour 14 ans et plus"]
 status = "active"
 last_activity = "2026-10-30"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://www.unitedbricks.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.unitedbricks.com/delivery-and-returns-policy"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://www.unitedbricks.com/product-page/ww1-french-mg-team"
 date = "2026-11-25"
 kind = "read"
-
-[[resource.sources]]
-url = "https://www.globuya.com/GB/Castle-Douglas/787311797964737/United-Bricks"
-date = "2026-10-30"
-kind = "third-party"
 
 [[resource]]
 id = "firestar-toys"
@@ -2752,31 +2997,35 @@ covers = ["official", "minifigures", "custom-builds", "parts"]
 languages = ["en"]
 countries = ["GB", "international"]
 ships_to_france = true
-summary_en = "Own designs, 3D-printed upgrades and buildable mini sets, plus parts by BrickArms, BrickForge and BrickWarriors; StarPoints loyalty rewards and themed events such as Halloween 2026."
-summary_fr = "Créations propres, améliorations imprimées en 3D et mini sets à construire, plus pièces BrickArms, BrickForge et BrickWarriors ; points de fidélité StarPoints et événements à thème comme Halloween 2026."
-strengths_en = ["Delivery to the United Kingdom, the United States, the European Union and the rest of the world", "Bespoke printing service and trade accounts", "News page updated on 24 Nov 2026"]
-strengths_fr = ["Livraison au Royaume-Uni, aux États-Unis, dans l'Union européenne et dans le reste du monde", "Service d'impression sur mesure et comptes professionnels", "Page d'actualités mise à jour le 24 nov. 2026"]
-weaknesses_en = ["Dispatch 3 to 7 working days, plus 5 working days for personalised items"]
-weaknesses_fr = ["Expédition en 3 à 7 jours ouvrés, plus 5 jours ouvrés pour les articles personnalisés"]
+summary_en = "Own designs, 3D-printed upgrades and buildable mini sets, plus parts by BrickArms, BrickForge and BrickWarriors; StarPoints loyalty rewards."
+summary_fr = "Créations propres, améliorations imprimées en 3D et mini sets à construire, plus pièces BrickArms, BrickForge et BrickWarriors ; points de fidélité StarPoints."
+strengths_en = ["Delivery to the United Kingdom, the United States, the European Union and the rest of the world", "Bespoke printing service and trade accounts", "News page updated on 1 Dec 2026"]
+strengths_fr = ["Livraison au Royaume-Uni, aux États-Unis, dans l'Union européenne et dans le reste du monde", "Service d'impression sur mesure et comptes professionnels", "Page d'actualités mise à jour le 1er déc. 2026"]
+weaknesses_en = ["Dispatch 3 to 7 working days, plus 5 working days for personalised items", "Prices in pounds sterling"]
+weaknesses_fr = ["Expédition en 3 à 7 jours ouvrés, plus 5 jours ouvrés pour les articles personnalisés", "Prix en livres sterling"]
 status = "active"
-last_activity = "2026-11-24"
-checked = "2026-11-25"
+last_activity = "2026-12-01"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
+rank = {intl = 1}
+rank_reason_en = "Largest range of the group read at the source: custom design and printed minifigures, heads, hair and accessories, plus parts by BrickArms, BrickForge and BrickWarriors, delivered to the United Kingdom, the United States, the European Union and the rest of the world, with a news page updated on 1 Dec 2026."
+rank_reason_fr = "Plus large gamme du groupe lue à la source : minifigurines, têtes, cheveux et accessoires de conception et d'impression sur mesure, plus pièces BrickArms, BrickForge et BrickWarriors, livrés au Royaume-Uni, aux États-Unis, dans l'Union européenne et dans le reste du monde, avec une page d'actualités mise à jour le 1er déc. 2026."
+brands = []
 
 [[resource.sources]]
 url = "https://www.firestartoys.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.firestartoys.com/news-and-updates.htm"
-date = "2026-11-24"
+date = "2026-12-01"
 kind = "official"
 
 [[resource.sources]]
 url = "https://www.firestartoys.com/delivery-and-returns.htm"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2791,18 +3040,24 @@ summary_en = "Swords, helms, backpacks and firearms for minifigures, sold singly
 summary_fr = "Épées, casques, sacs à dos et armes à feu pour minifigurines, à l'unité ou en cartons de gros de 12 ; sachet aléatoire de 10 pièces arrêtées ou mal imprimées à 5 $."
 strengths_en = ["Wholesale case of 12 assorted tactical character packs", "Sale prices of 30% on several items on the page read"]
 strengths_fr = ["Carton de gros de 12 packs de personnage tactique assortis", "Prix soldés à 30 % sur plusieurs articles de la page lue"]
-weaknesses_en = ["Prices in US dollars", "Several items sold out on the page read"]
-weaknesses_fr = ["Prix en dollars américains", "Plusieurs articles épuisés sur la page lue"]
+weaknesses_en = ["Prices in US dollars, minimum order 10 dollars", "Several items sold out on the page read", "International orders shipped by USPS with a customs number only"]
+weaknesses_fr = ["Prix en dollars, commande minimale de 10 dollars", "Plusieurs articles épuisés sur la page lue", "Envois internationaux par USPS avec un simple numéro de douane"]
 status = "active"
 last_activity = "2026-11-05"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://brickforge.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://brickforge.com/pages/faq"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "minifig-co"
@@ -2820,9 +3075,10 @@ weaknesses_en = ["Prices in US dollars", "Military and Star Wars themes dominate
 weaknesses_fr = ["Prix en dollars américains", "Les thèmes militaires et Star Wars dominent la gamme"]
 status = "active"
 last_activity = "2026-10-28"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
+ships_to_france = true
 
 [[resource.sources]]
 url = "https://minifigco.com/"
@@ -2848,18 +3104,18 @@ weaknesses_en = ["Seasonal kits are limited releases, available until Christmas"
 weaknesses_fr = ["Les kits saisonniers sont des séries limitées, disponibles jusqu'à Noël"]
 status = "active"
 last_activity = "2026-11-13"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://bricktracks.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://bricktracks.com/pages/about-us"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2911,7 +3167,7 @@ weaknesses_en = ["Single product category: train wheels"]
 weaknesses_fr = ["Une seule catégorie de produits : les roues de train"]
 status = "active"
 last_activity = "2026-09-20"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
@@ -2932,15 +3188,61 @@ summary_en = "LED kits for sets by theme, from Architecture and Technic to Star 
 summary_fr = "Kits LED pour sets par thème, d'Architecture et Technic à Star Wars et Harry Potter, plus vitrines et supports pour sets et minifigurines, pièces personnalisées, têtes et torses imprimés."
 strengths_en = ["Prices shown in koruna or in euros", "Blog with articles, the latest dated 9 Apr 2026"]
 strengths_fr = ["Prix affichés en couronnes ou en euros", "Blog d'articles, le dernier daté du 9 avr. 2026"]
-weaknesses_en = ["Interface in Czech"]
-weaknesses_fr = ["Interface en tchèque"]
+weaknesses_en = ["Interface in Czech", "Delivers to the Czech Republic and Slovakia (shipping page)"]
+weaknesses_fr = ["Interface en tchèque", "Livre en République tchèque et en Slovaquie (page de livraison)"]
 status = "active"
 last_activity = "2026-04-09"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+ships_to_france = false
 
 [[resource.sources]]
 url = "https://www.24brick.cz/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
+
+[[resource.sources]]
+url = "https://www.24brick.cz/doprava-a-platba/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "bam-good-bricks"
+name = "BAM Good Bricks"
+url = "https://bamgoodbricks.com/"
+group = "second-hand-shops"
+rank = {US = 2}
+rank_reason_en = "Preowned sets of 100 dollars or more verified complete by the shop, bulk bricks sold by weight, a trade-in offer promised above competitors and online sales across the United States from a showroom in Lewisville, Texas."
+rank_reason_fr = "Sets d'occasion de 100 dollars ou plus vérifiés complets par la boutique, briques en vrac vendues au poids, offre de reprise annoncée au-dessus des concurrents et vente en ligne dans tous les États-Unis depuis un magasin à Lewisville (Texas)."
+covers = ["official", "second-hand", "parts", "minifigures"]
+languages = ["en"]
+countries = ["US", "CA", "GB", "AU"]
+ships_to_france = false
+summary_en = "Sets of 100 dollars or more checked complete piece by piece, bulk bricks washed and sold by weight, and trade-ins; also a retail showroom."
+summary_fr = "Sets de 100 dollars ou plus vérifiés complets pièce par pièce, briques en vrac lavées et vendues au poids, et reprises ; avec aussi un magasin."
+strengths_en = ["Condition grades for sets and minifigures explained in the FAQ", "Orders of 100 dollars or more ship free within the contiguous United States", "Ships to the United States, Canada, the United Kingdom and Australia, with duties and taxes shown at checkout"]
+strengths_fr = ["Grades d'état des sets et des figurines expliqués dans la FAQ", "Livraison gratuite dès 100 dollars aux États-Unis continentaux", "Livre aux États-Unis, au Canada, au Royaume-Uni et en Australie, avec droits et taxes affichés au paiement"]
+weaknesses_en = ["Does not ship to France", "Preowned sets, bulk bricks and preowned minifigures cannot be returned", "Prices in US dollars"]
+weaknesses_fr = ["Ne livre pas en France", "Sets d'occasion, vrac et figurines d'occasion non retournables", "Prix en dollars"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+brands = []
+
+[[resource.sources]]
+url = "https://bamgoodbricks.com/pages/faq"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://bamgoodbricks.com/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://bamgoodbricks.com/"
+date = "2026-12-05"
+kind = "read"

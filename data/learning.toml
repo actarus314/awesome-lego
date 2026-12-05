@@ -77,14 +77,14 @@ strengths_fr = ["Catalogue de près de 2500 pièces actuelles", "Édition imprim
 weaknesses_en = ["English only"]
 weaknesses_fr = ["Anglais uniquement"]
 status = "active"
-last_activity = "2026-10-31"
-checked = "2026-11-23"
+last_activity = "2026-11-26"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://brickarchitect.com/"
-date = "2026-10-31"
+date = "2026-11-26"
 kind = "read"
 
 [[resource]]
@@ -104,13 +104,13 @@ weaknesses_en = ["Latest dated item seen on the home page is from Nov 2020"]
 weaknesses_fr = ["Le dernier élément daté visible sur la page d'accueil remonte à nov. 2020"]
 status = "active"
 last_activity = "2020-11-30"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://swooshable.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -134,7 +134,7 @@ weaknesses_en = ["Latest post seen dates from Apr 2025"]
 weaknesses_fr = ["Dernier article vu daté d'avr. 2025"]
 status = "active"
 last_activity = "2025-04-03"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -170,7 +170,7 @@ weaknesses_en = ["English only", "Centred on Technic"]
 weaknesses_fr = ["Anglais uniquement", "Centré sur Technic"]
 status = "active"
 last_activity = "2026-07-24"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -201,13 +201,13 @@ strengths_fr = ["Comparaisons mesurées, par exemple quatre sources d'alimentati
 weaknesses_en = ["English only", "Page dates not shown"]
 weaknesses_fr = ["Anglais uniquement", "Dates des pages non affichées"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.philohome.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -215,8 +215,8 @@ id = "bricks-stackexchange"
 name = "Bricks Stack Exchange"
 url = "https://bricks.stackexchange.com/"
 rank = {intl = 3, en = 3}
-rank_reason_en = "Question and answer site on LEGO and compatible bricks covering clone identification, plastics and compatibility measurement, newest questions dated 3 Nov 2026; answer quality varies."
-rank_reason_fr = "Site de questions et réponses sur les briques LEGO et compatibles (identification de copies, plastiques, mesure de compatibilité), dernières questions datées du 3 nov. 2026 ; qualité des réponses variable."
+rank_reason_en = "Question and answer site on LEGO and compatible bricks covering clone identification, plastics and compatibility measurement, newest questions dated 19 Nov 2026; answer quality varies."
+rank_reason_fr = "Site de questions et réponses sur les briques LEGO et compatibles (identification de copies, plastiques, mesure de compatibilité), dernières questions datées du 19 nov. 2026 ; qualité des réponses variable."
 feed = "https://bricks.stackexchange.com/feeds"
 group = "guides"
 regime = "activity"
@@ -226,20 +226,20 @@ countries = ["international"]
 access = "free"
 summary_en = "Questions and answers on LEGO and compatible bricks: identification of parts and clones, plastics, cleaning, compatibility measurement, building problems."
 summary_fr = "Questions et réponses sur LEGO et les briques compatibles : identification de pièces et de clones, matières plastiques, nettoyage, mesure de la compatibilité, problèmes de construction."
-strengths_en = ["Newest questions dated 3 Nov", "Answers on clutch power testing and on plastics of different brands"]
-strengths_fr = ["Questions les plus récentes datées du 3 nov.", "Réponses sur les essais de force de maintien et sur les plastiques de différentes marques"]
+strengths_en = ["Newest questions dated 19 Nov", "Answers on clutch power testing and on plastics of different brands"]
+strengths_fr = ["Questions les plus récentes datées du 19 nov.", "Réponses sur les essais de force de maintien et sur les plastiques de différentes marques"]
 weaknesses_en = ["Answer quality varies; some answers date from 2013 to 2016"]
 weaknesses_fr = ["La qualité des réponses varie ; certaines datent de 2013 à 2016"]
 status = "active"
-last_activity = "2026-11-03"
-checked = "2026-11-23"
+last_activity = "2026-11-19"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = ["cobi", "mould-king", "xingbao", "nifeliz", "nanoblock"]
 
 [[resource.sources]]
 url = "https://bricks.stackexchange.com/questions"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -259,13 +259,13 @@ weaknesses_en = ["English only", "Glossary not dated"]
 weaknesses_fr = ["Anglais uniquement", "Glossaire non daté"]
 status = "active"
 last_activity = "2026-11-07"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://sealug.org/glossary/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -292,14 +292,14 @@ strengths_fr = ["Couvre les termes de l'entreprise, de la communauté et des gam
 weaknesses_en = ["Page not dated; some entries describe older situations"]
 weaknesses_fr = ["Page non datée ; certaines entrées décrivent des situations anciennes"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.hellobricks.com/lexique-lego/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "spielzeug-fuchs-lexikon"
@@ -320,15 +320,15 @@ strengths_fr = ["Explique en allemand les techniques SNOT et studless"]
 weaknesses_en = ["Published by a shop", "Page not dated"]
 weaknesses_fr = ["Publié par une boutique", "Page non datée"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://spielzeug-fuchs.de/das-klemmbaustein-lexikon/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "lego-cleaning-help"
@@ -347,13 +347,13 @@ strengths_fr = ["Source primaire", "Conseils distincts pour les pièces électro
 weaknesses_en = ["Concerns official LEGO pieces; other brands may differ"]
 weaknesses_fr = ["Concerne les pièces de marque LEGO ; les autres marques peuvent différer"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/service/help-topics/article/cleaning-your-lego-bricks"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -376,13 +376,13 @@ strengths_fr = ["Source primaire sur les matériaux de LEGO"]
 weaknesses_en = ["Says nothing about other manufacturers' materials"]
 weaknesses_fr = ["Ne dit rien des matériaux des autres fabricants"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/service/help-topics/article/what-lego-bricks-are-made-of"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -404,7 +404,7 @@ strengths_fr = ["Source primaire, texte intégral", "Explique pourquoi les briqu
 weaknesses_en = ["Concerns the shape of the brick only, not copies of sets, logos or packaging", "Legal text, not a buyer's guide"]
 weaknesses_fr = ["Ne concerne que la forme de la brique, pas les copies de sets, de logos ou d'emballages", "Texte juridique, pas un guide d'achat"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -438,15 +438,15 @@ strengths_fr = ["Vue d'ensemble avec références"]
 weaknesses_en = ["Collaborative text, may change"]
 weaknesses_fr = ["Texte collaboratif, susceptible de changer"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = ["bluebrixx", "cada", "cobi", "jiestar", "jmbricklayer", "lumibricks", "mattel-brick-shop", "mould-king", "nifeliz", "pantasy", "keeppley", "reobrix", "sembo-block", "sluban", "xingbao"]
 
 [[resource.sources]]
 url = "https://en.wikipedia.org/wiki/Lego_clone"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "lego-fair-play"
@@ -465,14 +465,14 @@ strengths_fr = ["Source primaire sur la position du titulaire de la marque"]
 weaknesses_en = ["Brand owner's viewpoint"]
 weaknesses_fr = ["Point de vue du titulaire de la marque"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/legal/notices-and-policies/fair-play"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "douane-contrefacon"
@@ -493,14 +493,14 @@ strengths_fr = ["Source officielle", "Les jouets figurent parmi les produits con
 weaknesses_en = ["General page, not specific to bricks"]
 weaknesses_fr = ["Page générale, non spécifique aux briques"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.douane.gouv.fr/comment-eviter-les-contrefacons"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://www.douane.gouv.fr/actualites/saisie-de-plus-de-5-000-boites-de-contrefacons-de-jouets-par-les-douaniers-du-havre"
@@ -527,7 +527,7 @@ weaknesses_en = ["General scope, states that it does not assess the LEGO brand o
 weaknesses_fr = ["Portée générale, précise ne porter aucune appréciation sur la marque LEGO ni sur un vendeur", "Les décisions consultées concernent des professionnels, pas un particulier achetant une seule boîte"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
@@ -535,7 +535,7 @@ brands = []
 [[resource.sources]]
 url = "https://kohenavocats.fr/2026/11/22/faux-lego-lego-chinois-contrefacon-brique-compatible-legal-remboursement/"
 date = "2026-11-22"
-kind = "third-party"
+kind = "read"
 
 [[resource]]
 id = "lego-history"
@@ -557,13 +557,13 @@ strengths_fr = ["Source primaire", "Article sur le rachat en 1981 des droits de 
 weaknesses_en = ["Company viewpoint"]
 weaknesses_fr = ["Point de vue de l'entreprise"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/history"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -590,13 +590,13 @@ strengths_fr = ["Liens vers les brevets", "Explique les fentes d'extrémité et 
 weaknesses_en = ["Index page with editorial comments of the museum"]
 weaknesses_fr = ["Page d'index avec des commentaires éditoriaux du musée"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.brightontoymuseum.co.uk/index/Category:Self-Locking_Building_Bricks_%28Kiddicraft%29"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -615,7 +615,7 @@ strengths_fr = ["Source primaire avec dessins et revendications"]
 weaknesses_en = ["Technical legal text", "Expired"]
 weaknesses_fr = ["Texte juridique technique", "Expiré"]
 status = "archived"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -630,28 +630,28 @@ name = "Wikipedia: History of Lego"
 url = "https://en.wikipedia.org/wiki/History_of_Lego"
 group = "history"
 rank = {intl = 4, en = 4}
-rank_reason_en = "Encyclopedia article on Kiddicraft samples, the 1949 bricks and the 1958 tube design, updated on 16 Nov 2026; collaborative text that may change."
-rank_reason_fr = "Article d'encyclopédie sur les échantillons Kiddicraft, les briques de 1949 et le tube de 1958, mis à jour le 16 nov. 2026 ; texte collaboratif susceptible de changer."
+rank_reason_en = "Encyclopedia article on Kiddicraft samples, the 1949 bricks and the 1958 tube design, updated on 30 Nov 2026; collaborative text that may change."
+rank_reason_fr = "Article d'encyclopédie sur les échantillons Kiddicraft, les briques de 1949 et le tube de 1958, mis à jour le 30 nov. 2026 ; texte collaboratif susceptible de changer."
 covers = ["learning"]
 languages = ["en"]
 countries = ["international"]
 access = "free"
 summary_en = "Kiddicraft samples, the 1949 Automatic Binding Bricks, the 1958 tube design and later development, in an encyclopedia article on the history of LEGO."
 summary_fr = "Échantillons Kiddicraft, Automatic Binding Bricks de 1949, conception à tubes de 1958 et développements ultérieurs, dans un article encyclopédique sur l'histoire de LEGO."
-strengths_en = ["Referenced, updated on 16 Nov 2026"]
-strengths_fr = ["Référencé, mis à jour le 16 nov. 2026"]
+strengths_en = ["Referenced, updated on 30 Nov 2026"]
+strengths_fr = ["Référencé, mis à jour le 30 nov. 2026"]
 weaknesses_en = ["Collaborative text, may change"]
 weaknesses_fr = ["Texte collaboratif, susceptible de changer"]
 status = "active"
-last_activity = "2026-11-16"
-checked = "2026-11-23"
+last_activity = "2026-11-30"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 
 [[resource.sources]]
 url = "https://en.wikipedia.org/wiki/History_of_Lego"
-date = "2026-11-16"
-kind = "indexed"
+date = "2026-11-30"
+kind = "read"
 
 [[resource]]
 id = "loc-lego-patent-law"
@@ -671,7 +671,7 @@ weaknesses_en = ["Dated 2018"]
 weaknesses_fr = ["Daté de 2018"]
 status = "archived"
 last_activity = "2018-01-29"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -697,7 +697,7 @@ weaknesses_en = ["Dated 2019"]
 weaknesses_fr = ["Daté de 2019"]
 status = "archived"
 last_activity = "2019-02-07"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -727,19 +727,19 @@ strengths_fr = ["Lancera sa propre saison de compétition en 2027-2028, programm
 weaknesses_en = ["Aimed at schools and teachers, not at adult builders", "Details of the 2027-2028 season not given on the partnership update page; structure and competition format under review"]
 weaknesses_fr = ["Destiné aux écoles et aux enseignants, pas aux constructeurs adultes", "Détails de la saison 2027-2028 non donnés sur la page d'annonce du partenariat ; structure et format de la compétition à l'étude"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://education.lego.com/en-us/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://education.lego.com/en-us/first-lego-league/partnership-update/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -763,8 +763,8 @@ strengths_fr = ["Compétition de robotique et d'innovation pour les 5 à 16 ans,
 weaknesses_en = ["Registration and fees depend on the regional partner"]
 weaknesses_fr = ["Inscription et frais selon le partenaire régional"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 recurrence_en = "Yearly season, August to spring"
@@ -772,12 +772,12 @@ recurrence_fr = "Saison annuelle, d'août au printemps"
 
 [[resource.sources]]
 url = "https://firstlegoleague.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://education.lego.com/en-us/first-lego-league/partnership-update/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -786,7 +786,7 @@ name = "FIRST LEGO League France"
 url = "https://firstlegoleaguefrance.fr/"
 group = "education-and-competitions"
 rank = {FR = 1}
-rank_reason_en = "Local partners and calendar of the 2026-2027 BIOGLOW season in France, Challenge level for ages 9 to 16; only fiche of the group serving France."
+rank_reason_en = "Local partners and calendar of the 2026-2027 BIOGLOW season in France, Challenge level for ages 9 to 16; only entry of the group serving France."
 rank_reason_fr = "Partenaires locaux et calendrier de la saison BIOGLOW 2026-2027 en France, niveau Challenge pour les 9 à 16 ans ; seule fiche du groupe servant la France."
 operator = "licensee"
 covers = ["learning", "official", "events"]
@@ -801,8 +801,8 @@ strengths_fr = ["D'après le site du festival national, 75 pour cent du projet e
 weaknesses_en = ["Season calendar published in the resources section, not on the home page", "The partnership between LEGO Education and FIRST ends after the 2026-2027 season; LEGO Education will launch its own season in 2027-2028"]
 weaknesses_fr = ["Calendrier de la saison publié dans la section ressources, pas sur la page d'accueil", "Le partenariat entre LEGO Education et FIRST s'achève après la saison 2026-2027 ; LEGO Education lancera sa propre saison en 2027-2028"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 recurrence_en = "Yearly season"
@@ -810,7 +810,7 @@ recurrence_fr = "Saison annuelle"
 
 [[resource.sources]]
 url = "https://firstlegoleaguefrance.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -824,7 +824,7 @@ name = "FIRST LEGO League (Germany, Austria, Switzerland)"
 url = "https://www.first-lego-league.org/en/"
 group = "education-and-competitions"
 rank = {intl = 5, DE = 1, AT = 1, CH = 1}
-rank_reason_en = "Operator for Germany, Austria and Switzerland with 12 Future Edition events, 46 Explore exhibitions and 52 Challenge regional tournaments in 2026-2027; only fiche of the group serving these countries."
+rank_reason_en = "Operator for Germany, Austria and Switzerland with 12 Future Edition events, 46 Explore exhibitions and 52 Challenge regional tournaments in 2026-2027; only entry of the group serving these countries."
 rank_reason_fr = "Opérateur pour l'Allemagne, l'Autriche et la Suisse avec 12 événements Future Edition, 46 expositions Explore et 52 tournois régionaux Challenge en 2026-2027 ; seule fiche du groupe servant ces pays."
 operator = "licensee"
 covers = ["learning", "official", "events"]
@@ -839,8 +839,8 @@ strengths_fr = ["Plan de transition détaillé jusqu'en 2028-2029", "Programme g
 weaknesses_en = ["Covers the German-speaking region only", "The partnership between LEGO Education and FIRST ends after the 2026-2027 season; LEGO Education will launch its own season in 2027-2028"]
 weaknesses_fr = ["Ne couvre que l'espace germanophone", "Le partenariat entre LEGO Education et FIRST s'achève après la saison 2026-2027 ; LEGO Education lancera sa propre saison en 2027-2028"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 recurrence_en = "Yearly season"
@@ -848,7 +848,7 @@ recurrence_fr = "Saison annuelle"
 
 [[resource.sources]]
 url = "https://www.first-lego-league.org/en/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -861,8 +861,8 @@ id = "blocks-magazine"
 name = "Blocks magazine"
 url = "https://blocksmag.com/"
 rank = {intl = 1, en = 1}
-rank_reason_en = "Monthly magazine of 116 pages for adult fans since Nov 2014, issue 145 online on 30 Oct 2026, with a digital archive of over 100 back issues; paid."
-rank_reason_fr = "Mensuel de 116 pages pour les fans adultes depuis nov. 2014, numéro 145 en ligne le 30 oct. 2026, avec archive numérique de plus de 100 anciens numéros ; payant."
+rank_reason_en = "Monthly magazine of 116 pages for adult fans since Nov 2014, issue 146 online on 27 Nov 2026, with a digital archive of over 100 back issues; paid."
+rank_reason_fr = "Mensuel de 116 pages pour les fans adultes depuis nov. 2014, numéro 146 en ligne le 27 nov. 2026, avec archive numérique de plus de 100 anciens numéros ; payant."
 feed = "https://blocksmag.com/feed/"
 group = "books-and-magazines"
 regime = "activity"
@@ -871,21 +871,21 @@ audience = ["adults"]
 languages = ["en"]
 countries = ["international"]
 access = "paid"
-summary_en = "Monthly, 116 pages, for adult fans of LEGO, published in the United Kingdom since Nov 2014 by Silverback Publishing. Issue 145 went online on 30 Oct 2026."
-summary_fr = "Mensuel de 116 pages pour les fans adultes de LEGO, publié au Royaume-Uni depuis nov. 2014 par Silverback Publishing. Le numéro 145 est paru en ligne le 30 oct. 2026."
+summary_en = "Monthly, 116 pages, for adult fans of LEGO, published in the United Kingdom since Nov 2014 by Silverback Publishing. Issue 146 went online on 27 Nov 2026."
+summary_fr = "Mensuel de 116 pages pour les fans adultes de LEGO, publié au Royaume-Uni depuis nov. 2014 par Silverback Publishing. Le numéro 146 est paru en ligne le 27 nov. 2026."
 strengths_en = ["Includes a digital archive of over 100 back issues", "Takes over BrickJournal subscribers and adds a BrickJournal section", "Sold as print and digital subscriptions and as single issues"]
 strengths_fr = ["Comprend une archive numérique de plus de 100 anciens numéros", "Reprend les abonnés de BrickJournal et ajoute une rubrique BrickJournal", "Vendu en abonnements papier et numérique et au numéro"]
-weaknesses_en = ["Paid; covers mainly official LEGO products", "Issue count differs by source: 145 issues published by 30 Oct 2026, 146 on Exact Editions with the pilot issue"]
-weaknesses_fr = ["Payant ; traite surtout des produits de marque LEGO", "Nombre de numéros variable selon la source : 145 numéros parus au 30 oct. 2026, 146 chez Exact Editions avec le numéro pilote"]
+weaknesses_en = ["Paid; covers mainly official LEGO products"]
+weaknesses_fr = ["Payant ; traite surtout des produits de marque LEGO"]
 status = "active"
-last_activity = "2026-10-30"
-checked = "2026-11-23"
+last_activity = "2026-11-27"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://blocksmag.com/"
-date = "2026-10-30"
+date = "2026-11-27"
 kind = "read"
 
 [[resource.sources]]
@@ -908,15 +908,15 @@ covers = ["learning", "official", "news"]
 languages = ["en"]
 countries = ["international"]
 access = "paid"
-summary_en = "Final issue, number 92, scheduled for Jul 2026 after the death of editor Joe Meno; remaining subscriptions are filled with Blocks. Magazine of the LEGO fan community."
-summary_fr = "Dernier numéro, le 92, prévu en juil. 2026 après le décès du rédacteur en chef Joe Meno ; les abonnements restants sont honorés avec Blocks. Magazine de la communauté des fans LEGO."
+summary_en = "Final issue, number 92, released in Jul 2026 after the death of editor Joe Meno; remaining subscriptions are filled with Blocks. Magazine of the LEGO fan community."
+summary_fr = "Dernier numéro, le 92, paru en juil. 2026 après le décès du rédacteur en chef Joe Meno ; les abonnements restants sont honorés avec Blocks. Magazine de la communauté des fans LEGO."
 strengths_en = ["Back issues remain on sale at the publisher TwoMorrows", "Digital from 2005, print from 2008"]
 strengths_fr = ["Anciens numéros toujours en vente chez l'éditeur TwoMorrows", "Numérique depuis 2005, papier depuis 2008"]
 weaknesses_en = ["Publication ended; the URL is the publisher's announcement"]
 weaknesses_fr = ["Publication terminée ; l'adresse est l'annonce de l'éditeur"]
 status = "archived"
-last_activity = "2026-07-22"
-checked = "2026-11-23"
+last_activity = "2026-07-15"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -926,9 +926,9 @@ date = "2026-04-02"
 kind = "read"
 
 [[resource.sources]]
-url = "https://www.thebrickfan.com/final-issue-of-brickjournal-now-available-for-pre-order/"
-date = "2026-03-26"
-kind = "third-party"
+url = "https://twomorrows.com/blog/tnt/back-issue-annual-1-cryptology-10-brickjournal-92-and-acbc-1940-44-are-now-shipping/"
+date = "2026-07-14"
+kind = "read"
 
 [[resource]]
 id = "bricka-magazine"
@@ -951,14 +951,14 @@ strengths_fr = ["Articles aussi publiés en ligne", "Accès numérique à tous l
 weaknesses_en = ["Young publication, single founder"]
 weaknesses_fr = ["Publication récente, fondée par une seule personne"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.brickamag.com/issues"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -985,11 +985,11 @@ summary_en = "Print title on construction bricks, first issue on 13 Nov 2019; th
 summary_fr = "Titre papier francophone consacré à la brique de construction, premier numéro le 13 nov. 2019 ; le 39e numéro est le dernier, annoncé le 4 juin 2026."
 strengths_en = ["Only French-language magazine on the subject, per a French news site", "Covered LEGO and other brick systems"]
 strengths_fr = ["Seul magazine francophone sur le sujet, selon un site d'actualité français", "Traitait LEGO et d'autres systèmes de briques"]
-weaknesses_en = ["Publication ended; the web address redirects to an old site"]
-weaknesses_fr = ["Publication terminée ; l'adresse web renvoie vers un ancien site"]
+weaknesses_en = ["Publication ended on 15 Aug 2026; the website carries the closing notice"]
+weaknesses_fr = ["Publication terminée le 15 août 2026 ; le site web affiche l'avis de clôture"]
 status = "dead"
-last_activity = "2026-06-04"
-checked = "2026-11-23"
+last_activity = "2026-08-16"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
@@ -1000,9 +1000,9 @@ date = "2026-06-04"
 kind = "read"
 
 [[resource.sources]]
-url = "https://www.avenuedelabrique.com/actualites-lego/le-premier-numero-du-magazine-briques-mag-est-sorti/373"
-date = "2019-11-13"
-kind = "indexed"
+url = "https://jmag286.wixsite.com/briquesmag1"
+date = "2026-08-16"
+kind = "official"
 
 [[resource]]
 id = "no-starch-lego"
@@ -1010,28 +1010,28 @@ name = "No Starch Press: LEGO books"
 url = "https://nostarch.com/catalog/lego"
 group = "books-and-magazines"
 rank = {intl = 2, en = 2}
-rank_reason_en = "Publisher catalogue of unofficial books on technique, Technic, robotics, lighting, trains and art, with titles in September and Dec 2026; English only, books sold."
-rank_reason_fr = "Catalogue d'un éditeur de livres non officiels sur la technique, Technic, la robotique, l'éclairage, les trains et l'art, avec des titres en septembre et déc. 2026 ; en anglais seulement, livres payants."
+rank_reason_en = "Publisher catalogue of unofficial books on technique, Technic, robotics, lighting, trains and art, with titles in Dec 2026 and Jul 2027; English only, books sold."
+rank_reason_fr = "Catalogue d'un éditeur de livres non officiels sur la technique, Technic, la robotique, l'éclairage, les trains et l'art, avec des titres en déc. 2026 et juil. 2027 ; en anglais seulement, livres payants."
 regime = "operating"
 covers = ["learning", "official"]
 languages = ["en"]
 countries = ["international"]
 access = "paid"
-summary_en = "Publisher catalogue of unofficial LEGO books for builders: technique, Technic, robotics, lighting, trains and art. Sep 2026: Building LEGO Worlds; Dec 2026: Awesome Black Creativity."
-summary_fr = "Catalogue d'un éditeur de livres non officiels sur LEGO pour constructeurs : techniques, Technic, robotique, éclairage, trains et art. Septembre 2026 : Building LEGO Worlds ; déc. 2026 : Awesome Black Creativity."
+summary_en = "Publisher catalogue of unofficial LEGO books for builders: technique, Technic, robotics, lighting, trains and art. Dec 2026: Awesome Black Creativity; Jul 2027: LEGO Habitats."
+summary_fr = "Catalogue d'un éditeur de livres non officiels sur LEGO pour constructeurs : techniques, Technic, robotique, éclairage, trains et art. Déc. 2026 : Awesome Black Creativity ; juil. 2027 : LEGO Habitats."
 strengths_en = ["Includes The LEGO Builder's Handbook (2024) and Technic Non-Electric Models (2021)"]
 strengths_fr = ["Comprend The LEGO Builder's Handbook (2024) et Technic Non-Electric Models (2021)"]
 weaknesses_en = ["English only", "Books are sold; ebooks available"]
 weaknesses_fr = ["Anglais uniquement", "Livres vendus ; livres numériques disponibles"]
 status = "active"
 last_activity = "2026-09-30"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://nostarch.com/catalog/lego"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1054,7 +1054,7 @@ weaknesses_en = ["Dated 2016; later Technic parts and the Powered Up system are 
 weaknesses_fr = ["Daté de 2016 ; les pièces Technic ultérieures et le système Powered Up ne sont pas traités"]
 status = "active"
 last_activity = "2016-10-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1087,13 +1087,13 @@ strengths_fr = ["Licence officielle du groupe LEGO", "Traductions existantes, pa
 weaknesses_en = ["Most titles target children"]
 weaknesses_fr = ["La plupart des titres visent les enfants"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://dk.com/en-us/collections/lego-books"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1120,14 +1120,15 @@ strengths_en = ["27 professionals listed: 4 Americas, 14 Europe and Middle East,
 strengths_fr = ["27 professionnels listés : 4 Amériques, 14 Europe et Moyen-Orient, 9 Asie-Pacifique", "Règles claires : pas de produits spéciaux de marque LEGO en série ni de figurines sur mesure pour des tiers"]
 weaknesses_en = ["Page not dated"]
 weaknesses_fr = ["Page non datée"]
+size = [{n = 27, unit = "members"}]
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/aboutus/lego-certified-professionals"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1136,33 +1137,33 @@ name = "Nathan Sawaya: The Art of the Brick"
 url = "https://brickartist.com/"
 group = "artists"
 rank = {intl = 3}
-rank_reason_en = "Touring exhibition The Art of the Brick running since 2007, with Certified Professional status confirmed by the official LEGO biography; mostly an exhibition schedule."
-rank_reason_fr = "Exposition itinérante The Art of the Brick depuis 2007, statut de professionnel certifié confirmé par la biographie publiée par le groupe LEGO ; surtout un calendrier d'expositions."
+rank_reason_en = "Touring exhibition The Art of the Brick running since 2007, listed on the official Certified Professionals page; mostly an exhibition schedule."
+rank_reason_fr = "Exposition itinérante The Art of the Brick depuis 2007, d'un artiste figurant sur la page officielle des professionnels certifiés du groupe LEGO ; surtout un calendrier d'expositions."
 covers = ["learning", "official"]
 languages = ["en"]
 countries = ["international"]
 access = "free"
-summary_en = "Touring exhibition The Art of the Brick, running since 2007, by a contemporary artist working with LEGO bricks; the site lists exhibitions, one running in Nantes at the reading date."
-summary_fr = "Exposition itinérante The Art of the Brick, depuis 2007, d'un artiste contemporain utilisant des briques de marque LEGO ; le site liste les expositions, dont une en cours à Nantes à la date de lecture."
-strengths_en = ["Official LEGO biography confirms the Certified Professional status"]
-strengths_fr = ["La biographie publiée par le groupe LEGO confirme le statut de Certified Professional"]
+summary_en = "Touring exhibition The Art of the Brick, running since 2007, by a contemporary artist working with LEGO bricks; the site lists exhibitions."
+summary_fr = "Exposition itinérante The Art of the Brick, depuis 2007, d'un artiste contemporain utilisant des briques de marque LEGO ; le site liste les expositions."
+strengths_en = ["Listed on the official LEGO Certified Professionals page"]
+strengths_fr = ["Présent sur la page officielle des LEGO Certified Professionals"]
 weaknesses_en = ["Mostly an exhibition schedule"]
 weaknesses_fr = ["Surtout un calendrier d'expositions"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://brickartist.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
-url = "https://www.lego.com/en-us/aboutus/nathan-sawaya"
-date = "2026-11-23"
-kind = "indexed"
+url = "https://www.lego.com/en-us/aboutus/lego-certified-professionals"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "sean-kenney"
@@ -1183,19 +1184,19 @@ strengths_fr = ["Premier LEGO Certified Professional (2005 à 2019), d'après sa
 weaknesses_en = ["Figures are the artist's own"]
 weaknesses_fr = ["Chiffres fournis par l'artiste"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.seankenney.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.seankenney.com/about/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1217,8 +1218,8 @@ strengths_fr = ["Modèles d'exposition construits en briques de marque LEGO auth
 weaknesses_en = ["Visitor figures differ between pages of the site"]
 weaknesses_fr = ["Chiffres de fréquentation différents selon les pages du site"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Edinburgh"
@@ -1226,7 +1227,7 @@ city_fr = "Édimbourg"
 
 [[resource.sources]]
 url = "https://www.warrenelsmore.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1250,14 +1251,14 @@ strengths_fr = ["Expositions en cours listées sur le site"]
 weaknesses_en = ["Commercial site, little learning content"]
 weaknesses_fr = ["Site commercial, peu de contenu pédagogique"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.thebrickman.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1276,13 +1277,13 @@ strengths_fr = ["Un article du groupe LEGO présente son travail"]
 weaknesses_en = ["Site pages are undated"]
 weaknesses_fr = ["Pages du site non datées"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.ekownimako.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1306,18 +1307,18 @@ strengths_fr = ["Présent sur la page officielle du groupe LEGO"]
 weaknesses_en = ["Commercial site"]
 weaknesses_fr = ["Site commercial"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://lpro.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/aboutus/lego-certified-professionals"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1336,13 +1337,13 @@ strengths_fr = ["Présent sur la page officielle du groupe LEGO"]
 weaknesses_en = ["Commercial site", "Site pages are undated"]
 weaknesses_fr = ["Site commercial", "Pages du site non datées"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.brick-fabrik.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1366,13 +1367,13 @@ strengths_fr = ["Technique décrite par la presse locale : image pixélisée, re
 weaknesses_en = ["Only the shop is an official site; no biography page read"]
 weaknesses_fr = ["Seule la boutique est un site officiel ; aucune page de biographie lue"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://mbrickart.bigcartel.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1397,7 +1398,7 @@ weaknesses_en = ["Prices and container models are those of the United States mar
 weaknesses_fr = ["Prix et modèles de contenants relevés sur le marché des États-Unis"]
 status = "active"
 last_activity = "2026-05-17"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1423,7 +1424,7 @@ weaknesses_en = ["Kits tested were supplied by a manufacturer"]
 weaknesses_fr = ["Les kits testés ont été fournis par un fabricant"]
 status = "active"
 last_activity = "2025-12-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1452,7 +1453,7 @@ weaknesses_en = ["Published by a shop; general advice, less detailed than specia
 weaknesses_fr = ["Publié par une boutique ; conseils généraux, moins détaillés que les guides spécialisés"]
 status = "active"
 last_activity = "2024-07-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1479,7 +1480,7 @@ weaknesses_en = ["Dated 2009 (updated 2018); results of the method not verified 
 weaknesses_fr = ["Daté de 2009 (mis à jour en 2018) ; résultats de la méthode non vérifiés ici"]
 status = "active"
 last_activity = "2018-12-29"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -1507,13 +1508,13 @@ strengths_en = ["Issues free to download", "Interviews, reviews and press releas
 strengths_fr = ["Numéros téléchargeables gratuitement", "Entretiens, tests et communiqués sur le blog"]
 status = "active"
 last_activity = "2026-11-09"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://hispabrickmagazine.com/index-en.php"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1533,7 +1534,7 @@ weaknesses_en = ["Latest dated change found is version 1.5 (7 Jul 2021); the eve
 weaknesses_fr = ["Dernière modification datée trouvée : version 1.5 (7 juil. 2021) ; la liste d'événements de l'accueil s'arrête en nov. 2025", "Dimensions en pouces ; aucune disposition pour la voie électrifiée"]
 status = "active"
 last_activity = "2021-07-07"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
@@ -1572,14 +1573,14 @@ weaknesses_en = ["Instructions and kits are paid"]
 weaknesses_fr = ["Instructions et kits payants"]
 status = "active"
 last_activity = "2026-11-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 youtube_channel_id = "UCYPBfLx3dgMxW60CY9u7uUQ"
 
 [[resource.sources]]
 url = "https://www.nico71.fr/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1593,8 +1594,8 @@ name = "BrickReport: licensed themes of LEGO alternatives"
 url = "https://www.brickreport.io/blog/lego-alternatives-licensed-themes"
 group = "guides"
 rank = {intl = 5, en = 5}
-rank_reason_en = "One table of current and ended licences for each alternative brand, set against licences of official LEGO, published on 8 Oct 2026 and updated on 10 Nov 2026; affiliate links."
-rank_reason_fr = "Un tableau des licences en cours et terminées de chaque marque alternative, face aux licences de marque LEGO, publié le 8 oct. 2026 et mis à jour le 10 nov. 2026 ; liens d'affiliation."
+rank_reason_en = "One table of current and ended licences for each alternative brand, set against licences of official LEGO, published on 8 Oct 2026 and updated on 28 Nov 2026; affiliate links."
+rank_reason_fr = "Un tableau des licences en cours et terminées de chaque marque alternative, face aux licences de marque LEGO, publié le 8 oct. 2026 et mis à jour le 28 nov. 2026 ; liens d'affiliation."
 regime = "activity"
 covers = ["learning", "official", "alternative"]
 languages = ["en"]
@@ -1602,13 +1603,13 @@ countries = ["international"]
 access = "free"
 summary_en = "Licences held by each alternative brand (Pantasy, Mattel, COBI, CaDA, BlueBrixx, Blokees, Keeppley, Lumibricks and others), current and ended, set against the licences of official LEGO."
 summary_fr = "Licences de chaque marque alternative (Pantasy, Mattel, COBI, CaDA, BlueBrixx, Blokees, Keeppley, Lumibricks et autres), en cours et terminées, face à celles du groupe LEGO."
-strengths_en = ["One table of current and ended licences per brand", "Published 8 Oct 2026, updated 10 Nov 2026"]
-strengths_fr = ["Un tableau des licences en cours et terminées par marque", "Publié le 8 oct. 2026, mis à jour le 10 nov. 2026"]
+strengths_en = ["One table of current and ended licences per brand", "Published 8 Oct 2026, updated 28 Nov 2026"]
+strengths_fr = ["Un tableau des licences en cours et terminées par marque", "Publié le 8 oct. 2026, mis à jour le 28 nov. 2026"]
 weaknesses_en = ["Affiliate links to the shops it names", "Licences change often: a snapshot to check against the brand's shop"]
 weaknesses_fr = ["Liens d'affiliation vers les boutiques citées", "Les licences changent souvent : un instantané à vérifier sur la boutique de la marque"]
 status = "active"
-last_activity = "2026-11-10"
-checked = "2026-11-24"
+last_activity = "2026-11-28"
+checked = "2026-12-05"
 added = "2026-11-24"
 confidence = "high"
 brands = ["lumibricks", "pantasy", "mattel-brick-shop", "cobi", "wiseblock", "cada", "bluebrixx", "blokees", "keeppley", "mould-king"]
@@ -1616,7 +1617,7 @@ funding = ["affiliation"]
 
 [[resource.sources]]
 url = "https://www.brickreport.io/blog/lego-alternatives-licensed-themes"
-date = "2026-11-10"
+date = "2026-11-28"
 kind = "read"
 
 [[resource]]
@@ -1638,13 +1639,13 @@ strengths_fr = ["Articles sur les roulements à billes pour roues de trains, les
 weaknesses_en = ["Pages not dated; the most recent content read is the report on BauSpielBahnTreffen 2024", "Centred on trains and on the author's own models"]
 weaknesses_fr = ["Pages non datées ; le contenu le plus récent lu est le compte rendu du BauSpielBahnTreffen 2024", "Centré sur les trains et les modèles de l'auteur"]
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.holgermatthes.de/bricks/en/index.php"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1672,13 +1673,13 @@ weaknesses_en = ["Version 1.0 of 27 Dec 2014, translating a guide first written 
 weaknesses_fr = ["Version 1.0 du 27 déc. 2014, traduisant un guide écrit d'abord en français en 2007"]
 last_activity = "2014-12-27"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://itlug.org/guida-non-ufficiale-delle-tecniche-avanzate-di-costruzione-lego/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1703,13 +1704,13 @@ weaknesses_en = ["Aimed at families building with the bricks they already own", 
 weaknesses_fr = ["Destinée aux familles qui construisent avec les briques qu'elles ont déjà", "Bases de la construction, pas de techniques avancées"]
 last_activity = "2025-01-02"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/families/build-like-a-master"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1737,13 +1738,13 @@ weaknesses_en = ["Canadian law, which does not bind courts elsewhere", "Concerns
 weaknesses_fr = ["Droit canadien, qui ne lie pas les tribunaux d'autres pays", "Concerne les marques et le passing off, pas les dessins ni le droit d'auteur"]
 last_activity = "2005-11-17"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2246/index.do"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1771,13 +1772,13 @@ weaknesses_en = ["The operative part annuls the Board of Appeal decision and dis
 weaknesses_fr = ["Le dispositif annule la décision de la chambre de recours et rejette le surplus du recours ; il ne déclare pas le dessin ou modèle valide", "Texte juridique, pas un guide d'achat"]
 last_activity = "2021-03-24"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62019TJ0515"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1800,13 +1801,13 @@ weaknesses_en = ["Concerns unfair-competition law, not design or trade-mark law"
 weaknesses_fr = ["Concerne le droit de la concurrence déloyale, pas celui des dessins ni des marques", "Le texte publié abrège les noms des parties"]
 last_activity = "2004-12-02"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2002/I_ZR__30-02.pdf?__blob=publicationFile&v=1"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1829,13 +1830,13 @@ weaknesses_en = ["Publisher page shows the book as out of stock and suggests oth
 weaknesses_fr = ["La page de l'éditeur indique le livre en rupture de stock et suggère d'autres formats ou revendeurs"]
 last_activity = "2022-11-15"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.harpercollins.com/products/the-lego-story-jens-andersen"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1850,7 +1851,7 @@ url = "https://dpunkt.de/produkt-kategorie/technik-kreatives/lego-co-technik-kre
 feed = "https://dpunkt.de/produkt-kategorie/technik-kreatives/lego-co-technik-kreatives/feed/"
 group = "books-and-magazines"
 rank = {de = 1}
-rank_reason_en = "German titles on building, lighting, trains, Technic and robotics, print books from 14.95 € and e-books from 10.90 €; latest title of the category dated 31 Aug 2023; only German-language fiche of the group."
+rank_reason_en = "German titles on building, lighting, trains, Technic and robotics, print books from 14.95 € and e-books from 10.90 €; latest title of the category dated 31 Aug 2023; only German-language entry of the group."
 rank_reason_fr = "Titres en allemand sur la construction, l'éclairage, les trains, Technic et la robotique, livres imprimés dès 14.95 € et livres numériques dès 10.90 € ; dernier titre de la catégorie daté du 31 août 2023 ; seule fiche en allemand du groupe."
 regime = "operating"
 covers = ["learning"]
@@ -1865,13 +1866,13 @@ weaknesses_en = ["Latest title of the category dated 31 Aug 2023", "The category
 weaknesses_fr = ["Dernier titre de la catégorie daté du 31 août 2023", "La catégorie liste aussi des livres qui ne portent pas sur LEGO, sur Scratch et fischertechnik"]
 last_activity = "2023-08-31"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://dpunkt.de/produkt-kategorie/technik-kreatives/lego-co-technik-kreatives/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1881,7 +1882,7 @@ url = "https://nuinui.ch/collections/lego"
 feed = "https://nuinui.ch/collections/lego.atom"
 group = "books-and-magazines"
 rank = {fr = 1}
-rank_reason_en = "Building guides in French with the latest title published on 5 Nov 2026; general publisher with several titles aimed at children; only French-language fiche of the group not ended."
+rank_reason_en = "Building guides in French with the latest title published on 5 Nov 2026; general publisher with several titles aimed at children; only French-language entry of the group not ended."
 rank_reason_fr = "Guides de construction en français dont le dernier titre est paru le 5 nov. 2026 ; éditeur généraliste avec plusieurs titres destinés aux enfants ; seule fiche en français du groupe non terminée."
 regime = "operating"
 covers = ["learning"]
@@ -1896,13 +1897,13 @@ weaknesses_en = ["General publisher: LEGO is one collection among Japanese art a
 weaknesses_fr = ["Éditeur généraliste : LEGO n'est qu'une collection parmi des livres d'art japonais et des livres cadeaux", "Plusieurs titres destinés aux enfants ; l'un figure dans la collection des 3 à 6 ans"]
 last_activity = "2026-11-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://nuinui.ch/collections/lego"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1925,11 +1926,11 @@ summary_en = "Studio of Riccardo Zangelmi, the only Italian LEGO Certified Profe
 summary_fr = "Studio de Riccardo Zangelmi, seul LEGO Certified Professional italien de la liste officielle : modèles, mosaïques et sculptures pour entreprises et événements, dont une Ferrari SF-24 à l'échelle 1:1 en 562000 briques."
 strengths_en = ["Listed on the official LEGO Certified Professionals page, with a profile dating his certification to 2016", "Latest news dated 27 Feb 2026, about an event in Sanremo with LEGO Italia"]
 strengths_fr = ["Présent sur la page officielle des LEGO Certified Professionals, avec un profil qui date sa certification de 2016", "Dernière actualité datée du 27 févr. 2026, sur un événement à Sanremo avec LEGO Italia"]
-weaknesses_en = ["Commercial studio working for companies and events", "Studio page gives 19 certified professionals worldwide; the official list now names 27"]
+weaknesses_en = ["Commercial studio working for companies and events", "Studio page gives 19 certified professionals worldwide; the official list names 27"]
 weaknesses_fr = ["Studio commercial travaillant pour des entreprises et des événements", "La page du studio donne 19 professionnels certifiés dans le monde ; la liste officielle en nomme 27"]
 last_activity = "2026-02-27"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -1961,7 +1962,7 @@ weaknesses_en = ["Services aimed at brands, events and exhibitions rather than i
 weaknesses_fr = ["Services destinés aux marques, aux événements et aux expositions plutôt qu'aux particuliers"]
 last_activity = "2026-10-13"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -1993,7 +1994,7 @@ weaknesses_en = ["Own site last modified on 9 Jan 2024; no news section found"]
 weaknesses_fr = ["Site personnel modifié pour la dernière fois le 9 janv. 2024 ; aucune rubrique d'actualités trouvée"]
 last_activity = "2024-01-09"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -2021,11 +2022,11 @@ summary_en = "Studio of Caspar Bennedsen, former model-shop supervisor at LEGOLA
 summary_fr = "Studio de Caspar Bennedsen, ancien responsable de l'atelier de modèles de LEGOLAND Billund : modèles spectaculaires, du très petit à plus de 3 mètres, événements et boutique ; coorganisateur du Skærbæk Fanweekend."
 strengths_en = ["Only LEGO Certified Professional in Denmark on the official list", "Company founded in 2018, according to his official profile"]
 strengths_fr = ["Seul LEGO Certified Professional du Danemark sur la liste officielle", "Entreprise fondée en 2018, d'après son profil officiel"]
-weaknesses_en = ["Site gives 22 certified professionals worldwide; the official list now names 27", "Own site last modified on 24 Mar 2025"]
+weaknesses_en = ["Site gives 22 certified professionals worldwide; the official list names 27", "Own site last modified on 24 Mar 2025"]
 weaknesses_fr = ["Le site donne 22 professionnels certifiés dans le monde ; la liste officielle en nomme 27", "Site personnel modifié pour la dernière fois le 24 mars 2025"]
 last_activity = "2025-03-24"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -2045,7 +2046,7 @@ name = "FIRST LEGO League (FIRST, United States and Canada)"
 url = "https://www.firstinspires.org/programs/fll/"
 group = "education-and-competitions"
 rank = {intl = 4, US = 1, CA = 1}
-rank_reason_en = "Registration run by FIRST for the United States and Canada with published prices (150 USD for Explore, 285 USD for Challenge per season, before sales tax and shipping); only fiche of the group serving these countries."
+rank_reason_en = "Registration run by FIRST for the United States and Canada with published prices (150 USD for Explore, 285 USD for Challenge per season, before sales tax and shipping); only entry of the group serving these countries."
 rank_reason_fr = "Inscription gérée par FIRST pour les États-Unis et le Canada avec prix publiés (150 USD pour Explore, 285 USD pour Challenge par saison, avant taxe de vente et frais de livraison) ; seule fiche du groupe servant ces pays."
 operator = "licensee"
 covers = ["learning", "official", "events"]
@@ -2061,15 +2062,15 @@ strengths_en = ["Prices published for each option, with class packs and a Challe
 strengths_fr = ["Tarifs publiés pour chaque option, avec des packs de classe et un Challenge Set vendu 105 USD", "Défi BIOGLOW publié le 4 août 2026, en deux éditions"]
 weaknesses_en = ["2026-2027 BIOGLOW is the final season of FIRST LEGO League", "LEGO Education SPIKE sets were on sale only until 30 Jun 2026"]
 weaknesses_fr = ["BIOGLOW 2026-2027 est la dernière saison de FIRST LEGO League", "Les sets LEGO Education SPIKE n'étaient en vente que jusqu'au 30 juin 2026"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.firstinspires.org/programs/fll/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2083,7 +2084,7 @@ name = "IET FIRST LEGO League (United Kingdom)"
 url = "https://education.theiet.org/first-lego-league-programmes/"
 group = "education-and-competitions"
 rank = {GB = 1}
-rank_reason_en = "National delivery partner run by the Institution of Engineering and Technology with regional festivals, tournaments and funding support for teams; only fiche of the group serving the United Kingdom."
+rank_reason_en = "National delivery partner run by the Institution of Engineering and Technology with regional festivals, tournaments and funding support for teams; only entry of the group serving the United Kingdom."
 rank_reason_fr = "Partenaire national de mise en œuvre tenu par l'Institution of Engineering and Technology, avec festivals et tournois régionaux et aide financière aux équipes ; seule fiche du groupe servant le Royaume-Uni."
 operator = "licensee"
 covers = ["learning", "official", "events"]
@@ -2099,15 +2100,15 @@ strengths_en = ["Season 2026-2027 BIOGLOW with the Founders and Future editions"
 strengths_fr = ["Saison 2026-2027 BIOGLOW avec les éditions Founders et Future", "Aide financière pour subventionner l'inscription et fournir places et matériel gratuits"]
 weaknesses_en = ["Registration fees and tournament dates not shown on the page read", "Aimed at schools, after-school clubs and community groups, ages 5 to 16"]
 weaknesses_fr = ["Frais d'inscription et dates des tournois non indiqués sur la page lue", "Destinée aux écoles, aux clubs périscolaires et aux groupes locaux, de 5 à 16 ans"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://education.theiet.org/first-lego-league-programmes/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2116,8 +2117,8 @@ name = "FIRST LEGO League Italia"
 url = "https://firstlegoleague.it/"
 group = "education-and-competitions"
 rank = {IT = 1}
-rank_reason_en = "Run by Scuola di Robotica of Genoa and recognised by the education ministry, with regional qualifiers from January to Mar 2027 and a national final in Mar 2027; only fiche of the group serving Italy."
-rank_reason_fr = "Tenue par la Scuola di Robotica de Gênes et reconnue par le ministère de l'éducation, avec qualifications régionales de janvier à mars 2027 et finale nationale en mars 2027 ; seule fiche du groupe servant l'Italie."
+rank_reason_en = "Run by Scuola di Robotica of Genoa and recognised by the education ministry, with regional qualifiers from Jan to Mar 2027 and a national final in Mar 2027; only entry of the group serving Italy."
+rank_reason_fr = "Tenue par la Scuola di Robotica de Gênes et reconnue par le ministère de l'éducation, avec qualifications régionales de janv. à mars 2027 et finale nationale en mars 2027 ; seule fiche du groupe servant l'Italie."
 operator = "licensee"
 covers = ["learning", "official", "events"]
 audience = ["children"]
@@ -2132,15 +2133,15 @@ strengths_en = ["Coach guides, official rules and video tutorials in Italian", "
 strengths_fr = ["Guides de coach, règlements officiels et vidéos tutorielles en italien", "Reconnue par le ministère de l'Éducation et du Mérite par le décret ministériel 131/2025"]
 weaknesses_en = ["Paid registration packages; the season Challenge Set is delivered after invoicing", "School teams from 9 to 16 years; extracurricular groups from 5 to 16 years"]
 weaknesses_fr = ["Forfaits d'inscription payants ; le Challenge Set de la saison est livré après facturation", "Équipes scolaires de 9 à 16 ans ; groupes extrascolaires de 5 à 16 ans"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://firstlegoleague.it/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2155,7 +2156,7 @@ url = "https://firstlegoleague.nl/"
 feed = "https://firstlegoleague.nl/feed/"
 group = "education-and-competitions"
 rank = {NL = 1}
-rank_reason_en = "Season 2026-2027 calendar with 20 regional finals from 11 Dec 2026 to 20 Feb 2027 and national finals on 6 Mar 2027 and 4 Apr 2027; only fiche of the group serving the Netherlands."
+rank_reason_en = "Season 2026-2027 calendar with 20 regional finals from 11 Dec 2026 to 20 Feb 2027 and national finals on 6 Mar 2027 and 4 Apr 2027; only entry of the group serving the Netherlands."
 rank_reason_fr = "Calendrier de la saison 2026-2027 avec 20 finales régionales du 11 déc. 2026 au 20 févr. 2027 et finales nationales les 6 mars 2027 et 4 avr. 2027 ; seule fiche du groupe servant les Pays-Bas."
 operator = "licensee"
 covers = ["learning", "official", "events"]
@@ -2167,24 +2168,24 @@ recurrence_en = "Yearly season"
 recurrence_fr = "Saison annuelle"
 summary_en = "Season 2026-2027: 20 regional finals of the Founders Edition Challenge listed from 11 Dec 2026 to 20 Feb 2027, then national finals on 6 Mar 2027 (Founders) and 4 Apr 2027 (Future)."
 summary_fr = "Saison 2026-2027 : 20 finales régionales du Founders Edition Challenge listées du 11 déc. 2026 au 20 févr. 2027, puis finales nationales le 6 mars 2027 (Founders) et le 4 avr. 2027 (Future)."
-strengths_en = ["Coach workshops on 3, 10 and 17 Dec 2026 in Eindhoven, Coevorden and Utrecht", "Online drop-in sessions with the head referee on 20 Nov and 9 Dec 2026"]
-strengths_fr = ["Ateliers pour coachs les 3, 10 et 17 déc. 2026 à Eindhoven, Coevorden et Utrecht", "Permanences en ligne avec l'arbitre en chef les 20 nov. et 9 déc. 2026"]
+strengths_en = ["Coach workshops on 10 and 17 Dec 2026 in Coevorden and Utrecht", "Online drop-in session with the head referee on 9 Dec 2026"]
+strengths_fr = ["Ateliers pour coachs les 10 et 17 déc. 2026 à Coevorden et Utrecht", "Permanence en ligne avec l'arbitre en chef le 9 déc. 2026"]
 weaknesses_en = ["Dates subject to change; the other regional finals are not yet announced", "One registration form per edition, with costs on the edition pages"]
 weaknesses_fr = ["Dates sous réserve de modification ; les autres finales régionales ne sont pas encore annoncées", "Un formulaire d'inscription par édition, avec les coûts sur les pages des éditions"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://firstlegoleague.nl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://firstlegoleague.nl/seizoen_2026_2027/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2193,7 +2194,7 @@ name = "FIRST LEGO League Suomi"
 url = "https://www.fllsuomi.org/"
 group = "education-and-competitions"
 rank = {FI = 1}
-rank_reason_en = "National operator Aurora Math since Jun 2026, with classroom participation at 144 € and 8 € per person for official competitions; only fiche of the group serving Finland."
+rank_reason_en = "National operator Aurora Math since Jun 2026, with classroom participation at 144 € and 8 € per person for official competitions; only entry of the group serving Finland."
 rank_reason_fr = "Opérateur national Aurora Math depuis juin 2026, avec participation de classe à 144 € et 8 € par personne pour les compétitions officielles ; seule fiche du groupe servant la Finlande."
 operator = "licensee"
 covers = ["learning", "official", "events"]
@@ -2207,17 +2208,17 @@ summary_en = "National operator Aurora Math since Jun 2026, successor to Robotii
 summary_fr = "Opérateur national Aurora Math depuis juin 2026, successeur de Robotiikka- ja tiedekasvatus ry : qualifications régionales de janvier à mars 2027, puis championnat national en mars ou avr. 2027."
 strengths_en = ["Classroom participation costs 144 € for Challenge and Future Edition, plus 8 € per student and adult team member for official competitions", "Classes can register at any time and hold a school competition"]
 strengths_fr = ["La participation en classe coûte 144 € pour Challenge et Future Edition, plus 8 € par élève et adulte de l'équipe pour les compétitions officielles", "Les classes peuvent s'inscrire à tout moment et organiser une compétition scolaire"]
-weaknesses_en = ["Registration for the official 2026-2027 competitions ends at the end of Nov 2026", "Future Edition teams go directly to the national championship"]
-weaknesses_fr = ["L'inscription aux compétitions officielles 2026-2027 se termine fin nov. 2026", "Les équipes Future Edition vont directement au championnat national"]
-last_activity = "2026-11-25"
+weaknesses_en = ["Registration for the official 2026-2027 competitions closed at the end of Nov 2026", "Future Edition teams go directly to the national championship"]
+weaknesses_fr = ["L'inscription aux compétitions officielles 2026-2027 s'est terminée fin nov. 2026", "Les équipes Future Edition vont directement au championnat national"]
+last_activity = "2026-12-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.fllsuomi.org/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2240,9 +2241,9 @@ strengths_en = ["Began as a process for guided workshops with adults, according 
 strengths_fr = ["Né comme un processus d'ateliers animés avec des adultes, d'après la page du groupe LEGO", "Kits pour différentes compétences : réflexion, dialogue, identité, liens"]
 weaknesses_en = ["Page read lists kits; workshops and facilitator training are not detailed there", "Kits carry a 6+ age mark"]
 weaknesses_fr = ["La page lue liste des kits ; les ateliers et la formation des animateurs n'y sont pas détaillés", "Kits marqués 6 ans et plus"]
-last_activity = "2026-11-25"
+last_activity = "2026-12-05"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -2257,8 +2258,8 @@ name = "Liga der Roboter"
 url = "https://ligaderroboter.de/"
 group = "education-and-competitions"
 rank = {DE = 2}
-rank_reason_en = "Robotics courses and camps with LEGO kits for children in several German cities, after the FIRST LEGO League programme; read on 25 Nov 2026."
-rank_reason_fr = "Cours et stages de robotique avec des kits LEGO pour enfants dans plusieurs villes allemandes, après le programme FIRST LEGO League ; lus le 25 nov. 2026."
+rank_reason_en = "Robotics courses and camps with LEGO kits for children in several German cities, after the FIRST LEGO League programme; read on 5 Dec 2026."
+rank_reason_fr = "Cours et stages de robotique avec des kits LEGO pour enfants dans plusieurs villes allemandes, après le programme FIRST LEGO League ; lus le 5 déc. 2026."
 regime = "operating"
 covers = ["learning", "events"]
 languages = ["de"]
@@ -2272,14 +2273,14 @@ strengths_fr = ["Matériel, robots et sets de marque LEGO fournis ; séance d'es
 weaknesses_en = ["Prices are not shown on the pages read; tariff advice follows the trial lesson", "States that LEGO is a tool and that the teaching content is programming and mechanics", "The pages read carry no dated post"]
 weaknesses_fr = ["Les tarifs ne figurent pas sur les pages lues ; le conseil tarifaire suit la séance d'essai", "Indique que LEGO est un outil et que le contenu enseigné est la programmation et la mécanique", "Les pages lues ne portent aucun article daté"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://ligaderroboter.de/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2293,8 +2294,8 @@ name = "Heyo Vakantiekampen: Legokamp"
 url = "https://www.heyo.be/activiteiten/legokamp"
 group = "education-and-competitions"
 rank = {BE = 1}
-rank_reason_en = "School-holiday LEGO camps for ages 7 to 12 in Flemish towns, read on 25 Nov 2026; the only children's brick camp network listed for Belgium."
-rank_reason_fr = "Stages de vacances LEGO pour les 7 à 12 ans dans des villes flamandes, lus le 25 nov. 2026 ; seul réseau de stages de briques pour enfants listé pour la Belgique."
+rank_reason_en = "School-holiday LEGO camps for ages 7 to 12 in Flemish towns, read on 5 Dec 2026; the only children's brick camp network listed for Belgium."
+rank_reason_fr = "Stages de vacances LEGO pour les 7 à 12 ans dans des villes flamandes, lus le 5 déc. 2026 ; seul réseau de stages de briques pour enfants listé pour la Belgique."
 regime = "operating"
 covers = ["learning", "events"]
 languages = ["nl"]
@@ -2308,14 +2309,14 @@ strengths_fr = ["Dates, villes et prix sur une même page (environ 160 à 175 �
 weaknesses_en = ["States that the camps are not made in cooperation with, nor facilitated by, the LEGO Group", "Only school holidays; the year of the dates shown is not written on the page", "Dutch only; the camp is one of several themed camps of the organiser"]
 weaknesses_fr = ["Précise que les stages ne sont ni conçus en coopération avec le groupe LEGO ni facilités par lui", "Vacances scolaires uniquement ; l'année des dates affichées n'est pas écrite sur la page", "En néerlandais seulement ; ce stage est l'un des stages à thème de l'organisateur"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.heyo.be/activiteiten/legokamp"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2324,8 +2325,8 @@ name = "GO4Robot"
 url = "https://go4robot.pl/"
 group = "education-and-competitions"
 rank = {PL = 1}
-rank_reason_en = "Franchise of robotics classes with LEGO kits in Polish schools, with its own counts of schools, trainers and children; read on 25 Nov 2026."
-rank_reason_fr = "Franchise de cours de robotique avec des kits LEGO dans les écoles polonaises, avec ses propres chiffres d'écoles, de formateurs et d'enfants ; lue le 25 nov. 2026."
+rank_reason_en = "Franchise of robotics classes with LEGO kits in Polish schools, with its own counts of schools, trainers and children; read on 5 Dec 2026."
+rank_reason_fr = "Franchise de cours de robotique avec des kits LEGO dans les écoles polonaises, avec ses propres chiffres d'écoles, de formateurs et d'enfants ; lue le 5 déc. 2026."
 regime = "operating"
 covers = ["learning", "events"]
 languages = ["pl"]
@@ -2340,14 +2341,14 @@ weaknesses_en = ["Classes run in institutions, mostly through franchisees: price
 weaknesses_fr = ["Cours donnés en établissements, surtout par des franchisés : prix et lieux dépendent de l'antenne locale", "Surtout des cours hebdomadaires pendant l'année scolaire (de septembre ou octobre à juin)", "En polonais seulement ; les chiffres sont ceux du site, sans date"]
 size = [{n = 410, unit = "entries"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://go4robot.pl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2361,8 +2362,8 @@ name = "Edukido"
 url = "https://edukido.com.pl/"
 group = "education-and-competitions"
 rank = {PL = 2}
-rank_reason_en = "Workshops with LEGO bricks for ages 3 to 10 in schools and kindergartens across Poland, plus courses and camps; read on 25 Nov 2026."
-rank_reason_fr = "Ateliers avec des briques de marque LEGO pour les 3 à 10 ans dans les écoles et maternelles de Pologne, plus cours et stages ; lus le 25 nov. 2026."
+rank_reason_en = "Workshops with LEGO bricks for ages 3 to 10 in schools and kindergartens across Poland, plus courses and camps; read on 5 Dec 2026."
+rank_reason_fr = "Ateliers avec des briques de marque LEGO pour les 3 à 10 ans dans les écoles et maternelles de Pologne, plus cours et stages ; lus le 5 déc. 2026."
 regime = "operating"
 covers = ["learning", "events"]
 languages = ["pl", "en"]
@@ -2376,14 +2377,14 @@ strengths_fr = ["Plus de 300 scénarios d'ateliers sans notice, listés par mati
 weaknesses_en = ["Run by franchisees: availability and prices depend on the local branch", "The site is oriented to teachers and franchise buyers; no list of places seen on the pages read", "Polish and English only; the figures quoted are for the 2023 to 2024 school year"]
 weaknesses_fr = ["Animé par des franchisés : disponibilité et prix dépendent de l'antenne locale", "Le site s'adresse aux enseignants et aux candidats à la franchise ; aucune liste de lieux sur les pages lues", "En polonais et anglais seulement ; les chiffres cités concernent l'année scolaire 2023-2024"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://edukido.com.pl/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -2394,11 +2395,11 @@ kind = "read"
 [[resource]]
 id = "bricks-4-kidz"
 name = "Bricks 4 Kidz"
-url = "https://www.bricks4kidz.com/"
+url = "https://bricks4kidz.com/"
 group = "education-and-competitions"
 rank = {FR = 2, GB = 2}
-rank_reason_en = "Largest network of children's brick workshops, camps and parties, with its own French and British sites; read on 25 Nov 2026."
-rank_reason_fr = "Plus grand réseau d'ateliers, de stages et d'anniversaires de briques pour enfants, avec ses propres sites français et britannique ; lu le 25 nov. 2026."
+rank_reason_en = "Largest network of children's brick workshops, camps and parties, with its own French and British sites; read on 5 Dec 2026."
+rank_reason_fr = "Plus grand réseau d'ateliers, de stages et d'anniversaires de briques pour enfants, avec ses propres sites français et britannique ; lu le 5 déc. 2026."
 covers = ["learning", "events"]
 languages = ["en", "fr", "it"]
 countries = ["international"]
@@ -2412,24 +2413,24 @@ weaknesses_en = ["Programmes are run by independent franchisees: availability an
 weaknesses_fr = ["Les activités sont assurées par des franchisés indépendants : disponibilité et prix dépendent de la franchise locale", "Précise que le groupe LEGO ne parraine, n'autorise ni ne cautionne ces activités", "La page internationale des localisations n'affichait aucun lieu à la lecture ; les lieux se trouvent sur les sites nationaux"]
 size = [{n = 55, unit = "countries"}]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
-url = "https://www.bricks4kidz.com/about/"
-date = "2026-11-25"
+url = "https://bricks4kidz.com/about/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.bricks4kidz.com/camps/"
-date = "2026-11-25"
+url = "https://bricks4kidz.com/camps/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.bricks4kidz.fr/"
-date = "2026-11-25"
+url = "https://bricks4kidz.fr/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2452,13 +2453,13 @@ weaknesses_fr = ["Nécessite un compte LEGO créé par un parent ou un tuteur", 
 status = "active"
 regime = "work"
 last_activity = "2026-07-01"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/magazine/faq"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2491,18 +2492,18 @@ weaknesses_fr = ["Contenu surtout fait de bandes dessinées, de jeux et de poste
 status = "active"
 regime = "work"
 last_activity = "2026-11-13"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.blue-ocean.de/mediadaten/lego-city/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.blue-ocean.de/magazine-comics/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2524,13 +2525,13 @@ weaknesses_en = ["Few sheets, each tied to a theme of the LEGO Group", "Page car
 weaknesses_fr = ["Peu de fiches, chacune liée à un thème du groupe LEGO", "La page ne porte pas de date de publication"]
 status = "active"
 regime = "work"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.lego.com/en-us/families/downloadable-activities"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2552,7 +2553,7 @@ weaknesses_fr = ["En anglais uniquement, écrit pour les niveaux scolaires amér
 status = "active"
 regime = "work"
 last_activity = "2026-09-11"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -2565,3 +2566,44 @@ kind = "read"
 url = "https://littlebinsforlittlehands.com/lego-challenge-calendar-ideas-kids/"
 date = "2025-06-15"
 kind = "read"
+
+[[resource]]
+id = "snapology"
+name = "Snapology"
+url = "https://www.snapology.com/"
+group = "education-and-competitions"
+rank = {US = 2}
+rank_reason_en = "Franchise network of classes, camps and workshops with LEGO bricks for ages 4 to 14, read on 5 Dec 2026; second entry of the group serving the United States after FIRST LEGO League."
+rank_reason_fr = "Réseau de franchises de cours, stages et ateliers avec des briques de marque LEGO pour les 4 à 14 ans, lu le 5 déc. 2026 ; deuxième fiche du groupe servant les États-Unis après FIRST LEGO League."
+regime = "operating"
+covers = ["learning", "events"]
+audience = ["children"]
+languages = ["en"]
+countries = ["international"]
+access = "paid"
+summary_en = "Franchised programmes for ages 4 to 14 with LEGO bricks, K'Nex and technology: classes, camps, workshops and birthday parties, in Discovery Centers, classrooms and community venues."
+summary_fr = "Programmes en franchise pour les 4 à 14 ans avec des briques de marque LEGO, des K'Nex et de la technologie : cours, stages, ateliers et anniversaires, en Discovery Centers, classes et lieux communautaires."
+strengths_en = ["Curriculum mapped to Common Core standards, according to the programmes page", "Robotics and coding classes with a stated age range for each class", "Camps in half-day or full-day formats and one-day workshops of 3 hours"]
+strengths_fr = ["Programme aligné sur les standards Common Core, d'après la page des programmes", "Cours de robotique et de codage avec une tranche d'âge indiquée pour chaque cours", "Stages en demi-journée ou journée complète et ateliers d'un jour de 3 heures"]
+weaknesses_en = ["Class availability and age requirements vary by location", "Uses K'Nex as well as LEGO bricks"]
+weaknesses_fr = ["Disponibilité des cours et âges requis variables selon le lieu", "Utilise aussi des K'Nex en plus des briques de marque LEGO"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://www.snapology.com/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.snapology.com/about/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.snapology.com/camps/"
+date = "2026-12-05"
+kind = "official"

@@ -48,7 +48,7 @@ weaknesses_en = ["Exhibitor registration only through the organiser's member cen
 weaknesses_fr = ["Inscription des exposants uniquement via l'espace membre de l'organisateur", "Lieu dans un petit village, la voiture est pratique"]
 status = "active"
 last_activity = "2026-09-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Skærbæk"
@@ -58,19 +58,19 @@ recurrence_fr = "Dernier week-end complet de septembre"
 
 [[resource.sources]]
 url = "https://www.fanweekend.dk/when.php"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://skaerbaekcentret.dk/aktivitetscenter/det-sker/fan-weekend"
-date = "2026-11-23"
+url = "https://www.fanweekend.dk/tickets.php"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
 address = "Storegade 46-48, 6780 Skærbæk"
 email = "info@fanweekend.dk"
 url = "https://www.fanweekend.dk/where.php"
-date = "2026-11-24"
+date = "2026-12-05"
 
 [[resource]]
 id = "bricking-bavaria"
@@ -94,7 +94,7 @@ weaknesses_fr = ["Pas de date 2027 publiée", "Lieu changeant en raison de la r�
 size = [{n = 550, unit = "exhibitors", approx = "more-than"}, {n = 700, unit = "models", approx = "more-than"}]
 status = "active"
 last_activity = "2026-11-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Augsburg"
@@ -123,37 +123,42 @@ name = "BrickFair"
 url = "https://www.brickfair.com/"
 group = "conventions"
 rank = {US = 3}
-rank_reason_en = "Several editions per year in different states, the next in Richmond, Virginia, on 3 and 4 Apr 2027."
-rank_reason_fr = "Plusieurs éditions par an dans différents États, la prochaine à Richmond, en Virginie, les 3 et 4 avr. 2027."
+rank_reason_en = "Several editions per year in different states; the next announced is in Sterling, Virginia, on 31 Jul and 1 Aug 2027."
+rank_reason_fr = "Plusieurs éditions par an dans différents États ; la prochaine annoncée est à Sterling, en Virginie, les 31 juil. et 1er août 2027."
 covers = ["events", "official"]
 languages = ["en"]
 countries = ["US"]
 access = "paid"
 summary_en = "Touring show of LEGO fans, with a convention for exhibitors and public days of custom builds, group builds and shopping."
 summary_fr = "Événement itinérant de fans LEGO, avec une convention pour les exposants et des jours publics de créations originales, constructions collectives et boutiques."
-strengths_en = ["Several editions per year in different states", "Group builds, Great Ball Contraption and vendor hall", "Last edition in Oaks, Pennsylvania, 7-8 Nov 2026; next in Richmond, Virginia, 3-4 Apr 2027"]
-strengths_fr = ["Plusieurs éditions par an dans différents États", "Constructions collectives, Great Ball Contraption et salle de vendeurs", "Dernière édition à Oaks (Pennsylvanie) les 7 et 8 nov. 2026 ; prochaine à Richmond (Virginie) les 3 et 4 avr. 2027"]
-weaknesses_en = ["United States only", "Tickets are sold per edition, prices and dates vary by city"]
-weaknesses_fr = ["États-Unis uniquement", "Billets vendus par édition, tarifs et dates variables selon la ville"]
+strengths_en = ["Several editions per year in different states", "Group builds, Great Ball Contraption and vendor hall", "Last edition in Oaks, Pennsylvania, 7-8 Nov 2026; next in Sterling, Virginia, 31 Jul-1 Aug 2027"]
+strengths_fr = ["Plusieurs éditions par an dans différents États", "Constructions collectives, Great Ball Contraption et salle de vendeurs", "Dernière édition à Oaks (Pennsylvanie) les 7 et 8 nov. 2026 ; prochaine à Sterling (Virginie) les 31 juil. et 1er août 2027"]
+weaknesses_en = ["United States only", "Tickets are sold per edition, prices and dates vary by city", "Only one edition announced for 2027 so far"]
+weaknesses_fr = ["États-Unis uniquement", "Billets vendus par édition, tarifs et dates variables selon la ville", "Une seule édition annoncée pour 2027 à ce jour"]
 status = "active"
-last_activity = "2026-11-08"
-checked = "2026-11-23"
+last_activity = "2026-11-24"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
-city = "Richmond"
-next_date = "2027-04-03"
+city = "Sterling"
+next_date = "2027-07-31"
 recurrence_en = "Several editions per year"
 recurrence_fr = "Plusieurs éditions par an"
 
 [[resource.sources]]
 url = "https://www.brickfair.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.brickfair.com/tickets/?eventid=125"
-date = "2026-11-23"
+url = "https://www.brickfair.com/tickets/?eventid=128"
+date = "2026-12-05"
 kind = "official"
+
+[resource.contact]
+address = "DTC Expo Center, 21050 Dulles Town Circle, Sterling, VA 20166"
+url = "https://www.brickfair.com/tickets/?eventid=128"
+date = "2026-12-05"
 
 [[resource]]
 id = "brickworld"
@@ -176,7 +181,7 @@ weaknesses_en = ["United States only"]
 weaknesses_fr = ["États-Unis uniquement"]
 status = "active"
 last_activity = "2026-06-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Indianapolis"
@@ -221,7 +226,7 @@ weaknesses_en = ["United States only"]
 weaknesses_fr = ["États-Unis uniquement"]
 status = "active"
 last_activity = "2026-09-13"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Bellevue"
@@ -266,7 +271,7 @@ weaknesses_en = ["Australia only, distant from the European audience"]
 weaknesses_fr = ["Australie uniquement, éloigné du public européen"]
 status = "active"
 last_activity = "2026-10-27"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Melbourne"
@@ -315,6 +320,7 @@ checked = "2026-11-23"
 added = "2026-11-23"
 confidence = "medium"
 city = "Billund"
+next_date = "2027-09-23"
 recurrence_en = "Yearly, September"
 recurrence_fr = "Chaque année, en septembre"
 
@@ -327,6 +333,11 @@ kind = "third-party"
 url = "https://faniklockow.pl/2026/09/24/lego-fan-tour-czyli-zwiedzanie-lego-house-w-wyzszej-cenie-jest-jednak-kilka-plusow/"
 date = "2026-09-24"
 kind = "third-party"
+
+[[resource.sources]]
+url = "https://www.fanweekend.dk/when.php"
+date = "2026-12-05"
+kind = "official"
 
 [resource.contact]
 address = "Ole Kirks Plads 1, 7190 Billund"
@@ -354,9 +365,9 @@ weaknesses_en = ["Timed-entry tickets only, no cash sales at the door", "The hom
 weaknesses_fr = ["Billets à créneau horaire uniquement, aucune vente en espèces sur place", "Le bandeau de la page d'accueil indique les 22-23 févr. alors que la billetterie indique les 20-21 févr. 2027"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 city = "Manchester"
 next_date = "2027-02-20"
 recurrence_en = "Yearly, February"
@@ -364,12 +375,12 @@ recurrence_fr = "Chaque année, en février"
 
 [[resource.sources]]
 url = "https://bricktastic.org/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://bricktastic.seetickets.com/timeslot/bricktastic?outputStyle=Default&pageIndex=1&pageSize=30"
-date = "2026-11-23"
+url = "https://bricktastic.org/tickets/"
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
@@ -383,8 +394,8 @@ id = "bricktopia-world"
 name = "Bricktopia World"
 url = "https://bricktopia-world.com/"
 rank = {NL = 1}
-rank_reason_en = "International LEGO fan event by Dutchbricks at the MECC Maastricht, with more than 6500 square metres announced for the second edition on 10 Apr 2027."
-rank_reason_fr = "Événement international de fans LEGO de Dutchbricks au MECC Maastricht, avec plus de 6500 mètres carrés annoncés pour la deuxième édition le 10 avr. 2027."
+rank_reason_en = "International LEGO fan event by Dutchbricks at the MECC Maastricht, with more than 7000 square metres announced for the second edition on 10 Apr 2027."
+rank_reason_fr = "Événement international de fans LEGO de Dutchbricks au MECC Maastricht, avec plus de 7000 mètres carrés annoncés pour la deuxième édition le 10 avr. 2027."
 feed = "https://bricktopia-world.com/feed/"
 group = "conventions"
 covers = ["events", "official"]
@@ -394,13 +405,13 @@ countries = ["NL"]
 access = "paid"
 summary_en = "International LEGO fan event organised by Dutchbricks in the MECC Maastricht; the second edition moves to a larger hall."
 summary_fr = "Événement international de fans LEGO organisé par Dutchbricks au MECC de Maastricht ; la deuxième édition passe dans un hall plus grand."
-strengths_en = ["More than 6500 m² announced for 2027", "Quiet entry hour on the Sunday morning"]
-strengths_fr = ["Plus de 6500 m² annoncés pour 2027", "Heure d'entrée calme le dimanche matin"]
+strengths_en = ["More than 7000 m² announced for 2027", "Quiet entry hour on the Sunday morning"]
+strengths_fr = ["Plus de 7000 m² annoncés pour 2027", "Heure d'entrée calme le dimanche matin"]
 weaknesses_en = ["Only two editions so far, programme and exhibitors not yet published"]
 weaknesses_fr = ["Seulement deux éditions à ce jour, programme et exposants pas encore publiés"]
 status = "active"
 last_activity = "2025-05-18"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Maastricht"
@@ -439,7 +450,7 @@ weaknesses_en = ["Site in Dutch only", "No 2027 date seen yet"]
 weaknesses_fr = ["Site en néerlandais uniquement", "Pas de date 2027 vue pour l'instant"]
 status = "active"
 last_activity = "2026-11-22"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Antwerp"
@@ -484,7 +495,7 @@ weaknesses_en = ["Smaller than Bricktastic"]
 weaknesses_fr = ["Plus petit que Bricktastic"]
 status = "active"
 last_activity = "2026-10-11"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Swindon"
@@ -529,7 +540,7 @@ weaknesses_en = ["Tickets limited, sale closes before the event"]
 weaknesses_fr = ["Billets limités, vente close avant l'événement"]
 status = "active"
 last_activity = "2026-05-10"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Edinburgh"
@@ -563,15 +574,15 @@ countries = ["IE"]
 access = "paid"
 summary_en = "Organised by the community Brick.ie for Fairy Bricks, the main LEGO fan event in Ireland, with custom builds, brick pits, a Great Ball Contraption and a big build."
 summary_fr = "Organisé par la communauté Brick.ie au profit de Fairy Bricks, principal événement de fans LEGO d'Irlande, avec créations originales, bacs à briques, Great Ball Contraption et grande construction collective."
-strengths_en = ["Largest brick pits in Ireland", "International builders invited"]
-strengths_fr = ["Plus grands bacs à briques d'Irlande", "Constructeurs internationaux invités"]
-weaknesses_en = ["2027 date taken from a third-party list, not confirmed on the organiser pages read"]
-weaknesses_fr = ["Date 2027 tirée d'une liste tierce, non confirmée sur les pages de l'organisateur lues"]
+strengths_en = ["Largest brick pits in Ireland", "International builders invited", "Tickets for 17 and 18 Jul 2027 sold through Eventbrite"]
+strengths_fr = ["Plus grands bacs à briques d'Irlande", "Constructeurs internationaux invités", "Billets pour les 17 et 18 juil. 2027 vendus via Eventbrite"]
+weaknesses_en = ["Booking fee added to the ticket price"]
+weaknesses_fr = ["Frais de réservation ajoutés au prix du billet"]
 status = "active"
 last_activity = "2026-07-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 city = "Gormanston"
 next_date = "2027-07-17"
 recurrence_en = "Yearly, July"
@@ -579,18 +590,18 @@ recurrence_fr = "Chaque année, en juillet"
 
 [[resource.sources]]
 url = "https://www.xn--brickfile-g4a.ie/welcome"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.brick.ie/"
-date = "2026-07-03"
+url = "https://www.xn--brickfile-g4a.ie/tickets"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.bricksmcgee.com/blog/2027-lego-fan-events-in-the-uk-ireland/"
-date = "2026-03-30"
-kind = "third-party"
+url = "https://www.eventbrite.ie/e/brick-feile-2027-tickets-1993573568208"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "brickish-weekend"
@@ -613,7 +624,7 @@ weaknesses_en = ["Page hosted by the venue, not an own site"]
 weaknesses_fr = ["Page hébergée par le lieu, pas de site propre"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Leicester"
@@ -659,9 +670,9 @@ weaknesses_en = ["Opening hours inconsistent on the club page: 11:00 to 18:00 in
 weaknesses_fr = ["Horaires incohérents sur la page du club : 11 h à 18 h en en-tête, samedi de 11 h à 19 h et dimanche de 10 h à 18 h dans le détail"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 city = "Lecco"
 next_date = "2027-07-31"
 recurrence_en = "Yearly, end of July"
@@ -669,12 +680,12 @@ recurrence_fr = "Chaque année, fin juillet"
 
 [[resource.sources]]
 url = "https://fancolab.lego.com/events/event/13411-itlug-lecco-2027/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.itlug.org/"
-date = "2026-11-23"
+url = "https://itlug.org/eventi/itlug-lecco-2027/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -693,26 +704,25 @@ summary_en = "Three-day international gathering of adult fans of LEGO in norther
 summary_fr = "Rencontre internationale de trois jours d'adultes fans de LEGO dans le nord du Portugal, organisée par Comunidade 0937, hébergement, repas, ateliers et salon des fans adultes inclus."
 strengths_en = ["Recognised adult-fan networking event", "All-inclusive format"]
 strengths_fr = ["Événement de rencontre des fans adultes reconnu", "Formule tout compris"]
-weaknesses_en = ["Site still showed the 2026 edition when read; 2027 date comes from brick.news"]
-weaknesses_fr = ["Le site affichait encore l'édition 2026 à la lecture ; la date 2027 vient de brick.news"]
+weaknesses_en = ["Site still showed the 2026 edition when read; no 2027 date on the organiser pages (brick.news lists 12 Jun 2027)"]
+weaknesses_fr = ["Le site affichait encore l'édition 2026 à la lecture ; aucune date 2027 sur les pages de l'organisateur (brick.news indique le 12 juin 2027)"]
 status = "active"
 last_activity = "2026-06-14"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Paredes de Coura"
-next_date = "2027-06-12"
 recurrence_en = "Yearly, June"
 recurrence_fr = "Chaque année, en juin"
 
 [[resource.sources]]
 url = "https://fanweekend.pt/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brick.news/calendar/event/paredes-de-coura-fan-weekend-2027"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "third-party"
 
 [[resource]]
@@ -736,9 +746,9 @@ weaknesses_en = ["Event calendar launched in Oct 2026 and still incomplete"]
 weaknesses_fr = ["Calendrier d'événements lancé en oct. 2026 et encore incomplet"]
 status = "active"
 last_activity = "2026-11-16"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 brands = []
 city = "Junglinster"
 next_date = "2027-06-05"
@@ -751,9 +761,9 @@ date = "2026-11-23"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.steine-kanal.de/veranstaltungskalender-2027-alle-lego-fan-veranstaltungen-und-boersen-im-uberblick/"
-date = "2026-11-11"
-kind = "third-party"
+url = "https://www.brixembourg.com/event-details/brixembourg-2027-lego-r-ausstellung-borse"
+date = "2026-12-05"
+kind = "official"
 
 [resource.contact]
 email = "brixembourg@yahoo.com"
@@ -780,9 +790,9 @@ weaknesses_en = ["The community site was being migrated when read; details come 
 weaknesses_fr = ["Le site de la communauté était en cours de migration à la lecture ; les détails viennent de la page LEGO Fan CoLab"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "medium"
+confidence = "high"
 city = "Wasserbillig"
 next_date = "2027-04-17"
 recurrence_en = "Yearly, April"
@@ -790,12 +800,12 @@ recurrence_fr = "Chaque année, en avril"
 
 [[resource.sources]]
 url = "https://fancolab.lego.com/communities/402-afollu/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.afol.lu/"
-date = "2026-11-23"
+url = "https://afol55.afol.lu/calendar/index.php?event%2F6158-letzbrick-2027%2F="
+date = "2026-12-05"
 kind = "official"
 
 [resource.contact]
@@ -824,7 +834,7 @@ weaknesses_en = ["2027 date not announced at the source; one third-party site ex
 weaknesses_fr = ["Date 2027 non annoncée à la source ; un site tiers attend oct. 2027"]
 status = "active"
 last_activity = "2026-10-25"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Colmar"
@@ -867,7 +877,7 @@ weaknesses_en = ["No 2027 date confirmed; a trade-fair listing estimates Jul 202
 weaknesses_fr = ["Aucune date 2027 confirmée ; un annuaire de salons estime juil. 2027"]
 status = "active"
 last_activity = "2026-07-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Cologne"
@@ -911,7 +921,7 @@ weaknesses_en = ["Small compared with the largest German shows"]
 weaknesses_fr = ["Petite comparée aux plus grands salons allemands"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Berlin"
@@ -951,7 +961,7 @@ weaknesses_en = ["The SwissLUG calendar gives 17-18 Apr for 2027, the organiser 
 weaknesses_fr = ["Le calendrier de SwissLUG donne les 17-18 avr. pour 2027, l'organisateur donne les 24-25 avr."]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Derendingen"
@@ -998,7 +1008,7 @@ weaknesses_en = ["Commercial family event rather than a fan convention", "The LE
 weaknesses_fr = ["Événement familial commercial plutôt que convention de fans", "Le groupe LEGO décide chaque année de son maintien ; 2027 pas encore annoncé"]
 status = "active"
 last_activity = "2026-10-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Utrecht"
@@ -1036,7 +1046,7 @@ weaknesses_en = ["Event page on a heritage agenda, not an own site"]
 weaknesses_fr = ["Page d'événement sur un agenda du patrimoine, pas de site propre"]
 status = "active"
 last_activity = "2026-10-25"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Landévennec"
@@ -1062,13 +1072,13 @@ languages = ["en"]
 countries = ["international"]
 summary_en = "Building challenges on the LEGO Ideas platform, with set prizes and, for some, a path to an official product."
 summary_fr = "Défis de construction de la plateforme LEGO Ideas, avec des sets en prix et, pour certains, une voie vers un produit officiel."
-strengths_en = ["Entrants aged 16 and over, free LEGO account", "Review phase and fan vote, results dates published per challenge", "Open in Nov 2026: Gargantuan Creatures and the Hope Assembles Star Wars and Marvel challenges"]
-strengths_fr = ["Participants de 16 ans et plus, compte LEGO gratuit", "Phase d'examen et vote des fans, dates des résultats publiées par défi", "Ouverts en nov. 2026 : Gargantuan Creatures et les défis Hope Assembles Star Wars et Marvel"]
+strengths_en = ["Entrants aged 16 and over, free LEGO account", "Review phase and fan vote, results dates published per challenge", "Open for entries in Dec 2026: a LEGOLAND big build (until 6 Jan 2027) and Gargantuan Creatures (until 16 Dec 2026)"]
+strengths_fr = ["Participants de 16 ans et plus, compte LEGO gratuit", "Phase d'examen et vote des fans, dates des résultats publiées par défi", "Ouverts aux participations en déc. 2026 : une grande construction pour LEGOLAND (jusqu'au 6 janv. 2027) et Gargantuan Creatures (jusqu'au 16 déc. 2026)"]
 weaknesses_en = ["Only new original builds are accepted and art generated by artificial intelligence is not allowed"]
 weaknesses_fr = ["Seules les créations originales nouvelles sont acceptées et les images générées par intelligence artificielle sont interdites"]
 status = "active"
-last_activity = "2026-11-10"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 recurrence_en = "Several challenges per year"
@@ -1076,7 +1086,7 @@ recurrence_fr = "Plusieurs défis par an"
 
 [[resource.sources]]
 url = "https://ideas.lego.com/challenges"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1137,7 +1147,7 @@ weaknesses_en = ["The LEGO Group no longer sponsors the prizes", "Prizes ship on
 weaknesses_fr = ["Le groupe LEGO ne parraine plus les prix", "Prix expédiés uniquement là où LEGO.com livre"]
 status = "active"
 last_activity = "2026-07-20"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 recurrence_en = "Every year, May to July"
@@ -1169,7 +1179,7 @@ weaknesses_en = ["The Eurobricks topic only points to other platforms for the ru
 weaknesses_fr = ["Le sujet Eurobricks renvoie vers d'autres plateformes pour les règles"]
 status = "active"
 last_activity = "2026-06-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 recurrence_en = "Every year, June to August"
@@ -1196,7 +1206,7 @@ weaknesses_en = ["Raffle requires a paid plan", "Design competitions discontinue
 weaknesses_fr = ["Le tirage exige un forfait payant", "Concours de création arrêtés"]
 status = "active"
 last_activity = "2026-09-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1232,7 +1242,7 @@ weaknesses_en = ["Some entries carry copy errors, for example a wrong month in a
 weaknesses_fr = ["Certaines fiches contiennent des erreurs de copie, par exemple un mois erroné dans une description"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1267,7 +1277,7 @@ weaknesses_en = ["No filter by region on the page read"]
 weaknesses_fr = ["Pas de filtre par région sur la page lue"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1295,7 +1305,7 @@ weaknesses_en = ["Country ordering depends on the browser language"]
 weaknesses_fr = ["Ordre des pays dépendant de la langue du navigateur"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1325,7 +1335,7 @@ weaknesses_en = ["Only a few entries when read; most months empty"]
 weaknesses_fr = ["Seulement quelques entrées à la lecture ; la plupart des mois vides"]
 status = "active"
 last_activity = "2026-08-24"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1351,7 +1361,7 @@ weaknesses_en = ["List taken from the hothbricks agenda as of 29 Oct 2026, so no
 weaknesses_fr = ["Liste reprise de l'agenda de hothbricks au 29 oct. 2026, donc non indépendante"]
 status = "active"
 last_activity = "2026-10-29"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1367,27 +1377,27 @@ name = "steine-kanal: Veranstaltungskalender"
 url = "https://www.steine-kanal.de/veranstaltungskalender-2027-alle-lego-fan-veranstaltungen-und-boersen-im-uberblick/"
 group = "calendars"
 rank = {intl = 4, DE = 1, AT = 1, LU = 1, NL = 2, CH = 2}
-rank_reason_en = "Yearly month-by-month list for Germany, Austria, Switzerland, the Netherlands and Luxembourg, with a separate section for exhibitions of other manufacturers; last update on 23 Nov 2026."
-rank_reason_fr = "Liste annuelle mois par mois pour l'Allemagne, l'Autriche, la Suisse, les Pays-Bas et le Luxembourg, avec une section séparée pour les expositions d'autres fabricants ; dernière mise à jour le 23 nov. 2026."
+rank_reason_en = "Yearly month-by-month list for Germany, Austria, Switzerland, the Netherlands and Luxembourg, with a separate section for exhibitions of other manufacturers; last update on 4 Dec 2026."
+rank_reason_fr = "Liste annuelle mois par mois pour l'Allemagne, l'Autriche, la Suisse, les Pays-Bas et le Luxembourg, avec une section séparée pour les expositions d'autres fabricants ; dernière mise à jour le 4 déc. 2026."
 covers = ["events", "official", "alternative"]
 languages = ["de"]
 countries = ["DE", "AT", "CH", "NL", "LU"]
 summary_en = "Yearly list, month by month, of LEGO fan events and trading fairs, with a separate section for exhibitions using bricks of other manufacturers; permanent museums are added."
 summary_fr = "Liste annuelle, mois par mois, des événements de fans LEGO et des bourses, avec une section distincte pour les expositions utilisant des briques d'autres fabricants ; les musées permanents sont ajoutés."
-strengths_en = ["Covers Germany, Austria, Switzerland, the Netherlands and Luxembourg", "Updated continuously, last update 23 Nov 2026"]
-strengths_fr = ["Couvre l'Allemagne, l'Autriche, la Suisse, les Pays-Bas et le Luxembourg", "Mis à jour en continu, dernière mise à jour le 23 nov. 2026"]
-weaknesses_en = ["Some date typos in the list, for example a year 3027"]
-weaknesses_fr = ["Quelques fautes de date dans la liste, par exemple l'année 3027"]
+strengths_en = ["Covers Germany, Austria, Switzerland, the Netherlands and Luxembourg", "Updated continuously, last update 4 Dec 2026"]
+strengths_fr = ["Couvre l'Allemagne, l'Autriche, la Suisse, les Pays-Bas et le Luxembourg", "Mis à jour en continu, dernière mise à jour le 4 déc. 2026"]
+weaknesses_en = ["Some date typos in the list, for example a year 3027", "SteinCHenwelt is listed on 17 and 18 Apr 2027 while the organiser gives 24 and 25 Apr"]
+weaknesses_fr = ["Quelques fautes de date dans la liste, par exemple l'année 3027", "SteinCHenwelt figure aux 17 et 18 avr. 2027 alors que l'organisateur indique les 24 et 25 avr."]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-04"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://www.steine-kanal.de/veranstaltungskalender-2027-alle-lego-fan-veranstaltungen-und-boersen-im-uberblick/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1410,7 +1420,7 @@ weaknesses_fr = ["Publiée en mars 2026, les changements ultérieurs n'y figuren
 size = [{n = 19, unit = "events"}]
 status = "active"
 last_activity = "2026-03-30"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1439,7 +1449,7 @@ weaknesses_en = ["Date typos on some rows when read"]
 weaknesses_fr = ["Fautes de date sur certaines lignes à la lecture"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1455,27 +1465,27 @@ name = "brick.news: events calendar"
 url = "https://brick.news/calendar"
 group = "calendars"
 rank = {intl = 1}
-rank_reason_en = "Worldwide listing of fan events, conventions, exhibitions, workshops and meetups, with a page per event (venue, admission, website) and more than 43 upcoming events."
-rank_reason_fr = "Liste mondiale d'événements de fans, de conventions, d'expositions, d'ateliers et de rencontres, avec une page par événement (lieu, tarif, site) et plus de 43 événements à venir."
+rank_reason_en = "Worldwide listing of fan events, conventions, exhibitions, workshops and meetups, with a page per event (venue, admission, website) and at least 38 upcoming events."
+rank_reason_fr = "Liste mondiale d'événements de fans, de conventions, d'expositions, d'ateliers et de rencontres, avec une page par événement (lieu, tarif, site) et au moins 38 événements à venir."
 covers = ["events", "official", "alternative"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "Worldwide listing of LEGO and brick fan events, conventions, exhibitions, workshops and meetups, with a page per event."
 summary_fr = "Liste mondiale de conventions, expositions, ateliers, rencontres et autres événements de fans de briques, avec une page par événement."
-strengths_en = ["Page per event with venue, admission and website", "More than 43 upcoming events listed"]
-strengths_fr = ["Une page par événement avec lieu, entrée et site", "Plus de 43 événements à venir listés"]
+strengths_en = ["Page per event with venue, admission and website", "At least 38 upcoming events listed"]
+strengths_fr = ["Une page par événement avec lieu, entrée et site", "Au moins 38 événements à venir listés"]
 weaknesses_en = ["Coverage of small local events is partial"]
 weaknesses_fr = ["Couverture partielle des petits événements locaux"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
 
 [[resource.sources]]
 url = "https://brick.news/calendar"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1497,7 +1507,7 @@ weaknesses_en = ["German only"]
 weaknesses_fr = ["Allemand uniquement"]
 status = "active"
 last_activity = "2026-11-02"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 brands = []
@@ -1527,7 +1537,7 @@ weaknesses_en = ["Articles rather than a structured calendar"]
 weaknesses_fr = ["Articles plutôt qu'un calendrier structuré"]
 status = "active"
 last_activity = "2026-10-21"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
@@ -1557,7 +1567,7 @@ weaknesses_en = ["Only events of recognised communities", "Results depend on the
 weaknesses_fr = ["Uniquement les événements des communautés reconnues", "Résultats dépendant de la localisation du visiteur"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1585,7 +1595,7 @@ weaknesses_en = ["Descriptions written with the help of artificial intelligence 
 weaknesses_fr = ["Descriptions rédigées avec l'aide d'une intelligence artificielle et minimales"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 brands = []
@@ -1666,7 +1676,7 @@ weaknesses_fr = ["Concours virtuel : pas d'exposition publique", "Participations
 size = [{n = 915, unit = "entries"}]
 status = "active"
 last_activity = "2026-10-09"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 next_date = "2027-09-01"
@@ -1675,12 +1685,12 @@ recurrence_fr = "Participations chaque septembre, résultats annoncés à l'auto
 
 [[resource.sources]]
 url = "https://www.bricktrainawards.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.bricktrainawards.com/winners/brick-train-awards-2026/"
-date = "2026-10-09"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1714,7 +1724,7 @@ weaknesses_fr = ["Destiné aux familles plutôt qu'à une convention d'adultes c
 size = [{n = 250, unit = "events", approx = "more-than"}]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 next_date = "2027-01-23"
@@ -1758,7 +1768,7 @@ weaknesses_en = ["Size claim comes from the organisers", "No date announced yet 
 weaknesses_fr = ["Affirmation de taille émanant des organisateurs", "Aucune date annoncée pour l'édition suivante"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Mississauga"
@@ -1801,7 +1811,7 @@ weaknesses_en = ["Western Canada only"]
 weaknesses_fr = ["Ouest canadien uniquement"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Edmonton"
@@ -1835,7 +1845,7 @@ weaknesses_en = ["Site needs JavaScript; read through a search index, not direct
 weaknesses_fr = ["Site nécessitant JavaScript ; lu via un index de recherche, pas en direct", "Détails des billets publics pas encore publiés pour 2027"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Laval"
@@ -1872,29 +1882,40 @@ countries = ["AU"]
 access = "paid"
 summary_en = "South Australia's largest fan-run LEGO event since 2019, organised by volunteers of the Southern Bricks LEGO User Group."
 summary_fr = "Plus grand événement LEGO de fans d'Australie-Méridionale depuis 2019, organisé par des bénévoles du Southern Bricks LEGO User Group."
-strengths_en = ["Edition 2026 sold out", "Second Australian fan event after Brickvention in a different state"]
-strengths_fr = ["Édition 2026 complète", "Deuxième événement de fans australien après Brickvention, dans un autre État"]
-weaknesses_en = ["No date announced for the next edition", "Size claim comes from the organisers"]
-weaknesses_fr = ["Aucune date annoncée pour l'édition suivante", "Affirmation de taille émanant des organisateurs"]
+strengths_en = ["Edition 2026 sold out", "Second Australian fan event after Brickvention in a different state", "2027 edition on 3 and 4 Jul, in the July school holidays"]
+strengths_fr = ["Édition 2026 complète", "Deuxième événement de fans australien après Brickvention, dans un autre État", "Édition 2027 les 3 et 4 juil., pendant les vacances scolaires de juillet"]
+weaknesses_en = ["Size claim comes from the organisers", "The event site still shows the 2026 edition; the 2027 date comes from the user group site"]
+weaknesses_fr = ["Affirmation de taille émanant des organisateurs", "Le site de l'événement affiche encore l'édition 2026 ; la date 2027 vient du site du groupe d'utilisateurs"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 city = "Adelaide"
+next_date = "2027-07-03"
 city_fr = "Adélaïde"
-recurrence_en = "Yearly"
-recurrence_fr = "Chaque année"
+recurrence_en = "Yearly, July school holidays"
+recurrence_fr = "Chaque année, pendant les vacances scolaires de juillet"
 
 [[resource.sources]]
 url = "https://www.brixpo.com.au/event-info.html"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
 url = "https://www.brixpo.com.au/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
+
+[[resource.sources]]
+url = "https://www.sblug.club/upcoming-events/brixpo-2027"
+date = "2026-12-05"
+kind = "official"
+
+[resource.contact]
+address = "St Clair Recreation Centre, 109 Woodville Road, Woodville South, SA 5011"
+url = "https://www.sblug.club/upcoming-events/brixpo-2027"
+date = "2026-12-05"
 
 [[resource]]
 id = "brickfair-south-africa"
@@ -1918,7 +1939,7 @@ weaknesses_en = ["Mall venue, short two-day format", "No date announced for 2027
 weaknesses_fr = ["Lieu dans un centre commercial, format court de deux jours", "Aucune date annoncée pour 2027"]
 status = "active"
 last_activity = "2026-10-25"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 city = "Pretoria"
@@ -1952,7 +1973,7 @@ weaknesses_en = ["Selection and production decided by LEGO"]
 weaknesses_fr = ["Sélection et production décidées par le groupe LEGO"]
 status = "active"
 last_activity = "2026-11-10"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -1993,7 +2014,7 @@ next_date = "2027-05-29"
 recurrence_en = "Yearly, late May"
 recurrence_fr = "Chaque année, fin mai"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2037,7 +2058,7 @@ next_date = "2027-05-01"
 recurrence_en = "Yearly, early May"
 recurrence_fr = "Chaque année, début mai"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2075,7 +2096,7 @@ next_date = "2027-09-04"
 recurrence_en = "Yearly, early September"
 recurrence_fr = "Chaque année, début septembre"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2118,7 +2139,7 @@ city = "Christchurch"
 recurrence_en = "Yearly, July school holidays"
 recurrence_fr = "Chaque année, vacances scolaires de juillet"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2169,7 +2190,7 @@ city_local = "神戸"
 recurrence_en = "Yearly"
 recurrence_fr = "Chaque année"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2214,7 +2235,7 @@ city_local = "서울"
 recurrence_en = "Yearly, early August"
 recurrence_fr = "Chaque année, début août"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2234,37 +2255,47 @@ url = "https://bugs.rocks/tag/enblock/"
 feed = "https://bugs.rocks/tag/enblock/feed/"
 group = "conventions"
 rank = {SG = 1}
-rank_reason_en = "Flagship show of the Bricks User Group Singapore with reports for the editions from 2022 to 2025; next edition on 27 and 28 Nov 2027 according to LEGO Fan CoLab."
-rank_reason_fr = "Exposition phare du Bricks User Group Singapore avec des comptes rendus des éditions de 2022 à 2025 ; prochaine édition les 27 et 28 nov. 2027 selon LEGO Fan CoLab."
+rank_reason_en = "Flagship show of the Bricks User Group Singapore with reports for the editions from 2022 to 2025; 2026 edition on 19 and 20 Dec, next on 27 and 28 Nov 2027 according to LEGO Fan CoLab."
+rank_reason_fr = "Exposition phare du Bricks User Group Singapore avec des comptes rendus des éditions de 2022 à 2025 ; édition 2026 les 19 et 20 déc., prochaine les 27 et 28 nov. 2027 selon LEGO Fan CoLab."
 covers = ["events", "official"]
 languages = ["en"]
 countries = ["SG"]
-summary_en = "Flagship show of the Bricks User Group Singapore, open to the public, with trains, city layouts and collaborative builds; the venue changes each year, Changi Airport Terminal 2 in 2025."
-summary_fr = "Rendez-vous phare du Bricks User Group Singapore, ouvert au public, avec trains, villes miniatures et constructions collectives ; le lieu change chaque année, le terminal 2 de l'aéroport de Changi en 2025."
-strengths_en = ["Reports published for the editions from 2022 to 2025", "Next edition on 27 and 28 Nov 2027 according to LEGO Fan CoLab, where it is a flagship event"]
-strengths_fr = ["Comptes rendus publiés pour les éditions de 2022 à 2025", "Prochaine édition les 27 et 28 nov. 2027 selon LEGO Fan CoLab, où elle figure parmi les événements phares"]
-weaknesses_en = ["The latest report on the community site covers the 2025 edition", "Admission conditions not published on the pages read; the 2027 date comes from LEGO Fan CoLab only"]
-weaknesses_fr = ["Le dernier compte rendu du site de la communauté porte sur l'édition 2025", "Conditions d'entrée non publiées sur les pages lues ; la date 2027 vient de LEGO Fan CoLab seulement"]
-last_activity = "2025-08-05"
-confidence = "medium"
+summary_en = "Flagship show of the Bricks User Group Singapore, open to the public, with trains, city layouts and collaborative builds; the venue changes each year, Playground Singapore in 2026."
+summary_fr = "Rendez-vous phare du Bricks User Group Singapore, ouvert au public, avec trains, villes miniatures et constructions collectives ; le lieu change chaque année, Playground Singapore en 2026."
+strengths_en = ["Reports published for the editions from 2022 to 2025", "2026 edition on 19 and 20 Dec, 11:00 to 19:00, with a bazaar", "Next edition on 27 and 28 Nov 2027 according to LEGO Fan CoLab, where it is a flagship event"]
+strengths_fr = ["Comptes rendus publiés pour les éditions de 2022 à 2025", "Édition 2026 les 19 et 20 déc., de 11 h à 19 h, avec un bazar", "Prochaine édition les 27 et 28 nov. 2027 selon LEGO Fan CoLab, où elle figure parmi les événements phares"]
+weaknesses_en = ["The latest report on the community site covers the 2025 edition", "Admission conditions not published on the pages read"]
+weaknesses_fr = ["Le dernier compte rendu du site de la communauté porte sur l'édition 2025", "Conditions d'entrée non publiées sur les pages lues"]
+last_activity = "2026-12-02"
+confidence = "high"
 city = "Singapore"
 city_fr = "Singapour"
-next_date = "2027-11-27"
+next_date = "2026-12-19"
 recurrence_en = "Yearly"
 recurrence_fr = "Chaque année"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
+url = "https://bugs.rocks/enblock-brick-convention-2026-returns-this-december-for-a-lego-filled-christmas/"
+date = "2026-12-02"
+kind = "official"
+
+[[resource.sources]]
 url = "https://bugs.rocks/tag/enblock/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://fancolab.lego.com/events/event/13465-enblock-2027/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
+
+[resource.contact]
+address = "Playground Singapore, Waterloo Centre, #03-08, Singapore 180261"
+url = "https://bugs.rocks/enblock-brick-convention-2026-returns-this-december-for-a-lego-filled-christmas/"
+date = "2026-12-05"
 
 [[resource]]
 id = "brick-fest-peru"
@@ -2282,15 +2313,16 @@ summary_en = "Free yearly show of LUG Perú, the recognised Peruvian fan group, 
 summary_fr = "Rendez-vous annuel gratuit de LUG Perú, groupe de fans péruvien reconnu, tenu à Lima depuis 2013 avec la 10e édition le 22 nov. 2025 ; l'édition 2026 a été annoncée en septembre sans date."
 strengths_en = ["Free entry", "All editions listed since the first one in 2013", "Recognised by LEGO as a flagship community event"]
 strengths_fr = ["Entrée gratuite", "Toutes les éditions listées depuis la première en 2013", "Reconnue par le groupe LEGO comme événement phare des communautés"]
-weaknesses_en = ["No date published on the community site for the 2026 edition", "LEGO Fan CoLab lists the 12th edition on 9 Oct 2027"]
-weaknesses_fr = ["Aucune date publiée sur le site de la communauté pour l'édition 2026", "LEGO Fan CoLab indique la 12e édition le 9 oct. 2027"]
+weaknesses_en = ["No date published on the community site for the 2026 edition", "The 2027 date comes from LEGO Fan CoLab only, which lists the 12th edition on 9 Oct 2027"]
+weaknesses_fr = ["Aucune date publiée sur le site de la communauté pour l'édition 2026", "La date 2027 vient de LEGO Fan CoLab seulement, qui indique la 12e édition le 9 oct. 2027"]
 last_activity = "2026-09-02"
 confidence = "medium"
 city = "Lima"
+next_date = "2027-10-09"
 recurrence_en = "Yearly, autumn"
 recurrence_fr = "Chaque année, en automne"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2333,7 +2365,7 @@ next_date = "2027-02-20"
 recurrence_en = "Several editions per year"
 recurrence_fr = "Plusieurs éditions par an"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2384,7 +2416,7 @@ next_date = "2027-03-13"
 recurrence_en = "Yearly, March"
 recurrence_fr = "Chaque année, en mars"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2436,7 +2468,7 @@ next_date = "2027-10-09"
 recurrence_en = "Yearly, autumn"
 recurrence_fr = "Chaque année, en automne"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2485,7 +2517,7 @@ next_date = "2027-10-29"
 recurrence_en = "Yearly, end of October"
 recurrence_fr = "Chaque année, fin octobre"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2535,7 +2567,7 @@ next_date = "2027-07-15"
 recurrence_en = "Yearly, July"
 recurrence_fr = "Chaque année, en juillet"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2583,7 +2615,7 @@ city = "Calgary"
 recurrence_en = "Yearly, autumn"
 recurrence_fr = "Chaque année, en automne"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2625,7 +2657,7 @@ confidence = "high"
 recurrence_en = "Season of duels, yearly Iron Forge qualifier"
 recurrence_fr = "Saison de duels, qualificatif Iron Forge annuel"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2652,10 +2684,10 @@ covers = ["events"]
 languages = ["en"]
 countries = ["international"]
 access = "free-account"
-summary_en = "Free platform where community organisers run contests, with jury scoring by criteria, leaderboards and builder profiles; running on 25 Nov 2026: a Narnia contest, Brickscalibur 2026 and a pirate contest."
-summary_fr = "Plateforme gratuite où la communauté lance des concours, avec jury notant par critères, classements et profils ; en cours le 25 nov. 2026 : concours Narnia, Brickscalibur 2026 et concours de pirates."
-strengths_en = ["387 builders from 33 countries and 8082 jury votes cast", "Anyone can organise a contest for free", "One pirate contest is run in French by Les Briqueurs, with prizes for France and Belgium only"]
-strengths_fr = ["387 constructeurs de 33 pays et 8082 votes de jury enregistrés", "Chacun peut organiser un concours gratuitement", "Un concours de pirates est mené en français par Les Briqueurs, avec des prix pour la France et la Belgique seulement"]
+summary_en = "Free platform where community organisers run contests, with jury scoring by criteria, leaderboards and builder profiles."
+summary_fr = "Plateforme gratuite où la communauté lance des concours, avec jury notant par critères, classements et profils."
+strengths_en = ["393 builders from 33 countries and 8082 jury votes cast", "Anyone can organise a contest for free", "Some contests are run in French, with prizes for France and Belgium only"]
+strengths_fr = ["393 constructeurs de 33 pays et 8082 votes de jury enregistrés", "Chacun peut organiser un concours gratuitement", "Certains concours sont menés en français, avec des prix pour la France et la Belgique seulement"]
 weaknesses_en = ["Only 5 contests run so far", "An account is required to enter"]
 weaknesses_fr = ["Seulement 5 concours organisés à ce jour", "Un compte est nécessaire pour participer"]
 size = [{n = 387, unit = "members"}, {n = 33, unit = "countries"}]
@@ -2664,17 +2696,17 @@ confidence = "high"
 recurrence_en = "Several contests at a time"
 recurrence_fr = "Plusieurs concours à la fois"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
 url = "https://brickcontests.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://brickcontests.com/contests"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2700,7 +2732,7 @@ confidence = "high"
 recurrence_en = "Every year, November to January"
 recurrence_fr = "Chaque année, de novembre à janvier"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2719,27 +2751,27 @@ name = "Brickmaniacos: eventos LEGO en España y Latinoamérica"
 url = "https://brickmaniacos.com/eventos"
 group = "calendars"
 rank = {ES = 1, MX = 1}
-rank_reason_en = "Dated list of 12 fan events and exhibitions (11 in Spain, 1 in Mexico) updated on 20 Nov 2026, with organiser and admission."
-rank_reason_fr = "Liste datée de 12 événements de fans et expositions (11 en Espagne, 1 au Mexique) mise à jour le 20 nov. 2026, avec organisateur et tarif."
+rank_reason_en = "Dated list of 16 fan events and exhibitions (13 in Spain, 1 in Chile, 2 in Mexico) updated on 3 Dec 2026, with organiser and admission."
+rank_reason_fr = "Liste datée de 16 événements de fans et expositions (13 en Espagne, 1 au Chili, 2 au Mexique) mise à jour le 3 déc. 2026, avec organisateur et tarif."
 covers = ["events", "official"]
 languages = ["es"]
 countries = ["ES", "MX"]
-summary_en = "Dated list of fan events and exhibitions with organiser and admission, updated on 20 Nov 2026, plus a form to report a missing event; 11 events in Spain and 1 in Mexico when read."
-summary_fr = "Liste datée de rencontres de fans et d'expositions avec organisateur et entrée, mise à jour le 20 nov. 2026, et formulaire pour signaler un manque ; 11 rencontres en Espagne et 1 au Mexique."
+summary_en = "Organiser and admission for each fan event and exhibition, updated on 3 Dec 2026, plus a form to report a missing event; 13 events in Spain, 1 in Chile and 2 in Mexico."
+summary_fr = "Organisateur et entrée de chaque rencontre de fans et exposition, mise à jour le 3 déc. 2026, et formulaire pour signaler un manque ; 13 rencontres en Espagne, 1 au Chili, 2 au Mexique."
 strengths_en = ["Flags dates that rest on a single source and should be confirmed", "A separate tab lists shops"]
 strengths_fr = ["Signale les dates qui reposent sur une seule source et sont à confirmer", "Un onglet distinct recense les boutiques"]
-weaknesses_en = ["Latin America nearly empty: one event in Mexico", "Mixes fan exhibitions with shop play areas and nativity scenes in bricks"]
-weaknesses_fr = ["Amérique latine presque vide : un événement au Mexique", "Mélange expositions de fans, espaces de jeu de boutiques et crèches en briques"]
-size = [{n = 12, unit = "events"}]
-last_activity = "2026-11-20"
+weaknesses_en = ["Latin America nearly empty: three events, in Chile and Mexico", "Mixes fan exhibitions with shop play areas and nativity scenes in bricks"]
+weaknesses_fr = ["Amérique latine presque vide : trois événements, au Chili et au Mexique", "Mélange expositions de fans, espaces de jeu de boutiques et crèches en briques"]
+size = [{n = 16, unit = "events"}]
+last_activity = "2026-12-03"
 confidence = "medium"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
 url = "https://brickmaniacos.com/eventos"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -2748,8 +2780,8 @@ name = "ALEGO73: calendario eventi LEGO in Italia"
 url = "https://alego73.com/events/"
 group = "calendars"
 rank = {IT = 1}
-rank_reason_en = "Agenda of 15 events with hours and venue, dates checked against the organisers' sources and confirming the 2027 dates of Cremona & Bricks, ItLUG Lecco and PisaBrickArt."
-rank_reason_fr = "Agenda de 15 événements avec horaires et lieu, dates vérifiées auprès des organisateurs et confirmant les dates 2027 de Cremona & Bricks, ItLUG Lecco et PisaBrickArt."
+rank_reason_en = "Agenda of 24 events with hours and venue, dates checked against the organisers' sources and confirming the 2027 dates of Cremona & Bricks, ItLUG Lecco and PisaBrickArt."
+rank_reason_fr = "Agenda de 24 événements avec horaires et lieu, dates vérifiées auprès des organisateurs et confirmant les dates 2027 de Cremona & Bricks, ItLUG Lecco et PisaBrickArt."
 covers = ["events", "official"]
 languages = ["it"]
 countries = ["IT"]
@@ -2759,45 +2791,45 @@ strengths_en = ["Confirms the 2027 dates of Cremona & Bricks, ItLUG Lecco and Pi
 strengths_fr = ["Confirme les dates 2027 de Cremona & Bricks, d'ItLUG Lecco et de PisaBrickArt", "Entrées regroupées par mois avec un repère pour les événements en cours"]
 weaknesses_en = ["Mixes fan events with commercial touring exhibitions"]
 weaknesses_fr = ["Mélange événements de fans et expositions itinérantes commerciales"]
-size = [{n = 15, unit = "events"}]
-last_activity = "2026-11-25"
+size = [{n = 24, unit = "events"}]
+last_activity = "2026-12-04"
 confidence = "medium"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
 url = "https://alego73.com/events/"
-date = "2026-11-25"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource]]
 id = "fani-klockow-kalendarz-2027"
 name = "Fani Klocków: kalendarz klockowych eventów 2027"
-url = "https://faniklockow.pl/2026/10/17/kalendarz-klockowych-eventow-w-polsce-2027-rok/"
+url = "https://faniklockow.pl/2026/11/29/kalendarz-klockowych-eventow-w-polsce-2027-rok/"
 group = "calendars"
 rank = {PL = 1}
-rank_reason_en = "Agenda for 2027 posted on 17 Oct 2026 with 5 events, each with date, venue, organiser, description and ticket price."
-rank_reason_fr = "Agenda 2027 publié le 17 oct. 2026 avec 5 événements, chacun avec date, lieu, organisateur, description et prix du billet."
+rank_reason_en = "Agenda for 2027 posted on 29 Nov 2026 with 6 events, each with date, venue, organiser, description and ticket price where published."
+rank_reason_fr = "Agenda 2027 publié le 29 nov. 2026 avec 6 événements, chacun avec date, lieu, organisateur, description et prix du billet lorsqu'il est publié."
 covers = ["events", "official", "alternative"]
 languages = ["pl"]
 countries = ["PL"]
-summary_en = "Agenda for 2027 posted on 17 Oct 2026, with date, venue, organiser, description and ticket price of each event, and a colour-coded month grid."
-summary_fr = "Agenda de 2027 publié le 17 oct. 2026, avec date, lieu, organisateur, description et prix du billet de chaque événement, et une grille mensuelle en couleurs."
+summary_en = "Agenda for 2027 posted on 29 Nov 2026, with date, venue, organiser, description and ticket price of each event, and a colour-coded month grid."
+summary_fr = "Agenda de 2027 publié le 29 nov. 2026, avec date, lieu, organisateur, description et prix du billet de chaque événement, et une grille mensuelle en couleurs."
 strengths_en = ["Legend separating brick events, shop events, exhibitions and other events", "Includes events with several brick brands, not only LEGO", "A 2026 edition of the same agenda exists"]
 strengths_fr = ["Légende distinguant événements de briques, événements de boutiques, expositions et autres événements", "Inclut des événements avec plusieurs marques de briques, pas seulement LEGO", "Une édition 2026 du même agenda existe"]
-weaknesses_en = ["Only 5 events listed when read, for March, June and September", "No April entry, although LEGO Fan CoLab lists the Poznań brick festival on 3 and 4 Apr 2027"]
-weaknesses_fr = ["Seulement 5 événements listés à la lecture, pour mars, juin et septembre", "Aucune entrée en avril, alors que LEGO Fan CoLab indique le festival de briques de Poznań les 3 et 4 avr. 2027"]
-size = [{n = 5, unit = "events"}]
-last_activity = "2026-10-17"
+weaknesses_en = ["Only 6 events listed when read, for January, March, June and September", "No April entry, although LEGO Fan CoLab lists the Poznań brick festival on 3 and 4 Apr 2027"]
+weaknesses_fr = ["Seulement 6 événements listés à la lecture, pour janvier, mars, juin et septembre", "Aucune entrée en avril, alors que LEGO Fan CoLab indique le festival de briques de Poznań les 3 et 4 avr. 2027"]
+size = [{n = 6, unit = "events"}]
+last_activity = "2026-11-29"
 confidence = "high"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
-url = "https://faniklockow.pl/2026/10/17/kalendarz-klockowych-eventow-w-polsce-2027-rok/"
-date = "2026-11-25"
+url = "https://faniklockow.pl/2026/11/29/kalendarz-klockowych-eventow-w-polsce-2027-rok/"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -2821,7 +2853,7 @@ size = [{n = 11, unit = "events"}]
 last_activity = "2026-11-25"
 confidence = "high"
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 
 [[resource.sources]]
@@ -2832,7 +2864,7 @@ kind = "read"
 [[resource]]
 id = "brick-convention"
 name = "Brick Convention"
-url = "https://brickconvention.com/"
+url = "https://www.brickconvention.com/"
 group = "conventions"
 covers = ["events"]
 languages = ["en"]
@@ -2847,16 +2879,16 @@ weaknesses_en = ["United States only", "Tickets are for timed sessions and are n
 weaknesses_fr = ["États-Unis uniquement", "Billets pour des séances horaires, non vendus sur place pour les séances complètes", "Aucun concours pour enfants n'est décrit sur les pages lues"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
-next_date = "2026-12-05"
+next_date = "2027-01-09"
 recurrence_en = "Touring: about 25 weekends a year in different cities"
 recurrence_fr = "Itinérante : environ 25 week-ends par an dans différentes villes"
 
 [[resource.sources]]
-url = "https://brickconvention.com/"
-date = "2026-11-25"
+url = "https://www.brickconvention.com/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2887,36 +2919,41 @@ weaknesses_en = ["Cities concentrated in the south-east of the United States", "
 weaknesses_fr = ["Villes concentrées dans le sud-est des États-Unis", "Contact uniquement par formulaire web sur les pages lues", "Sans lien avec le groupe LEGO, comme le site le précise"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 next_date = "2027-02-06"
-recurrence_en = "Touring: several weekends a year, next dates 20 and 21 Mar 2027 in Charlotte"
-recurrence_fr = "Itinérante : plusieurs week-ends par an, prochaines dates les 20 et 21 mars 2027 à Charlotte"
+recurrence_en = "Touring: several weekends a year"
+recurrence_fr = "Itinérante : plusieurs week-ends par an"
 
 [[resource.sources]]
 url = "https://brickfanevent.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://brickfanevent.com/attractions/"
-date = "2026-11-25"
+url = "https://brickfanevent.com/cities/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://brickfanevent.com/tickets/"
-date = "2026-11-25"
+url = "https://brickfanevent.com/tickets"
+date = "2026-12-05"
 kind = "official"
+
+[resource.contact]
+address = "Gas South Convention Center, Atlanta, Georgia"
+url = "https://brickfanevent.com/cities/"
+date = "2026-12-05"
 
 [[resource]]
 id = "national-brick-events"
 name = "National Brick Events"
-url = "https://nationalbrickevents.co.uk/"
+url = "https://www.nationalbrickevents.co.uk/"
 group = "conventions"
 rank = {GB = 5}
-rank_reason_en = "Touring family brick shows with about twelve dates announced up to Jan 2027 and a children's play area; read on 25 Nov 2026."
-rank_reason_fr = "Salons de briques itinérants pour les familles, avec une douzaine de dates annoncées jusqu'en janv. 2027 et un espace de jeu pour enfants ; lus le 25 nov. 2026."
+rank_reason_en = "Touring family brick shows with twelve dates announced from 6 Dec 2026 to 31 Jan 2027 and a children's play area; read on 5 Dec 2026."
+rank_reason_fr = "Salons de briques itinérants pour les familles, avec douze dates annoncées du 6 déc. 2026 au 31 janv. 2027 et un espace de jeu pour enfants ; lus le 5 déc. 2026."
 covers = ["events"]
 languages = ["en"]
 countries = ["GB"]
@@ -2924,27 +2961,27 @@ access = "paid"
 audience = ["children"]
 summary_en = "One-day touring shows with a play area where children build with hundreds of bricks, brick-built displays, and rare and retired sets for sale."
 summary_fr = "Journées itinérantes avec aire de jeu où les enfants construisent avec des centaines de briques, expositions de créations en briques et sets rares ou retirés à la vente."
-strengths_en = ["Shows in many towns: more than ten dates listed between 29 Nov 2026 and Jan 2027, in different regions", "Family ticket for 2 adults and 2 children aged 5 to 12, and free entry for children under 5 with a paying adult", "Early entry from 10 in the morning on a dedicated ticket"]
-strengths_fr = ["Salons dans de nombreuses villes : plus de dix dates listées entre le 29 nov. 2026 et janv. 2027, dans différentes régions", "Billet famille pour 2 adultes et 2 enfants de 5 à 12 ans, et entrée gratuite pour les enfants de moins de 5 ans avec un adulte payant", "Entrée anticipée dès 10 heures avec un billet dédié"]
-weaknesses_en = ["Contact only through a web form on the pages read", "Tickets at the door depend on availability and many shows sell out in advance", "Two shows can fall on the same day, for example 29 Nov 2026 in Haydock and Stevenage"]
-weaknesses_fr = ["Contact uniquement par formulaire web sur les pages lues", "Billets sur place selon disponibilité et nombreux salons complets à l'avance", "Deux salons peuvent avoir lieu le même jour, par exemple le 29 nov. 2026 à Haydock et à Stevenage"]
+strengths_en = ["Shows in many towns: twelve dates listed between 6 Dec 2026 and 31 Jan 2027, in different regions", "Family ticket for 2 adults and 2 children aged 5 to 12, and free entry for children under 5 with a paying adult", "Early entry from 10 in the morning on a dedicated ticket"]
+strengths_fr = ["Salons dans de nombreuses villes : douze dates listées du 6 déc. 2026 au 31 janv. 2027, dans différentes régions", "Billet famille pour 2 adultes et 2 enfants de 5 à 12 ans, et entrée gratuite pour les enfants de moins de 5 ans avec un adulte payant", "Entrée anticipée dès 10 heures avec un billet dédié"]
+weaknesses_en = ["Contact only through a web form on the pages read", "Tickets at the door depend on availability and many shows sell out in advance", "Two shows can fall on the same day, for example 13 Dec 2026 in Bolton and Woking"]
+weaknesses_fr = ["Contact uniquement par formulaire web sur les pages lues", "Billets sur place selon disponibilité et nombreux salons complets à l'avance", "Deux salons peuvent avoir lieu le même jour, par exemple le 13 déc. 2026 à Bolton et à Woking"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
-next_date = "2026-11-29"
+next_date = "2026-12-06"
 recurrence_en = "Touring: several shows a month across the United Kingdom"
 recurrence_fr = "Itinérant : plusieurs salons par mois au Royaume-Uni"
 
 [[resource.sources]]
-url = "https://nationalbrickevents.co.uk/"
-date = "2026-11-25"
+url = "https://www.nationalbrickevents.co.uk/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://nationalbrickevents.co.uk/event/haydock"
-date = "2026-11-25"
+url = "https://www.nationalbrickevents.co.uk/event/aylesbury"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -2952,3 +2989,132 @@ url = "https://nationalbrickevents.co.uk/faqs"
 date = "2026-11-25"
 kind = "official"
 
+[resource.contact]
+address = "Stoke Mandeville Stadium, Aylesbury"
+url = "https://www.nationalbrickevents.co.uk/event/aylesbury"
+date = "2026-12-05"
+
+[[resource]]
+id = "bricks-cascade"
+name = "Bricks Cascade"
+url = "https://brickscascade.com/"
+group = "conventions"
+covers = ["events", "official"]
+audience = ["children", "adults"]
+languages = ["en"]
+countries = ["US"]
+access = "paid"
+summary_en = "Two public days in a convention hall with fan builds, workshops, building contests and a marketplace, plus a four-day private convention for adult fans."
+summary_fr = "Deux jours publics dans un grand hall de congrès avec créations de fans, ateliers, concours de construction et marché, plus une convention privée de quatre jours pour les adultes fans."
+strengths_en = ["Public show open to all ages, with single-day and family four-pack tickets", "Four-day private convention for adult fans, open from 10 years old", "Children aged 5 and under admitted free"]
+strengths_fr = ["Exposition publique pour tous les âges, avec billets à la journée et pack famille de quatre", "Convention privée de quatre jours pour les adultes fans, à partir de 10 ans", "Entrée gratuite pour les enfants de 5 ans et moins"]
+weaknesses_en = ["One edition a year, in Portland only", "Tickets required for every visitor"]
+weaknesses_fr = ["Une édition par an, à Portland uniquement", "Billet obligatoire pour tous les visiteurs"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Portland"
+next_date = "2027-02-25"
+recurrence_en = "Yearly, late February"
+recurrence_fr = "Chaque année, fin février"
+
+[[resource.sources]]
+url = "https://brickscascade.com/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://www.oregoncc.org/attend/events/2027/02/bricks-cascade-2027"
+date = "2026-12-05"
+kind = "read"
+
+[resource.contact]
+address = "Oregon Convention Center, 777 NE Martin Luther King Jr. Blvd, Portland, OR 97232"
+phone = "+1 503 235 7575"
+url = "https://www.oregoncc.org/attend/events/2027/02/bricks-cascade-2027"
+date = "2026-12-05"
+
+[[resource]]
+id = "brick-blast"
+name = "Brick Blast"
+url = "https://brickblastlive.com/"
+group = "conventions"
+covers = ["events", "official"]
+audience = ["children", "adults"]
+languages = ["en"]
+countries = ["US"]
+access = "paid"
+summary_en = "Hosted by fans, with creations from BayLUG and other user groups, build zones, a glow zone, a derby, robotics and a three-day pass for adult fans."
+summary_fr = "Organisé par des fans, avec des créations de BayLUG et d'autres groupes, des zones de construction, une zone lumineuse, un derby, de la robotique et un forfait de trois jours pour adultes fans."
+strengths_en = ["Convention hall of 40000 square feet with interactive exhibits and special guests", "Science and robotics areas for children", "Tickets released in waves"]
+strengths_fr = ["Hall de congrès de 40000 pieds carrés avec expositions interactives et invités spéciaux", "Espaces de sciences et de robotique pour les enfants", "Billets mis en vente par vagues"]
+weaknesses_en = ["Tickets sell in limited waves", "Bay Area only"]
+weaknesses_fr = ["Billets vendus par vagues limitées", "Région de la baie de San Francisco uniquement"]
+status = "active"
+last_activity = "2026-11-11"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Santa Clara"
+next_date = "2027-08-05"
+recurrence_en = "Yearly, August"
+recurrence_fr = "Chaque année, en août"
+
+[[resource.sources]]
+url = "https://brickblastlive.com/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://fancolab.lego.com/events/event/13216-brick-blast-2027/"
+date = "2026-12-05"
+kind = "official"
+
+[resource.contact]
+address = "Santa Clara Convention Center, 5001 Great America Parkway, Santa Clara, CA 95054"
+url = "https://fancolab.lego.com/events/event/13216-brick-blast-2027/"
+date = "2026-12-05"
+
+[[resource]]
+id = "brickslopes"
+name = "BrickSlopes"
+url = "https://brickslopes.com/"
+group = "conventions"
+covers = ["events", "official"]
+audience = ["children", "adults"]
+languages = ["en"]
+countries = ["US"]
+access = "paid"
+summary_en = "Three public days of fan creations, brick pits, racing tracks, artists and vendors inside a four-day convention for adult fans."
+summary_fr = "Trois jours publics de créations de fans, fosses de briques, pistes de course, artistes et vendeurs, au sein d'une convention de quatre jours pour les adultes fans."
+strengths_en = ["Three public days within a four-day convention", "Family pass: 6 tickets for the price of 5", "Children aged 5 and under admitted free with a paying adult"]
+strengths_fr = ["Trois jours publics au sein d'une convention de quatre jours", "Pass famille : 6 billets au prix de 5", "Entrée gratuite pour les enfants de 5 ans et moins avec un adulte payant"]
+weaknesses_en = ["Tickets are non-refundable", "One edition a year, in Utah only"]
+weaknesses_fr = ["Billets non remboursables", "Une édition par an, dans l'Utah uniquement"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+city = "Sandy"
+next_date = "2027-08-12"
+recurrence_en = "Yearly, August"
+recurrence_fr = "Chaque année, en août"
+
+[[resource.sources]]
+url = "https://brickslopes.com/"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://brickslopes.com/tickets"
+date = "2026-12-05"
+kind = "official"
+
+[resource.contact]
+address = "Mountain America Expo Center, Sandy, Utah"
+email = "info@brickslopes.com"
+url = "https://brickslopes.com/"
+date = "2026-12-05"

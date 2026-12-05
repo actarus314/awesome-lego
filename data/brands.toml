@@ -70,13 +70,13 @@ weaknesses_en = ["Higher price than alternatives for a comparable piece count (B
 weaknesses_fr = ["Prix plus élevé que les alternatives pour un nombre de pièces équivalent (Brickfact, 24 août 2026)", "Les licences changent chaque année (BrickReport, 8 oct. 2026)"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lego.com/fr-fr"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -109,13 +109,13 @@ weaknesses_en = ["Firm clutch power makes corrections tedious (Bricktimer, 8 Jul
 weaknesses_fr = ["Serrage ferme, corrections laborieuses (Bricktimer, 8 juil. 2026)", "Choix étroit hors militaire et véhicules historiques (BrickReport, 12 sept. 2026)"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://cobi.com/fr-fr"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -156,7 +156,7 @@ weaknesses_en = ["Bricks from several sources: irregular shades and clutch power
 weaknesses_fr = ["Briques de sources multiples : teintes et serrage parfois irréguliers (GameStar, 20 nov. 2026)", "Seuil de livraison offerte flou : 99 € sur la page de livraison française, 199 € dans le centre d'aide pour l'Allemagne ; à vérifier au paiement", "Des sets peuvent quitter la gamme sans préavis après un litige de licence ou juridique"]
 status = "active"
 last_activity = "2026-10-14"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
@@ -207,13 +207,13 @@ weaknesses_en = ["Delivery to France not verified; free shipping announced for G
 weaknesses_fr = ["Livraison en France non vérifiée ; livraison gratuite annoncée pour l'Allemagne seulement", "Fabricant des briques non établi"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://brixies.de/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -233,13 +233,13 @@ weaknesses_en = ["Shipping from Germany; delivery to France not verified", "Bric
 weaknesses_fr = ["Expédition depuis l'Allemagne ; livraison en France non vérifiée", "Fabricant des briques non établi ; seuil de livraison offerte affiché à 79 € et à 100 € selon les pages"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://bryxtoys.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -267,13 +267,13 @@ weaknesses_en = ["Hard builds, stiff pins, sometimes unclear instructions (Brick
 weaknesses_fr = ["Montages difficiles, broches dures, notices parfois confuses (BrickReport, 12 sept. 2026)", "Moteurs propres non documentés comme compatibles avec l'électronique de marque LEGO (Brick by Brick, 6 oct. 2026)", "Conditions de livraison vers la France non indiquées sur la page de livraison ; prix affichés en dollars"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://cadatoys.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -313,13 +313,13 @@ weaknesses_en = ["Past use of community designs without paying authors; mostly l
 weaknesses_fr = ["Anciens designs de la communauté repris sans rémunérer les auteurs ; désormais surtout sous licence (baustein.info, 9 mars 2022)", "Peu de licences et peu de pièces imprimées (GameStar, 20 nov. 2026)", "Électronique de type Power Functions, pas Powered Up (Brick by Brick, 6 oct. 2026)", "D'autres boutiques se disent aussi officielles"]
 status = "active"
 last_activity = "2026-11-20"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://mouldkingcorp.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -366,13 +366,13 @@ weaknesses_en = ["Quality and service vary by set and seller; remote control and
 weaknesses_fr = ["Qualité et service variables selon le set et le vendeur ; télécommande et application propres (Brickfact, 24 août 2026)", "Moins d'avis indépendants que pour les autres marques (Brick by Brick, 6 oct. 2026)", "Fabricant des sets nommé Shantou Juhang Toy Technology par une seule liste tierce (Spielzeug-Fuchs)"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://reobrix.fr/fr_FR/index"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -400,13 +400,13 @@ weaknesses_en = ["Short-lived licences: Garfield and Peanuts removed from the sh
 weaknesses_fr = ["Licences éphémères : Garfield et Peanuts retirés de la boutique (BrickReport, 12 sept. 2026)", "Prix dans le haut de la moyenne des alternatives (Bricktimer, 8 juil. 2026)"]
 status = "active"
 last_activity = "2026-07-01"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.pantasy.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -446,13 +446,13 @@ weaknesses_en = ["Single licence: Blade Runner 2049 (BrickReport, 8 Oct 2026)", 
 weaknesses_fr = ["Une seule licence : Blade Runner 2049 (BrickReport, 8 oct. 2026)", "Fabricant des briques contesté entre sources : non établi"]
 status = "active"
 last_activity = "2026-09-29"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://www.lumibricks.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -490,13 +490,13 @@ weaknesses_en = ["Long thin parts are more flexible; remote controls and app are
 weaknesses_fr = ["Pièces longues et fines plus souples ; télécommandes et application propres (Brick by Brick, 6 oct. 2026)"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.jmbricklayer.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -518,13 +518,13 @@ weaknesses_en = ["Launched in 2017 by the group that owned Lepin, which was conv
 weaknesses_fr = ["Lancée en 2017 par le groupe propriétaire de Lepin, condamné en Chine pour la copie de sets LEGO (Brickfinder, 8 avr. 2017 ; LEGO, 20 janv. 2020) ; les documents actuels de l'entreprise présentent une histoire indépendante", "La page de livraison contient encore un texte datant de la période COVID-19"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://xingbaostore.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -560,13 +560,13 @@ weaknesses_en = ["Delivery to France not verified", "Few independent usage revie
 weaknesses_fr = ["Livraison en France non vérifiée", "Peu d'avis d'usage indépendants trouvés"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.jiestartoys.com/about"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -583,7 +583,7 @@ kind = "read"
 name = "Guangdong JieXing Toys Industrial"
 id = "jiestar"
 url = "https://www.jiestartoys.com/about"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -595,25 +595,44 @@ group = "chinese-alternatives"
 covers = ["alternative"]
 languages = ["zh"]
 countries = ["international"]
-summary_en = "Architecture, street scenes, military and cars; bricks partly its own, partly GoBricks. Sembo Toys, China."
-summary_fr = "Architecture, scènes de rue, militaire et voitures ; briques en partie propres, en partie GoBricks. Sembo Toys, Chine."
+summary_en = "Architecture, street scenes, military and cars. The official site states research, manufacturing and marketing under one roof, with its own injection moulding. Guangdong Sembo Cultural Industrial, Shantou, China."
+summary_fr = "Architecture, scènes de rue, militaire et voitures. Le site officiel annonce recherche, fabrication et commercialisation réunies, avec injection plastique propre. Guangdong Sembo Cultural Industrial, Shantou, Chine."
 strengths_en = ["Named by GoBricks representatives among its client brands (Seven Star Bricks, 4 Jun 2024)"]
 strengths_fr = ["Citée par des représentants de GoBricks parmi ses marques clientes (Seven Star Bricks, 4 juin 2024)"]
-weaknesses_en = ["Official site in Chinese only (read on 25 Nov 2026); the former address sembo-block.com no longer answers; shop and delivery to Europe not established", "Mixed brick origin (Wikipedia German list, 27 Sep 2026)"]
-weaknesses_fr = ["Site officiel en chinois seulement (lu le 25 nov. 2026) ; l'ancienne adresse sembo-block.com ne répond plus ; boutique et livraison vers l'Europe non établies", "Origine mixte des briques (liste Wikipédia allemand, 27 sept. 2026)"]
+weaknesses_en = ["Official site in Chinese only (read on 5 Dec 2026); the former address sembo-block.com no longer answers; shop and delivery to Europe not established", "GoBricks representatives named Sembo among client brands (Seven Star Bricks, 4 Jun 2024), while the brand states its own production"]
+weaknesses_fr = ["Site officiel en chinois seulement (lu le 5 déc. 2026) ; l'ancienne adresse sembo-block.com ne répond plus ; boutique et livraison vers l'Europe non établies", "Des représentants de GoBricks citent Sembo parmi leurs marques clientes (Seven Star Bricks, 4 juin 2024), alors que la marque annonce sa propre production"]
 status = "active"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.semboblock.com/"
-date = "2026-11-25"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "http://www.semboblock.com/about"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://de.wikipedia.org/wiki/Liste_von_Klemmbausteinherstellern"
 date = "2026-09-27"
+kind = "third-party"
+
+[[resource.makers]]
+name = "Guangdong Sembo Cultural Industrial"
+id = "sembo-block"
+url = "http://www.semboblock.com/about"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.makers]]
+name = "Guangdong Sembo Cultural Industrial"
+id = "sembo-block"
+url = "https://www.yizumi.com/news/product/t95/SEMBO-BLOCK-20250530"
+date = "2025-05-30"
 kind = "third-party"
 
 [[resource]]
@@ -631,25 +650,25 @@ strengths_fr = ["Licences de personnages d'animation sous contrat (BrickReport, 
 weaknesses_en = ["Pokemon licence limited to Asia (BrickReport, 8 Oct 2026)", "Former domain keeppley.com unreadable; shop and delivery to France not verified"]
 weaknesses_fr = ["Licence Pokémon limitée à l'Asie (BrickReport, 8 oct. 2026)", "Ancien domaine keeppley.com illisible ; boutique et livraison en France non vérifiées"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "https://c-en.qmjm.com/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://c-en.qmjm.com/en/product/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.makers]]
 name = "Guangdong Qman Toys Industry"
 id = "keeppley"
 url = "https://c-en.qmjm.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -667,14 +686,14 @@ strengths_fr = ["Fabricant de ses propres briques (liste Wikipédia allemand, 27
 weaknesses_en = ["Official site is a manufacturer catalogue; no direct shop read", "Reseller site wange.store presents itself as official and sells other brands: not used as source"]
 weaknesses_fr = ["Le site officiel est un catalogue de fabricant ; aucune boutique directe lue", "Le site revendeur wange.store se présente comme officiel et vend d'autres marques : non retenu comme source"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "http://hk.wangetoys.com/"
-date = "2026-11-23"
-kind = "indexed"
+date = "2026-12-05"
+kind = "read"
 
 [[resource.sources]]
 url = "https://de.wikipedia.org/wiki/Liste_von_Klemmbausteinherstellern"
@@ -696,20 +715,20 @@ group = "chinese-alternatives"
 covers = ["alternative"]
 languages = ["en", "zh"]
 countries = ["international"]
-summary_en = "Original and licensed sets of the custom-build type, with a white-label service. Shantou Chenghai XMORK Blocks Toy Factory, China, since 2020, successor of UrGe."
-summary_fr = "Sets originaux et sous licence de type créations originales, avec service en marque blanche. Shantou Chenghai XMORK Blocks Toy Factory, Chine, depuis 2020, successeur d'UrGe."
-strengths_en = ["Original and licensed designs (Latericius shop description)"]
-strengths_fr = ["Designs originaux et sous licence (description de la boutique Latericius)"]
-weaknesses_en = ["Brick maker disputed: MZ Model (Xingbao) per Wikipedia German list, own bricks per a reseller; not established", "Official site returned almost no readable content; hard to find on international markets"]
-weaknesses_fr = ["Fabricant des briques contesté : MZ Model (Xingbao) selon la liste Wikipédia allemand, briques propres selon un revendeur ; non établi", "Le site officiel n'a renvoyé presque aucun contenu lisible ; difficile à trouver sur les marchés internationaux"]
+summary_en = "Original shop, café and restaurant sets (dessert shop, pier café, American restaurant) and creative ornaments of the custom-build type. Chenghai district, Shantou; successor of UrGe according to the German Wikipedia list."
+summary_fr = "Sets originaux de boutiques, cafés et restaurants (pâtisserie, café de la jetée, restaurant américain) et objets décoratifs de type créations originales. Quartier de Chenghai, Shantou ; successeur d'UrGe selon la liste Wikipédia allemand."
+strengths_en = ["Original shop and restaurant models numbered in the catalogue (official site, 5 Dec 2026)"]
+strengths_fr = ["Modèles originaux de boutiques et de restaurants numérotés au catalogue (site officiel, 5 déc. 2026)"]
+weaknesses_en = ["Brick maker disputed: MZ Model (Xingbao) per Wikipedia German list, own bricks per a reseller; not established", "Official site is a short catalogue with a phone and address only; no shop; hard to find on international markets"]
+weaknesses_fr = ["Fabricant des briques contesté : MZ Model (Xingbao) selon la liste Wikipédia allemand, briques propres selon un revendeur ; non établi", "Le site officiel est un court catalogue avec téléphone et adresse seulement ; aucune boutique ; difficile à trouver sur les marchés internationaux"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 
 [[resource.sources]]
-url = "http://www.morktoys.com/"
-date = "2026-11-23"
+url = "http://www.morktoys.com/EN/Index.aspx"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -732,13 +751,13 @@ strengths_fr = ["Licences de constructeurs automobiles (Pagani) indiquées sur l
 weaknesses_en = ["Corporate site, no direct shop for the brick range read", "Instructions shared between remote-control and manual versions, hard to read (simplythebest-mag, 10 Mar 2024)"]
 weaknesses_fr = ["Site d'entreprise, aucune boutique directe pour la gamme de briques lue", "Notice commune aux versions télécommandée et manuelle, peu lisible (simplythebest-mag, 10 mars 2024)"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.rastar.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -754,20 +773,20 @@ group = "chinese-alternatives"
 covers = ["alternative"]
 languages = ["en"]
 countries = ["international"]
-summary_en = "Remote-controlled and app-controlled cars and engineering models at 1:10 with colour-changing paint (9826-2: 2036 pieces, 300 dollars). From China; the store states it is the official iM.Master shop."
-summary_fr = "Voitures et modèles d'ingénierie télécommandés et pilotés par application au 1:10, à peinture à reflets changeants (9826-2 : 2036 pièces, 300 dollars). Vient de Chine ; la boutique se déclare boutique officielle iM.Master."
+summary_en = "Remote-controlled and app-programmable vehicles, hydraulic and mechanical engineering sets, robots and small pull-back models. From China; the store states it is the official iM.Master shop."
+summary_fr = "Véhicules télécommandés et programmables par application, sets d'ingénierie hydrauliques et mécaniques, robots et petits modèles à rétro-friction. Vient de Chine ; la boutique se déclare boutique officielle iM.Master."
 strengths_en = ["Ranked first in a 2024 comparison for look and driving, drift noted (simplythebest-mag, 10 Mar 2024)"]
 strengths_fr = ["Classée première d'un comparatif de 2024 pour l'aspect et la conduite, dérive remarquée (simplythebest-mag, 10 mars 2024)"]
 weaknesses_en = ["Motor assembly delicate (simplythebest-mag, 10 Mar 2024)", "The brand domain immastertech.com returned an anti-bot verification page and was not read", "Unauthorised dealers selling counterfeits are warned about by a reseller"]
 weaknesses_fr = ["Montage du moteur délicat (simplythebest-mag, 10 mars 2024)", "Le domaine de la marque immastertech.com a renvoyé une page de vérification anti-robot et n'a pas été lu", "Un revendeur met en garde contre des distributeurs non autorisés vendant des contrefaçons"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.immasterstore.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.makers]]
@@ -794,14 +813,14 @@ strengths_fr = ["Bonne notice, bon support, prix bas (Tiny Workshops, 10 oct. 20
 weaknesses_en = ["Quality varies by set (Tiny Workshops, 10 Oct 2023)", "Earlier claim that the brand has no factory contradicts the brand's own page"]
 weaknesses_fr = ["Qualité variable selon le set (Tiny Workshops, 10 oct. 2023)", "L'affirmation antérieure d'une absence d'usine contredit la page de la marque"]
 status = "active"
-last_activity = "2026-11-23"
-checked = "2026-11-23"
+last_activity = "2026-11-27"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.nifeliz.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -831,13 +850,20 @@ strengths_fr = ["Prix bas ; thèmes militaire, aviation, espace (site officiel)"
 weaknesses_en = ["Mostly play and children orientation", "Delivery to France not verified"]
 weaknesses_fr = ["Orientation surtout jeu et enfants", "Livraison en France non vérifiée"]
 status = "active"
-checked = "2026-11-24"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.sluban.com.cn/en/"
-date = "2026-11-24"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.makers]]
+name = "Century Youyi Toys"
+id = "sluban"
+url = "https://www.sluban.com.cn/en/About.aspx"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.makers]]
@@ -845,7 +871,7 @@ name = "Century Youyi Toys"
 id = "sluban"
 url = "https://www.china-kids-expo.com/other/video_details?id=176175529297920"
 date = "2024-06-07"
-kind = "official"
+kind = "third-party"
 
 [[resource]]
 id = "wiseblock"
@@ -855,20 +881,20 @@ group = "chinese-alternatives"
 covers = ["alternative"]
 languages = ["en"]
 countries = ["international"]
-summary_en = "Assassin's Creed sets (Jackdaw, Havana Harbour, Ezio) and other themes; Jackdaw Voyage edition: 1269 pieces, 89.90 dollars. Ships from the United States; brand of Alpha Group, a toy and animation company of Shantou, China."
-summary_fr = "Sets Assassin's Creed (Jackdaw, port de La Havane, Ezio) et autres thèmes ; édition Voyage du Jackdaw (1269 pièces, 89.90 dollars). Expédié des États-Unis ; marque d'Alpha Group, société de jouets et d'animation (Shantou, Chine)."
+summary_en = "Assassin's Creed sets (Jackdaw, Havana Harbour, Ezio) and other themes, among them a 2000-piece French Bulldog. Ships from the United States; brand of Alpha Group, a toy and animation company of Shantou, China."
+summary_fr = "Sets Assassin's Creed (Jackdaw, port de La Havane, Ezio) et autres thèmes, dont un bouledogue français de 2000 pièces. Expédié des États-Unis ; marque d'Alpha Group, société de jouets et d'animation (Shantou, Chine)."
 strengths_en = ["Assassin's Creed licence (BrickReport, 8 Oct 2026)", "Brand ownership by Alpha Group reported by trade press (6 Nov 2026)"]
 strengths_fr = ["Licence Assassin's Creed (BrickReport, 8 oct. 2026)", "Appartenance de la marque à Alpha Group rapportée par la presse spécialisée (6 nov. 2026)"]
 weaknesses_en = ["Duties and import fees may be payable on delivery outside the United States", "Domain name suffix suggests a secondary shop; official status not confirmed"]
 weaknesses_fr = ["Droits et frais d'importation possibles à la livraison hors des États-Unis", "Le suffixe du nom de domaine évoque une boutique secondaire ; statut officiel non confirmé"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "low"
 
 [[resource.sources]]
 url = "https://www.wiseblock-alpha.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -892,6 +918,7 @@ url = "https://shopping.mattel.com/de-de/collections/bausteine-sets"
 feed = "https://shopping.mattel.com/de-de/collections/bausteine-sets.atom"
 group = "european-alternatives"
 covers = ["alternative"]
+audience = ["children", "adults"]
 languages = ["de", "fr", "en"]
 countries = ["international"]
 summary_en = "Adult line launched in 2025: licensed Hot Wheels cars (Lamborghini, Audi, Honda, Aston Martin), Masters of the Universe, Halo, Xbox. MEGA Bloks remains the children's range. Mattel, United States."
@@ -902,13 +929,13 @@ weaknesses_en = ["Young, still small range; strong clutch makes corrections slow
 weaknesses_fr = ["Gamme récente et encore réduite ; serrage fort, corrections lentes (Bricktimer, 8 juil. 2026)", "Licence Pokémon terminée en déc. 2025 (BrickReport, 8 oct. 2026)"]
 status = "active"
 last_activity = "2026-11-05"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://shopping.mattel.com/de-de/collections/bausteine-sets"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -938,13 +965,13 @@ weaknesses_en = ["High prices (205 to 549 euros)", "Brick manufacturer not estab
 weaknesses_fr = ["Prix élevés (205 à 549 euros)", "Fabricant des briques non établi ; livraison en France non vérifiée"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://revell.com/collections/brick-system"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -971,13 +998,13 @@ weaknesses_en = ["Firmer clutch than LEGO, tiring on very large sets (Seven Star
 weaknesses_fr = ["Serrage plus ferme que LEGO, fatigant sur de très grands sets (Seven Star Bricks, 4 juin 2024)", "Noms d'entreprise variables selon les sources (Golds, Gooders, Gaodes)"]
 status = "active"
 last_activity = "2026-03-12"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://gobricks.net/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1022,13 +1049,13 @@ strengths_fr = ["Briques propres couvrant la plupart des pièces LEGO actuelles 
 weaknesses_en = ["Official site read in Chinese; no direct international shop found", "Individual parts source not known (Modellbau-Wiki)"]
 weaknesses_fr = ["Site officiel lu en chinois ; aucune boutique internationale directe trouvée", "Source de pièces à l'unité inconnue (Modellbau-Wiki)"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "http://www.panlos.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1045,7 +1072,7 @@ kind = "third-party"
 name = "Shantou Chenghai Huada Toys"
 id = "panlos"
 url = "http://www.panlos.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1067,13 +1094,13 @@ weaknesses_en = ["Not compatible with the 8 mm stud brick system"]
 weaknesses_fr = ["Non compatible avec le système de briques à tenons de 8 mm"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://blokees.com/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1095,13 +1122,13 @@ strengths_fr = ["Petits modèles d'exposition et collections urbaines sous licen
 weaknesses_en = ["Pitch of 4 to 6 mm: incompatible with LEGO (Wikipedia German list, 27 Sep 2026)", "Prices in Hong Kong dollars; delivery to France not verified"]
 weaknesses_fr = ["Pas de 4 à 6 mm : incompatible avec LEGO (liste Wikipédia allemand, 27 sept. 2026)", "Prix en dollars de Hong Kong ; livraison en France non vérifiée"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
-confidence = "low"
+confidence = "medium"
 
 [[resource.sources]]
 url = "https://loz-mini.com/en"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1112,9 +1139,16 @@ kind = "third-party"
 [[resource.makers]]
 name = "Guangdong Zhenfeng Science and Educational Toys"
 id = "loz"
-url = "https://sourcing.hktdc.com/en/Product-Detail/-LOZ-Plastic-Building-Mini-Blocks-The-London-Bridge-1Z03GB6X3"
-date = "2025-12-12"
-kind = "official"
+url = "https://www.alibaba.com/product-detail/LOZ-hot-sale-children-s-building_1600648429731.html"
+date = "2026-12-05"
+kind = "third-party"
+
+[[resource.makers]]
+name = "Guangdong Zhenfeng Science and Educational Toys"
+id = "loz"
+url = "https://www.hktdc.com/event/hktoyfair/en/product/1Z03GLK44"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "nanoblock"
@@ -1125,6 +1159,7 @@ rank = {intl = 1}
 rank_reason_en = "Micro-blocks on sale since Oct 2008, more than 32 million units sold by Oct 2018, an Advanced Hobby series for adults and a flagship store in Tokyo; confidence medium."
 rank_reason_fr = "Micro-blocs en vente depuis oct. 2008, plus de 32 millions d'unités vendues en oct. 2018, série Advanced Hobby pour adultes et boutique phare à Tokyo ; confiance moyenne."
 covers = ["alternative"]
+audience = ["adults"]
 languages = ["en", "ja"]
 countries = ["international"]
 summary_en = "Micro-blocks whose smallest piece measures 4 mm by 4 mm by 5 mm, on sale since Oct 2008: animals, landmarks, ships and castles, with an Advanced Hobby series for adults. Kawada (Japan)."
@@ -1134,13 +1169,13 @@ strengths_fr = ["Plus de 32 millions d'unités vendues en oct. 2018 (page d'hist
 weaknesses_en = ["No direct online shop on the brand page; retail through distributors", "Not compatible with the 8 mm stud system"]
 weaknesses_fr = ["Pas de boutique en ligne directe sur la page de marque ; vente par des distributeurs", "Non compatibles avec le système à tenons de 8 mm"]
 status = "active"
-checked = "2026-11-23"
+checked = "2026-12-05"
 added = "2026-11-23"
 confidence = "medium"
 
 [[resource.sources]]
 url = "https://www.kawada-toys.com/en/brand/nanoblock/about/"
-date = "2026-11-23"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1168,17 +1203,17 @@ summary_en = "Original fantasy, wasteland and steampunk worlds for adult collect
 summary_fr = "Mondes originaux de fantasy, de terres dévastées et de steampunk pour collectionneurs adultes, reliés par une histoire commune sur le continent de Gridera ; pièces le plus souvent imprimées plutôt qu'autocollantes."
 strengths_en = ["Delivery to the United Kingdom, Germany, France, Italy, Spain and the Netherlands stated on the official shipping page", "Free replacement of missing pieces, without receipt", "Sets such as Hellfire Colossus (1271 pieces) have built-in lighting"]
 strengths_fr = ["Livraison vers le Royaume-Uni, l'Allemagne, la France, l'Italie, l'Espagne et les Pays-Bas indiquée sur la page de livraison officielle", "Remplacement gratuit des pièces manquantes, sans justificatif", "Des sets comme Hellfire Colossus (1271 pièces) ont un éclairage intégré"]
-weaknesses_en = ["Sets rated 8+ although the brand is aimed at adults", "Orders ship from a warehouse in the United States or from China, 7 to 15 business days to the main European countries; country of origin and brick maker not stated"]
-weaknesses_fr = ["Sets classés 8+ alors que la marque vise les adultes", "Expédition depuis un entrepôt aux États-Unis ou depuis la Chine, de 7 à 15 jours ouvrés vers les principaux pays européens ; pays d'origine et fabricant des briques non indiqués"]
+weaknesses_en = ["Sets rated 8+ although the brand is aimed at adults", "Orders ship from a warehouse in the United States or from China, 7 to 15 business days to the main European countries; trademarks owned by Shenzhen Pingchuan Culture Technology (China) and store run by IAMBRICK LLC (United States), brick maker not stated"]
+weaknesses_fr = ["Sets classés 8+ alors que la marque vise les adultes", "Expédition depuis un entrepôt aux États-Unis ou depuis la Chine, de 7 à 15 jours ouvrés vers les principaux pays européens ; marques détenues par Shenzhen Pingchuan Culture Technology (Chine) et boutique exploitée par IAMBRICK LLC (États-Unis), fabricant des briques non indiqué"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://iambrickimb.com/pages/about-us"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1187,9 +1222,9 @@ date = "2026-11-25"
 kind = "official"
 
 [[resource.sources]]
-url = "https://iambrick.shop/"
-date = "2026-11-25"
-kind = "read"
+url = "https://iambrickimb.com/pages/iambrick-brand-trademark-information"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "eikee"
@@ -1197,6 +1232,7 @@ name = "Eikee"
 url = "https://eikeebricks.com/"
 group = "chinese-alternatives"
 covers = ["alternative"]
+audience = ["adults"]
 languages = ["en"]
 countries = ["international"]
 summary_en = "Supercar, endurance racer, truck and engine models for collectors aged 14 and over, from the 3771-piece 1:8 Le Mans prototype Toro SC63 to small display kits."
@@ -1207,18 +1243,18 @@ weaknesses_en = ["Country of origin not stated on the official pages", "Link bet
 weaknesses_fr = ["Pays d'origine non indiqué sur les pages officielles", "Lien entre eikeebricks.com et la boutique ekgarage.com non indiqué"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://eikeebricks.com/pages/about-us"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
 url = "https://ekgarage.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.makers]]
@@ -1226,7 +1262,7 @@ name = "Eikee (in-house production, company not named)"
 name_fr = "Eikee (production interne, société non nommée)"
 id = "eikee"
 url = "https://eikeebricks.com/pages/about-us"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1246,7 +1282,7 @@ weaknesses_en = ["Static display editions with lighting only; motors and remote 
 weaknesses_fr = ["Éditions d'exposition statiques avec éclairage seulement ; moteurs et télécommande s'achètent séparément et les accessoires PRO Drive ne conviennent pas à la Supra A80", "Livraison en Europe indiquée seulement comme livraison dans le monde entier, sans liste de pays"]
 status = "active"
 last_activity = "2026-11-15"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -1262,7 +1298,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://www.bolebricks.com/"
-date = "2026-11-15"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.makers]]
@@ -1284,11 +1320,11 @@ summary_en = "Collectible display sets (modular shops, Mount Fuji and pagoda, Ch
 summary_fr = "Sets de collection à exposer (boutiques modulaires, mont Fuji et pagode, chalets de Noël, accessoires sous licence Saw) vendus par une boutique officielle qui livre dans 13 pays européens."
 strengths_en = ["Shipping to Austria, Czech Republic, Finland, France, Germany, Italy, Netherlands, Norway, Portugal, Spain, Sweden, Switzerland and the United Kingdom", "Free economy shipping from 59 US dollars in all supported countries", "100+ licences and 500+ new designs a year, as stated by the brand"]
 strengths_fr = ["Livraison en Autriche, en République tchèque, en Finlande, en France, en Allemagne, en Italie, aux Pays-Bas, en Norvège, au Portugal, en Espagne, en Suède, en Suisse et au Royaume-Uni", "Livraison économique gratuite dès 59 dollars américains dans tous les pays desservis", "Plus de 100 licences et plus de 500 nouveaux modèles par an, selon la marque"]
-weaknesses_en = ["Prices in US dollars; international standard delivery takes 10 to 15 business days", "Brick maker not named: production left to unnamed partners"]
-weaknesses_fr = ["Prix en dollars américains ; la livraison internationale standard prend de 10 à 15 jours ouvrés", "Fabricant des briques non nommé : production confiée à des partenaires non nommés"]
+weaknesses_en = ["Prices in US dollars; international standard delivery takes 10 to 15 business days", "Part of the production goes through partners the brand does not name (about page)"]
+weaknesses_fr = ["Prix en dollars américains ; la livraison internationale standard prend de 10 à 15 jours ouvrés", "Une partie de la production passe par des partenaires que la marque ne nomme pas (page à propos)"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -1299,13 +1335,27 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://www.jakibricks.com/pages/about-jaki"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
-url = "https://www.jakibricks.com/"
-date = "2026-11-25"
-kind = "read"
+url = "https://www.jakibricks.com/policies/privacy-policy"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.makers]]
+name = "Guangdong Xinjiaqi Technology (Jaki Technology and Education)"
+id = "jaki"
+url = "https://blog.chenhsong-events.com/spark-toys-the-magical-machines-that-santa-uses-in-his-workshop/"
+date = "2021-12-27"
+kind = "third-party"
+
+[[resource.makers]]
+name = "Guangdong Xinjiaqi Technology (Jaki Technology and Education)"
+id = "jaki"
+url = "https://www.china-toy-expo.com/en/exhibitor/GUANGDONG-NEW-JIAQI-TECHNOLOGY-CO-LTD-6798"
+date = "2026-12-05"
+kind = "third-party"
 
 [[resource]]
 id = "12go"
@@ -1323,7 +1373,7 @@ weaknesses_en = ["Country of origin and moulding site not named", "The largest s
 weaknesses_fr = ["Pays d'origine et site de moulage non nommés", "Le plus grand set, le Tiger II Flagship Tank, coûte 478.99 €"]
 status = "active"
 last_activity = "2026-10-26"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -1334,7 +1384,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://12gobuilds.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1359,18 +1409,18 @@ rank = {intl = 3}
 rank_reason_en = "Animals, monsters and characters with an own locking system, regional official stores in euros for France and the European Union; active on 25 Nov 2026, confidence high."
 rank_reason_fr = "Animaux, monstres et personnages avec un système de verrouillage propre, boutiques officielles régionales en euros pour la France et l'Union européenne ; active le 25 nov. 2026, confiance haute."
 covers = ["alternative"]
-audience = ["adults"]
+audience = ["children", "adults"]
 languages = ["en", "de", "fr"]
 countries = ["international"]
 summary_en = "Animals, monsters and characters built with an own locking system, without glue, presented as building blocks for kidults; regional stores in euros for France and the European Union."
 summary_fr = "Animaux, monstres et personnages construits avec un système de verrouillage propre, sans colle, présentés comme des briques pour kidults ; boutiques régionales en euros pour la France et l'Union européenne."
-strengths_en = ["Regional official stores: jekca.fr (free delivery from 80 €), jekca.net for the European Union, jekca.uk, jekca.us and others", "Black Friday offers of up to 30% on sculptures in Nov 2026"]
-strengths_fr = ["Boutiques régionales officielles : jekca.fr (livraison offerte dès 80 €), jekca.net pour l'Union européenne, jekca.uk, jekca.us et d'autres", "Offres Black Friday jusqu'à 30 % sur les sculptures en nov. 2026"]
-weaknesses_en = ["Not presented as compatible with other brick brands", "jekca.fr states the set is accessible from age 6; the global store prices in Singapore dollars"]
-weaknesses_fr = ["Non présenté comme compatible avec les briques d'autres marques", "jekca.fr indique un set accessible dès 6 ans ; la boutique mondiale affiche des prix en dollars de Singapour"]
+strengths_en = ["Regional official stores: jekca.fr (free delivery from 80 €), jekca.net for the European Union, jekca.uk, jekca.us and others", "More than 1000 references from small minis to large sculptures, as stated on jekca.fr"]
+strengths_fr = ["Boutiques régionales officielles : jekca.fr (livraison offerte dès 80 €), jekca.net pour l'Union européenne, jekca.uk, jekca.us et d'autres", "Plus de 1000 références, des petits minis aux grandes sculptures, selon jekca.fr"]
+weaknesses_en = ["Not presented as compatible with other brick brands", "jekca.fr states the set is accessible from age 6 and designed for children; the global store prices in Singapore dollars"]
+weaknesses_fr = ["Non présenté comme compatible avec les briques d'autres marques", "jekca.fr indique un set accessible dès 6 ans et conçu pour les enfants ; la boutique mondiale affiche des prix en dollars de Singapour"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -1381,7 +1431,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://www.jekca.fr/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource.sources]]
@@ -1410,11 +1460,11 @@ summary_en = "Lit house, book nook, flower and Christmas sets (34 in the house s
 summary_fr = "Maisons, coins de lecture, fleurs et sets de Noël éclairés par des panneaux à LED (34 maisons), pour adolescents et adultes ; certains sets utilisent des mini-briques de 3.6 mm."
 strengths_en = ["Free shipping to the United States and the European Union (Sweden excluded)", "Dispatch from a local warehouse in 3 to 7 working days, or from China in 10 to 15"]
 strengths_fr = ["Livraison offerte vers les États-Unis et l'Union européenne (Suède exclue)", "Expédition depuis un entrepôt local en 3 à 7 jours ouvrés, ou depuis la Chine en 10 à 15"]
-weaknesses_en = ["Prices in US dollars; fees of 15 to 25 dollars to the United Kingdom, Switzerland, Norway and others", "Some sets use 3.6 mm mini blocks, so not all are compatible with standard bricks", "Company behind the brand and country of origin not stated; product pages give ages from 10 to 12 and over"]
-weaknesses_fr = ["Prix en dollars américains ; frais de 15 à 25 dollars vers le Royaume-Uni, la Suisse, la Norvège et d'autres", "Certains sets utilisent des mini-briques de 3.6 mm, donc tous ne sont pas compatibles avec les briques standard", "Société derrière la marque et pays d'origine non indiqués ; les fiches produits donnent un âge de 10 à 12 ans et plus"]
+weaknesses_en = ["Prices in US dollars; fees of 15 to 25 dollars to the United Kingdom, Switzerland, Norway and others", "Some sets use 3.6 mm mini blocks, so not all are compatible with standard bricks", "Headquarters in Shenzhen stated on the contact page; company name and brick maker not stated; product pages give ages from 10 to 12 and over"]
+weaknesses_fr = ["Prix en dollars américains ; frais de 15 à 25 dollars vers le Royaume-Uni, la Suisse, la Norvège et d'autres", "Certains sets utilisent des mini-briques de 3.6 mm, donc tous ne sont pas compatibles avec les briques standard", "Siège à Shenzhen indiqué sur la page de contact ; nom de la société et fabricant des briques non indiqués ; les fiches produits donnent un âge de 10 à 12 ans et plus"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
@@ -1424,14 +1474,14 @@ date = "2026-11-25"
 kind = "official"
 
 [[resource.sources]]
-url = "https://insoontoys.com/"
-date = "2026-11-25"
-kind = "read"
+url = "https://insoontoys.com/pages/about-us"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
-url = "https://insoontoys.com/products/wood-cabin-building-set"
-date = "2026-11-25"
-kind = "read"
+url = "https://insoontoys.com/pages/contact-us"
+date = "2026-12-05"
+kind = "official"
 
 [[resource]]
 id = "stone-heap"
@@ -1454,13 +1504,13 @@ weaknesses_en = ["Free shipping only within Germany, from 150 €", "One line (K
 weaknesses_fr = ["Livraison offerte seulement en Allemagne, dès 150 €", "Une gamme (Kivikasa) vise les enfants de 6 à 12 ans", "La page de présentation indique que le site est en cours de révision et en partie périmé ; fabricant des briques non établi"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 
 [[resource.sources]]
 url = "https://stone-heap.com/Wir-ueber-uns"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 
 [[resource.sources]]
@@ -1470,7 +1520,7 @@ kind = "official"
 
 [[resource.sources]]
 url = "https://stone-heap.com/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1484,21 +1534,21 @@ languages = ["en"]
 countries = ["GB"]
 summary_en = "Accurate World War II and modern military kits at 1:33 minifigure scale, with full interiors, working suspension and infantry squads; designed by Ruibin Zhang and shipped from the United Kingdom."
 summary_fr = "Kits militaires fidèles de la Seconde Guerre mondiale et modernes à l'échelle 1:33 des minifigurines, avec intérieurs complets, suspensions fonctionnelles et sections d'infanterie ; conçus par Ruibin Zhang et expédiés depuis le Royaume-Uni."
-strengths_en = ["Free shipping from £50 in the European Union, £25 in the United Kingdom and £100 elsewhere", "Authorised stockists listed on the site", "Instruction booklets sold separately; parts list file on request for BrickLink"]
-strengths_fr = ["Livraison offerte dès 50 £ dans l'Union européenne, 25 £ au Royaume-Uni et 100 £ ailleurs", "Revendeurs agréés listés sur le site", "Notices vendues séparément ; fichier de liste de pièces sur demande pour BrickLink"]
-weaknesses_en = ["Prices in pounds sterling, shown excluding VAT", "Site describes the kits as a gift for both children and adults; brick maker not established"]
-weaknesses_fr = ["Prix en livres sterling, affichés hors taxe", "Le site présente les kits comme un cadeau pour les enfants comme pour les adultes ; fabricant des briques non établi"]
+strengths_en = ["Free shipping from £50 in the European Union, £25 in the United Kingdom and £100 elsewhere", "Bricks mainly from GoBricks, stated on the brand's own about page", "Authorised stockists listed on the site", "Instruction booklets sold separately; parts list file on request for BrickLink"]
+strengths_fr = ["Livraison offerte dès 50 £ dans l'Union européenne, 25 £ au Royaume-Uni et 100 £ ailleurs", "Briques surtout de GoBricks, indiqué sur la page à propos de la marque", "Revendeurs agréés listés sur le site", "Notices vendues séparément ; fichier de liste de pièces sur demande pour BrickLink"]
+weaknesses_en = ["Prices in pounds sterling, shown excluding VAT", "Site describes the kits as a gift for both children and adults"]
+weaknesses_fr = ["Prix en livres sterling, affichés hors taxe", "Le site présente les kits comme un cadeau pour les enfants comme pour les adultes"]
 status = "active"
 last_activity = "2026-11-23"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
 aliases = ["Build Army"]
 
 [[resource.sources]]
-url = "https://buildarmy.com/"
-date = "2026-11-25"
-kind = "read"
+url = "https://buildarmy.com/about-us/"
+date = "2026-12-05"
+kind = "official"
 
 [[resource.sources]]
 url = "https://buildarmy.com/shipping/"
@@ -1508,6 +1558,13 @@ kind = "official"
 [[resource.sources]]
 url = "https://buildarmy.com/retailers/"
 date = "2026-07-06"
+kind = "official"
+
+[[resource.makers]]
+name = "GoBricks"
+id = "gobricks"
+url = "https://buildarmy.com/about-us/"
+date = "2026-12-05"
 kind = "official"
 
 [[resource]]
@@ -1527,16 +1584,16 @@ weaknesses_en = ["Age recommendation of 5 years read only at retailers and datab
 weaknesses_fr = ["Âge de 5 ans lu seulement chez des détaillants et des bases de données, pas sur les pages officielles", "Livraison en France non vérifiée"]
 status = "active"
 last_activity = "2026-07-11"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
 [[resource.sources]]
 url = "https://www.kiddicraft-bricks.de/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 [[resource.sources]]
 url = "https://kiddicraft.store/Dark-Side-Bricks"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 [[resource.sources]]
 url = "https://www.pcgameshardware.de/Klemmbausteine-Hardware-280122/News/Lego-Rivale-zeigt-erste-Testguesse-des-originalen-Steins-1547965/"
@@ -1562,26 +1619,34 @@ url = "https://www.lidl.de/q/brand/playtive-clippys/b16770"
 group = "european-alternatives"
 aliases = ["Playtive", "Clippys", "Lidl Bausteine"]
 covers = ["alternative"]
+audience = ["children"]
 languages = ["de"]
 countries = ["DE"]
-summary_en = "Emergency, construction and vehicle sets for ages 5 and over, stated compatible with usual interlocking bricks, plus a junior box from 1.5 years."
-summary_fr = "Sets d'intervention, de chantier et de véhicules dès 5 ans, annoncés compatibles avec les briques à emboîter usuelles, et une boîte junior dès 1,5 an."
-strengths_en = ["Prices from 10.99 € to 22.99 € including taxes (lidl.de)", "Age and piece count stated on every product page", "Sold in all Lidl online and store channels in Germany", "Retail-chain brand of Lidl; set L of 834 to 865 pieces at 22.99 €"]
-strengths_fr = ["Prix de 10.99 € à 22.99 € toutes taxes comprises (lidl.de)", "Âge et nombre de pièces indiqués sur chaque fiche", "Vendue par les canaux en ligne et en magasin de Lidl en Allemagne", "Marque de distributeur de Lidl ; set L de 834 à 865 pièces à 22.99 €"]
-weaknesses_en = ["Assortment changes by promotion, some sets are sold out online (set L police station)", "The junior box for 1.5 years is a toddler product; the brand's main sets are for 5 years and over"]
-weaknesses_fr = ["L'assortiment change selon les promotions, certains sets sont épuisés en ligne (set L commissariat)", "La boîte junior dès 1,5 an est un produit pour tout-petits ; les sets principaux de la marque sont dès 5 ans"]
+summary_en = "Small themed sets (robot, fire engine, forklift, police car and boat) for ages 5 and over, stated compatible with usual interlocking bricks, plus a junior box from 1.5 years."
+summary_fr = "Petits sets à thème (robot, camion de pompiers, chariot élévateur, voiture et bateau de police) dès 5 ans, annoncés compatibles avec les briques à emboîter usuelles, et une boîte junior dès 1,5 an."
+strengths_en = ["Set S from 6.99 € and junior box at 10.99 €, taxes included (lidl.de, 5 Dec 2026)", "Age and piece count stated on every product page", "Retail-chain brand of Lidl, sold online at lidl.de; set S of up to 179 pieces and five models"]
+strengths_fr = ["Set S à partir de 6.99 € et boîte junior à 10.99 €, taxes comprises (lidl.de, 5 déc. 2026)", "Âge et nombre de pièces indiqués sur chaque fiche", "Marque de distributeur de Lidl, vendue en ligne sur lidl.de ; set S de 179 pièces au plus et cinq modèles"]
+weaknesses_en = ["Assortment changes by promotion: sets M and L, read in Nov 2026, are no longer listed; some set S variants are sold out online", "The junior box for 1.5 years is a toddler product; the brand's main sets are for 5 years and over"]
+weaknesses_fr = ["L'assortiment change selon les promotions : les sets M et L, lus en nov. 2026, ne sont plus listés ; certaines variantes du set S sont épuisées en ligne", "La boîte junior dès 1,5 an est un produit pour tout-petits ; les sets principaux de la marque sont dès 5 ans"]
 status = "active"
-last_activity = "2026-11-25"
-checked = "2026-11-25"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+
 [[resource.sources]]
-url = "https://www.lidl.de/p/playtive-clippys-set-l-mit-vielen-accessoires/p100382460"
-date = "2026-11-25"
+url = "https://www.lidl.de/q/brand/playtive-clippys/b16770"
+date = "2026-12-05"
 kind = "read"
+
 [[resource.sources]]
-url = "https://www.lidl.de/p/playtive-clippys-set-m/p100380792"
-date = "2026-11-25"
+url = "https://www.lidl.de/p/playtive-clippys-set-s/p100379708"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.lidl.de/p/playtive-clippys-bausteinebox-mit-zubehoer/p100381766"
+date = "2026-12-05"
 kind = "read"
 
 [[resource]]
@@ -1591,6 +1656,7 @@ url = "https://www.simbatoys.com/simba_de/marken/blox/"
 group = "european-alternatives"
 aliases = ["Simba Blox", "Androni Blox"]
 covers = ["alternative"]
+audience = ["children"]
 languages = ["de"]
 countries = ["DE"]
 summary_en = "Open-play bulk bricks in boxes and buckets (40 to 1000 pieces, 8-stud and 4-stud bricks), stated made in Italy and compatible with usual brick systems."
@@ -1601,12 +1667,13 @@ weaknesses_en = ["No themed sets, instructions or figures: bulk bricks only", "M
 weaknesses_fr = ["Pas de sets thématiques, de notices ni de figurines : briques en vrac seulement", "Fabricant des briques non nommé"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "medium"
+
 [[resource.sources]]
 url = "https://www.simbatoys.com/simba_de/marken/blox/"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "read"
 [[resource.sources]]
 url = "https://www.simbatoys.com/simba_de/kategorien/konstruktionsspielzeug/steckbausteine/blox-40-8er-bausteine-braun-kompatibel-mit-bekannten-spielsteinen-104114538-de.html"
@@ -1628,25 +1695,29 @@ summary_en = "Small push-together scale models of aircraft, cars, tanks and buse
 summary_fr = "Petites maquettes à emboîter d'avions, voitures, chars et bus (30 à 49 briques, autocollants, support), annoncées compatibles avec les autres marques de briques en plastique."
 strengths_en = ["Age stated on the range page and on each kit (6+ or 8+)", "Compatibility with other brick brands stated by the maker (Hornby Hobbies product page)", "Licences from Ford, Jeep and BAE Systems", "Made by Hornby Hobbies Ltd"]
 strengths_fr = ["Âge indiqué sur la page de la gamme et sur chaque maquette (6 ans et plus ou 8 ans et plus)", "Compatibilité avec les autres marques de briques annoncée par le fabricant (fiche Hornby Hobbies)", "Licences Ford, Jeep et BAE Systems", "Fabriquée par Hornby Hobbies Ltd"]
-weaknesses_en = ["Specialised pieces: the models are hard to rebuild with other bricks (BrickJournal, 6 Apr 2021)", "Very small kits, 14.99 to 24.99 £"]
-weaknesses_fr = ["Pièces spécialisées : les maquettes se reconstruisent difficilement avec d'autres briques (BrickJournal, 6 avr. 2021)", "Maquettes très petites, de 14.99 à 24.99 £"]
+weaknesses_en = ["Parts made specially for each model, so the kits are less suited to rebuilding with other bricks (official page)", "Very small kits, 14.99 to 24.99 £"]
+weaknesses_fr = ["Pièces conçues spécialement pour chaque maquette, donc kits moins adaptés à une reconstruction avec d'autres briques (page officielle)", "Maquettes très petites, de 14.99 à 24.99 £"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
+
 [[resource.sources]]
 url = "https://uk.airfix.com/quickbuild"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
+
 [[resource.sources]]
 url = "https://www.hornbyhobbies.com/products/quickbuild-jeep-quicksand-concept-j6038"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
+
 [[resource.sources]]
-url = "https://brickjournal.com/?p=3327"
-date = "2021-04-06"
-kind = "third-party"
+url = "https://uk.airfix.com/community/blog-and-news/news/airfix-launches-quick-build"
+date = "2013-08-15"
+kind = "official"
+
 [[resource.makers]]
 name = "Hornby Hobbies Ltd"
 id = "airfix-quickbuild"
@@ -1661,6 +1732,7 @@ url = "https://zurutoys.com/en-GB/brands/max"
 group = "chinese-alternatives"
 aliases = ["ZURU MAX", "MAX Premium"]
 covers = ["alternative"]
+audience = ["children"]
 languages = ["en", "fr"]
 countries = ["international"]
 summary_en = "Bulk bricks (759 pieces, from 3 years) and collectible premium sets (flowers, garden, retro, food, from 6 years) stated compatible with leading brick brands."
@@ -1671,12 +1743,13 @@ weaknesses_en = ["No direct shop on the brand site: sold only through retailers"
 weaknesses_fr = ["Pas de boutique directe sur le site de la marque : vendue seulement par des détaillants", "ZURU n'indique pas le fabricant des briques", "Poursuivie par LEGO pour sa mention de compatibilité ; la cour d'appel de Nouvelle-Zélande a annulé le jugement en déc. 2025 (Wikipédia)"]
 status = "active"
 last_activity = "2026-11-25"
-checked = "2026-11-25"
+checked = "2026-12-05"
 added = "2026-11-25"
 confidence = "high"
+
 [[resource.sources]]
 url = "https://zurutoys.com/en-GB/brands/max"
-date = "2026-11-25"
+date = "2026-12-05"
 kind = "official"
 [[resource.sources]]
 url = "https://zurutoys.com/fr-FR/where-to-buy"
@@ -1686,3 +1759,82 @@ kind = "official"
 url = "https://zurutoys.com/en-US/about"
 date = "2026-11-25"
 kind = "official"
+[[resource]]
+id = "q-bricks"
+name = "Q-BRICKS"
+url = "https://www.q-bricks.com/en/"
+group = "european-alternatives"
+covers = ["alternative", "parts"]
+audience = ["children"]
+languages = ["en"]
+countries = ["international"]
+ships_to_france = true
+summary_en = "Bricks made and packed in Slovenia: bulk kits, house sets and mosaics, plus 22 shapes in 34 colours sold by the piece, and personalised brick puzzles."
+summary_fr = "Briques fabriquées et conditionnées en Slovénie : sets en vrac, maisons et mosaïques, plus 22 formes en 34 couleurs vendues à la pièce, et puzzles de briques personnalisés."
+strengths_en = ["Manufacturing and packing in Slovenia, European Union, stated by the brand", "Delivery from the Slovenian warehouse in 3 to 7 working days for items in stock (delivery page)", "Free postage within the European Union above 150 € including taxes, with the cheapest carrier (terms of service)"]
+strengths_fr = ["Fabrication et conditionnement en Slovénie, Union européenne, indiqués par la marque", "Livraison depuis l'entrepôt slovène en 3 à 7 jours ouvrés pour les articles en stock (page livraison)", "Port gratuit dans l'Union européenne au-dessus de 150 € toutes taxes comprises, avec le transporteur le moins cher (conditions générales)"]
+weaknesses_en = ["Range centred on bulk bricks, house sets and mosaics: no themed or licensed display sets read", "Delivery costs set at checkout; costs of customs outside the European Union borne by the buyer"]
+weaknesses_fr = ["Gamme centrée sur les briques en vrac, les maisons et les mosaïques : aucun set d'exposition à thème ou sous licence lu", "Frais de livraison fixés au paiement ; frais de douane hors Union européenne à la charge de l'acheteur"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://www.q-bricks.com/en/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.q-bricks.com/en/delivery-payment"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://www.q-bricks.com/en/contactus"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.makers]]
+name = "Q-BRICKS d.o.o. (Vrhnika)"
+id = "q-bricks"
+url = "https://www.q-bricks.com/en/contactus"
+date = "2026-12-05"
+kind = "official"
+
+[[resource]]
+id = "open-bricks"
+name = "Open Bricks"
+url = "https://openbricksource.com/"
+group = "european-alternatives"
+aliases = ["Open Brick Source", "OpenBricks"]
+covers = ["alternative", "minifigures"]
+languages = ["de"]
+countries = ["DE"]
+summary_en = "Printed baseplates, LED kits and its own Brick Buddies figures, plus licensed sets of the film series Die Schule der magischen Tiere; also builds custom sets for companies."
+summary_fr = "Plaques de base imprimées, kits LED et figurines propres Brick Buddies, plus sets sous licence de la série de films Die Schule der magischen Tiere ; réalise aussi des sets sur mesure pour les entreprises."
+strengths_en = ["Prices include taxes; free shipping within Germany from 50 € (shipping page)", "Delivery within 5 working days unless the product page says otherwise (terms)", "Own figure design registered at the EUIPO (Open Bricks Studio)"]
+strengths_fr = ["Prix toutes taxes comprises ; livraison gratuite en Allemagne dès 50 € (page livraison)", "Livraison sous 5 jours ouvrés sauf mention contraire sur la fiche produit (conditions)", "Modèle de figurine propre enregistré à l'EUIPO (Open Bricks Studio)"]
+weaknesses_en = ["Delivery only to addresses in Germany", "Brick maker not named on the shop pages"]
+weaknesses_fr = ["Livraison seulement vers des adresses en Allemagne", "Fabricant des briques non nommé sur les pages de la boutique"]
+status = "active"
+last_activity = "2026-12-05"
+checked = "2026-12-05"
+added = "2026-12-05"
+confidence = "high"
+
+[[resource.sources]]
+url = "https://openbricksource.com/"
+date = "2026-12-05"
+kind = "read"
+
+[[resource.sources]]
+url = "https://openbricksource.com/policies/shipping-policy"
+date = "2026-12-05"
+kind = "official"
+
+[[resource.sources]]
+url = "https://openbricks.studio/"
+date = "2026-12-05"
+kind = "read"
