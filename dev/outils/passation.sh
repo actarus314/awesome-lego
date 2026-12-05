@@ -387,6 +387,7 @@ CONTEXTE_MOTIF=""               # comment le contexte nomme l'étiquette livrée
 AVANCEMENT=""                   # registre unique de ce qui reste à faire (ex. dev/AVANCEMENT.md) : en-tête à l'étiquette livrée (CONTEXTE_MOTIF),
                                 #   identifiants uniques, et le contexte ne tient plus de liste à faire (sections Reporté, Prochaines étapes…)
 ARCHIVE_AVANCEMENT=""           # archive des lignes closes du registre (facultatif, ex. dev/AVANCEMENT-clos.md) : un identifiant
+                                #   déclarée, elle active aussi le contrôle des lignes closes restées au registre (05/12/2026) ;
                                 #   n'existe qu'une fois sur le registre et son archive (06/10/2026)
 LISTES_PERMISES=""              # fichiers versionnés autorisés à tenir des cases à cocher malgré le registre (exception nommée, chemins séparés par des espaces)
 INDEX_PIECES=""                 # index tabulé numero,date,type,dossier,montant,sha,fichier (facultatif)
@@ -755,7 +756,7 @@ elif MODE in ("suite", "cibles"):          # suite des constats (06/11/2026) : c
                     if c and re.fullmatch(ID, c[0]):
                         out.setdefault(c[0], (val(c, st), val(c, lo), val(c, pr)))
         return out
-    HAUTES = {"P0", "P1", "P2"}            # décision de Romain du 06/11/2026 : seules ces cibles sont signalées
+    HAUTES = {"P0", "P1", "P2"}            # décision du 06/11/2026 : seules ces cibles sont signalées
     basses = set()                         # lignes sans suite de priorité P3, P4 ou V : comptées, pas signalées
     memo = {None: (regl(lire(AV)), regl(lire(AR)))}
     def etat(x, rev=None):
@@ -1243,6 +1244,52 @@ print(" ".join(fautifs), end=" " if fautifs else "")
     if [ $rc -ne 0 ]; then echec "contrôle des statuts de lots de $AVANCEMENT en erreur (python3, code $rc)"
     elif [ -n "$L" ]; then echec "statut de lot hors des mots de passation (proposé, à cadrer, préparé, en cours (JJ/MM HH:MM), reste, fait vX.Y, vX.Y.Z ou JJ/MM, abandonné) : $L"
     else ok "$AVANCEMENT : statuts des lots conformes"; fi
+    # lignes closes restées au registre (règle « Une ligne ne disparaît jamais », 05/12/2026) : avec ARCHIVE_AVANCEMENT,
+    # une ligne fait, abandonnée ou fusionnée descend dans l archive par le commit qui la ferme, sauf tant que son lot
+    # (colonne Lot) est encore ouvert dans la table des lots ; sans table des lots, chaque demande tient lieu de lot
+    # (script python entre apostrophes : n y écrire aucune apostrophe)
+    if [ -n "$ARCHIVE_AVANCEMENT" ]; then
+      L=$(AVANCEMENT="$AVANCEMENT" python3 -c '
+import os, re
+clos = re.compile(r"(fait\b|abandonné|fusionné)")
+cel = lambda l: [x.strip() for x in re.split(r"(?<!\\)\|", l.strip().strip("|"))]
+cle = lambda x: (re.split(r"[\s·,]+", x.strip("* "), maxsplit=1) + [""])[0].strip("*")
+lignes = open(os.environ["AVANCEMENT"], encoding="utf-8").read().splitlines()
+lots, ent = {}, None
+for l in lignes:
+    if not l.startswith("|"):
+        ent = None; continue
+    c = cel(l)
+    if ent is None:
+        ent = [x.lower() for x in c]; continue
+    if re.fullmatch(r"[-: |]+", l.strip()): continue
+    if ent and ent[0] == "lot":
+        i = next((k for k, n in enumerate(ent) if n.startswith("statut")), len(ent) - 1)
+        lots[cle(c[0])] = c[i] if i < len(c) else ""
+fautives, ent = [], None
+for l in lignes:
+    if not l.startswith("|"):
+        ent = None; continue
+    c = cel(l)
+    if ent is None:
+        ent = [x.lower() for x in c]; continue
+    if re.fullmatch(r"[-: |]+", l.strip()) or not ent or ent[0] != "id": continue
+    i = next((k for k, n in enumerate(ent) if n.startswith("statut")), len(ent) - 1)
+    st = c[i] if i < len(c) else ""
+    if not clos.match(st): continue
+    j = next((k for k, n in enumerate(ent) if n == "lot"), None)
+    lot = c[j] if j is not None and j < len(c) else ""
+    if cle(lot) in lots and not clos.match(lots[cle(lot)]): continue
+    fautives.append(c[0])
+print(" ".join(fautives), end="")
+'); rc=$?
+      if [ $rc -ne 0 ]; then echec "contrôle des lignes closes de $AVANCEMENT en erreur (python3, code $rc)"
+      elif [ -n "$L" ]; then
+        N=$(echo $L | wc -w); [ "$N" -gt 15 ] && L="$(echo $L | cut -d' ' -f1-15) (+$((N - 15)))"
+        echec "$AVANCEMENT : $N lignes closes restées au registre (sans lot, lot clos ou absent de la table des lots) : $L ; les descendre en tête de $ARCHIVE_AVANCEMENT dans le commit qui les ferme"
+      else ok "$AVANCEMENT : aucune ligne close hors d'un lot ouvert"; fi
+    else echo "! ARCHIVE_AVANCEMENT non déclarée dans passation.conf : lignes closes du registre non contrôlées"
+    fi
     if [ -n "$LIGNE_MAX" ]; then S=$(registre longueurs) || echec "contrôle de LIGNE_MAX en erreur (python3)"; rendre "$S"; fi
     # carte des fichiers (02/10/2026) : chaque fichier versionné y a un rôle (chemin, dossier finissant par /, ou motif *)
     # (script python entre apostrophes : n y écrire aucune apostrophe)
@@ -1544,7 +1591,7 @@ exit 0
 # LIVRABLES="app-v:app/CHANGELOG.md:app/config/settings.py"
 # DOCS=""                          (ex. "comparatif.html" : document web et son journal-data.js)
 # AVANCEMENT="commun/avancement.md"
-# ARCHIVE_AVANCEMENT=""          (ex. "commun/avancement-clos.md" : lignes closes du registre, identifiants uniques sur les deux)
+# ARCHIVE_AVANCEMENT=""          (ex. "commun/avancement-clos.md" : lignes closes du registre, identifiants uniques sur les deux, aucune ligne close restée au registre hors lot ouvert)
 # LISTES_PERMISES=""             (fichiers autorisés à tenir des cases à cocher, exception nommée)
 # CITES=""                       (ex. "dev/methode/" : annexes des skills tenues dans le dépôt, contrôlées par --annexes)
 # CONTROLES=""                   (ex. "différentiel sonde fuzz" : résultat de chacun exigé dans la ligne « Contrôles: » du commit étiqueté)
