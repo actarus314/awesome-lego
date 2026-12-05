@@ -4,6 +4,9 @@ One short entry per version; the details are in its pull request and its commits
 
 # v4.x — The directory for builders of every age: children, their parents and teachers, as well as adults; an about page says how it is made and how to take part.
 
+## v4.13.5 — 2026-12-05
+The README shows the REUSE badge next to the OpenSSF ones, now that the licensing of every file is checked compliant. The tools of the checks take cross-spawn 7.1.2, which fixes two advisories that Scorecard reported.
+
 ## v4.13.4 — 2026-12-05
 The repository moved to the organization bowler-hats: links to the source, the issues and the contribution forms now give github.com/bowler-hats/awesome-lego. The former addresses on GitHub still redirect there.
 
